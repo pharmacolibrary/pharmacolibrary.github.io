@@ -33,6 +33,8 @@ Kamath BL, Lai CM, Gupta SD, Durrani MJ, Yacobi A. Pharmacokinetics of procainam
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_procainamide kel_procainamide t1_2z_procainamide kfm_n_acetylprocainamide clr_procainamide v_procainamide cl_procainamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | α, hr-1 | λ1 | 2.70 | hr-1 |
@@ -42,6 +44,8 @@ Kamath BL, Lai CM, Gupta SD, Durrani MJ, Yacobi A. Pharmacokinetics of procainam
 | CLr, liters/hr/kg | CLR | 0.919 | liters/hr/kg |
 | Rat 1 Vd, liters/kg m | V | 0.831 | L/kg |
 | Rat 1 Cl,, liters/hr/kg m | CL | 2.1 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_procainamide/Procainamide_Kamath1981_ii_pseudo_three_compartment_modela/Procainamide_Kamath1981_ii_pseudo_three_compartment_modela_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

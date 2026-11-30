@@ -31,10 +31,14 @@ Zuna I, Holt A. ADAM, a hands-on patient simulator for teaching principles of dr
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_methylene_blue v_methylene_blue"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total body CL value calculated from Dose/AUC | CL | 12.8 | ml min–1 |
 | volume of distribution (VD), calculated from IV data | V | 90.0 | ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methylene_blue/MethyleneBlue_Zuna2017_reference/MethyleneBlue_Zuna2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

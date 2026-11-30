@@ -35,6 +35,8 @@ Frymoyer A, Van Meurs KP, Drover DR, Klawitter J, Christians U, Chock VY. Theoph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v3_theophylline theta_q22_category_theophylline cl_theophylline v_theophylline kabs_theophylline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V (L per 3.3 kg)3 | V3 | 2.70 | L |
@@ -42,6 +44,8 @@ Frymoyer A, Van Meurs KP, Drover DR, Klawitter J, Christians U, Chock VY. Theoph
 | clearance | CL | 0.049 | L/h |
 | volume | V | 2.7 | L |
 | k a | kabs | 0.58 | min -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_theophylline/Theophylline_Frymoyer2020_reference/Theophylline_Frymoyer2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

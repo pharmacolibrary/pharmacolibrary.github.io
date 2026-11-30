@@ -35,6 +35,8 @@ Bihorel S, Cao Y, Chawla A, Birger R, Maas BM, Gao W et al. Population pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nhc v1_f_nhc proportional_shift_in_female_participants_nhc q_nhc v2_f_nhc kabs_nhc mat_nhc proportional_shift_due_to_high_fat_meal_nhc proportional_shift_in_oral_solution_nhc n_transit_nhc frel_nhc theta_q319_body_weight_power_nhc theta_q319_bmi_power_nhc"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Apparent central clearance in 80 kg participants, L/h | CL | 70.6 | L/h | 1.97 |
@@ -50,6 +52,8 @@ Bihorel S, Cao Y, Chawla A, Birger R, Maas BM, Gao W et al. Population pharmacok
 | Relative bioavailability | Frel | 1.00 |  |  |
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 0.412 |  | 14.0 |
 | theta_q319_bmi_power | theta_q319_bmi_power | 0.997 |  | 13.1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_molnupiravir/Molnupiravir_Bihorel2023_reference/Molnupiravir_Bihorel2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

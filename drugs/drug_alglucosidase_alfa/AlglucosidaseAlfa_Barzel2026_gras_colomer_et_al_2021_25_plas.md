@@ -31,6 +31,8 @@ Barzel I, van der Ploeg AT, Pijnappel WWMP, van der Kuy PHM, van den Hout JMP, P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_alglucosidase_alfa q2_alglucosidase_alfa v2_alglucosidase_alfa k21_alglucosidase_alfa vmax_alglucosidase_alfa km_alglucosidase_alfa q3_alglucosidase_alfa v3_alglucosidase_alfa q_alglucosidase_alfa"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc/V1 (L) | V1 | 3.35 | L |
@@ -42,6 +44,8 @@ Barzel I, van der Ploeg AT, Pijnappel WWMP, van der Kuy PHM, van den Hout JMP, P
 | Q3 (L/h) | Q3 | 1.87 | L/h |
 | V3 (L) | V3 | 1.31 | L |
 | Qpc (L/h) | Q | 0.0206 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alglucosidase_alfa/AlglucosidaseAlfa_Barzel2026_gras_colomer_et_al_2021_25_plas/AlglucosidaseAlfa_Barzel2026_gras_colomer_et_al_2021_25_plas_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

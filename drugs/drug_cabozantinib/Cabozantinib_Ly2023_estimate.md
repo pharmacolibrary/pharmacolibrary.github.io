@@ -31,6 +31,8 @@ Ly NS, Li J, Faggioni R, Roskos LK, Brose MS. Population Pharmacokinetics and Ex
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_cabozantinib v1_f_cabozantinib kabs_cabozantinib v3_f_cabozantinib q_f_cabozantinib fab_cabozantinib tlag_cabozantinib theta_q319_weight_cabozantinib theta_v1_f_weight_cabozantinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 2.05 | L/h |
@@ -42,6 +44,8 @@ Ly NS, Li J, Faggioni R, Roskos LK, Brose MS. Population Pharmacokinetics and Ex
 | ALAG4 | tlag | 19.1 | h |
 | theta_q319_weight | theta_q319_weight | 0.144 |  |
 | theta_v1_f_weight | theta_v1_f_weight | 2.03 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cabozantinib/Cabozantinib_Ly2023_estimate/Cabozantinib_Ly2023_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

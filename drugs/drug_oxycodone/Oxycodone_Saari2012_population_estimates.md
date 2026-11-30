@@ -29,6 +29,8 @@ Saari TI, Ihmsen H, Neuvonen PJ, Olkkola KT, Schwilden H. Oxycodone clearance is
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q2_oxycodone v3_oxycodone v_oxycodone equation_variable_oxycodone t1_2_oxycodone t1_2_oxycodone_2 vss_oxycodone cl_oxycodone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | u 2 (litre) | Q2 | 161 | litre |
@@ -39,6 +41,8 @@ Saari TI, Ihmsen H, Neuvonen PJ, Olkkola KT, Schwilden H. Oxycodone clearance is
 | t1 2 b (h) | t1/2β | 4.1 | h |
 | V ss (litre) | Vss | 285 | litre |
 | CL | CL | 38.03 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxycodone/Oxycodone_Saari2012_population_estimates/Oxycodone_Saari2012_population_estimates_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

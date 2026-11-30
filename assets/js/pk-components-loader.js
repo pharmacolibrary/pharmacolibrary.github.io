@@ -62,6 +62,26 @@
     return pending;
   }
 
+  // A component that fails to load gets a notice with a retry button above each of its tags.
+  function loadWithNotice(name) {
+    load(name).catch(function (error) {
+      document.querySelectorAll(name).forEach(function (element) {
+        if (!element.isConnected || element.previousElementSibling?.classList.contains('pk-component-error')) return;
+        var notice = document.createElement('p');
+        notice.className = 'pk-component-error';
+        notice.setAttribute('role', 'alert');
+        notice.textContent = error.message + '. ';
+        var retry = document.createElement('button');
+        retry.textContent = 'Retry';
+        retry.onclick = function () {
+          load(name).then(function () { notice.remove(); }).catch(function (e) { console.error(e); });
+        };
+        notice.appendChild(retry);
+        element.before(notice);
+      });
+    });
+  }
+
   window.pkComponents = { load: load };
   window.$docsify.plugins.push(function (hook) {
     hook.doneEach(function () {
@@ -71,22 +91,9 @@
         if (heading && /^H[1-6]$/.test(heading.tagName) && heading.textContent.trim() === 'Model component') heading.remove();
         old.hidden = true;
       });
-      if (!document.querySelector('dbs-fmusim')) return;
-      load('dbs-fmusim').catch(function (error) {
-        document.querySelectorAll('dbs-fmusim').forEach(function (element) {
-          if (!element.isConnected || element.previousElementSibling?.classList.contains('pk-component-error')) return;
-          var notice = document.createElement('p');
-          notice.className = 'pk-component-error';
-          notice.setAttribute('role', 'alert');
-          notice.textContent = error.message + '. ';
-          var retry = document.createElement('button');
-          retry.textContent = 'Retry';
-          retry.onclick = function () {
-            load('dbs-fmusim').then(function () { notice.remove(); }).catch(function (e) { console.error(e); });
-          };
-          notice.appendChild(retry);
-          element.before(notice);
-        });
+      // Each pinned component loads on the first page that contains its tag.
+      ['dbs-fmusim', 'dbs-provenance'].forEach(function (name) {
+        if (document.querySelector(name)) loadWithNotice(name);
       });
     });
   });

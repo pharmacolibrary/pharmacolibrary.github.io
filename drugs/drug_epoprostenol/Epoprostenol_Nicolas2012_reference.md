@@ -35,6 +35,8 @@ Nicolas LB, Krause A, Gutierrez MM, Dingemanse J. Integrated pharmacokinetics an
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_6_keto_prostacyclin_f1a vm_f_6_keto_prostacyclin_f1a theta_q44_food_6_keto_prostacyclin_f1a theta_q44_food_6_keto_prostacyclin_f1a_2 theta_q83_food_6_keto_prostacyclin_f1a cl_f_6_keto_prostacyclin_f1a v_f_6_keto_prostacyclin_f1a kabs_6_keto_prostacyclin_f1a"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (l h -1 ) | CLm/F | 84.92 | l h -1 | 3.61 |
@@ -45,6 +47,8 @@ Nicolas LB, Krause A, Gutierrez MM, Dingemanse J. Integrated pharmacokinetics an
 | estimated apparent clearance | CL/F | 43.9 | L/h |  |
 | apparent volume of distribution | V/F | 458.0 | L |  |
 | absorption rate constant | kabs | 2.16 | h−1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_epoprostenol/Epoprostenol_Nicolas2012_reference/Epoprostenol_Nicolas2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -31,10 +31,14 @@ Hibma JE, O'Gorman M, Nepal S, Pawlak S, Ginman K, Pithavala YK. Evaluation of t
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_lorlatinib v_f_lorlatinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 11.0 | L/h |
 | V/F (derived from CL·t½/ln2) | V/F | 380.8715 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lorlatinib/Lorlatinib_Hibma2022_reference/Lorlatinib_Hibma2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Salehifar E, Ebrahim S, Shiran MR, Faramarzi F, Askari Rad H, Avan R et al. Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_propranolol v_propranolol t1_2z_propranolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (Lit/kg/hr) | CL | +1.01 | L/kg/h |
 | Vd (Lit/kg) | V | +0.82 | L/kg |
 | t 1/2 (hr) | t1/2z | -1.41 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_propranolol/Propranolol_Salehifar2017_mean_of_differences/Propranolol_Salehifar2017_mean_of_differences_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

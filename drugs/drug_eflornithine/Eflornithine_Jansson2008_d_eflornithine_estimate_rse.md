@@ -33,6 +33,8 @@ Jansson R, Malm M, Roth C, Ashton M. Enantioselective and nonlinear intestinal a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_eflornithine mtt_eflornithine fab_eflornithine cl_eflornithine v_eflornithine kabs_eflornithine tlag_eflornithine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | T max (mol/min/kg of body wt) | tmax | 14.5 | h |  |
@@ -42,6 +44,8 @@ Jansson R, Malm M, Roth C, Ashton M. Enantioselective and nonlinear intestinal a
 | V central (liters/kg of body wt) | V | 0.401 | L/kg |  |
 | K a (h -1 ) | kabs | 1.16 | h -1 |  |
 | T lag (h) | tlag | 0.447 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eflornithine/Eflornithine_Jansson2008_d_eflornithine_estimate_rse/Eflornithine_Jansson2008_d_eflornithine_estimate_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

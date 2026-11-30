@@ -29,6 +29,8 @@ Wang Y, Marier JF, Lavigne J, Kassir N, Martin P. Population Pharmacokinetics an
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_natalizumab v1_f_natalizumab v2_f_natalizumab q_f_natalizumab kabs_natalizumab tlag_natalizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 0.0127 | L/h |
@@ -37,6 +39,8 @@ Wang Y, Marier JF, Lavigne J, Kassir N, Martin P. Population Pharmacokinetics an
 | CLd/F | Q/F | 0.000345 | L/h |
 | Ka | kabs | 0.0187 | h−1 |
 | Lag | tlag | 2.61 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_natalizumab/Natalizumab_Wang2020_reference/Natalizumab_Wang2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

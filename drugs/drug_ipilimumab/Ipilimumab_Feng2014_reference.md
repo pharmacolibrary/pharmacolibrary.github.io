@@ -31,6 +31,8 @@ Feng Y, Masson E, Dai D, Parker SM, Berman D, Roy A. Model-based clinical pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnorm_ipilimumab v_ipilimumab q_ipilimumab v3_ipilimumab clb_ipilimumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLREF (l h−1) | CLnorm | 0.0150 | l h−1 |
@@ -38,6 +40,8 @@ Feng Y, Masson E, Dai D, Parker SM, Berman D, Roy A. Model-based clinical pharma
 | QREF (l h−1) | Q | 0.0411 | l h−1 |
 | VpREF (l) | V3 | 3.11 | l |
 | CLBW | CLb | 0.642 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ipilimumab/Ipilimumab_Feng2014_reference/Ipilimumab_Feng2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

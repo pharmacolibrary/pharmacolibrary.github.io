@@ -31,9 +31,13 @@ Bender Ignacio RA, Chew KW, Moser C, Currier JS, Eron JJ, Javan AC et al. Tixage
 ## Parameters
 > ⚠️ Status "not_reviewed": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_tixagevimab_cilgavimab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mAb injection volume | V | 3 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cilgavimab/Cilgavimab_Bender2025_tixagevimab_cilgavimab_im_placebo/Cilgavimab_Bender2025_tixagevimab_cilgavimab_im_placebo_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

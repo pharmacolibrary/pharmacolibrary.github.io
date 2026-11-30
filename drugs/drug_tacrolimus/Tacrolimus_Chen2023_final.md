@@ -31,6 +31,8 @@ Chen D, Yao Q, Chen W, Yin J, Hou S, Tian X et al. Population PK/PD model of tac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tacrolimus v_f_tacrolimus kabs_tacrolimus tlag_tacrolimus ts0_for_osserman_i_tacrolimus ts0_for_osserman_iia_iib_tacrolimus ts0_for_osserman_iii_iv_tacrolimus theta_cl_f_cyp3a5_tacrolimus"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 15.7 | L/h | 48.3 (None% RSE) |
@@ -41,6 +43,8 @@ Chen D, Yao Q, Chen W, Yin J, Hou S, Tian X et al. Population PK/PD model of tac
 | ts0_for_osserman_iia_iib | ts0_for_osserman_iia_iib | 10.4 |  |  |
 | ts0_for_osserman_iii_iv | ts0_for_osserman_iii_iv | 19.0 |  |  |
 | theta_cl_f_cyp3a5 | theta_cl_f_cyp3a5 | 2.05 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tacrolimus/Tacrolimus_Chen2023_final/Tacrolimus_Chen2023_final_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -29,12 +29,16 @@ Szenohradszky J, Fisher DM, Segredo V, Caldwell JE, Bragg P, Sharma ML et al. Ph
 <figure class="pk-models-diagram"><img src="drugs/drug_rocuronium/Rocuronium_Szenohradszky1992_reference/Rocuronium_Szenohradszky1992_reference.svg" alt="Rocuronium_Szenohradszky1992_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_rocuronium v_rocuronium vss_rocuronium t1_2z_rocuronium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Total plasma clearance | CL | 2.89 | ml.kg-1.min-1 |
 | volume of the central compartment | V | 76.9 | ml/kg |
 | volume of distribution at steady state | Vss | 264 | ml/kg |
 | elimination half life | t1/2z | 97.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rocuronium/Rocuronium_Szenohradszky1992_reference/Rocuronium_Szenohradszky1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -27,6 +27,8 @@ Ji XF, Ping QN, Liu GJ, Yu ST. [The bioavailability of transdermal therapeutic s
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_timolol cmax_timolol auc_timolol vss_timolol kel_timolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tmax | tmax | 18.8 | h |
@@ -34,6 +36,8 @@ Ji XF, Ping QN, Liu GJ, Yu ST. [The bioavailability of transdermal therapeutic s
 | AUC | AUC | 265.7 | ng/ml.h |
 | Vss | Vss | 120.0 | L |
 | K | kel | 0.084 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_timolol/Timolol_Ji1993_reference/Timolol_Ji1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

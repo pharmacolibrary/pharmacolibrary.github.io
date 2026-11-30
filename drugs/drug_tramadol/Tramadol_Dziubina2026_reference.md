@@ -33,10 +33,14 @@ Dziubina A, Szkatuła D, Szafarz M, Siwek A, Kowalski M, Gdula-Argasińska J. Se
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tramadol v_f_tramadol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F [L/h/kg] | CL/F | 36.5 | L/h/kg |
 | Vz/F [L/kg] | V/F | 187.73 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tramadol/Tramadol_Dziubina2026_reference/Tramadol_Dziubina2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

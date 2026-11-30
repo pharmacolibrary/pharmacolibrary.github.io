@@ -31,10 +31,14 @@ Esmaeili T, Rezaee M, Abdar Esfahani M, Davoudian A, Omidfar D, Rezaee S. Rivaro
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_rivaroxaban cl_rivaroxaban"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | oral volume of distribution | V | 61.2 | L |
 | clearance | CL | 3.68 | L·h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rivaroxaban/Rivaroxaban_Esmaeili2022_reference/Rivaroxaban_Esmaeili2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

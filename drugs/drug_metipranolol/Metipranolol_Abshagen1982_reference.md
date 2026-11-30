@@ -31,6 +31,8 @@ Abshagen U, Betzien G, Kaufmann B, Endele G. Pharmacokinetics of metipranolol in
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_deacetyl_metipranolol tmax_deacetyl_metipranolol t1_2z_deacetyl_metipranolol fe_deacetyl_metipranolol clm_f_deacetyl_metipranolol clr_deacetyl_metipranolol clnr_deacetyl_metipranolol v_deacetyl_metipranolol fu_deacetyl_metipranolol fab_deacetyl_metipranolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | lag-time | tlag | 7.3 | min |
@@ -43,6 +45,8 @@ Abshagen U, Betzien G, Kaufmann B, Endele G. Pharmacokinetics of metipranolol in
 | distribution coefficient | V | 3.5 | l/kg |
 | protein binding | fu | 70 | % |
 | Absolute bioavailability | Fab | 50 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metipranolol/Metipranolol_Abshagen1982_reference/Metipranolol_Abshagen1982_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

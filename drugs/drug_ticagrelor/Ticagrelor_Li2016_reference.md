@@ -31,12 +31,16 @@ Li J, Tang W, Storey RF, Husted S, Teng R. Population pharmacokinetics of ticagr
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_ticagrelor cl_ticagrelor v_f_ticagrelor fab_ticagrelor"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | firstorder absorption rate constant | kabs | 0.67 | /h |
 | apparent systemic clearance | CL | 14 | L/h |
 | apparent volume of distribution | V/F | 221 | L |
 | Ticagrelor bioavailability | Fab | 21 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ticagrelor/Ticagrelor_Li2016_reference/Ticagrelor_Li2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

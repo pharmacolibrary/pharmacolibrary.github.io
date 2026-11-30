@@ -31,6 +31,8 @@ Sidbury R, Alpizar S, Laquer V, Dhawan S, Abramovits W, Loprete L et al. Pharmac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nemolizumab v_f_nemolizumab t1_2z_nemolizumab kabs_nemolizumab cmax_nemolizumab auc_nemolizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/ | CL | 0.325 | L/d |
@@ -39,6 +41,8 @@ Sidbury R, Alpizar S, Laquer V, Dhawan S, Abramovits W, Loprete L et al. Pharmac
 | k a (1/day) | kabs | 0.402 | L/day |
 | C max (ng/ | Cmax | 5975.5 | ng/mL |
 | AUC inf | AUC∞ | 111.4 | ng·d/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nemolizumab/Nemolizumab_Sidbury2022_reference/Nemolizumab_Sidbury2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

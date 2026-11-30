@@ -31,11 +31,15 @@ Chen B, Chen Y, Chen M, Mao Y, Huang Y, Zhou L et al. Population pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vnorm_trimethoprim cl_trimethoprim cl_crrt_trimethoprim"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | tv V (L/kg) | Vnorm | 0.30 | L/kg |
 | tv CL (L/kg/h) | CL | 0.18 | L/kg/h |
 | dCLdCRRT | CL_CRRT | 0.41 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trimethoprim/Trimethoprim_Chen2025_reference/Trimethoprim_Chen2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

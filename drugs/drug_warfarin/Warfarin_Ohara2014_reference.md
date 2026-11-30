@@ -31,6 +31,8 @@ Ohara M, Takahashi H, Lee MT, Wen MS, Lee TH, Chuang HP et al. Determinants of t
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_s_warfarin kel_s_warfarin 1_s_warfarin theta_cl_cyp2c9_s_warfarin theta_q322_vkorc1_s_warfarin theta_q322_cyp4f2_s_warfarin v_s_warfarin kabs_s_warfarin tlag_s_warfarin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL(S) (mL/h)c | CL | 240 | S | 38.5 (None% RSE) |
@@ -42,6 +44,8 @@ Ohara M, Takahashi H, Lee MT, Wen MS, Lee TH, Chuang HP et al. Determinants of t
 | Vd | V | 14.3 | L |  |
 | ka (1/h) | kabs | 0.214 | 1/h |  |
 | Lag (h) | tlag | 1.29 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_warfarin/Warfarin_Ohara2014_reference/Warfarin_Ohara2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

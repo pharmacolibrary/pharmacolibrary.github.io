@@ -33,12 +33,16 @@ Zhang Y, Baheti G, Chapdelaine H, Hofmann J, Rojavin M, Tortorici M et al. Popul
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_serum_igg v1_serum_igg q_serum_igg v2_serum_igg"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance (% inter-individual variability) | CL | 0.138 | L/day |
 | volume of central compartment | V1 | 3.95 | L |
 | inter-compartmental clearance | Q | 0.26 | L/day |
 | volume of peripheral compartment | V2 | 4.44 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_immunoglobulins_normal_human_for_extravascular_adm/ImmunoglobulinsNormalHumanForExtravascularAdm_Zhang2020_refe/ImmunoglobulinsNormalHumanForExtravascularAdm_Zhang2020_refe_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

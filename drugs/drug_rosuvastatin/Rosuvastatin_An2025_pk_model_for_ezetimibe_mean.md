@@ -31,6 +31,8 @@ An H, Shin D. Population Pharmacokinetics and Pharmacodynamics with Enterohepati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_ezetimibe clr_ezetimibe v_ezetimibe q_ezetimibe v2_ezetimibe"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | ka,R (h−1) | kabs | 0.64 | h−1 | 6.5 | 29.27 (17.5% RSE) |
@@ -38,6 +40,8 @@ An H, Shin D. Population Pharmacokinetics and Pharmacodynamics with Enterohepati
 | Vc,R (L) | V | 31.98 | L | 9.8 |  |
 | QR (L/h) | Q | 44.53 | L/h | 8.9 |  |
 | Vp,R (L) | V2 | 363.06 | L | 9.5 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rosuvastatin/Rosuvastatin_An2025_pk_model_for_ezetimibe_mean/Rosuvastatin_An2025_pk_model_for_ezetimibe_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

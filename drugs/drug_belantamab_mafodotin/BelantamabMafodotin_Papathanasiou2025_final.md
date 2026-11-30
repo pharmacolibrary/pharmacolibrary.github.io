@@ -33,6 +33,8 @@ Papathanasiou T, Kaullen J, Polireddy K, Chen X, Ho YL, Taylor A et al. Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_belantamab_mafodotin_adc q_belantamab_mafodotin_adc v2_belantamab_mafodotin_adc t1_2z_belantamab_mafodotin_adc equation_variable_belantamab_mafodotin_adc theta_q319_weight_belantamab_mafodotin_adc theta_q319_weight_belantamab_mafodotin_adc_2 theta_equation_variable_albumin_belantamab_mafodotin_adc theta_v1_albumin_belantamab_mafodotin_adc theta_v1_bmi_belantamab_mafodotin_adc theta_cl_race_belantamab_mafodotin_adc theta_v2_albumin_belantamab_mafodotin_adc cl_belantamab_mafodotin_adc"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ADC Vc (L) | V1 | 4.21 | L |
@@ -48,6 +50,8 @@ Papathanasiou T, Kaullen J, Polireddy K, Chen X, Ho YL, Taylor A et al. Populati
 | theta_cl_race | theta_cl_race | 0.861 |  |
 | theta_v2_albumin | theta_v2_albumin | 0.567 |  |
 | CL | CL | 0.926 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Papathanasiou2025_final/BelantamabMafodotin_Papathanasiou2025_final_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

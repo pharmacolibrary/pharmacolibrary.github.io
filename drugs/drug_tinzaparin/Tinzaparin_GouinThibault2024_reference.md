@@ -32,12 +32,16 @@ Gouin-Thibault I, Mansour A, Caribotti C, Pierre-Jean M, Bouzille G, Ballerie A 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_tinzaparin v_tinzaparin cl_tinzaparin allometric_exponent_tinzaparin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Ka (h -1 ) | kabs | 0.079 | h -1 | 12.4 |
 | V (mL)* | V | 3661 | mL | 24.5 |
 | Cl (mL.h -1 )* | CL | 891 | mL/h | 3.7 |
 | 𝛽 𝐵𝑊 𝑉 | allometric_exponent | 1.45 |  | 35.1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tinzaparin/Tinzaparin_GouinThibault2024_reference/Tinzaparin_GouinThibault2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

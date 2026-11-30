@@ -31,6 +31,8 @@ Ogungbenro K, Wagner JB, Abdel-Rahman S, Leeder JS, Galetin A. A population phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_simvastatin v_simvastatin_acid cl_simvastatin kabs_simvastatin tlag_simvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | SV | V | 0.069 | L |
@@ -38,6 +40,8 @@ Ogungbenro K, Wagner JB, Abdel-Rahman S, Leeder JS, Galetin A. A population phar
 | Clearance (L/hr/kg) | CL | 0.25 | L/hr/kg |
 | Rate of absorption (Ka) (hour -1 ) | kabs | 0.3 | hour -1 |
 | LAG (hr) | tlag | 0.212 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_simvastatin/Simvastatin_Ogungbenro2019_structural_model_estimatea/Simvastatin_Ogungbenro2019_structural_model_estimatea_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

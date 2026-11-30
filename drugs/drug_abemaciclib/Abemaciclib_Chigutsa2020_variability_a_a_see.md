@@ -30,6 +30,8 @@ Chigutsa E, Kambhampati SRP, Karen Sykes A, Posada MM, van der Walt JS, Turner P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_abemaciclib mtt_abemaciclib v1_abemaciclib q_abemaciclib v2_abemaciclib tlag_abemaciclib cl_m2 cl_m20 theta_q1_category_abemaciclib theta_q305_category_m2 theta_q305_category_m20"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Maximum rate of absorption, ka,max (µmol/h) | kabs | 77.3 | µmol/h |
@@ -43,6 +45,8 @@ Chigutsa E, Kambhampati SRP, Karen Sykes A, Posada MM, van der Walt JS, Turner P
 | theta_q1_category | theta_q1_category | 7.08 |  |
 | theta_q305_category | theta_q305_category | 7.08 |  |
 | theta_q305_category | theta_q305_category | 7.08 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abemaciclib/Abemaciclib_Chigutsa2020_variability_a_a_see/Abemaciclib_Chigutsa2020_variability_a_a_see_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

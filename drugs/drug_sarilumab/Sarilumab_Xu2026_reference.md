@@ -28,6 +28,8 @@ Xu C, Zhang M, Liu Y, Baret-Cormel L, De Benedetti F, Abdallah H et al. Modeling
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vm_f_sarilumab km_sarilumab v1_f_sarilumab kabs_sarilumab q_f_sarilumab v_f_sarilumab equation_variable_sarilumab theta_vm_f_wt_sarilumab theta_q63_wt_sarilumab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θ1 (Vm, mg/day) | Vm/F | 5.63 | mg/day | 5.25 |
@@ -39,6 +41,8 @@ Xu C, Zhang M, Liu Y, Baret-Cormel L, De Benedetti F, Abdallah H et al. Modeling
 | θ12 (CLCR effect on Vm) | equation variable | 0.284 | CLCR effect on Vm | 15.4 |
 | theta_vm_f_wt | theta_vm_f_wt | 0.617 |  | 12.5 |
 | theta_q63_wt | theta_q63_wt | 0.672 |  | 16.6 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sarilumab/Sarilumab_Xu2026_reference/Sarilumab_Xu2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

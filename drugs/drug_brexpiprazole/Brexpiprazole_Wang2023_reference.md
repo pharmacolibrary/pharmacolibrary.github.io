@@ -33,6 +33,8 @@ Wang Y, Wang X, Larsen F, Cahill D, Zoubroulis A, Ward C et al. Population Pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="d1_brexpiprazole kabs_brexpiprazole cl_brexpiprazole v1_brexpiprazole q_brexpiprazole v2_brexpiprazole"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | D₁ (hour) | D1 | 0.931 | hour | 5 |
@@ -41,6 +43,8 @@ Wang Y, Wang X, Larsen F, Cahill D, Zoubroulis A, Ward C et al. Population Pharm
 | Vc (L) | V1 | 78.0 | L | 3 |
 | Q (L/h) | Q | 0.844 | L/h | 18 |
 | Vp (L) | V2 | 27.5 | L | 11 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brexpiprazole/Brexpiprazole_Wang2023_reference/Brexpiprazole_Wang2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

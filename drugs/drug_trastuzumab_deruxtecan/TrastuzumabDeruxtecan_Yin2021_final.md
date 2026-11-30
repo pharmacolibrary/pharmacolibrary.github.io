@@ -33,6 +33,8 @@ Yin O, Xiong Y, Endo S, Yoshihara K, Garimella T, AbuTarif M et al. Population P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_trastuzumab_deruxtecan v1_trastuzumab_deruxtecan q_trastuzumab_deruxtecan v2_trastuzumab_deruxtecan albumin_on_clintact_trastuzumab_deruxtecan country_japan_on_clintact_d_trastuzumab_deruxtecan sex_male_on_clintact_trastuzumab_deruxtecan body_weight_on_clintact_trastuzumab_deruxtecan sex_male_on_v1_intact_trastuzumab_deruxtecan country_japan_on_v2_intact_d_trastuzumab_deruxtecan theta_v1_body_weight_trastuzumab_deruxtecan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance (CLintact, L/day) | CL | 0.421 | L/day |
@@ -46,6 +48,8 @@ Yin O, Xiong Y, Endo S, Yoshihara K, Garimella T, AbuTarif M et al. Population P
 | sex_male_on_v1_intact | sex_male_on_v1_intact | 0.197 |  |
 | country_japan_on_v2_intact_d | country_japan_on_v2_intact_d | -0.262 |  |
 | theta_v1_body_weight | theta_v1_body_weight | 0.489 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trastuzumab_deruxtecan/TrastuzumabDeruxtecan_Yin2021_final/TrastuzumabDeruxtecan_Yin2021_final_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

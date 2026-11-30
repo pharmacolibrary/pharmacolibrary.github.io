@@ -33,6 +33,8 @@ Akil A, Bies RR, Pollock BG, Avramopoulos D, Devanand DP, Mintzer JE et al. A po
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_r_s_citalopram_and_r_s_desmethylcitalopram kabs_r_s_citalopram_and_r_s_desmethylcitalopram cl_f_r_desmethylcitalopram cl_f_s_desmethylcitalopram theta_q26_category_r_citalopram theta_q27_em_s_citalopram"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V/F, L | V/F | 1390 | L |
@@ -41,6 +43,8 @@ Akil A, Bies RR, Pollock BG, Avramopoulos D, Devanand DP, Mintzer JE et al. A po
 | CLSm/F, L/h | CL/F | 38.8 | L/h |
 | theta_q26_category | theta_q26_category | 13 |  |
 | theta_q27_em | theta_q27_em | 22.1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_citalopram/Citalopram_Akil2016_reference/Citalopram_Akil2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,12 +29,16 @@ Mak WY, Ooi QX, Cruz CV, Looi I, Yuen KH, Standing JF. Assessment of the nlmixr 
 <figure class="pk-models-diagram"><img src="drugs/drug_metformin/Metformin_Mak2023_saem_estimates/Metformin_Mak2023_saem_estimates.svg" alt="Metformin_Mak2023_saem_estimates diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_metformin cl_metformin v_metformin frel_metformin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | ka,fasted (h-1) | kabs | 1.34 | h-1 | 32.8 |
 | CL (L h-1) | CL | 54.9 | L h-1 | 0.841 |
 | V (L) | V | 260 | L | 4.84e-5 |
 | Ffed | Frel | 0.670 |  | 6.94 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Mak2023_saem_estimates/Metformin_Mak2023_saem_estimates_provenance.json" list="off"></dbs-provenance></details>
 
 ## Curated through the ground truth
 

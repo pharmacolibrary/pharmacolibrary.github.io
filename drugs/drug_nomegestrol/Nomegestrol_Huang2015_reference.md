@@ -30,10 +30,14 @@ Huang Q, Chen X, Zhu Y, Cao L, Riviere JE. Pharmacokinetics, tissue distribution
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nomegestrol_acetate equation_variable_nomegestrol_acetate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 5.58 | h·kg |
 | [Formula: see text] | equation variable | 10.8 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nomegestrol/Nomegestrol_Huang2015_reference/Nomegestrol_Huang2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

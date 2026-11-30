@@ -33,6 +33,8 @@ Knihinicki RD, Day RO, Graham GG, Williams KM. Stereoselective disposition of ib
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_ibuprofen cl_ibuprofen v_ibuprofen kabs_ibuprofen tlag_ibuprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | S(+)F after S(+)F | Cmax | 0.40 | ml/min/kg |
@@ -40,6 +42,8 @@ Knihinicki RD, Day RO, Graham GG, Williams KM. Stereoselective disposition of ib
 | Vd | V | 62.1 | ml/kg |
 | absorption rate constant | kabs | 0.6562 | hour−1 |
 | T lag | tlag | 0.1 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibuprofen/Ibuprofen_Knihinicki1990_berry_and_jamali_sup_a_b_sup/Ibuprofen_Knihinicki1990_berry_and_jamali_sup_a_b_sup_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

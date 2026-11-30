@@ -32,11 +32,15 @@ Yue PF, Yuan HL, Xie H, Xiao XH, Yang M, Liao MX et al. Preparation, characteriz
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_ursodeoxycholic_acid cmax_ursodeoxycholic_acid auc_ursodeoxycholic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T(max) | tmax | 1.9144 | h |
 | C(max) | Cmax | 0.0576 | microg/mL |
 | AUC(0-infinity) | AUC | 4.736 | microg h/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ursodeoxycholic_acid/UrsodeoxycholicAcid_Yue2008_reference/UrsodeoxycholicAcid_Yue2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

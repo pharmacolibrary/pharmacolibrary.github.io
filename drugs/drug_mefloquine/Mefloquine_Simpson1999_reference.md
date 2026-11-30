@@ -29,10 +29,14 @@ Simpson JA, Price R, ter Kuile F, Teja-Isavatharm P, Nosten F, Chongsuphajaisidd
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_mefloquine v_f_mefloquine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC(0-infinity) | AUC | 50 |  |
 | V/F | V/F | 8.14 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mefloquine/Mefloquine_Simpson1999_reference/Mefloquine_Simpson1999_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Tsai M, Nery ESM, Kerr L, Khanna R, Komori M, Dennehy EB et al. Pharmacokinetics
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_lasmiditan cl_f_lasmiditan v2_f_lasmiditan q_f_lasmiditan v3_f_lasmiditan mtt_lasmiditan theta_q319_body_weight_lasmiditan theta_v2_f_body_weight_lasmiditan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka, 1/h | kabs | 0.295 | 1/h |
@@ -41,6 +43,8 @@ Tsai M, Nery ESM, Kerr L, Khanna R, Komori M, Dennehy EB et al. Pharmacokinetics
 | MTT, h | MTT | 0.436 | h |
 | theta_q319_body_weight | theta_q319_body_weight | 0.877 |  |
 | theta_v2_f_body_weight | theta_v2_f_body_weight | 1.15 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_population_mean_see/Lasmiditan_Tsai2021_population_mean_see_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

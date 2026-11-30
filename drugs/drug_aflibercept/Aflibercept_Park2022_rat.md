@@ -33,12 +33,16 @@ Park S, Lee YW, Oh J, Kim SJ, Lee S, Lee HY. Pharmacokinetic evaluation of radio
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_aflibercept auc_aflibercept v_aflibercept cl_aflibercept"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t 1/2, h | t1/2z | 29.95 | h |
 | AUC0‐∞, %ID∙ml/h | AUC∞ | 44766.08 |  |
 | V d, ml | V | 0.10 | ml |
 | CL, %ID/h | CL | 0.0023 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aflibercept/Aflibercept_Park2022_rat/Aflibercept_Park2022_rat_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

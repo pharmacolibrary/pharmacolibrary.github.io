@@ -29,12 +29,16 @@ Yukawa E, Suematu F, Yukawa M, Minemoto M, Ohdo S, Higuchi S et al. Population p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_digoxin v2_digoxin q_digoxin kabs_digoxin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1 | V1 | 1.83 | L/kg |
 | V2 | V2 | 22.6 | L/kg |
 | Q | Q | 0.629 | L/h/kg |
 | apparent Ka | kabs | 2.29 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_digoxin/Digoxin_Yukawa2001_reference/Digoxin_Yukawa2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

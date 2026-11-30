@@ -27,10 +27,14 @@ Baverel P, Roskos L, Tatipalli M, Lee N, Stockman P, Taboada M et al. Exposure-R
 <figure class="pk-models-diagram"><img src="drugs/drug_tremelimumab/Tremelimumab_Baverel2019_reference/Tremelimumab_Baverel2019_reference.svg" alt="Tremelimumab_Baverel2019_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_tremelimumab v1_tremelimumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance (CL) | CL | 0.26 | L/day |
 | central volume of distribution (V1) | V1 | 3.97 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tremelimumab/Tremelimumab_Baverel2019_reference/Tremelimumab_Baverel2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

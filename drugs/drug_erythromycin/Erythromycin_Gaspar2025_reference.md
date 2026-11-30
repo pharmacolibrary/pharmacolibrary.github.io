@@ -31,6 +31,8 @@ Gaspar F, Jacost-Descombes C, Gosselin P, Reny JL, Guidi M, Csajka C et al. Impr
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_erythromycin v1_f_erythromycin v2_f_erythromycin q_f_erythromycin kabs_erythromycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 114.64 | L/h |
@@ -38,6 +40,8 @@ Gaspar F, Jacost-Descombes C, Gosselin P, Reny JL, Guidi M, Csajka C et al. Impr
 | V2/F | V2/F | 145.7 | L |
 | Q/F | Q/F | 52.02 | L/h |
 | ka2 | kabs | 0.282 | h⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_erythromycin/Erythromycin_Gaspar2025_reference/Erythromycin_Gaspar2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

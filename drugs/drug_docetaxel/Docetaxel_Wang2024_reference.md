@@ -31,10 +31,14 @@ Wang D, Jackson C, Hung N, Hung T, Kwan R, Chan WK et al. Oral docetaxel plus en
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_docetaxel auc_docetaxel"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability | Fab | 8 | % |
 | PTA | AUC | 80 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_docetaxel/Docetaxel_Wang2024_reference/Docetaxel_Wang2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

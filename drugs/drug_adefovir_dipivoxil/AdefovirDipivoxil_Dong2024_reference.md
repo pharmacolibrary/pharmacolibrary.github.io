@@ -32,6 +32,8 @@ Dong Q, Chen C, Taubert M, Bilal M, Kinzig M, Sörgel F et al. Understanding ade
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_adefovir v_adefovir clm_f_adefovir km_adefovir vmax_adefovir fr_adefovir kabs_adefovir"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | ALAG (h) | tlag | 0.122 | h | 17.2 |  |
@@ -41,6 +43,8 @@ Dong Q, Chen C, Taubert M, Bilal M, Kinzig M, Sörgel F et al. Understanding ade
 | Vmax (µmol/h) | Vmax | 2.40 | µmol/h | 23.5 | 19.1 (None% RSE) |
 | FR | FR | 0.590 |  |  |  |
 | KaR (h−1) | kabs | 5.18 | h−1 | 20.5 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_adefovir_dipivoxil/AdefovirDipivoxil_Dong2024_reference/AdefovirDipivoxil_Dong2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

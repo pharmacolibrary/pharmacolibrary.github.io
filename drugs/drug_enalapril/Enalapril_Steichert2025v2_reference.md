@@ -33,6 +33,8 @@ Steichert M, Cawello W, Burckhardt BB, Suessenbach FK, Laeer S. Angiotensin II/A
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ktr_enalaprilat mtt_enalaprilat kabs_enalaprilat cl_f_enalaprilat v1_f_enalaprilat q_f_enalaprilat v2_f_enalaprilat"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | ktr | ktr | 5.31 | 1/h | 25.7 | 72.89 (None% RSE) |
@@ -42,6 +44,8 @@ Steichert M, Cawello W, Burckhardt BB, Suessenbach FK, Laeer S. Angiotensin II/A
 | V1/F | V1/F | 223.71 | L | 15.3 | 46.61 (None% RSE) |
 | Q/F | Q/F | 6.38 | L/h | 13.7 |  |
 | V2/F | V2/F | 108.26 | L | 27.2 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_enalapril/Enalapril_Steichert2025v2_reference/Enalapril_Steichert2025v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

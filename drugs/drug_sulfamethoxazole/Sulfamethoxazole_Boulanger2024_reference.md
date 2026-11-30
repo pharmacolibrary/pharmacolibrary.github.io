@@ -33,6 +33,8 @@ Boulanger M, Taillandier JF, Henri J, Devreese M, De Baere S, Ferran AA et al. P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_sulfamethoxazole kabs_sulfamethoxazole v1_sulfamethoxazole v_sulfamethoxazole cl_sulfamethoxazole clmp_sulfamethoxazole vss_sulfamethoxazole t1_2_sulfamethoxazole auc_sulfamethoxazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F_SDZ | Fab | 99 |  |
@@ -44,6 +46,8 @@ Boulanger M, Taillandier JF, Henri J, Devreese M, De Baere S, Ferran AA et al. P
 | β_Vd_SDZ_BW | Vss | 40.70 |  |
 | T1/2β SDZ (h) | t1/2β | 2.00 | h |
 | AUC∞ SDZ (h × µg/mL) | AUC∞ | 187.00 | h × µg/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulfamethoxazole/Sulfamethoxazole_Boulanger2024_reference/Sulfamethoxazole_Boulanger2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Pignon T, Lacarelle B, Duffaud F, Guillet P, Catalin J, Durand A et al. Pharmaco
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_methotrexate v_methotrexate tlag_methotrexate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | theoretical clearance (CL) | CL | 6 | l/h |
 | V Glu1 | V | 0.3 | L |
 | t lag,oral | tlag | 0.36 | hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Pignon1994_reference/Methotrexate_Pignon1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

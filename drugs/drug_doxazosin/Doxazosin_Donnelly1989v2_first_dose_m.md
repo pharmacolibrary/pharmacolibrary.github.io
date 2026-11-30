@@ -31,9 +31,13 @@ Donnelly R, Elliott HL, Meredith PA, Reid JL. Concentration-effect relationships
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_doxazosin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 1 | equation variable | -3.2 | h⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxazosin/Doxazosin_Donnelly1989v2_first_dose_m/Doxazosin_Donnelly1989v2_first_dose_m_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

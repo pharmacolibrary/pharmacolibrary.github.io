@@ -32,12 +32,16 @@ Fan X, Cao K, Wu X, Yan X. Pharmacokinetic-pharmacodynamic modeling of a highly 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_caplacizumab v1_caplacizumab q_caplacizumab kabs_caplacizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | human linear clearance | CL | 0.35 | mL/h/kg |
 | human central compartment volume of distribution | V1 | 26.9 | mL/kg |
 | Q (mL/h) | Q | 1.86 | mL/h |
 | ka(IP) (1/h) | kabs | 0.46 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_caplacizumab/Caplacizumab_Fan2025_reference/Caplacizumab_Fan2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

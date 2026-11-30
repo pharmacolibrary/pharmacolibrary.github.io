@@ -30,11 +30,15 @@ Blair EY, Rivory LP, Clarke SJ, McLachlan AJ. Population pharmacokinetics of ral
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_raltitrexed v_raltitrexed q_raltitrexed"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (l h -1 ) | CL | 2.06 | l h -1 |
 | V (l) | V | 6.65 | l |
 | q 1 | Q | 0.54 | l h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_raltitrexed/Raltitrexed_Blair2004_model_validation/Raltitrexed_Blair2004_model_validation_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

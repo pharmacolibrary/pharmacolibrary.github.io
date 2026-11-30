@@ -33,6 +33,8 @@ Savic RM, Green ML, Jorga K, Zager M, Washington CB. Model-informed drug develop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_voxelotor v1_f_voxelotor q_f_voxelotor v2_f_voxelotor kel_voxelotor kabs_voxelotor cyp3a4_inducer_on_cl_f_expth_voxelotor"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CL/F | 6.14 | L/h | 2.8 | 0.1 (123% RSE) |
@@ -42,6 +44,8 @@ Savic RM, Green ML, Jorga K, Zager M, Washington CB. Model-informed drug develop
 | K bp (1/h) | kel | 0.43 | 1/h | 6.6 |  |
 | K a (1/h) | kabs | 2.38 | 1/h |  |  |
 | cyp3a4_inducer_on_cl_f_expth | cyp3a4_inducer_on_cl_f_expth | 0.39 |  | 4.9 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_voxelotor/Voxelotor_Savic2022_reference/Voxelotor_Savic2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

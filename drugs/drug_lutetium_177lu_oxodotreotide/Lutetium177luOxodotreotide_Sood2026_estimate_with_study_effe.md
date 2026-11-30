@@ -31,11 +31,15 @@ Sood M, Lachi Silva L, Ho YY, Blumenstein L, Cherfi A, Xu L et al. [. Journal of
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cpop_crcl_effect_on_kidney_lutetium_177lu_oxodotreotide beta_c_study_netter_p_crcl_effect_on_kidney_dosimetry_based_on_adult_or_adolescent_populations_lutetium_177lu_oxodotreotide fpop_crcl_effect_on_bone_marrow_lutetium_177lu_oxodotreotide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | cpop_crcl_effect_on_kidney | cpop_crcl_effect_on_kidney | -0.55 |  |
 | beta_c_study_netter_p_crcl_effect_on_kidney_dosimetry_based_on_adult_or_adolescent_populations | beta_c_study_netter_p_crcl_effect_on_kidney_dosimetry_based_on_adult_or_adolescent_populations | 1.58 |  |
 | fpop_crcl_effect_on_bone_marrow | fpop_crcl_effect_on_bone_marrow | -1.18 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lutetium_177lu_oxodotreotide/Lutetium177luOxodotreotide_Sood2026_estimate_with_study_effe/Lutetium177luOxodotreotide_Sood2026_estimate_with_study_effe_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

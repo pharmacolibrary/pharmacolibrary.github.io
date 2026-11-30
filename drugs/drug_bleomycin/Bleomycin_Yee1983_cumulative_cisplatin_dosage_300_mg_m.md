@@ -33,6 +33,8 @@ Yee GC, Crom WR, Lee FH, Smyth RD, Evans WE. Bleomycin disposition in children w
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_bleomycin t1_2_bleomycin_2 v_bleomycin vss_bleomycin cl_bleomycin clr_bleomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t½α (hr) | t1/2α | 0.4 | hr |
@@ -41,6 +43,8 @@ Yee GC, Crom WR, Lee FH, Smyth RD, Evans WE. Bleomycin disposition in children w
 | Vss (l/m²) | Vss | 8.1 | l/m² |
 | CLT (ml/min/m²) | CL | 18.0 | ml/min/m² |
 | CLR (ml/min/m²) | CLR | 8.2 | ml/min/m² |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bleomycin/Bleomycin_Yee1983_cumulative_cisplatin_dosage_300_mg_m/Bleomycin_Yee1983_cumulative_cisplatin_dosage_300_mg_m_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

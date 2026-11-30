@@ -31,10 +31,14 @@ Hosseini I, Gajjala A, Bumbaca Yadav D, Sukumaran S, Ramanujan S, Paxson R et al
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pyridostigmine v_pyridostigmine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 6.9 | mL/day/kg |
 | V_z | V | 80.5 | mL/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pyridostigmine/Pyridostigmine_Hosseini2018_reference/Pyridostigmine_Hosseini2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

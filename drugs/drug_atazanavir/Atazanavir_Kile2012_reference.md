@@ -31,12 +31,16 @@ Kile DA, MaWhinney S, Aquilante CL, Rower JE, Castillo-Mancilla JR, Anderson PL.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_atazanavir v2_f_atazanavir q_f_atazanavir kabs_atazanavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 16.7 | liters/h |
 | V2/F | V2/F | 32.2 | liters |
 | Q/F | Q/F | 7.29 | liters/h |
 | K a | kabs | 0.394 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atazanavir/Atazanavir_Kile2012_reference/Atazanavir_Kile2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

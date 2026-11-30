@@ -31,12 +31,16 @@ Khayat CD, Navarro-Puerto J, Ross CR, Subramanian K, Kalappanavar NK, Rucker K e
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_fibrinogen t1_2z_fibrinogen v_fibrinogen kabs_fibrinogen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 1.3 | g/l |
 | half-life ( t1/2 ) | t1/2z | 60.6 | h |
 | Vd threshold | V | 5.0 | L/kg |
 | absorption rate constant | kabs | 1.22 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fibrinogen_human/FibrinogenHuman_Khayat2023_reference/FibrinogenHuman_Khayat2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

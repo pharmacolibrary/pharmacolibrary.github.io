@@ -30,6 +30,8 @@ Märtson AG, Edwina AE, Kim HY, Knoester M, Touw DJ, Sturkenboom MGG et al. Ther
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_valganciclovir v1_valganciclovir v2_valganciclovir tlag_valganciclovir kabs_valganciclovir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 14.9 | L/h |
@@ -37,6 +39,8 @@ Märtson AG, Edwina AE, Kim HY, Knoester M, Touw DJ, Sturkenboom MGG et al. Ther
 | Vp (L) | V2 | 49.0 | L |
 | tlag (h) | tlag | 0.883 | h |
 | Ka (h−1) | kabs | 0.128 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_valganciclovir/Valganciclovir_Mrtson2022_reference/Valganciclovir_Mrtson2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

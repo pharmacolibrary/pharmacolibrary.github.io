@@ -33,6 +33,8 @@ Spyker DA, Rugloski RJ, Vann RL, O'Brien WM. Pharmacokinetics of amoxicillin: do
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k12_amoxicillin k21_amoxicillin kabs_amoxicillin cl_amoxicillin v_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K12 (/h) | k12 | 1.29 | /h |
@@ -40,6 +42,8 @@ Spyker DA, Rugloski RJ, Vann RL, O'Brien WM. Pharmacokinetics of amoxicillin: do
 | Kc (/h) | kabs | 1.43 | /h |
 | Clearance (liters/kg/h) | CL | 0.245 | liters/kg/h |
 | V1 (liters/kg) | V | 0.187 | liters/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Spyker1977_zarowny/Amoxicillin_Spyker1977_zarowny_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

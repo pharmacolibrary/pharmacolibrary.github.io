@@ -31,9 +31,13 @@ Beermann B, Groschinsky-Grind M, Rosén A. Absorption, metabolism, and excretion
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_hydrochlorothiazide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 4 | equation variable | 93.4 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Beermann1976_reference/Hydrochlorothiazide_Beermann1976_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

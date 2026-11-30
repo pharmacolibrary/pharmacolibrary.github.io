@@ -29,11 +29,15 @@ Sabo JP, Lamson MJ, Leitz G, Yong CL, MacGregor TR. Pharmacokinetics of nevirapi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_lamivudine kabs_lamivudine tlag_lamivudine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 3.3 | L/hour |
 | Ka,AM | kabs | 0.397 | h−1 |
 | LAGAM | tlag | 0.825 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lamivudine/Lamivudine_Sabo2000_reference/Lamivudine_Sabo2000_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

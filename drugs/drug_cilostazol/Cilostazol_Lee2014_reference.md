@@ -28,9 +28,13 @@ Lee D, Son H, Lim LA, Park K. Population pharmacokinetic analysis of diurnal and
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_cilostazol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | morning absorption rate constant | kabs | 0.278 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cilostazol/Cilostazol_Lee2014_reference/Cilostazol_Lee2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

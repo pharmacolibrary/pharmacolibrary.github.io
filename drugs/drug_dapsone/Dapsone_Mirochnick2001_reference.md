@@ -31,11 +31,15 @@ Mirochnick M, Cooper E, Capparelli E, McIntosh K, Lindsey J, Xu J et al. Populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_dapsone cl_f_dapsone kabs_dapsone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V/F | V/F | 1.4 | L/kg |
 | CL/F | CL/F | 0.0283 | L/kg/h |
 | absorption rate constant | kabs | 2.66 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dapsone/Dapsone_Mirochnick2001_reference/Dapsone_Mirochnick2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

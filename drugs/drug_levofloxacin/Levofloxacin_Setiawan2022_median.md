@@ -29,12 +29,16 @@ Setiawan E, Abdul-Aziz MH, Cotta MO, Susaniwati S, Cahjono H, Sari IY et al. Pop
 <figure class="pk-models-diagram"><img src="drugs/drug_levofloxacin/Levofloxacin_Setiawan2022_median/Levofloxacin_Setiawan2022_median.svg" alt="Levofloxacin_Setiawan2022_median diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v1_levofloxacin cl_levofloxacin q_levofloxacin v2_levofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc (L) | V1 | 26.4 | L |
 | CL (L/h) | CL | 0.90 | L/h |
 | Q (L/h) | Q | 33.2 | L/h |
 | Vp (L) | V2 | 27.9 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levofloxacin/Levofloxacin_Setiawan2022_median/Levofloxacin_Setiawan2022_median_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,10 +32,14 @@ Osawa EA, Biesenbach P, Cutuli SL, Eastwood GM, Mårtensson J, Matalanis G et al
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_magnesium_different_salts_in_combination v_magnesium_different_salts_in_combination"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Magnesium clearance (mL/min), mean (SD) Before | CL | 17.78 | mL/min |
 | Volume distribution (L), median (IQR) Before | V | 26.31 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_magnesium_different_salts_in_combination/MagnesiumDifferentSaltsInCombination_Osawa2018_reference/MagnesiumDifferentSaltsInCombination_Osawa2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

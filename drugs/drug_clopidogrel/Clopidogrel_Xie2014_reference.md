@@ -30,6 +30,8 @@ Xie C, Ding XL, Xue L, Jiang B, Hang YF, Gao J et al. [Population pharmacokineti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k12_clopidogrel_active_metabolite cl_f_clopidogrel_active_metabolite v_f_clopidogrel_active_metabolite kel_clopidogrel_active_metabolite e_clopidogrel_active_metabolite"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K12 | k12 | 0.259 | h(-1) |
@@ -37,6 +39,8 @@ Xie C, Ding XL, Xue L, Jiang B, Hang YF, Gao J et al. [Population pharmacokineti
 | V/F | V/F | 632 | L |
 | K(in) | kel | 4.29 | in |
 | E(max) | E | 0.664 | max |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clopidogrel/Clopidogrel_Xie2014_reference/Clopidogrel_Xie2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

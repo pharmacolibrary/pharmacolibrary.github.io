@@ -28,6 +28,8 @@ Willmann S, Lloyd A, Austin R, Joseph S, Solms A, Zhang Y et al. Population phar
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_elinzanetant v_elinzanetant v2_elinzanetant q_elinzanetant kabs_elinzanetant tlag_elinzanetant fe_elinzanetant equation_variable_elinzanetant cl_m30_34 v1_m30_34 v2_m30_34 q_m30_34 equation_variable_m30_34 cl_m27 v1_m27 v2_m27 q_m27 equation_variable_m27 km_m27 cl_m18_21 v_m18_21 km_m18_21 kel_elinzanetant shift_elinzanetant"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLpop | CL | 7.26 | L/h | 4.94 |
@@ -54,6 +56,8 @@ Willmann S, Lloyd A, Austin R, Joseph S, Solms A, Zhang Y et al. Population phar
 | Km18/21 | Km | 45.8 | ng/mL | 13.0 |
 | λ | kel | 2.07 | 1/h | 9.51 |
 | θSHIFT | θSHIFT | 8.05 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_elinzanetant/Elinzanetant_Willmann2024_reference/Elinzanetant_Willmann2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

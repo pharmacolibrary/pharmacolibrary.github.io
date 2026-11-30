@@ -33,6 +33,8 @@ Neupane B, Pandya H, Pandya T, Austin R, Spooner N, Rudge J et al. Inflammation 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clu_midazolam v1_midazolam q_midazolam v2_midazolam cl_1_hydroxymidazolam kfm_1_hydroxymidazolam e_hd_midazolam crp_midazolam kabs_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLmid | CLu | 51.2 | L/h |
@@ -44,6 +46,8 @@ Neupane B, Pandya H, Pandya T, Austin R, Spooner N, Rudge J et al. Inflammation 
 | θHD | E_HD | -0.147 | HD units−1 |
 | θCRP | θCRP | -0.00569 |  |
 | ka (h-1) | kabs | 0.52 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Neupane2022_reference/Midazolam_Neupane2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -29,12 +29,16 @@ Gong Y, Chen Y, Li Q, Li Z. Population pharmacokinetic analysis of digoxin in Ch
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_digoxin v_f_digoxin q3_digoxin kabs_digoxin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L•h -1 •70 kg -1 ) | CL/F | 10.4 | L/h/70kg | 6.0 | 35.1 (None% RSE) |
 | V/F (L•70 kg -1 ) | V/F | 1100.0 | L/70kg | 18.7 | 58.0 (None% RSE) |
 | q3 | Q3 | 0.169 |  | 17.3 |  |
 | apparent Ka | kabs | 2.29 | h−1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_digoxin/Digoxin_Gong2014_reference/Digoxin_Gong2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

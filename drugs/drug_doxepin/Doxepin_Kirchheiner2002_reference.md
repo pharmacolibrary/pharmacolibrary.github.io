@@ -30,11 +30,15 @@ Kirchheiner J, Meineke I, Müller G, Roots I, Brockmöller J. Contributions of C
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_e_doxepin cl_f_e_doxepin auct_e_doxepin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean E-doxepin clearance | CL | 406 | l h(-1) |
 | E-doxepin oral clearance | CL/F | 238 | l h(-1) |
 | The area under the curve (0-48 h) of the active metabolite -desmethyldoxepin | AUCt | 5.28 | nmol l h(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxepin/Doxepin_Kirchheiner2002_reference/Doxepin_Kirchheiner2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

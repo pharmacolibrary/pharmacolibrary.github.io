@@ -27,6 +27,8 @@ Campillo JA, Lanao JM, Dominguez-Gil A, Tabernero JM, Rubio F. Pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_cefamandole kel_cefamandole k12_cefamandole k21_cefamandole k13_cefamandole v1_cefamandole v2_cefamandole vss_cefamandole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | alpha | λ1 | 5.006 | hr-1 |
@@ -37,6 +39,8 @@ Campillo JA, Lanao JM, Dominguez-Gil A, Tabernero JM, Rubio F. Pharmacokinetics 
 | Vc | V1 | 5.7 | l |
 | Vp | V2 | 6.19 | l |
 | Vdss | Vss | 11.94 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefamandole/Cefamandole_Campillo1979_reference/Cefamandole_Campillo1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,6 +32,8 @@ Isberner N, Gesierich A, Balakirouchenane D, Schilling B, Aghai-Trommeschlaeger 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_f_dabrafenib cl_f_dabrafenib q_f_trametinib theta_q18_category_dabrafenib theta_q18_category_trametinib theta_q19_category_trametinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ind V1/F [L] | V1/F | 30.8 | L |
@@ -40,6 +42,8 @@ Isberner N, Gesierich A, Balakirouchenane D, Schilling B, Aghai-Trommeschlaeger 
 | theta_q18_category | theta_q18_category | 11125 |  |
 | theta_q18_category | theta_q18_category | 326 |  |
 | theta_q19_category | theta_q19_category | 358 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dabrafenib/Dabrafenib_Isberner2022_reference/Dabrafenib_Isberner2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

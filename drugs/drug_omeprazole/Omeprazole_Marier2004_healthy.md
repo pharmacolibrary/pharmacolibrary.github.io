@@ -31,6 +31,8 @@ Marier JF, Dubuc MC, Drouin E, Alvarez F, Ducharme MP, Brazier JL. Pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_omeprazole vnorm_f_omeprazole kel_omeprazole t1_2z_omeprazole tlag_omeprazole r1_omeprazole kabs_omeprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h/kg) | CL/F | 0.62 | L/h/kg |
@@ -40,6 +42,8 @@ Marier JF, Dubuc MC, Drouin E, Alvarez F, Ducharme MP, Brazier JL. Pharmacokinet
 | Lag time (h) | tlag | 0.62 | h |
 | k 0 (mg/h) | R1 | 15.5 | mg/h |
 | k 01 | kabs | 0.05 | min À1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omeprazole/Omeprazole_Marier2004_healthy/Omeprazole_Marier2004_healthy_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

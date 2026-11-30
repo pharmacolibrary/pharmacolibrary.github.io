@@ -31,6 +31,8 @@ Aarons L, Mandema JW, Danhof M. A population analysis of the pharmacokinetics an
 <figure class="pk-models-diagram"><img src="drugs/drug_midazolam/Midazolam_Aarons1991_individual_fitb_x/Midazolam_Aarons1991_individual_fitb_x.svg" alt="Midazolam_Aarons1991_individual_fitb_x diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_midazolam vss_midazolam 1_midazolam 2_midazolam fe_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L · min-1 · kg-1) | CL | 0.067 | L · min-1 · kg-1 |
@@ -38,6 +40,8 @@ Aarons L, Mandema JW, Danhof M. A population analysis of the pharmacokinetics an
 | λ1 (min-1) | λ1 | 0.79 | min-1 |
 | λ2 (min-1) | λ2 | 0.026 | min-1 |
 | Fe | fe | 0.39 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Aarons1991_individual_fitb_x/Midazolam_Aarons1991_individual_fitb_x_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Jorga K, Fotteler B, Banken L, Snell P, Steimer JL. Population pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tolcapone v1_tolcapone v2_tolcapone q_tolcapone kabs_tolcapone auc_dose_tolcapone v_tolcapone equation_variable_tolcapone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (l h⁻¹) | CL | 4.8 | l h⁻¹ |
@@ -41,6 +43,8 @@ Jorga K, Fotteler B, Banken L, Snell P, Steimer JL. Population pharmacokinetics 
 | θProtein(CL) | AUC/dose | -0.81 | CL |
 | θLBW(Vc) | V | 0.65 |  |
 | ε (mult) | equation variable | 0.22 | mult |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolcapone/Tolcapone_Jorga2000_final/Tolcapone_Jorga2000_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

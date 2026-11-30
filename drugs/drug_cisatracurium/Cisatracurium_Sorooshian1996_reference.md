@@ -29,10 +29,14 @@ Sorooshian SS, Stafford MA, Eastwood NB, Boyd AH, Hull CJ, Wright PM. Pharmacoki
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cisatracurium v_f_cisatracurium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Plasma clearance | CL | 319 | ml/min |
 | Apparent volume of distribution | V/F | 13.28 | 1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cisatracurium/Cisatracurium_Sorooshian1996_reference/Cisatracurium_Sorooshian1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

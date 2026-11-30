@@ -33,6 +33,8 @@ Nardotto GHB, Lanchote VL, Coelho EB, Della Pasqua O. Population pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_carvedilol_enantiomers fr_carvedilol_enantiomers v1_carvedilol_enantiomers q_carvedilol_enantiomers clfm_carvedilol_metabolites cl_carvedilol_enantiomers clr_carvedilol_enantiomers cl_carvedilol_metabolites v_carvedilol_metabolites"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | KaR (h -1 ) | kabs | 10.63 | h -1 |
@@ -44,6 +46,8 @@ Nardotto GHB, Lanchote VL, Coelho EB, Della Pasqua O. Population pharmacokinetic
 | Total CLR (L/h) | CLR | 16.25 | L/h |
 | OHC_CLR (L/h) | CL | 14.08 | L/h |
 | OHC_VcR (L) | V | 16.14 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carvedilol/Carvedilol_Nardotto2017_reference/Carvedilol_Nardotto2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

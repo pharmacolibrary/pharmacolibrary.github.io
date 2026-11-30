@@ -33,11 +33,15 @@ Jiang XL, Shen HW, Mager DE, Schmidt S, Yu AM. Development of a mechanism-based 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dimethyltryptamine v_dimethyltryptamine kabs_dimethyltryptamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL other-H | CL | 0.0962 | L/min |
 | V C-H | V | 2.43 | L/kg |
 | k a-M | kabs | 0.0748 | min − 1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dimethyltryptamine/Dimethyltryptamine_Jiang2016_reference/Dimethyltryptamine_Jiang2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

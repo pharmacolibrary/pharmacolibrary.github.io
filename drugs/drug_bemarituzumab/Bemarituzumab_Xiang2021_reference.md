@@ -31,12 +31,16 @@ Xiang H, Liu L, Gao Y, Ahene A, Collins H. Covariate effects and population phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_bemarituzumab v1_bemarituzumab q_bemarituzumab v2_bemarituzumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Base model estimates (% RSE): Maximum drug elimination by nonlinear clearance, Vmax | CL | 4.03 | µg/day |
 | Base model estimates (% RSE): Volume of central compartment, Vc | V1 | 3.38 | L |
 | Base model estimates (% RSE): Inter-compartmental clearance, Q | Q | 0.953 | L/day |
 | Base model estimates (% RSE): Volume of peripheral compartment, Vp | V2 | 2.78 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bemarituzumab/Bemarituzumab_Xiang2021_reference/Bemarituzumab_Xiang2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

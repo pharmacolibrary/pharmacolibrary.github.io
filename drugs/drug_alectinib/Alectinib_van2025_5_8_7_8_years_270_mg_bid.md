@@ -31,9 +31,13 @@ van Donge T, Guerini E, O'Jeanson A, Parrott N, Devlin C, Stillhart C et al. Mid
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="aucss_alectinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Median AUCss | AUCSS | 8733 | ng·h/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alectinib/Alectinib_van2025_5_8_7_8_years_270_mg_bid/Alectinib_van2025_5_8_7_8_years_270_mg_bid_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

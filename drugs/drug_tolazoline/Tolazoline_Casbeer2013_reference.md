@@ -29,11 +29,15 @@ Casbeer HC, Knych HK. Pharmacokinetics and pharmacodynamic effects of tolazoline
 <figure class="pk-models-diagram"><img src="drugs/drug_tolazoline/Tolazoline_Casbeer2013_reference/Tolazoline_Casbeer2013_reference.svg" alt="Tolazoline_Casbeer2013_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_tolazoline vss_tolazoline t1_2z_tolazoline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Systemic clearance | CL | 0.82 | L/h/kg |
 | steady state volume of distribution | Vss | 1.68 | L/kg |
 | terminal elimination half-life | t1/2z | 2.69 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolazoline/Tolazoline_Casbeer2013_reference/Tolazoline_Casbeer2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

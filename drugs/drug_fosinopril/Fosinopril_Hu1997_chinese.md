@@ -30,6 +30,8 @@ Hu OY, Ding PY, Huang CS, Hwang GM, Chu KM. Pharmacokinetics of fosinoprilat in 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_fosinoprilat kel_fosinoprilat t1_2_fosinoprilat t1_2_fosinoprilat_2 t1_2_fosinoprilat_3 v_fosinoprilat vss_fosinoprilat auc_fosinoprilat mrt_fosinoprilat cl_fosinoprilat fe_fosinoprilat"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | α (L/hr) | λ1 | 6.77 | L/hr |
@@ -43,6 +45,8 @@ Hu OY, Ding PY, Huang CS, Hwang GM, Chu KM. Pharmacokinetics of fosinoprilat in 
 | MRT (hr) | MRT | 5.37 | hr |
 | ClT (mL/hr) | CL | 1124 | mL/hr |
 | CUE (%) | fe | 42.58 | n = 12 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fosinopril/Fosinopril_Hu1997_chinese/Fosinopril_Hu1997_chinese_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

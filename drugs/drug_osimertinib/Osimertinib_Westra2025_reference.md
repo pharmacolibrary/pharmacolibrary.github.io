@@ -33,6 +33,8 @@ Westra N, Kruithof PD, Croes S, van Geel RMJM, Hendriks LEL, Touw DJ et al. Osim
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_osimertinib v_f_osimertinib v1_f_az5104 cl_f_osimertinib cl_f_az5104 auc_ratio_osimertinib cmax_ratio_osimertinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (/h) b | kabs | 0.24 | 1/h |
@@ -42,6 +44,8 @@ Westra N, Kruithof PD, Croes S, van Geel RMJM, Hendriks LEL, Touw DJ et al. Osim
 | CL/F AZ5104 (L/h) b | CL/F | 46.3 | L/h |
 | GMR AUC0‐144h [90% CI] | AUC ratio | 1 | DL 1 |
 | GMR Cmax [90% CI] | Cmax_ratio | 1 | DL 1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_osimertinib/Osimertinib_Westra2025_reference/Osimertinib_Westra2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

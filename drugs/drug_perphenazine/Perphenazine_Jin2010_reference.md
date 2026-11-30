@@ -28,10 +28,14 @@ Jin Y, Pollock BG, Coley K, Miller D, Marder SR, Florian J et al. Population pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_perphenazine v_perphenazine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | population mean clearance | CL | 483 | L/h |
 | population mean volume of distribution | V | 18 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_perphenazine/Perphenazine_Jin2010_reference/Perphenazine_Jin2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

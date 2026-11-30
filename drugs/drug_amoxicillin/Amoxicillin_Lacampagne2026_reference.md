@@ -33,6 +33,8 @@ Lacampagne M, Hervé G, Claustre L, Jourdannaud N, Lacroix M, Roques B. Predicte
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_amoxicillin q_amoxicillin v1_amoxicillin v2_amoxicillin kabs_amoxicillin fab_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl | CL | 0.79 | L/h.kg |
@@ -41,6 +43,8 @@ Lacampagne M, Hervé G, Claustre L, Jourdannaud N, Lacroix M, Roques B. Predicte
 | V2 | V2 | 0.17 | L/kg |
 | Ka | kabs | 0.41 | 1/h |
 | F | Fab | 25 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Lacampagne2026_reference/Amoxicillin_Lacampagne2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

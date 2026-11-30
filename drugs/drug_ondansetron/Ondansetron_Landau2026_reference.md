@@ -33,10 +33,14 @@ Landau ED, Boege KR, Messenger K, Ballash G, Gustafson D, Pereira CR et al. The 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ondansetron v_ondansetron"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (mL/min/kg) | CL | 56.9 | mL/min/kg |
 | V z (L/kg) | V | 6.1 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ondansetron/Ondansetron_Landau2026_reference/Ondansetron_Landau2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,12 +29,16 @@ Gruber WC, Rench MA, Garcia-Prats JA, Edwards MS, Baker CJ. Single-dose pharmaco
 <figure class="pk-models-diagram"><img src="drugs/drug_imipenem/Imipenem_Gruber1985_reference/Imipenem_Gruber1985_reference.svg" alt="Imipenem_Gruber1985_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cmax_imipenem t1_2_imipenem v_imipenem cl_imipenem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean peak plasma levels | Cmax | 55.4 | micrograms/ml |
 | mean t1/2 beta | t1/2β | 2.1 | h |
 | calculated volume of distribution | V | 0.41 | liters/kg |
 | CLT (liters/h) | CL | 14.4 | liters/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_imipenem/Imipenem_Gruber1985_reference/Imipenem_Gruber1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

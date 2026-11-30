@@ -31,6 +31,8 @@ van Dyk J, Gebreyesus MS, Clements M, Standing JF, Moore DP, Dangor Z et al. Pop
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_amoxicillin v_f_amoxicillin tlag_amoxicillin k14_amoxicillin kabs_amoxicillin fab_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance, CL/F (L/h) b | CL/F | 6.10 | L/h |
@@ -39,6 +41,8 @@ van Dyk J, Gebreyesus MS, Clements M, Standing JF, Moore DP, Dangor Z et al. Pop
 | Zero-order input (h) | k14 | 0.394 | h |
 | First-order absorption, ka (h⁻¹) | kabs | 1.60 | h⁻¹ |
 | Bioavailability, F | Fab | 1 | F |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_van2026_clavulanate/Amoxicillin_van2026_clavulanate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

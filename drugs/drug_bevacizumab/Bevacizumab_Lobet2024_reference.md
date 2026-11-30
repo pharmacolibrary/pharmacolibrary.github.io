@@ -29,10 +29,14 @@ Lobet S, Caulet M, Paintaud G, Azzopardi N, Desvignes C, Chautard R et al. Confo
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kd_bevacizumab kel_bevacizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | steady-state dissociation constant | KD | 10 | nM |
 | antibody-target complexes elimination constant | kel | 0.52 | day-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bevacizumab/Bevacizumab_Lobet2024_reference/Bevacizumab_Lobet2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

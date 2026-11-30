@@ -27,12 +27,16 @@ Tao G, Longshan Z, Kehua W, Dongya X, Wei L, Zheng G et al. Population pharmacok
 <figure class="pk-models-diagram"><img src="drugs/drug_modafinil/Modafinil_Tao2010_reference/Modafinil_Tao2010_reference.svg" alt="Modafinil_Tao2010_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_modafinil q_modafinil v1_modafinil v2_modafinil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance of central compartment | CL | 3.51 | L/h |
 | clearance of intercompartment | Q | 7.41 | L/h |
 | volume of the central compartment | V1 | 3.85 | L |
 | volume of the peripheral compartment | V2 | 45.8 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_modafinil/Modafinil_Tao2010_reference/Modafinil_Tao2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

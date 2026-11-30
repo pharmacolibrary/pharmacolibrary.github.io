@@ -33,11 +33,15 @@ Srivastava S, Boorgula GD, Wang JY, Huang HL, Howe D, Gumbo T et al. Rifampin Ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ethambutol v_ethambutol kabs_ethambutol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | the rifampin clearance in the HFS-Mkn model | CL | 23.02 | L/h |
 | the volume of distribution | V | 285.8 | L |
 | absorption constant | kabs | 1.61 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ethambutol/Ethambutol_Srivastava2022v2_reference/Ethambutol_Srivastava2022v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

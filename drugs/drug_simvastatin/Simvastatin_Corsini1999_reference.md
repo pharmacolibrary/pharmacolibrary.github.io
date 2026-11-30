@@ -29,10 +29,14 @@ Corsini A, Bellosta S, Baetta R, Fumagalli R, Paoletti R, Bernini F. New insight
 <figure class="pk-models-diagram"><img src="drugs/drug_simvastatin/Simvastatin_Corsini1999_reference/Simvastatin_Corsini1999_reference.svg" alt="Simvastatin_Corsini1999_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_simvastatin v_simvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance (L/hr/kg) | CL | 0.25 | L/hr/kg |
 | V (derived from CL·t½/ln2) | V | 73.2168 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_simvastatin/Simvastatin_Corsini1999_reference/Simvastatin_Corsini1999_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

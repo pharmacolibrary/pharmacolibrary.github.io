@@ -31,10 +31,14 @@ Kemal CC, Zweers TJ, Krekels EHJ, Chatterjee MS. Population Pharmacokinetic Mode
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_acalabrutinib v1_acalabrutinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance in a typical participant | CL/F | 3.33 | L/h |
 | volume of distribution from the central compartment | V1 | 120.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_acalabrutinib/Acalabrutinib_Kemal2026_reference/Acalabrutinib_Kemal2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

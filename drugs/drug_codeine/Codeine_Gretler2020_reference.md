@@ -33,6 +33,8 @@ Gretler SR, Finno CJ, McKemie DS, Kass PH, Knych HK. Metabolism, pharmacokinetic
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_codeine cl_f_codeine q_f_codeine v1_f_codeine v2_f_codeine cmax_codeine tmax_codeine auc_codeine a1_codeine 1_codeine kel_codeine t1_2_codeine t1_2_codeine_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (hour−1) | kabs | 19.3 | hour−1 |
@@ -48,6 +50,8 @@ Gretler SR, Finno CJ, McKemie DS, Kass PH, Knych HK. Metabolism, pharmacokinetic
 | β (hour−1) | kel | 0.365 | hour−1 |
 | t½α (hour) | t1/2α | 0.407 | hour |
 | t½β (hour) | t1/2β | 2.00 | hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_codeine/Codeine_Gretler2020_reference/Codeine_Gretler2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

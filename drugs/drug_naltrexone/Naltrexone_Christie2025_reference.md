@@ -30,6 +30,8 @@ Christie JT, Bruce M, Pfitzer S, Laubscher L, Raath JP, Laurence M et al. Pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_naltrexone v1_naltrexone v2_naltrexone q_naltrexone kabs_naltrexone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl/F (mL/ min/kg) | CL/F | -1618.0 | mL/ min/kg |
@@ -37,6 +39,8 @@ Christie JT, Bruce M, Pfitzer S, Laubscher L, Raath JP, Laurence M et al. Pharma
 | Peripheral volume of distribution V P (mL/ kg) | V2 | 588.0 | mL/ kg |
 | Intercompartmental clearance Cl Q (mL/ min/kg) | Q | 44.6 | mL/ min/kg |
 | First-order absorption rate constant k a (1/ min) | kabs | 0.484 | 1/ min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_naltrexone/Naltrexone_Christie2025_reference/Naltrexone_Christie2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

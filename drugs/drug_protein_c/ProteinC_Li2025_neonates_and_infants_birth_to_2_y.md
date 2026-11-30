@@ -33,10 +33,14 @@ Li Z, Sorribes IC, Schneider J, Taylor A. Evaluation of pharmacokinetics of intr
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_protein_c v_protein_c"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL, d | CL | 0.555 | L/kg/h |
 | V (L) | V | 20.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_protein_c/ProteinC_Li2025_neonates_and_infants_birth_to_2_y/ProteinC_Li2025_neonates_and_infants_birth_to_2_y_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

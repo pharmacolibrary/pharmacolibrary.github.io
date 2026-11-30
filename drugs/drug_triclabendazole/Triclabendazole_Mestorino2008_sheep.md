@@ -34,6 +34,8 @@ Mestorino N, Formentini EA, Lucas MF, Fernandez C, Modamio P, Hernández EM et a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mrt_triclabendazole_sulfoxide mat_triclabendazole_sulfoxide tmax_triclabendazole_sulfoxide kel_triclabendazole_sulfoxide t1_2z_triclabendazole_sulfoxide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MRT (t) 0-∞ (h) | MRT | 33.8 | h |
@@ -41,6 +43,8 @@ Mestorino N, Formentini EA, Lucas MF, Fernandez C, Modamio P, Hernández EM et a
 | t max (h) | tmax | 22.0 | h |
 | 1 z (h -1 ) | kel | 0.046 | h -1 |
 | t 1/2 (1 z ) (h) | t1/2z | 15.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_triclabendazole/Triclabendazole_Mestorino2008_sheep/Triclabendazole_Mestorino2008_sheep_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

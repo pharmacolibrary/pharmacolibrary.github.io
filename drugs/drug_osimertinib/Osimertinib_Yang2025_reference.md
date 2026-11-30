@@ -31,6 +31,8 @@ Yang J, Olabode D, Sawant-Basak A, Baldry R, Vishwanathan K, Bachina S et al. Po
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_osimertinib cl_f_az5104 kabs_osimertinib v2_f_osimertinib fm_az5104 v1_f_az5104 cl_az5104 v_az5104 theta_q314_wt_osimertinib theta_v2_f_wt_osimertinib theta_clm_f_wt_az5104"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLpilot/F, L/h | CL/F | 14.35 | L/h |
@@ -44,6 +46,8 @@ Yang J, Olabode D, Sawant-Basak A, Baldry R, Vishwanathan K, Bachina S et al. Po
 | theta_q314_wt | theta_q314_wt | 0.36 |  |
 | theta_v2_f_wt | theta_v2_f_wt | 0.64 |  |
 | theta_clm_f_wt | theta_clm_f_wt | 0.74 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_osimertinib/Osimertinib_Yang2025_reference/Osimertinib_Yang2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

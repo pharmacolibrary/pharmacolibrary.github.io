@@ -31,6 +31,8 @@ Groth T, Tengström B. The usefulness of 125I-sodium lothalamate as a GFR-indica
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_sodium_iothalamate kel_sodium_iothalamate v1_sodium_iothalamate clint_sodium_iothalamate vss_sodium_iothalamate v_sodium_iothalamate v2_sodium_iothalamate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Nosslin's method "Random-walk" model | CLR | 107 | ml/min |
@@ -40,6 +42,8 @@ Groth T, Tengström B. The usefulness of 125I-sodium lothalamate as a GFR-indica
 | Total volume of distr. (l) | Vss | 11.8 | l |
 | Extracell. vol. 10% of b.w. (l) | V | 11.5 | l |
 | VPT,bi | V2 | 0.082 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_iotalamic_acid/IotalamicAcid_Groth1978_case_5/IotalamicAcid_Groth1978_case_5_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

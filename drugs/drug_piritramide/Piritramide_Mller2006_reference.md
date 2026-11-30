@@ -31,11 +31,15 @@ Müller C, Kremer W, Harlfinger S, Doroshyenko O, Jetter A, Hering F et al. Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_piritramide cl_piritramide v_piritramide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life | t1/2z | 702 | min |
 | Cl(t) | CL | 15.9 | ml/min |
 | Vd(ss) | V | 2.0 | l/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_piritramide/Piritramide_Mller2006_reference/Piritramide_Mller2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

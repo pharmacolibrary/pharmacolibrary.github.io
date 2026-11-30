@@ -31,10 +31,14 @@ van Huizen A, Bank P, van der Kraaij G, Musters A, Busard C, Menting S et al. Qu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_methotrexate v_f_methotrexate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | adalimumab CL/F | CL/F | 0.365 | l/day/82 kg |
 | adalimumab V/F | V/F | 14.7 | l/82 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_van2024_reference/Methotrexate_van2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

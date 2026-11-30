@@ -31,6 +31,8 @@ Tang F, Ji S, Lai X, Yan T, Peng J. The study on the transport and phosphorylati
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kfm_zidovudine_monophosphate kel_zidovudine_monophosphate clmp_zidovudine_monophosphate kfm_zidovudine_diphosphate kfm_zidovudine_triphosphate clmp_zidovudine_diphosphate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k_in (ng/10^6 cells/µM/h) | kfm | 1.22 | ng/10^6 cells/µM/h |
@@ -39,6 +41,8 @@ Tang F, Ji S, Lai X, Yan T, Peng J. The study on the transport and phosphorylati
 | k_MP-DP (h^-1) | kfm | 0.659 | h^-1 |
 | k_DP-TP (h^-1) | kfm | 3.18 | h^-1 |
 | k_TP-DP (h^-1) | CLmp | 4.62 | h^-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zidovudine/Zidovudine_Tang2026_reference/Zidovudine_Tang2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

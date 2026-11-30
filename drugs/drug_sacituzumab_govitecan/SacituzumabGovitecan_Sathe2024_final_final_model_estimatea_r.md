@@ -31,12 +31,16 @@ Sathe AG, Singh I, Singh P, Diderichsen PM, Wang X, Chang P et al. Population Ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kfm_free_sn_38 cl_f_free_sn_38 q_f_free_sn_38 theta_q319_weight_power_free_sn_38"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Log (KREL), 1/h | kfm | -2.34 | 1/h | 2.61 |
 | Log (CLSN38/F), L/h | CL/F | 6.02 | L/h | 1.05 |
 | Log(QSN38/F), L/h | Q/F | 5.51 | L/h | 0.466 |
 | theta_q319_weight_power | theta_q319_weight_power | 0.500 |  | 13.3 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sacituzumab_govitecan/SacituzumabGovitecan_Sathe2024_final_final_model_estimatea_r/SacituzumabGovitecan_Sathe2024_final_final_model_estimatea_r_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

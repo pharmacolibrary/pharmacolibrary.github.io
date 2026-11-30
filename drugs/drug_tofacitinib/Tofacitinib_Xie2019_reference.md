@@ -33,12 +33,16 @@ Xie R, Deng C, Wang Q, Kanik KS, Nicholas T, Menon S. Population pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tofacitinib v_f_tofacitinib kabs_tofacitinib tlag_tofacitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F, L/h | CL/F | 20.4 | L/h |
 | V/F, L | V/F | 110 | L |
 | Ka, /h | kabs | 13.8 | /h |
 | Lag time, h | tlag | 0.3 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tofacitinib/Tofacitinib_Xie2019_reference/Tofacitinib_Xie2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

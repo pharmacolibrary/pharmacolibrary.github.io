@@ -31,10 +31,14 @@ Zaryab Zakria K, Usman M, Bilal H, Akbar Z, Hussain T, Ali M et al. Comparative 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nirmatrelvir v_nirmatrelvir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | estimated clearance (Cl) | CL | 6.46 | L/h |
 | Vd | V | 97.1 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nirmatrelvir/Nirmatrelvir_Zaryab2026_reference/Nirmatrelvir_Zaryab2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -35,6 +35,8 @@ Kobuchi S, Ito Y, Okada K, Imoto K, Kuwano S, Takada K. Pharmacokinetic/pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_5_fluorouracil k12_5_fluorouracil k21_5_fluorouracil auc_5_fluorouracil cl_5_fluorouracil v_5_fluorouracil kabs_5_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ke (h−1) | kel | 3.61 | h−1 |
@@ -44,6 +46,8 @@ Kobuchi S, Ito Y, Okada K, Imoto K, Kuwano S, Takada K. Pharmacokinetic/pharmaco
 | CLtot (L·h−1·kg−1) | CL | 0.35 | L·h−1·kg−1 |
 | V1 (L·kg−1) | V | 0.35 | L·kg−1 |
 | absorption rate | kabs | 0.13 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Kobuchi2013_day_3_07_00_h/Fluorouracil_Kobuchi2013_day_3_07_00_h_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

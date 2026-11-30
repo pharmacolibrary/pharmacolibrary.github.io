@@ -35,6 +35,8 @@ Lukey BJ, Corcoran KD, Solana RP. Pharmacokinetics of diazepam intramuscularly a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_diazepam auc_diazepam cl_f_diazepam tmax_diazepam cmax_diazepam tlag_diazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vd:F, mL/kg | V/F | 1466 | mL/kg |
@@ -43,6 +45,8 @@ Lukey BJ, Corcoran KD, Solana RP. Pharmacokinetics of diazepam intramuscularly a
 | tmax, min | tmax | 28.7 | min |
 | Cmax, ng/mL | Cmax | 49.6 | ng/mL |
 | tlag, min | tlag | 0 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diazepam/Diazepam_Lukey1991_diazepam_mean/Diazepam_Lukey1991_diazepam_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Qiu X, Dai Q, Sun F, Liu Y, Yang B, Xiang R et al. Population pharmacokinetics o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_zonisamide v1_zonisamide q_zonisamide kabs_zonisamide v2_zonisamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance (CL) | CL | 23.25 | L/h |
@@ -38,6 +40,8 @@ Qiu X, Dai Q, Sun F, Liu Y, Yang B, Xiang R et al. Population pharmacokinetics o
 | intercompartmental clearance (Q) | Q | 20.22 | L/h |
 | Ka | kabs | 0.026 | h(-1) |
 | peripheral volume of distribution (Vp) | V2 | 1429 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zonisamide/Zonisamide_Qiu2016_reference/Zonisamide_Qiu2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

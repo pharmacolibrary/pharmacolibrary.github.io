@@ -35,11 +35,15 @@ Calderin JM, Wasserman S, Resendiz-Galvan JE, Abdelgawad N, Davis A, Stek C et a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pyrazinamide_isoniazid v_pyrazinamide_isoniazid kabs_pyrazinamide_isoniazid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Pyrazinamide clearance ... for the typical individual in the cohort | CL | 4.19 | L/h |
 | Pyrazinamide volume of distribution ... for the typical individual in the cohort | V | 45.0 | L |
 | Ka (h−1) | kabs | 2.95 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_isoniazid/Isoniazid_Calderin2025_reference/Isoniazid_Calderin2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

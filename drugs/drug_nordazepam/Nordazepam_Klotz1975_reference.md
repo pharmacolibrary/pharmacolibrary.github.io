@@ -31,10 +31,14 @@ Klotz U, Avant GR, Hoyumpa A, Schenker S, Wilkinson GR. The effects of age and l
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nordazepam v_nordazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | drug clearance (chronic active hepatitis, subject 1) | CL | 13.0 | ml/min |
 | V (derived from CL·t½/ln2) | V | 22.506 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nordazepam/Nordazepam_Klotz1975_reference/Nordazepam_Klotz1975_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

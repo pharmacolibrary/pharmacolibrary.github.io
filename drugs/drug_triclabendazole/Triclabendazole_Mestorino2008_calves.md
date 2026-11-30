@@ -34,6 +34,8 @@ Mestorino N, Formentini EA, Lucas MF, Fernandez C, Modamio P, Hernández EM et a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_triclabendazole_sulfoxide mrt_triclabendazole_sulfoxide mat_triclabendazole_sulfoxide tmax_triclabendazole_sulfoxide cmax_triclabendazole_sulfoxide kel_triclabendazole_sulfoxide t1_2z_triclabendazole_sulfoxide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC 0-∞ (μg h/ml) | AUC∞ | 525.7 | μg h/ml |
@@ -43,6 +45,8 @@ Mestorino N, Formentini EA, Lucas MF, Fernandez C, Modamio P, Hernández EM et a
 | C max (μg/ml) | Cmax | 10.7 | μg/ml |
 | 1 z (h -1 ) | kel | 0.030 | h -1 |
 | t 1/2 (1 z ) (h) | t1/2z | 23.8 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_triclabendazole/Triclabendazole_Mestorino2008_calves/Triclabendazole_Mestorino2008_calves_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Mahar KM, Yang S, Mesic E, Post TM, Goulooze SC. Integrated Population Pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_daprodustat v_daprodustat auc_ratio_daprodustat cmax_ratio_daprodustat"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Oral clearance | CL/F | 24.6 | L/h |
 | volume of distribution | V | 26.9 | L |
 | area under the plasma concentration-time curve (AUC) ratio | AUC ratio | 1.59 |  |
 | Cmax ratio | Cmax_ratio | 1.19 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_daprodustat/Daprodustat_Mahar2024_reference/Daprodustat_Mahar2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

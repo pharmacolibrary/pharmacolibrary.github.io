@@ -29,6 +29,8 @@ Fornari C, Arrieta A, Bradley JS, Tout M, Magalhaes P, Auriol FK et al. Dose rat
 <figure class="pk-models-diagram"><img src="drugs/drug_vaborbactam/Vaborbactam_Fornari2024_reference/Vaborbactam_Fornari2024_reference.svg" alt="Vaborbactam_Fornari2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_vaborbactam theta_cl_cr_cl_vaborbactam v1_vaborbactam q_vaborbactam v2_vaborbactam"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 9.84 | L/h | 0.561 (None% RSE) |
@@ -36,6 +38,8 @@ Fornari C, Arrieta A, Bradley JS, Tout M, Magalhaes P, Auriol FK et al. Dose rat
 | V1 (L) | V1 | 14.4 | L | 0.565 (None% RSE) |
 | Q (L/h) | Q | 1.96 | L/h | 0.195 (None% RSE) |
 | V2 (L) | V2 | 2.56 | L | 0.29 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vaborbactam/Vaborbactam_Fornari2024_reference/Vaborbactam_Fornari2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -33,10 +33,14 @@ Borijihan G, Liu M, Bao M, Sun Z, He M, Li Y. Design and Evaluation of Ethylene 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_simvastatin v_f_simvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL_F | CL/F | 4192.8 | mL/h |
 | Vd/F | V/F | 40.18 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_simvastatin/Simvastatin_Borijihan2026_reference/Simvastatin_Borijihan2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

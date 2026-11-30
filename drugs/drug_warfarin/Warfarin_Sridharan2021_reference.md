@@ -27,10 +27,14 @@ Sridharan K, Al Banna R, Husain A. Evaluation of pharmacokinetics of warfarin fr
 <figure class="pk-models-diagram"><img src="drugs/drug_warfarin/Warfarin_Sridharan2021_reference/Warfarin_Sridharan2021_reference.svg" alt="Warfarin_Sridharan2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_warfarin v_warfarin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance (CL) | CL | 0.2 | L/hour |
 | volume of distribution (Vd) | V | 10.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_warfarin/Warfarin_Sridharan2021_reference/Warfarin_Sridharan2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

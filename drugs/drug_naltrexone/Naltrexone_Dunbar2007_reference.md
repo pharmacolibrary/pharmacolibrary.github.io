@@ -28,12 +28,16 @@ Dunbar JL, Turncliff RZ, Hayes SC, Farrell CB. Population pharmacokinetics of ex
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_naltrexone v_naltrexone cl_6beta_naltrexol kabs_naltrexone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Naltrexone CL | CL | 140 | L/h |
 | Naltrexone V | V | 38 | L |
 | 6beta-naltrexol CL | CL | 65.1 | L/h |
 | First-order absorption rate constant k a (1/ min) | kabs | 0.484 | 1/ min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_naltrexone/Naltrexone_Dunbar2007_reference/Naltrexone_Dunbar2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

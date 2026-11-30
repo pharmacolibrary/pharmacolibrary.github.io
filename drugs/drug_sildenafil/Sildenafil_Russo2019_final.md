@@ -33,6 +33,8 @@ Russo FM, Mian P, Krekels EH, Van Calsteren K, Tibboel D, Deprest J et al. Pregn
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_desmethylsildenafil v1_sildenafil v2_sildenafil q_sildenafil kabs_sildenafil"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLfDMS/fm (L/h) | CL/F | 13.3 | L/h | 5.7 |
@@ -40,6 +42,8 @@ Russo FM, Mian P, Krekels EH, Van Calsteren K, Tibboel D, Deprest J et al. Pregn
 | V2S (L) | V2 | 110.0 | L | 16.2 |
 | Q (L/h) | Q | 25.5 | L/h | 15.6 |
 | Ka (h-1) | kabs | 25 | h-1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sildenafil/Sildenafil_Russo2019_final/Sildenafil_Russo2019_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

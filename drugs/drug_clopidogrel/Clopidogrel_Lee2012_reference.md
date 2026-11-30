@@ -33,6 +33,8 @@ Lee J, Hwang Y, Kang W, Seong SJ, Lim MS, Lee HW et al. Population pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_clopidogrel_metabolite equation_variable_clopidogrel_metabolite kel_clopidogrel_metabolite v1_clopidogrel_metabolite v2_clopidogrel_metabolite"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | θ1 + HP·θ7 | kabs | 5.97 | h-1 | 7.10 | 47.2 (None% RSE) |
@@ -40,6 +42,8 @@ Lee J, Hwang Y, Kang W, Seong SJ, Lim MS, Lee HW et al. Population pharmacokinet
 | θ3 | kel | 0.212 | h-1 | 6.42 |  |
 | θ4 | V1 | 21.0 | L | 4.95 | 27.4 (None% RSE) |
 | θ5 | V2 | 38.8 | L | 8.73 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clopidogrel/Clopidogrel_Lee2012_reference/Clopidogrel_Lee2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

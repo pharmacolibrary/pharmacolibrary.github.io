@@ -33,12 +33,16 @@ McKiernan BC, Koritz GD, Davis LE, Neff-Davis CA, Pheris DR. Pharmacokinetic stu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_theophylline vm_norm_f_theophylline t1_2ka_theophylline fab_theophylline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean plasma theophylline half-life (t1/2) | t1/2z | 7.8 | h |
 | mean apparent specific volume of distribution (V'd(area] | Vm,norm/F | 0.46 | 1/kg |
 | absorption half-life (t1/2ab) | t1/2ka | 0.5 | h |
 | bioavailability | Fab | 96 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aminophylline/Aminophylline_McKiernan1983_reference/Aminophylline_McKiernan1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

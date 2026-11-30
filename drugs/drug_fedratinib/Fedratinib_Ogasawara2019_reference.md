@@ -30,6 +30,8 @@ Ogasawara K, Zhou S, Krishna G, Palmisano M, Li Y. Population pharmacokinetics o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_fedratinib v2_f_fedratinib q_f_fedratinib v3_f_fedratinib kabs_fedratinib tlag_fedratinib equation_variable_fedratinib theta_q319_weight_fedratinib"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | TVCL/F (L/h) | CL/F | 13.0 | L/h | 0.255 (None% RSE) |
@@ -40,6 +42,8 @@ Ogasawara K, Zhou S, Krishna G, Palmisano M, Li Y. Population pharmacokinetics o
 | TVALAG1 (h) | tlag | 0.265 | h |  |
 | PV on V2/Fc | equation variable | 1.87 |  |  |
 | theta_q319_weight | theta_q319_weight | 0.727 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference/Fedratinib_Ogasawara2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

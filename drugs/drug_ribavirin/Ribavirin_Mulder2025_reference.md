@@ -33,6 +33,8 @@ Mulder MB, van Noort M, de Man RA, Kamar N, de Bruijne J, Knoester M et al. Deve
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_ribavirin cl_ribavirin v2_ribavirin q_ribavirin v3_ribavirin egfr_on_cl_ribavirin t1_2z_ribavirin kel_ribavirin theta_q314_sex_ribavirin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Ka (h−1) | kabs | 2.91 | h−1 |  |
@@ -44,6 +46,8 @@ Mulder MB, van Noort M, de Man RA, Kamar N, de Bruijne J, Knoester M et al. Deve
 | TDEG (h) | t1/2z | 6398 | h |  |
 | Elimination rate of virions (h−1) | kel | 0.0123 | h−1 | 7 |
 | theta_q314_sex | theta_q314_sex | 0.732 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ribavirin/Ribavirin_Mulder2025_reference/Ribavirin_Mulder2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

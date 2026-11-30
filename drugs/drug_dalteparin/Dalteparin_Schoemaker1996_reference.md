@@ -27,10 +27,14 @@ Schoemaker RC, Cohen AF. Estimating impossible curves using NONMEM. British jour
 <figure class="pk-models-diagram"><img src="drugs/drug_dalteparin/Dalteparin_Schoemaker1996_reference/Dalteparin_Schoemaker1996_reference.svg" alt="Dalteparin_Schoemaker1996_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_dalteparin v1_dalteparin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (ml min-1 ) | CL | 32.7 | ml min-1 |
 | V c (l ) | V1 | 4.8 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dalteparin/Dalteparin_Schoemaker1996_reference/Dalteparin_Schoemaker1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

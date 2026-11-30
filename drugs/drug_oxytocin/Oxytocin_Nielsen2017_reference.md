@@ -31,6 +31,8 @@ Nielsen EI, Al-Saqi SH, Jonasson AF, Uvnäs-Moberg K. Population Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_oxytocin vss_oxytocin t1_2_oxytocin t1_2z_oxytocin fab_oxytocin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 27 | L/h |
@@ -38,6 +40,8 @@ Nielsen EI, Al-Saqi SH, Jonasson AF, Uvnäs-Moberg K. Population Pharmacokinetic
 | distribution half-life | t1/2α | 5.5 | minutes |
 | terminal half-life | t1/2z | 1.2 | hours |
 | bioavailability following vaginal administration | Fab | 2.5 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxytocin/Oxytocin_Nielsen2017_reference/Oxytocin_Nielsen2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

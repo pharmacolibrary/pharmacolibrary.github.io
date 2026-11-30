@@ -27,10 +27,14 @@ van Bussel MTJ, Beijnen JH, Brandsma D. Intracranial antitumor responses of nivo
 <figure class="pk-models-diagram"><img src="drugs/drug_ipilimumab/Ipilimumab_van2019_reference/Ipilimumab_van2019_reference.svg" alt="Ipilimumab_van2019_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_ipilimumab v_ipilimumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 7.9 | ml/h |
 | volume of distribution | V | 7.47 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ipilimumab/Ipilimumab_van2019_reference/Ipilimumab_van2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

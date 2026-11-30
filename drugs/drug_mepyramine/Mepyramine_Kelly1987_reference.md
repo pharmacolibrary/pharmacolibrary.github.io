@@ -29,10 +29,14 @@ Kelly DW, Slikker W. The metabolism and elimination of pyrilamine maleate in the
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_pyrilamine_mepyramine equation_variable_pyrilamine_mepyramine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal plasma elimination half-life of pyrilamine | t1/2z | 2.3 | hr |
 | dose | equation variable | 0.7 | mg/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mepyramine/Mepyramine_Kelly1987_reference/Mepyramine_Kelly1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

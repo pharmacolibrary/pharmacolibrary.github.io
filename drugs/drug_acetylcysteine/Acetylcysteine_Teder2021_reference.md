@@ -30,6 +30,8 @@ Teder K, Maddison L, Soeorg H, Meos A, Karjagin J. The Pharmacokinetic Profile a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_n_acetylcysteine fab_n_acetylcysteine v2_n_acetylcysteine v3_n_acetylcysteine q3_n_acetylcysteine kabs_n_acetylcysteine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | KA0 | t1/2ka | 0.33 | Standard Error | 0.09 |  |
@@ -38,6 +40,8 @@ Teder K, Maddison L, Soeorg H, Meos A, Karjagin J. The Pharmacokinetic Profile a
 | V3 (L) | V3 | 8.62 | L | 0.98 | 52.1 (7.7% RSE) |
 | Q3 (L/h) | Q3 | 43.8 | L/h | 6.46 | 55.2 (10.3% RSE) |
 | tvka | kabs | 0.14 | h−1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_acetylcysteine/Acetylcysteine_Teder2021_reference/Acetylcysteine_Teder2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

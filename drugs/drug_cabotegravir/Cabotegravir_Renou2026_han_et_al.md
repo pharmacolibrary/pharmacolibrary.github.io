@@ -33,6 +33,8 @@ Renou Q, Néant N, Destere A, Lagoutte-Renosi J, Grégoire M, Parant F et al. Ex
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_cabotegravir cl_f_cabotegravir q_cabotegravir v1_f_cabotegravir v2_f_cabotegravir fg_cabotegravir im_cabotegravir theta_kabs_im_cabotegravir"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | ka oral (h−1) | kabs | 1.41 | h−1 | 89.4 (None% RSE) |
@@ -43,6 +45,8 @@ Renou Q, Néant N, Destere A, Lagoutte-Renosi J, Grégoire M, Parant F et al. Ex
 | Oral | FG | 31.9 | ng/mL |  |
 | im | im | 31.9 |  |  |
 | theta_kabs_im | theta_kabs_im | 0.000733 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cabotegravir/Cabotegravir_Renou2026_han_et_al/Cabotegravir_Renou2026_han_et_al_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

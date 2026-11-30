@@ -29,10 +29,14 @@ Groselj A, Bosnjak M, Krzan M, Kosjek T, Bottyán K, Plesnik H et al. Bleomycin 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_bleomycin v_bleomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Plasma Clearance Cl(mL/min) Younger Patients AVG | CL | 999.1 | mL/min |
 | Vd(L) Younger Patients AVG | V | 32.17 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bleomycin/Bleomycin_Groselj2021_reference/Bleomycin_Groselj2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

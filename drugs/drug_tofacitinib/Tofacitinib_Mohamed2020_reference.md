@@ -33,10 +33,14 @@ Mohamed MF, Beck D, Camp HS, Othman AA. Preferential Inhibition of JAK1 Relative
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tofacitinib v_f_tofacitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent oral clearance | CL/F | 45.0 | L/h |
 | V/F (derived from CL·t½/ln2) | V/F | 149.3189 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tofacitinib/Tofacitinib_Mohamed2020_reference/Tofacitinib_Mohamed2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

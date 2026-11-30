@@ -32,6 +32,8 @@ Plock N, Vollert S, Mayer M, Hanauer G, Lahu G. Pharmacokinetic/Pharmacodynamic 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_tak_648 auclast_tak_648 auc_tak_648 t1_2z_tak_648 cl_roflumilast_and_roflumilast_n_oxide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 4.00 | μg/L |
@@ -39,6 +41,8 @@ Plock N, Vollert S, Mayer M, Hanauer G, Lahu G. Pharmacokinetic/Pharmacodynamic 
 | AUC∞ | AUC∞ | 28.27 | μg*h/L |
 | t1/2z | t1/2z | 11.66 | h |
 | typical clearance | CL | 2.97 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_roflumilast/Roflumilast_Plock2017_0_35_mg/Roflumilast_Plock2017_0_35_mg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

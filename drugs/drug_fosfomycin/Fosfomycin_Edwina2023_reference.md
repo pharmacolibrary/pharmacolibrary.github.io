@@ -30,12 +30,16 @@ Edwina AE, Koch BCP, Muller AE, Al Jalali V, Matzneller P, Zeitlinger M et al. P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_fosfomycin q_fosfomycin v1_fosfomycin v2_fosfomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | β | kel | 0.774 | 1/h |
 | Q (L/h) | Q | 11.8 | L/h |
 | Vc (L) | V1 | 10.2 | L |
 | Vp (L) | V2 | 9.74 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fosfomycin/Fosfomycin_Edwina2023_reference/Fosfomycin_Edwina2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

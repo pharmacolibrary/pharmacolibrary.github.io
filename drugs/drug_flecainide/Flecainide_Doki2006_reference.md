@@ -31,12 +31,16 @@ Doki K, Homma M, Kuga K, Kusano K, Watanabe S, Yamaguchi I et al. Effect of CYP2
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="genotype_of_cyp2d6_flecainide cl_f_flecainide v_f_flecainide kabs_flecainide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | genotype_of_cyp2d6 | genotype_of_cyp2d6 | 0.37 |  |
 | interpatient variability of CL/F | CL/F | 32.9 | % |
 | V/F (l) | V/F | 379.0 | l |
 | ka | kabs | 0.62 | h À1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flecainide/Flecainide_Doki2006_reference/Flecainide_Doki2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Chung H, Kim JM, Park JW, Noh J, Kim KA, Park JY. Effects of Simvastatin on Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_simvastatin v_f_simvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Dabigatran etexilate CL/F (L/h) Dabigatran Co-Administered with Simvastatin | CL/F | 5235.1 | L/h |
 | V/F (derived from CL·t½/ln2) | V/F | 21147.4279 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_simvastatin/Simvastatin_Chung2023_reference/Simvastatin_Chung2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

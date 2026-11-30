@@ -29,12 +29,16 @@ Sonderegger T, Betticher DC, Cerny T, Lauterburg BH. Pharmacokinetics of 2-chlor
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_cladribine auc_cladribine ae_cladribine v_cladribine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 0.397 h(-1) with i.v. | kel | 0.397 | h(-1) |
 | 571 +/- 50 pmol x h/ml during i.v. | AUC∞ | 571 | pmol x h/ml |
 | 4.75 +/- 0.95 vs 3.55 +/- 0.53 micromol/24 h | Ae | 4.75 | micromol/24 h |
 | volume of distribution (V d) | V | 1250.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cladribine/Cladribine_Sonderegger2000_reference/Cladribine_Sonderegger2000_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

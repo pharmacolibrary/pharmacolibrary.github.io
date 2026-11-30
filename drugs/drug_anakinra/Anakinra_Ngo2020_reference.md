@@ -27,6 +27,8 @@ Ngo L, Oh J, Kim A, Back HM, Kang WH, Chae JW et al. Development of a Pharmacoki
 <figure class="pk-models-diagram"><img src="drugs/drug_anakinra/Anakinra_Ngo2020_reference/Anakinra_Ngo2020_reference.svg" alt="Anakinra_Ngo2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_anakinra v1_f_anakinra v2_f_anakinra q_f_anakinra tlag_anakinra kabs_anakinra"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 0.208 | L/h |
@@ -35,6 +37,8 @@ Ngo L, Oh J, Kim A, Back HM, Kang WH, Chae JW et al. Development of a Pharmacoki
 | Q/F (L/h) | Q/F | 0.0288 | L/h |
 | Alag (h) | tlag | 0.312 | h |
 | Ka1 (1/h) | kabs | 1.21 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_anakinra/Anakinra_Ngo2020_reference/Anakinra_Ngo2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -27,12 +27,16 @@ Vereczkey L, Czira G, Tamás J, Szentirmay Z, Botár Z, Szporny L. Pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_vinpocetine t1_2_vinpocetine_2 clnorm_vinpocetine fab_vinpocetine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T1/2 alpha | t1/2α | 0.136 | h |
 | T1/2 beta | t1/2β | 4.83 | h |
 | clearance rate of elimination | CLnorm | 0.366 | l/h/kg |
 | bioavailability | Fab | 56.6 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vinpocetine/Vinpocetine_Vereczkey1979_reference/Vinpocetine_Vereczkey1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

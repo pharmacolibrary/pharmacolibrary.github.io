@@ -33,6 +33,8 @@ Wang W, Wang X, Dong Y, Walling DP, Liu P, Liu W et al. Population Pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_active_moiety_risperidone_9_oh_risperidone cl_active_moiety_risperidone_9_oh_risperidone q2_active_moiety_risperidone_9_oh_risperidone frel_active_moiety_risperidone_9_oh_risperidone tlag_active_moiety_risperidone_9_oh_risperidone d1_active_moiety_risperidone_9_oh_risperidone fab_active_moiety_risperidone_9_oh_risperidone theta_q31_category_active_moiety_risperidone_9_oh_risperidone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | KA①_CT-1S01 and CT-USA-104 (1/d) | kabs | 0.288 | 1/d |
@@ -43,6 +45,8 @@ Wang W, Wang X, Dong Y, Walling DP, Liu P, Liu W et al. Population Pharmacokinet
 | D3 (d) | D1 | 2.18 | d |
 | F1 | Fab | 0.430 |  |
 | theta_q31_category | theta_q31_category | 0.675 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_risperidone/Risperidone_Wang2024_rykindo/Risperidone_Wang2024_rykindo_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

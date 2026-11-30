@@ -30,10 +30,14 @@ Conrad JM, Robinson JR. Aqueous chamber drug distribution volume measurement in 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_pilocarpine_alkaloid v_f_pilocarpine_alkaloid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 1-hexanoic acid in albino eyes | equation variable | 760 | mul |
 | assumed apparent volume of distribution | V/F | 250 | mul |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pilocarpine/Pilocarpine_Conrad1977_reference/Pilocarpine_Conrad1977_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

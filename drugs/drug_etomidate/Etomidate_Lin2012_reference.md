@@ -31,10 +31,14 @@ Lin L, Zhang JW, Huang Y, Bai J, Cai MH, Zhang MZ. Population pharmacokinetics o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_etomidate v_etomidate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl(1) | CL | 1.5 | l·min(-1) |
 | V(1) | V | 9.51 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etomidate/Etomidate_Lin2012_reference/Etomidate_Lin2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,9 +30,13 @@ Vale SH, Leite LD, Alves CX, Dantas MM, Costa JB, Marchini JS et al. Zinc pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_zinc"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Median clearance values before oral zinc supplementation | CL | 4.23 | ml/kg/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zinc_preparations/ZincPreparations_Vale2014_reference/ZincPreparations_Vale2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

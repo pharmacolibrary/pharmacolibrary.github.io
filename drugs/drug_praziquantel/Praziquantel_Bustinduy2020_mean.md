@@ -31,6 +31,8 @@ Bustinduy AL, Kolamunnage-Dona R, Mirochnick MH, Capparelli EV, Tallo V, Acosta 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_praziquantel cl_f_praziquantel v1_f_praziquantel k12_praziquantel k21_praziquantel v2_f_praziquantel tlag_praziquantel"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (h–1) | kabs | 2.012 | h–1 |
@@ -40,6 +42,8 @@ Bustinduy AL, Kolamunnage-Dona R, Mirochnick MH, Capparelli EV, Tallo V, Acosta 
 | Kpc (h–1) | k21 | 15.816 | h–1 |
 | Vb/F (liter) | V2/F | 612.130 | liter |
 | Lag (h) | tlag | 0.772 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_praziquantel/Praziquantel_Bustinduy2020_mean/Praziquantel_Bustinduy2020_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

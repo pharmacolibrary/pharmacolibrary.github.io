@@ -29,6 +29,8 @@ Brès J, Bressolle F. Pharmacokinetics of sulpiride in humans after intravenous 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_sulpiride vss_sulpiride clr_sulpiride cl_sulpiride fe_sulpiride kabs_sulpiride tlag_sulpiride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent elimination half-life | t1/2z | 6.47 | h |
@@ -38,6 +40,8 @@ Brès J, Bressolle F. Pharmacokinetics of sulpiride in humans after intravenous 
 | recovery in form of the unchanged drug | fe | 90.0 | % |
 | Ka1,sul | kabs | 1.66 | h−1 |
 | Tlag | tlag | 1.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulpiride/Sulpiride_Brs1991_reference/Sulpiride_Brs1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

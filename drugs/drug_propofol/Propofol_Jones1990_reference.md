@@ -27,12 +27,16 @@ Jones RD, Chan K, Andrew LJ. Pharmacokinetics of propofol in children. British j
 <figure class="pk-models-diagram"><img src="drugs/drug_propofol/Propofol_Jones1990_reference/Propofol_Jones1990_reference.svg" alt="Propofol_Jones1990_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_propofol cl_propofol vss_propofol v_propofol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean (SEM) elimination half-life | t1/2z | 209 | min |
 | total body clearance | CL | 40.4 | L/h |
 | mean (SEM) apparent volume of distribution at steady state | Vss | 5.0 | litre kg-1 |
 | volume of the central compartment | V | 0.6 | litre kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_propofol/Propofol_Jones1990_reference/Propofol_Jones1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Lee FW, Salmonson T, Metzler CH, Benet LZ. Pharmacokinetics and pharmacodynamics
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_glyceryl_trinitrate t1_2z_glyceryl_trinitrate cl_f_glyceryl_trinitrate v_f_glyceryl_trinitrate kabs_glyceryl_trinitrate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Bioavailability of oral GTN (0.25 mg/kg) | Fab | 0.015 | mg/kg |
@@ -37,6 +39,8 @@ Lee FW, Salmonson T, Metzler CH, Benet LZ. Pharmacokinetics and pharmacodynamics
 | apparent clearances | CL/F | 16 | ml/min/kg |
 | V/F | V/F | 6.5 | L |
 | ka | kabs | 0.02 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glyceryl_trinitrate/GlycerylTrinitrate_Lee1990_reference/GlycerylTrinitrate_Lee1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

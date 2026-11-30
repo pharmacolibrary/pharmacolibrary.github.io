@@ -35,6 +35,8 @@ Hall RI, Szlam F, Hug CC. Pharmacokinetics and pharmacodynamics of midazolam in 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_midazolam t1_2z_midazolam v1_midazolam v_midazolam cl_midazolam css_midazolam clb_midazolam v2_midazolam q_midazolam kabs_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2, distribution min | t1/2α | 10.6 | min |
@@ -48,6 +50,8 @@ Hall RI, Szlam F, Hug CC. Pharmacokinetics and pharmacodynamics of midazolam in 
 | 0.035 l.min−1 | Q | 0.035 | l.min−1 |
 | ka (h-1) | kabs | 0.52 | h-1 |
 | median onset time | tlag | 1.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Hall1988_reference/Midazolam_Hall1988_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

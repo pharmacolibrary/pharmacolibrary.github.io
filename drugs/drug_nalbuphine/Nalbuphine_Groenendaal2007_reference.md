@@ -31,11 +31,15 @@ Groenendaal D, Freijer J, de Mik D, Bouw MR, Danhof M, de Lange EC. Population p
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nalbuphine v1_nalbuphine q_nalbuphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (ml min À1 ) Intercept | CL | 20.0 | ml min À1 |
 | V1 (ml) | V1 | 68.1 | ml |
 | Q2 (ml min À1 ) | Q | 15.5 | ml min À1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nalbuphine/Nalbuphine_Groenendaal2007_reference/Nalbuphine_Groenendaal2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

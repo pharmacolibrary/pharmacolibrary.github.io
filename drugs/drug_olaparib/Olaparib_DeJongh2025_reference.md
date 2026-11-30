@@ -35,6 +35,8 @@ DeJongh J, Cadogan E, Davies M, Ramos-Montoya A, Smith A, van Steeg T et al. Def
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fe_olaparib cl_olaparib v1_olaparib v2_olaparib kabs_olaparib vmax_olaparib km_olaparib theta_cl_category_olaparib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Absolute bio-avail | fe | 0.598 |  | 15.5 |
@@ -45,6 +47,8 @@ DeJongh J, Cadogan E, Davies M, Ramos-Montoya A, Smith A, van Steeg T et al. Def
 | Max. Elim. Rate | Vmax | 4.27 |  | 13.1 |
 | Conc. at haf max.elim | Km | 3.73 |  | 8.32 |
 | theta_cl_category | theta_cl_category | 82.5 |  | 19.7 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_olaparib/Olaparib_DeJongh2025_reference/Olaparib_DeJongh2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

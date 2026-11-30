@@ -31,11 +31,15 @@ Goyal N, Beerahee M, Kalberg C, Church A, Kilbride S, Mehta R. Population pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_umeclidinium v1_umeclidinium v2_f_umeclidinium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent inhaled clearance (CL/F) | CL/F | 218 | L/h |
 | volume of distribution of central compartment (V 2/F) | V1 | 1160 | L |
 | V 2/F | V2/F | 268 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_umeclidinium/Umeclidinium_Goyal2014_reference/Umeclidinium_Goyal2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

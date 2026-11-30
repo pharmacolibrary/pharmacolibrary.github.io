@@ -31,10 +31,14 @@ Wang LL, Ren XX, He Y, Cui GF, Liu JJ, Jia J et al. Pharmacokinetics of Diazepam
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_diazepam v_f_diazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLz/F (L/h) | CL/F | 65.77 | L/h |
 | V/F (derived from CL·t½/ln2) | V/F | 11346.4742 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diazepam/Diazepam_Wang2022_reference/Diazepam_Wang2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

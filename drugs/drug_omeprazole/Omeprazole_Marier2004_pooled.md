@@ -31,6 +31,8 @@ Marier JF, Dubuc MC, Drouin E, Alvarez F, Ducharme MP, Brazier JL. Pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_omeprazole tlag_omeprazole r1_omeprazole cl_omeprazole v_omeprazole kabs_omeprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V ss /F (L) | Vss | 36.1 | L |
@@ -39,6 +41,8 @@ Marier JF, Dubuc MC, Drouin E, Alvarez F, Ducharme MP, Brazier JL. Pharmacokinet
 | systemic caffeine clearance (CLcaffeine) | CL | 6.67 | L/h |
 | volume of distribution (Vd) | V | 7.47 | L |
 | k 01 | kabs | 0.05 | min À1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omeprazole/Omeprazole_Marier2004_pooled/Omeprazole_Marier2004_pooled_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -35,12 +35,16 @@ Ma YH, Wang SY, Ren YP, Li J, Guo TJ, Lu W et al. Antitumor effect of axitinib c
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_axitinib v_f_axitinib cl_f_axitinib 1_axitinib"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | k a (per day) | kabs | 78.7 | per day | 0 (None% RSE) |
 | V/F (L/kg) | V/F | 16.5 | L/kg | 0 (None% RSE) |
 | CL/F (L/kg/day) | CL/F | 319 | L/kg/day | 0 (None% RSE) |
 | λ 1 (mm 3 /day) | λ1 | 273 | /day | 17.9 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_axitinib/Axitinib_Ma2019_reference/Axitinib_Ma2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

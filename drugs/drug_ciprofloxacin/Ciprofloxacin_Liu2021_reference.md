@@ -33,10 +33,14 @@ Liu X, Yang Q, Fan Y, Du Y, Lei L, Wang D et al. Pharmacokinetics and pharmacody
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ciprofloxacin v_ciprofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 34.8 | L/day/kg |
 | V (derived from CL·t½/ln2) | V | 241.6154 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Liu2021_reference/Ciprofloxacin_Liu2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

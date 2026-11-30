@@ -31,6 +31,8 @@ Salehifar E, Ebrahim S, Shiran MR, Faramarzi F, Askari Rad H, Avan R et al. Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_propranolol tmax_propranolol v_propranolol cl_propranolol kabs_propranolol t1_2_propranolol t1_2_propranolol_2 t1_2z_propranolol auct_propranolol auc_propranolol auc_propranolol_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cp max (ng/ml) | Cmax | 35.9 | ng/ml |
@@ -44,6 +46,8 @@ Salehifar E, Ebrahim S, Shiran MR, Faramarzi F, Askari Rad H, Avan R et al. Phar
 | AUC 0-2 (ng×hr/ml) | AUCt | 32.7 | ng*h/mL |
 | AUC 0-10 (ng×hr/ml) | AUC | 169.2 | ng*h/mL |
 | AUC 0-∞ (ng×hr/ml) | AUC∞ | 169.6 | ng*h/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_propranolol/Propranolol_Salehifar2017_male/Propranolol_Salehifar2017_male_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

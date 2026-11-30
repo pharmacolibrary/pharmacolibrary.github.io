@@ -28,10 +28,14 @@ Crommentuyn KM, Scherpbier HJ, Kuijpers TW, Mathôt RA, Huitema AD, Beijnen JH. 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nelfinavir v_nelfinavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance (CL/F) | CL | 32.6 | L/h |
 | volume of distribution (V/F) | V | 281 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nelfinavir/Nelfinavir_Crommentuyn2006_reference/Nelfinavir_Crommentuyn2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

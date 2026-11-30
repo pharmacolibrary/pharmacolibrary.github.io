@@ -31,6 +31,8 @@ van der Vossen AC, Cransberg K, de Winter BCM, Schreuder MF, van Rooij-Kouwenhov
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_amlodipine clnorm_f_amlodipine v_amlodipine v_f_amlodipine t1_2z_amlodipine kabs_amlodipine tlag_amlodipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL, L/h | CL | 11.0 | L/h |
@@ -40,6 +42,8 @@ van der Vossen AC, Cransberg K, de Winter BCM, Schreuder MF, van Rooij-Kouwenhov
 | Elimination half-life, h | t1/2z | 21.8 | h |
 | ka (h−1) | kabs | 0.69 | h−1 |
 | ALAG (h) | tlag | 0.87 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amlodipine/Amlodipine_van2020_1_to_3_years/Amlodipine_van2020_1_to_3_years_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

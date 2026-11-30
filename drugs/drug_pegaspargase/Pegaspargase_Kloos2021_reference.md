@@ -31,11 +31,15 @@ Kloos RQH, Mathôt R, Pieters R, van der Sluis IM. Individualized dosing guideli
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pegaspargase v_pegaspargase equation_variable_pegaspargase"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/day/m²) | CL | 0.084 | L/day/m² | 19.5 (None% RSE) |
 | Vd (L/m²) | V | 0.94 | L/m² |  |
 | 1B | equation variable | 1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pegaspargase/Pegaspargase_Kloos2021_reference/Pegaspargase_Kloos2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

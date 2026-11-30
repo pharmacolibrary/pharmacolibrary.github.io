@@ -30,6 +30,8 @@ Robbie GJ, Zhao L, Mondick J, Losonsky G, Roskos LK. Population pharmacokinetics
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_palivizumab q_wt_70_0_75_palivizumab kabs_palivizumab fab_palivizumab t1_2_palivizumab cl_palivizumab v1_palivizumab v2_palivizumab theta_q319_wt_power_palivizumab theta_q61_wt_power_palivizumab theta_q352_wt_power_palivizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLD | Q | 1.20 | mL/day |
@@ -43,6 +45,8 @@ Robbie GJ, Zhao L, Mondick J, Losonsky G, Roskos LK. Population pharmacokinetics
 | theta_q319_wt_power | theta_q319_wt_power | 198 |  |
 | theta_q61_wt_power | theta_q61_wt_power | 3.20 |  |
 | theta_q352_wt_power | theta_q352_wt_power | 3.83 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_palivizumab/Palivizumab_Robbie2012_reference/Palivizumab_Robbie2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

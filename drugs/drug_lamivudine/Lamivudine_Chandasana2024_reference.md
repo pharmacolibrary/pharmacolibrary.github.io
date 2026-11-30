@@ -31,6 +31,8 @@ Chandasana H, van Dijkman SC, Mehta R, Bush M, Rabie H, Flynn P et al. Populatio
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_lamivudine tlag_lamivudine v1_f_lamivudine cl_f_lamivudine fab_lamivudine v2_f_lamivudine q_f_lamivudine v3_f_lamivudine fe_lamivudine fg_lamivudine theta_cl_f_wt_power_lamivudine theta_q354_wt_power_lamivudine theta_cl_f_wt_power_lamivudine_2 theta_q61_wt_power_lamivudine theta_cl_f_wt_power_lamivudine_3 theta_q76_wt_power_lamivudine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Absorption rate constant, KA [h−1] | kabs | 0.85 | 1/h | 9.76 | 76.5 (None% RSE) |
@@ -49,6 +51,8 @@ Chandasana H, van Dijkman SC, Mehta R, Bush M, Rabie H, Flynn P et al. Populatio
 | theta_q61_wt_power | theta_q61_wt_power | 0.698 |  |  |  |
 | theta_cl_f_wt_power | theta_cl_f_wt_power | 0.455 |  | 4.15 |  |
 | theta_q76_wt_power | theta_q76_wt_power | 0.556 |  | 3.87 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lamivudine/Lamivudine_Chandasana2024_reference/Lamivudine_Chandasana2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

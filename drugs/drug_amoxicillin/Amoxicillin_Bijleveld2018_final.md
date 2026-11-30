@@ -29,6 +29,8 @@ Bijleveld YA, Mathôt R, van der Lee JH, Groenendaal F, Dijk PH, van Heijst A et
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_amoxicillin km_amoxicillin v_amoxicillin q_amoxicillin kabs_amoxicillin tlag_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (L h⁻¹/70 kg) | CL | 3.03 | L h⁻¹/70 kg |
@@ -37,6 +39,8 @@ Bijleveld YA, Mathôt R, van der Lee JH, Groenendaal F, Dijk PH, van Heijst A et
 | Q (L h⁻¹) | Q | 8.8 | L h⁻¹ |
 | ka (h−1) | kabs | 0.17 | h−1 |
 | tlag [h] | tlag | 0.125 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Bijleveld2018_final/Amoxicillin_Bijleveld2018_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Kiriyama A, Kimura S, Yamashita S. Exploring the multiple effects of nifedipine 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_captopril kel_captopril k12_captopril k21_captopril auc_captopril t1_2z_captopril cl_captopril vss_captopril mrt_captopril"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1 | V | 54.2 | mL |
@@ -44,6 +46,8 @@ Kiriyama A, Kimura S, Yamashita S. Exploring the multiple effects of nifedipine 
 | CLtot | CL | 4.21 | mL/min |
 | Vdss | Vss | 395 | mL |
 | MRT | MRT | 69.8 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_captopril/Captopril_Kiriyama2024_reference/Captopril_Kiriyama2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Bukkems VE, Post TM, Colbers AP, Burger DM, Svensson EM. A population pharmacoki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_raltegravir v1_f_raltegravir cl_f_raltegravir cl_ratio_raltegravir q_f_raltegravir v2_f_raltegravir frel_raltegravir theta_q73_fasted_mat_h_raltegravir theta_q73_fed_factor_change_in_mat_a_raltegravir theta_frel_formulation_factor_change_in_f_600_mg_a_raltegravir"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Ka, h−1 | kabs | 0.741 | h−1 | 2 |  |
@@ -43,6 +45,8 @@ Bukkems VE, Post TM, Colbers AP, Burger DM, Svensson EM. A population pharmacoki
 | theta_q73_fasted_mat_h | theta_q73_fasted_mat_h | 0.336 |  | 8 |  |
 | theta_q73_fed_factor_change_in_mat_a | theta_q73_fed_factor_change_in_mat_a | 1.6 |  | 19 |  |
 | theta_frel_formulation_factor_change_in_f_600_mg_a | theta_frel_formulation_factor_change_in_f_600_mg_a | 0.209 |  | 26 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_raltegravir/Raltegravir_Bukkems2021_reference/Raltegravir_Bukkems2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

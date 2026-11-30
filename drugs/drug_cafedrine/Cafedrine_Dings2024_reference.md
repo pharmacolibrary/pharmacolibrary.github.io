@@ -31,10 +31,14 @@ Dings C, Lehr T, Vojnar B, Gaik C, Koch T, Eberhart LHJ et al. Population kineti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cafedrine v_cafedrine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance Cl | CL | 0.0971 | L/min |
 | Volume of distribution V | V | 1.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cafedrine/Cafedrine_Dings2024_reference/Cafedrine_Dings2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

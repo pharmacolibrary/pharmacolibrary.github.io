@@ -27,11 +27,15 @@ Lee JB, Zhou W, Xu Z, Hedrick JA, Leu JH. Population Pharmacokinetics and Exposu
 <figure class="pk-models-diagram"><img src="drugs/drug_golimumab/Golimumab_Lee2023_reference/Golimumab_Lee2023_reference.svg" alt="Golimumab_Lee2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_golimumab v_f_golimumab kabs_golimumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance | CL/F | 0.85 | L/day |
 | apparent volume of distribution | V/F | 16.0 | L |
 | absorption rate constant | kabs | 1.01 | /day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_golimumab/Golimumab_Lee2023_reference/Golimumab_Lee2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

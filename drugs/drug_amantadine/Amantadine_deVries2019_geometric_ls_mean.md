@@ -33,6 +33,8 @@ deVries T, Dentiste A, Di Lea C, Pichette V, Jacobs D. Effects of Renal Impairme
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_amantadine auc_amantadine ae_amantadine clr_amantadine v_amantadine kabs_amantadine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max | Cmax | 336.772 | ng/mL |
@@ -41,6 +43,8 @@ deVries T, Dentiste A, Di Lea C, Pichette V, Jacobs D. Effects of Renal Impairme
 | Renal clearance | CLR | 2445.165 | mL/h |
 | V (L/70 kg) | V | 38.9 | L/70 kg |
 | KA (h−1) | kabs | 3.3 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amantadine/Amantadine_deVries2019_geometric_ls_mean/Amantadine_deVries2019_geometric_ls_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

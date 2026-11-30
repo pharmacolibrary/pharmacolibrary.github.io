@@ -31,12 +31,16 @@ Chinnadurai SK, Messenger KM, Papich MG, Harms CA. Meloxicam pharmacokinetics us
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_meloxicam v_meloxicam t1_2z_meloxicam cl_f_meloxicam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Maximum plasma concentration | Cmax | 0.663 | μg/mL |
 | volume of distribution per absorption | V | 0.21 | L |
 | elimination half-life | t1/2z | 11.4 | h |
 | Systemic clearance per absorption | CL/F | 13.4 | mL/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_meloxicam/Meloxicam_Chinnadurai2014_reference/Meloxicam_Chinnadurai2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Frimodt-Möller N, Maigaard S, Toothaker RD, Bundtzen RW, Brodey MV, Craig WA et
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clu_mezlocillin t1_2z_mezlocillin v_mezlocillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | creatinine clearances | CLu | 60 | L/h |
 | mean elimination half-life | t1/2z | 1.3 | h |
 | V(dss) | V | 0.32 | liter kg(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mezlocillin/Mezlocillin_FrimodtMller1980_reference/Mezlocillin_FrimodtMller1980_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

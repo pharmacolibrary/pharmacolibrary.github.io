@@ -33,6 +33,8 @@ Hoglund RM, Byakika-Kibwika P, Lamorde M, Merry C, Ashton M, Hanpithakpong W et 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="n_transit_lumefantrine fab_lumefantrine vmax_lumefantrine equation_variable_lumefantrine cl_artemether kabs_artemether tlag_artemether"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Number of trans comp | n_transit | 3 | l |
@@ -42,6 +44,8 @@ Hoglund RM, Byakika-Kibwika P, Lamorde M, Merry C, Ashton M, Hanpithakpong W et 
 | RSE of between subject variability of the elimination clearance of dihydroartemisinin | CL | 168 | % |
 | ka (h−1) | kabs | 0.0577 | h−1 |
 | Lag time (h) | tlag | 1.31 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_artemether/Artemether_Hoglund2015_reference/Artemether_Hoglund2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

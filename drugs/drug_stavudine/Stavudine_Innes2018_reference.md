@@ -33,6 +33,8 @@ Innes S, van der Laan L, Anderson PL, Cotton M, Denti P. Can We Improve Stavudin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_stavudine_triphosphate q_stavudine_triphosphate v2_stavudine_triphosphate kabs_stavudine_triphosphate tlag_stavudine_triphosphate"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Vc (1012 cells) | V1 | 1037 | n = 23 | 2569 |
@@ -40,6 +42,8 @@ Innes S, van der Laan L, Anderson PL, Cotton M, Denti P. Can We Improve Stavudin
 | Vp (1012 cells) | V2 | 3027 | n = 23 | 7500 |
 | first-order absorption rate constant | kabs | 11.1 | /h |  |
 | absorption lag time | tlag | 0.41 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_stavudine/Stavudine_Innes2018_reference/Stavudine_Innes2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -28,6 +28,8 @@ Ripa S, La Rosa F, Dainelli B, Ecari U, Ruffilli MP. Pharmacokinetics of cefoper
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_cefoperazone t1_2z_cefoperazone fab_cefoperazone cl_cefoperazone v_cefoperazone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean peak serum levels | Cmax | 37 | micrograms/ml |
@@ -35,6 +37,8 @@ Ripa S, La Rosa F, Dainelli B, Ecari U, Ruffilli MP. Pharmacokinetics of cefoper
 | absolute bioavailability | Fab | 95 | % |
 | CL (L/h) | CL | 5.34 | L/h |
 | Vd | V | 20.9 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefoperazone/Cefoperazone_Ripa1986_reference/Cefoperazone_Ripa1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

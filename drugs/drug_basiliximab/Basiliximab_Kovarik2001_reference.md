@@ -31,11 +31,15 @@ Kovarik JM, Nashan B, Neuhaus P, Clavien PA, Gerbeau C, Hall ML et al. A populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_basiliximab v_basiliximab t1_2z_basiliximab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Basiliximab clearance | CL | 55 | mL/h |
 | distribution volume | V | 9.7 | L |
 | half-life | t1/2z | 8.7 | days |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_basiliximab/Basiliximab_Kovarik2001_reference/Basiliximab_Kovarik2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

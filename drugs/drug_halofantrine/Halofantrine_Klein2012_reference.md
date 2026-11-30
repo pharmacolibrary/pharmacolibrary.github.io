@@ -28,12 +28,16 @@ Klein K, Aarons L, Ter Kuile FO, Nosten F, White NJ, Edstein MD et al. Populatio
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_halofantrine v1_halofantrine cl_halofantrine v2_halofantrine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance (CL) | CL/F | 2453 | L/h |
 | volume of compartment one (V1) | V1 | 2386 | l |
 | distributional clearance (CLD) | CL | 716 | L/h |
 | volume of compartment two (V2) | V2 | 2641 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_halofantrine/Halofantrine_Klein2012_reference/Halofantrine_Klein2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

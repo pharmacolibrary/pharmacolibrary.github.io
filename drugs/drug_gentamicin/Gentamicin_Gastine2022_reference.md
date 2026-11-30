@@ -31,6 +31,8 @@ Gastine S, Obiero C, Kane Z, Williams P, Readman J, Murunga S et al. Simultaneou
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_ampicillin_and_gentamicin v1_ampicillin_and_gentamicin q_ampicillin_and_gentamicin v2_ampicillin_and_gentamicin clnr_ampicillin_and_gentamicin equation_variable_ampicillin_and_gentamicin theta_clr_creatinine_ampicillin_and_gentamicin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLGFR (L/h) | CLR | 6.89 | L/h | 8 |
@@ -40,6 +42,8 @@ Gastine S, Obiero C, Kane Z, Williams P, Readman J, Murunga S et al. Simultaneou
 | CLnon-GFR (L/h) | CLNR | 5.3 | L/h | 11 |
 | PNAcoeff | equation variable | 0.117 |  |  |
 | theta_clr_creatinine | theta_clr_creatinine | -0.423 |  | 53 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gentamicin/Gentamicin_Gastine2022_reference/Gentamicin_Gastine2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,10 +29,14 @@ Wu L, Liu J, Zheng Y, Zhai Y, Lin M, Wu G et al. Pharmacokinetic/Pharmacodynamic
 <figure class="pk-models-diagram"><img src="drugs/drug_lansoprazole/Lansoprazole_Wu2019_reference/Lansoprazole_Wu2019_reference.svg" alt="Lansoprazole_Wu2019_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_lansoprazole v_lansoprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL, L/h | CL | 4.9 | L/h |
 | Vd, L | V | 11.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lansoprazole/Lansoprazole_Wu2019_reference/Lansoprazole_Wu2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Gaffney A, Franchetti Y, Desrosiers M, Trame MN, Jewell RC. Population Pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_niraparib v1_f_niraparib q_f_niraparib mtt_niraparib v3_f_niraparib fab_niraparib cl_f_crclbl_exponent_niraparib vc_f_albbl_exponent_niraparib vp1_f_albbl_exponent_niraparib theta_cl_f_weight_power_niraparib theta_q319_weight_power_niraparib theta_v1_f_weight_power_niraparib kabs_niraparib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F, L/h | CL/F | 15.9 | L/h | 1.3 |
@@ -46,6 +48,8 @@ Gaffney A, Franchetti Y, Desrosiers M, Trame MN, Jewell RC. Population Pharmacok
 | theta_q319_weight_power | theta_q319_weight_power | -0.074 |  | 18.4 |
 | theta_v1_f_weight_power | theta_v1_f_weight_power | 0.577 |  | 11.7 |
 | absorption rate constant (ka) | kabs | 0.85 | /h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_niraparib/Niraparib_Gaffney2026_reference/Niraparib_Gaffney2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

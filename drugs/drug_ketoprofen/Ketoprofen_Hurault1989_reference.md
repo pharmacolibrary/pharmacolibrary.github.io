@@ -28,6 +28,8 @@ Hurault de Ligny B, Debruyne D, Ryckelynck JP, Levaltier B, Albessard F, Moulin 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_ketoprofen t1_2z_ketoprofen kel_ketoprofen k21_ketoprofen k12_ketoprofen v_ketoprofen cl_ketoprofen kabs_ketoprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | distribution half-life | t1/2β | 0.34 | h |
@@ -38,6 +40,8 @@ Hurault de Ligny B, Debruyne D, Ryckelynck JP, Levaltier B, Albessard F, Moulin 
 | volume of central compartment | V | 5.58 | l |
 | plasma clearance | CL | 5.1 | l |
 | Ka | kabs | 5.63 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketoprofen/Ketoprofen_Hurault1989_reference/Ketoprofen_Hurault1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

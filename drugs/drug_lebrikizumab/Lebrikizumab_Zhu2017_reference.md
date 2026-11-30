@@ -27,6 +27,8 @@ Zhu R, Zheng Y, Dirks NL, Vadhavkar S, Jin JY, Peng K et al. Model-based clinica
 <figure class="pk-models-diagram"><img src="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_reference/Lebrikizumab_Zhu2017_reference.svg" alt="Lebrikizumab_Zhu2017_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_lebrikizumab v_lebrikizumab kabs_lebrikizumab fab_lebrikizumab t1_2z_lebrikizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance (CL) | CL | 0.156 | L/day |
@@ -34,6 +36,8 @@ Zhu R, Zheng Y, Dirks NL, Vadhavkar S, Jin JY, Peng K et al. Model-based clinica
 | absorption rate (ka) | kabs | 0.239 | day-1 |
 | bioavailability | Fab | 85.6 | % |
 | estimated mean terminal half-life | t1/2z | 25.7 | days |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_reference/Lebrikizumab_Zhu2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

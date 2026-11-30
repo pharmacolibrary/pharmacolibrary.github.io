@@ -30,12 +30,16 @@ Jeong SH, Jang JH, Lee YB. Modeling population pharmacokinetics of morniflumate 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_f_morniflumate cl_f_morniflumate v2_f_morniflumate kabs_morniflumate"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | tvV c /F (L) | V1/F | 110.88 | L | 24.33 |
 | tvCL c /F | CL/F | 10.38 | L/h | 60.37 |
 | tvV p /F (L) | V2/F | 10033.78 | L | 9.06 |
 | tvK a1 (1/h) | kabs | 9.89 | L/h | 31.10 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_morniflumate/Morniflumate_Jeong2024_reference/Morniflumate_Jeong2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

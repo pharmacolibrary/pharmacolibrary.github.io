@@ -29,6 +29,8 @@ Langeskov EK, Kristensen K. Population pharmacokinetic of paracetamol and atorva
 <figure class="pk-models-diagram"><img src="drugs/drug_atorvastatin/Atorvastatin_Langeskov2022_reference/Atorvastatin_Langeskov2022_reference.svg" alt="Atorvastatin_Langeskov2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_atorvastatin ktr_atorvastatin v1_f_atorvastatin cl_f_atorvastatin v2_f_atorvastatin q2_f_atorvastatin q_f_atorvastatin tlag_atorvastatin kacovariate_atorvastatin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | ka (h−1) (Placebo) | kabs | 9.4 | h−1 | 12.1 |
@@ -40,6 +42,8 @@ Langeskov EK, Kristensen K. Population pharmacokinetic of paracetamol and atorva
 | Cl2/F (L/h) | Q/F | 199 | L/h | 9.43 |
 | Tlag (h) | tlag | 0.16 | h | 7.40 |
 | Θkacovariate | Θkacovariate | 0.525 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atorvastatin/Atorvastatin_Langeskov2022_reference/Atorvastatin_Langeskov2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

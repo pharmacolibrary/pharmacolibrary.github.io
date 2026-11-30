@@ -33,6 +33,8 @@ Abadía AR, Aramayona JJ, Muñoz MJ, Pla Delfina JM, Saez MP, Bregante MA. Dispo
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_ciprofloxacin a2_ciprofloxacin v1_ciprofloxacin v_ciprofloxacin mrt_ciprofloxacin cl_ciprofloxacin v2_ciprofloxacin q_ciprofloxacin kabs_ciprofloxacin tlag_ciprofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Y1 | equation variable | 6.91 | mg/kg |
@@ -45,6 +47,8 @@ Abadía AR, Aramayona JJ, Muñoz MJ, Pla Delfina JM, Saez MP, Bregante MA. Dispo
 | Q | Q | 38.8 | L/h |
 | Ka (h−1) | kabs | 1.0 | h−1 |
 | t LAG | tlag | 0.33 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Abada1994_reference/Ciprofloxacin_Abada1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

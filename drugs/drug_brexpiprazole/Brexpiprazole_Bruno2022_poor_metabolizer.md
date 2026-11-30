@@ -33,6 +33,8 @@ Bruno CD, Elmokadem A, Housand C, Jordie EB, Chow CR, Laughren TP et al. Impact 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_brexpiprazole cmax_brexpiprazole t1_2z_brexpiprazole cl_brexpiprazole v_f_brexpiprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUCinf (ng*h/mL) | AUC∞ | 2002 | ng*h/mL |
@@ -40,6 +42,8 @@ Bruno CD, Elmokadem A, Housand C, Jordie EB, Chow CR, Laughren TP et al. Impact 
 | Half-Life (h) | t1/2z | 83 | h |
 | CL (mL/h) | CL | 998.8 | mL/h |
 | Vd/F (L) | V/F | 119.6 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brexpiprazole/Brexpiprazole_Bruno2022_poor_metabolizer/Brexpiprazole_Bruno2022_poor_metabolizer_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

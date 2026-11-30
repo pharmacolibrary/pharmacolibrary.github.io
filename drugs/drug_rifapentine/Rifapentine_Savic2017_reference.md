@@ -30,6 +30,8 @@ Savic RM, Weiner M, MacKenzie WR, Engle M, Whitworth WC, Johnson JL et al. Defin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_rifapentine v_f_rifapentine kabs_rifapentine clm_f_rifapentine vm_f_rifapentine fab_rifapentine frel_rifapentine age_effect_on_cl_yearly_decrease_from_the_median_age_31_y_a_rifapentine fm_rifapentine theta_q22_sex_rifapentine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 1.86 | L/h | 40 |
@@ -42,6 +44,8 @@ Savic RM, Weiner M, MacKenzie WR, Engle M, Whitworth WC, Johnson JL et al. Defin
 | age_effect_on_cl_yearly_decrease_from_the_median_age_31_y_a | age_effect_on_cl_yearly_decrease_from_the_median_age_31_y_a | -0.00379 |  | 50 |
 | Dose effect (&gt; 600 mg) on fraction metabolized, Fm (fraction) | fm | 1.34 | fraction | 4 |
 | theta_q22_sex | theta_q22_sex | 0.81 |  | 36 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rifapentine/Rifapentine_Savic2017_reference/Rifapentine_Savic2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

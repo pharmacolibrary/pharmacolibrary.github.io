@@ -28,10 +28,14 @@ Nauta EH, Mattie H. Pharmacokinetics of flucloxacillin and cloxacillin in health
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cloxacillin v_cloxacillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | the total plasma clearance | CL | 152.8 | ml/min |
 | V (derived from CL·t½/ln2) | V | 10.1404 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cloxacillin/Cloxacillin_Nauta1975_reference/Cloxacillin_Nauta1975_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

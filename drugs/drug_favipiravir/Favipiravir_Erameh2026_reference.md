@@ -31,10 +31,14 @@ Erameh C, Okwaraeke K, Kleist C, Edeawe O, Adedosu N, Ekata E et al. Favipiravir
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_favipiravir cl_favipiravir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC240 h (mg l−1 h−1) | AUCt | 1397.4 | mg l−1 h−1 |
 | clearance | CL | 3.5 | l h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_favipiravir/Favipiravir_Erameh2026_reference/Favipiravir_Erameh2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,9 +32,13 @@ Singley CM, Kurumaddali A, Hoover JL. Pharmacokinetic and pharmacodynamic charac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_gepotidacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 200 | Cmax | 46.2 | μg h/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gepotidacin/Gepotidacin_Singley2026_reference/Gepotidacin_Singley2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -28,12 +28,16 @@ Nauta EH, Mattie H. Dicloxacillin and cloxacillin: pharmacokinetics in healthy a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_dicloxacillin_and_cloxacillin t1_2z_dicloxacillin_and_cloxacillin cl_dicloxacillin_and_cloxacillin v_dicloxacillin_and_cloxacillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability after oral administration of 2 gm dicloxacillin ... calculated from the area under the serum concentration-time curve | Fab | 48.8 | % of the dose |
 | T 1/2 | t1/2z | 42 | min |
 | the total plasma clearance | CL | 152.8 | ml/min |
 | VD | V | 0.31 | L kg−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cloxacillin/Cloxacillin_Nauta1976_reference/Cloxacillin_Nauta1976_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

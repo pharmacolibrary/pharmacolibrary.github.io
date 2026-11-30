@@ -30,6 +30,8 @@ Ferron GM, Dai Y, Semiond D. Population pharmacokinetics of cabazitaxel in patie
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cabazitaxel v_cabazitaxel vss_cabazitaxel t1_2_cabazitaxel t1_2_cabazitaxel_2 t1_2_cabazitaxel_3"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL, L/h/m2 | CL | 25.5 | n = 13 |
@@ -38,6 +40,8 @@ Ferron GM, Dai Y, Semiond D. Population pharmacokinetics of cabazitaxel in patie
 | t 1/2α, min | t1/2α | 3.38 | min |
 | t 1/2β, h | t1/2β | 1.90 | h |
 | t 1/2γ, h | t1/2γ | 130 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cabazitaxel/Cabazitaxel_Ferron2013_ted6189/Cabazitaxel_Ferron2013_ted6189_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

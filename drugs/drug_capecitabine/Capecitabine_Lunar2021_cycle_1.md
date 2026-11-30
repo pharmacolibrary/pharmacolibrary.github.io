@@ -29,6 +29,8 @@ Lunar N, Etienne-Grimaldi MC, Macaire P, Thomas F, Dalenc F, Ferrero JM et al. P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_capecitabine tlag_capecitabine fab_capecitabine kel_capecitabine kcomp_capecitabine ki0_capecitabine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka 1 (/h) | kabs | 1.36 | /h |
@@ -37,6 +39,8 @@ Lunar N, Etienne-Grimaldi MC, Macaire P, Thomas F, Dalenc F, Ferrero JM et al. P
 | k 10 (/h) | kel | 0.42 | /h |
 | k 23 (/h) | kcomp | 0.47 | /h |
 | k 40 (/h) | ki0 | 0.46 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_capecitabine/Capecitabine_Lunar2021_cycle_1/Capecitabine_Lunar2021_cycle_1_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Sale M, Sadler BM, Stein DS. Pharmacokinetic modeling and simulations of interac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_amprenavir kel_amprenavir v_f_amprenavir kcomp_amprenavir km_amprenavir tlag_amprenavir theta_q314_weight_power_amprenavir theta_q319_wt_amprenavir theta_q415_weight_power_amprenavir theta_kabs_weight_power_amprenavir theta_q314_age_power_amprenavir theta_q61_sex_power_amprenavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (θ1) (h⁻¹) | kabs | 1.31 | h⁻¹ |
@@ -47,6 +49,8 @@ Sale M, Sadler BM, Stein DS. Pharmacokinetic modeling and simulations of interac
 | theta_kabs_weight_power | theta_kabs_weight_power | 0.748 |  |
 | theta_q314_age_power | theta_q314_age_power | 0.436 |  |
 | theta_q61_sex_power | theta_q61_sex_power | -0.391 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amprenavir/Amprenavir_Sale2002_reference/Amprenavir_Sale2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

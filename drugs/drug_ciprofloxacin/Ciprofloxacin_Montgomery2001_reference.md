@@ -33,6 +33,8 @@ Montgomery MJ, Beringer PM, Aminimanizani A, Louie SG, Shapiro BJ, Jelliffe R et
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_ciprofloxacin vss_ciprofloxacin cl_ciprofloxacin q_ciprofloxacin kel_ciprofloxacin t1_2z_ciprofloxacin t1_2_ciprofloxacin theta_q19_category_ciprofloxacin kabs_ciprofloxacin tlag_ciprofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V 1 (liters/kg) | V | 0.29 | liters/kg |
@@ -45,6 +47,8 @@ Montgomery MJ, Beringer PM, Aminimanizani A, Louie SG, Shapiro BJ, Jelliffe R et
 | theta_q19_category | theta_q19_category | 72.4 |  |
 | Ka (h−1) | kabs | 1.0 | h−1 |
 | t LAG | tlag | 0.33 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Montgomery2001_reference/Ciprofloxacin_Montgomery2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

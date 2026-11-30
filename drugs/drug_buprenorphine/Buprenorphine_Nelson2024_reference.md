@@ -33,6 +33,8 @@ Nelson GR, Mama KR, Weiner D, McKemie DS, Kass PH, Steinmetz SJ et al. Pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_buprenorphine tmax_buprenorphine auc_buprenorphine cl_buprenorphine v_buprenorphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max (ng mL e1 ) | Cmax | 0.042 | ng/mL |
@@ -40,6 +42,8 @@ Nelson GR, Mama KR, Weiner D, McKemie DS, Kass PH, Steinmetz SJ et al. Pharmacok
 | AUC inf (hours ng mL e1 ) | AUC∞ | 4.16 | h·ng/mL |
 | Mean clearance | CL | 3.5 | L/hr/kg |
 | mean volume of distribution | V | 2.8 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_buprenorphine/Buprenorphine_Nelson2024_reference/Buprenorphine_Nelson2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

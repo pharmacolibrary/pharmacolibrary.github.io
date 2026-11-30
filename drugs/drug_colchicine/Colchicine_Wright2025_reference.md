@@ -30,6 +30,8 @@ Wright DFB, Hishe HZ, Dalbeth N, Horne A, Drake J, Haslett J et al. The Influenc
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="d1_colchicine tlag_colchicine fab_colchicine equation_variable_colchicine statinc_colchicine sex_colchicine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | D1 (h) | D1 | 0.99 | h | 15.2 |
@@ -38,6 +40,8 @@ Wright DFB, Hishe HZ, Dalbeth N, Horne A, Drake J, Haslett J et al. The Influenc
 | θFORMd | equation variable | 0.55 |  | 54.8 |
 | θstatinc | θstatinc | 0.66 |  |  |
 | θSEX | θSEX | 0.53 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_colchicine/Colchicine_Wright2025_reference/Colchicine_Wright2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

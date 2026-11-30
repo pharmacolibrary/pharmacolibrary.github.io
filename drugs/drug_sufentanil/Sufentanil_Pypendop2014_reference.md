@@ -29,12 +29,16 @@ Pypendop BH, Brosnan RJ, Majewski-Tiedeken CR, Stanley SD, Ilkiw JE. Pharmacokin
 <figure class="pk-models-diagram"><img src="drugs/drug_sufentanil/Sufentanil_Pypendop2014_reference/Sufentanil_Pypendop2014_reference.svg" alt="Sufentanil_Pypendop2014_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v_sufentanil vss_sufentanil cl_sufentanil t1_2z_sufentanil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of the central compartment | V | 0.25 | L/kg |
 | volume of distribution at steady-state | Vss | 2.18 | L/kg |
 | clearance | CL | 18.6 | mL/min/kg |
 | terminal half-life | t1/2z | 151 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sufentanil/Sufentanil_Pypendop2014_reference/Sufentanil_Pypendop2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

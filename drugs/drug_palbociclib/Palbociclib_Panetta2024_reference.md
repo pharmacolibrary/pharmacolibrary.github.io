@@ -30,12 +30,16 @@ Panetta JC, Selvo NS, Mater DV, Stewart CF. Population Pharmacokinetic and Pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_palbociclib kabs_palbociclib v_f_palbociclib cl_f_palbociclib"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Absorption lag time Tlag (h) | tlag | 0.8 | h | 12.3 | 0.68 (14.4% RSE) |
 | Absorption rate constant ka (/h) | kabs | 0.48 | /h | 17.9 | 0.88 (16% RSE) |
 | Volume V/F (L/m2) | V/F | 664.5 | L/m2 | 4.1 |  |
 | Clearance CL/F (L/h/m2) | CL/F | 36.8 | L/h/m2 | 5.8 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_palbociclib/Palbociclib_Panetta2024_reference/Palbociclib_Panetta2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

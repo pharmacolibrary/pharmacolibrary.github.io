@@ -30,9 +30,13 @@ Marier JF, Jomphe C, Peyret T, Wang Y. Population pharmacokinetics and exposure-
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_teduglutide"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | ALAG (h) | tlag | 0.299 | h | 40.5 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_teduglutide/Teduglutide_Marier2021_typical_values_rse/Teduglutide_Marier2021_typical_values_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

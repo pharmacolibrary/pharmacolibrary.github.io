@@ -33,6 +33,8 @@ Giri SN. Pharmacokinetics, subcellular distribution, and covalent binding of [3H
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_bleomycin 3_bleomycin t1_2_bleomycin cl_bleomycin v_bleomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Spleen | t1/2z | 2.0 | hr |
@@ -40,6 +42,8 @@ Giri SN. Pharmacokinetics, subcellular distribution, and covalent binding of [3H
 | Adrenal | t1/2α | 9.9 | hr |
 | creatinine clearance | CL | 70.0 | ml/min |
 | Vd(L) Younger Patients AVG | V | 32.17 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bleomycin/Bleomycin_Giri1986_reference/Bleomycin_Giri1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

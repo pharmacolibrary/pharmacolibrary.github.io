@@ -29,10 +29,14 @@ Gauvin A, Pinguet F, Culine S, Astre C, Cupissol D, Bressolle F. Blood and plasm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_vinorelbine auc_ratio_vinorelbine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean total clearances | CL | 0.71 | l/h/kg |
 | ratio AUC(B)/AUC(P) | AUC ratio | 1.7 | P |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vinorelbine/Vinorelbine_Gauvin2002_reference/Vinorelbine_Gauvin2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

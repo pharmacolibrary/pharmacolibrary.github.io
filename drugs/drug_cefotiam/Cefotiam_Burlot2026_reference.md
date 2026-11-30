@@ -31,10 +31,14 @@ Burlot C, Riglet F, Romagnoli M, Leconte A, Delmas A, Schmitt A et al. PK and PK
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cefotiam v1_cefotiam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (microdose) | CL | 63.2 | L/h |
 | Vcentral (microdose) | V1 | 855.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefotiam/Cefotiam_Burlot2026_reference/Cefotiam_Burlot2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

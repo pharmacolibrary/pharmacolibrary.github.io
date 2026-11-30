@@ -31,6 +31,8 @@ Wade JR, Snoeck E, Duff F, Lamb M, Jorga K. Pharmacokinetics of ribavirin in pat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ribavirin clnorm_ribavirin v1_ribavirin q_ribavirin v2_ribavirin q3_ribavirin v3_ribavirin fab_ribavirin d1_ribavirin kabs_ribavirin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL* (l h-1) | CL | 19.8 | l h-1 | 1.8 | 16 (None% RSE) |
@@ -43,6 +45,8 @@ Wade JR, Snoeck E, Duff F, Lamb M, Jorga K. Pharmacokinetics of ribavirin in pat
 | F1 (fasting and standard meal) | Fab | 1 | fasting and standard meal | 14 | 22 (None% RSE) |
 | D1 (fasting and standard meal) (h) | D1 | 0.498 | h | 8.5 | 8.5 (None% RSE) |
 | Ka (fasting) (h-1) | kabs | 1.45 | h-1 | 10 | 30 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

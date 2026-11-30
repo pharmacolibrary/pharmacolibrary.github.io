@@ -30,6 +30,8 @@ Gibiansky L, Passey C, Voellinger J, Gunawan R, Hanley WD, Gupta M et al. Popula
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tisotumab_vedotin q_tisotumab_vedotin v1_tisotumab_vedotin v2_tisotumab_vedotin vmax_tisotumab_vedotin km_tisotumab_vedotin t1_2_tisotumab_vedotin t1_2z_tisotumab_vedotin ktr_monomethyl_auristatin_e cl_monomethyl_auristatin_e v_monomethyl_auristatin_e kel_tisotumab_vedotin fm_monomethyl_auristatin_e t1_2z_monomethyl_auristatin_e"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL, L/day (θ1) | CL | 1.42 | L/day | 5.19 |
@@ -46,6 +48,8 @@ Gibiansky L, Passey C, Voellinger J, Gunawan R, Hanley WD, Gupta M et al. Popula
 | Rate constant of DAR decay (β), 1/day (θ12) | kel | 0.0189 | 1/day | 26.50 |
 | Fraction of MMAE nonspecific elimination (FR1, θ15) | fm | 0.0205 | FR1, θ15 | 7.94 |
 | MMAE (t 1/2,MMAE), day | t1/2z | 0.0339 | day |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tisotumab_vedotin/TisotumabVedotin_Gibiansky2022_reference/TisotumabVedotin_Gibiansky2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

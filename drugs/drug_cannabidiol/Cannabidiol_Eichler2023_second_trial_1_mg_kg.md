@@ -33,6 +33,8 @@ Eichler F, Poźniak B, Machnik M, Schenk I, Wingender A, Baudisch N et al. Pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_cannabidiol cmax_cannabidiol tmax_cannabidiol auc_cannabidiol q_cannabidiol cl_cannabidiol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0–12 h (h·ng/mL) | AUCt | 13.64 | h·ng/mL |
@@ -41,6 +43,8 @@ Eichler F, Poźniak B, Machnik M, Schenk I, Wingender A, Baudisch N et al. Pharm
 | AUC0−12h(CBDPop_PK)AUC0−12h(CBDNCA) | AUC | 0.86 | CBDNCA |
 | Q2 | Q | 1.35 | L/h/kg |
 | clearance value | CL | 10.75 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cannabidiol/Cannabidiol_Eichler2023_second_trial_1_mg_kg/Cannabidiol_Eichler2023_second_trial_1_mg_kg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

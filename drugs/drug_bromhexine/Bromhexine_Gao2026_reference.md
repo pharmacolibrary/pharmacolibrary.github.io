@@ -31,12 +31,16 @@ Gao X, Zhao K, Zhao Y, Zhang Y, Zhao J, Zhao C et al. Population Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_bromhexine v1_bromhexine v2_bromhexine q_bromhexine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance (CL) | CL | 0.36 | L/day |
 | central volume of distribution (V1) | V1 | 2.86 | L |
 | peripheral volume of distribution (V2) | V2 | 2.88 | L |
 | inter‐compartment clearance (Q) | Q | 0.162 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bromhexine/Bromhexine_Gao2026_reference/Bromhexine_Gao2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

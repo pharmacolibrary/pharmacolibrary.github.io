@@ -27,6 +27,8 @@ Drusano GL, Yuen GJ, Morse G, Cooley TP, Seidlin M, Lambert JS et al. Impact of 
 <figure class="pk-models-diagram"><img src="drugs/drug_didanosine/Didanosine_Drusano1992_reference/Didanosine_Drusano1992_reference.svg" alt="Didanosine_Drusano1992_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_didanosine t1_2z_didanosine v_didanosine t1_2ka_didanosine fab_didanosine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance of the drug from plasma | CL | 47.7 | L/h |
@@ -34,6 +36,8 @@ Drusano GL, Yuen GJ, Morse G, Cooley TP, Seidlin M, Lambert JS et al. Impact of 
 | The volume of distribution in the central compartment | V | 18.8 | liters/70 kg |
 | an absorption half-life | t1/2ka | 0.52 | h |
 | Bioavailability with once-daily administration | Fab | 27 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_didanosine/Didanosine_Drusano1992_reference/Didanosine_Drusano1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

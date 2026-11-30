@@ -31,12 +31,16 @@ Kaye B, Cussans NJ, Faulkner JK, Stopher DA, Reid JL. The metabolism and kinetic
 <figure class="pk-models-diagram"><img src="drugs/drug_doxazosin/Doxazosin_Kaye1986_rat/Doxazosin_Kaye1986_rat.svg" alt="Doxazosin_Kaye1986_rat diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="fab_doxazosin cl_doxazosin v_doxazosin kabs_doxazosin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability (%) | Fab | 50 | % |
 | clearance (ml min-'kg-1) | CL | 30 | ml/min/kg |
 | distribution (1 kg-') | V | 3 | L/kg |
 | ka | kabs | 0.077 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxazosin/Doxazosin_Kaye1986_rat/Doxazosin_Kaye1986_rat_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

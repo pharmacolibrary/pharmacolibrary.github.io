@@ -30,12 +30,16 @@ Cao C, Yin H, Yang B, Yue Q, Wu G, Gu M et al. Intra-Operative Definition of Gli
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_aminolevulinic_acid v1_aminolevulinic_acid v2_aminolevulinic_acid q_aminolevulinic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 1.13 | L h−1 |
 | V1 | V1 | 0.0515 | L |
 | V2 | V2 | 4.39 | L |
 | Q2 | Q | 2.26 | L h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aminolevulinic_acid/AminolevulinicAcid_Cao2023_reference/AminolevulinicAcid_Cao2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

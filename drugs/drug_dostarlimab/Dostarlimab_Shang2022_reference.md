@@ -31,12 +31,16 @@ Shang J, Huang L, Huang J, Ren X, Liu Y, Feng Y. Population pharmacokinetic mode
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dostarlimab v1_dostarlimab v2_dostarlimab q_dostarlimab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.249 | L/day |
 | VC | V1 | 3.48 | L |
 | VP | V2 | 2.78 | L |
 | Q | Q | 0.703 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dostarlimab/Dostarlimab_Shang2022_reference/Dostarlimab_Shang2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

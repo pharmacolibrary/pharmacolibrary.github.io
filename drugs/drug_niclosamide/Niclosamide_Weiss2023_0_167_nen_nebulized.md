@@ -35,6 +35,8 @@ Weiss A, Bischof RJ, Landersdorfer CB, Nguyen TH, Davies A, Ibrahim J et al. Sin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="d1_niclosamide cmax_niclosamide tmax_niclosamide auct_niclosamide kabs_niclosamide t1_2_niclosamide t1_2_niclosamide_2 t1_2z_niclosamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Dose (mg/kg) | D1 | 0.27 | mg/kg |
@@ -45,6 +47,8 @@ Weiss A, Bischof RJ, Landersdorfer CB, Nguyen TH, Davies A, Ibrahim J et al. Sin
 | T1/2α (h) | t1/2α | 0.041 | h |
 | T1/2β (h) | t1/2β | 0.2 | h |
 | Elimination T1/2 (h) | t1/2z | 14 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_niclosamide/Niclosamide_Weiss2023_0_167_nen_nebulized/Niclosamide_Weiss2023_0_167_nen_nebulized_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

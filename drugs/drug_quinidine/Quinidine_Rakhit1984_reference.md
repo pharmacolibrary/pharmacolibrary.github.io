@@ -27,6 +27,8 @@ Rakhit A, Holford NH, Guentert TW, Maloney K, Riegelman S. Pharmacokinetics of q
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_quinidine cl_quinidine kfm_quinidine kel_quinidine fab_quinidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vl | V | 0.37 | L/kg |
@@ -34,6 +36,8 @@ Rakhit A, Holford NH, Guentert TW, Maloney K, Riegelman S. Pharmacokinetics of q
 | 3-hydroxy quinidine: formation rate constant kmf | kfm | 0.0012 | min-1 |
 | elimination rate constant, kmu | kel | 0.003 | min-1 |
 | bioavailability | Fab | 0.78 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quinidine/Quinidine_Rakhit1984_reference/Quinidine_Rakhit1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

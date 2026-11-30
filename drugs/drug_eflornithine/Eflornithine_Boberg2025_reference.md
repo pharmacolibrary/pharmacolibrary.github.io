@@ -31,6 +31,8 @@ Boberg M, Na-Bangchang K, Ashton M, Jansson-Löfmark R. Pharmacokinetics of Race
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_eflornithine v1_f_eflornithine v2_f_eflornithine q_f_eflornithine kabs_eflornithine tlag_eflornithine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | L-eflornithine CL/F (L/h) | CL/F | 17.2 | L/h |
@@ -39,6 +41,8 @@ Boberg M, Na-Bangchang K, Ashton M, Jansson-Löfmark R. Pharmacokinetics of Race
 | Q/F (L/h) | Q/F | 8.01 | L/h |
 | K a (h -1 ) | kabs | 1.16 | h -1 |
 | T lag (h) | tlag | 0.447 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eflornithine/Eflornithine_Boberg2025_reference/Eflornithine_Boberg2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

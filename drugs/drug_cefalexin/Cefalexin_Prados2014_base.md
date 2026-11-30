@@ -31,12 +31,16 @@ Prados AP, Schaiquevich P, Kreil V, Monfrinotti A, Quaine P, Tarragona L et al. 
 <figure class="pk-models-diagram"><img src="drugs/drug_cefalexin/Cefalexin_Prados2014_base/Cefalexin_Prados2014_base.svg" alt="Cefalexin_Prados2014_base diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="tlag_cephalexin kabs_cephalexin v_f_cephalexin kel_cephalexin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tlag (h) | tlag | 0.245 | h |
 | Ka (h−1) | kabs | 1.40 | h−1 |
 | Vd/F (mL/kg) | V/F | 642 | mL/kg |
 | Ke/F (h−1) | kel | 0.341 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefalexin/Cefalexin_Prados2014_base/Cefalexin_Prados2014_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

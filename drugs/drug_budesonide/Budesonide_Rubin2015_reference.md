@@ -30,6 +30,8 @@ Rubin DT, Sandborn WJ, Bosworth B, Zakko S, Gordon GL, Sale ME et al. Budesonide
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_budesonide v_f_budesonide tlag_budesonide auc_budesonide cmax_budesonide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance/F (L/h) | CL/F | 464 | L/h |
@@ -37,6 +39,8 @@ Rubin DT, Sandborn WJ, Bosworth B, Zakko S, Gordon GL, Sale ME et al. Budesonide
 | Absorption lag time (h) | tlag | 0.149 | h |
 | AUC (ng h/mL) | AUC | 4.31 | ng h/mL |
 | C max (ng/mL) | Cmax | 0.573 | ng/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_budesonide/Budesonide_Rubin2015_reference/Budesonide_Rubin2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

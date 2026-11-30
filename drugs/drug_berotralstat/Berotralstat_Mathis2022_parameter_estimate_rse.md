@@ -33,6 +33,8 @@ Mathis A, Sale M, Cornpropst M, Sheridan WP, Ma SC. Population pharmacokinetic m
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_berotralstat v_berotralstat kabs_berotralstat kcomp_berotralstat tlag_berotralstat fab_berotralstat allometric_exponent_berotralstat"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Clearance (L/h) | CL | 47.3 | L/h | 2.4 |
@@ -42,6 +44,8 @@ Mathis A, Sale M, Cornpropst M, Sheridan WP, Ma SC. Population pharmacokinetic m
 | Absorption lag time (h) | tlag | 0.468 | h | 2.15 |
 | Bioavailability as a function of dose | Fab | 0.497 |  | 5.51 |
 | Clearance as a function of weight | allometric_exponent | 0.480 |  | 14.3 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_berotralstat/Berotralstat_Mathis2022_parameter_estimate_rse/Berotralstat_Mathis2022_parameter_estimate_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

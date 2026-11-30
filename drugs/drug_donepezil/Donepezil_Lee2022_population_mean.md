@@ -33,6 +33,8 @@ Lee DY, Shin S, Kim TH, Shin BS. Establishment of Level a In Vitro-In Vivo Corre
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_donepezil v2_donepezil cl_donepezil q_donepezil kabs_donepezil tmax_donepezil km_donepezil theta_q66_category_donepezil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vd of the central compartment | V1 | 1124.69 | L |
@@ -43,6 +45,8 @@ Lee DY, Shin S, Kim TH, Shin BS. Establishment of Level a In Vitro-In Vivo Corre
 | Time associated with the maximal changes in Fabs | tmax | 1.87 | h |
 | Drug amount at which the dissolution rate is half of Vmax | Km | 0.90 |  |
 | theta_q66_category | theta_q66_category | 3.658 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_donepezil/Donepezil_Lee2022_population_mean/Donepezil_Lee2022_population_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

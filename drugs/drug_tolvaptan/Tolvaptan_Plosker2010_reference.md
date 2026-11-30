@@ -31,10 +31,14 @@ Plosker GL. Tolvaptan. Drugs 70(4):443–454 (2010).
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tolvaptan v_f_tolvaptan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | US prescribing information states that the terminal phase half-life of tolvaptan is »12 hours and clearance is »4 mL/min/kg, which is reduced to »2 mL/min/kg in patients with hyponatraemia of any origin. | CL | 4.0 | mL/min/kg |
 | The apparent volume of distribution of tolvaptan is »3 L/kg [10] and the drug is highly bound (98% [21] or 99% [10] ) to plasma protein. | V/F | 3.0 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolvaptan/Tolvaptan_Plosker2010_reference/Tolvaptan_Plosker2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

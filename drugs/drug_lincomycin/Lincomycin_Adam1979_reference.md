@@ -26,11 +26,15 @@ Adam D, Pätzold J. [Serum concentration and kinetics after i.v.-infusion of 3 g
 <figure class="pk-models-diagram"><img src="drugs/drug_lincomycin/Lincomycin_Adam1979_reference/Lincomycin_Adam1979_reference.svg" alt="Lincomycin_Adam1979_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_lincomycin v_lincomycin clr_lincomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean serum half-life | t1/2z | 286.3 | min |
 | volume of distribution | V | 78.7 | l |
 | total renal clearance | CLR | 204.8 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lincomycin/Lincomycin_Adam1979_reference/Lincomycin_Adam1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

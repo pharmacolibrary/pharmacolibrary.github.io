@@ -33,6 +33,8 @@ Kong W, Pan Y, Wu Y, Hu Y, Jiang Z, Tian X et al. Microdose Cocktail Study Revea
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_dabigatran_etexilate cl_f_dabigatran_etexilate v1_f_dabigatran_etexilate v2_f_dabigatran_etexilate q_f_dabigatran_etexilate"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | k a | kabs | 7.53 | 1/h | 19.8 | 21.5 (56.0% RSE) |
@@ -40,6 +42,8 @@ Kong W, Pan Y, Wu Y, Hu Y, Jiang Z, Tian X et al. Microdose Cocktail Study Revea
 | V c/F | V1/F | 835 | L | 7.00 | 25.9 (29.0% RSE) |
 | V p/F | V2/F | 5830 | L | 9.90 | 86.0 (40.9% RSE) |
 | Q/F | Q/F | 3920 | L/h | 0 | 7.60 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dabigatran_etexilate/DabigatranEtexilate_Kong2025_reference/DabigatranEtexilate_Kong2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

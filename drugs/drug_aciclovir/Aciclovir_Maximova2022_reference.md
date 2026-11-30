@@ -30,6 +30,8 @@ Maximova N, Nisticò D, Luci G, Simeone R, Piscianz E, Segat L et al. Population
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_acyclovir v_acyclovir egfr_on_cl_acyclovir auc_acyclovir kel_acyclovir t1_2z_acyclovir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 2.965 | L/h |
@@ -38,6 +40,8 @@ Maximova N, Nisticò D, Luci G, Simeone R, Piscianz E, Segat L et al. Population
 | AUC (hxmg/L) | AUC | 26.0 | hxmg/L |
 | kel (h−1) | kel | 0.574 | h−1 |
 | t1/2 (h) | t1/2z | 1.364 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aciclovir/Aciclovir_Maximova2022_reference/Aciclovir_Maximova2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

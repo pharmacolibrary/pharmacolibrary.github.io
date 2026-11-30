@@ -31,12 +31,16 @@ Methaneethorn J, Kunyamee P, Jindasri W, Wattanasaovaluk W, Kraiboot A, Lohitnav
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_simvastatin kabs_simvastatin v_simvastatin cl_simvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | S + N | equation variable | 0.4 |  |
 | Ka(N) | kabs | 0.7 | h -1 |
 | VD(N) | V | 161.12 | L |
 | Clearance (L/hr/kg) | CL | 0.25 | L/hr/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_simvastatin/Simvastatin_Methaneethorn2014_reference/Simvastatin_Methaneethorn2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

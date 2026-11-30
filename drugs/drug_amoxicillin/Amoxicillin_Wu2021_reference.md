@@ -31,6 +31,8 @@ Wu YE, Wang YK, Tang BH, Dong L, Li X, Zhang W et al. Population Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_amoxicillin v1_amoxicillin v2_amoxicillin q_amoxicillin equation_variable_amoxicillin kabs_amoxicillin tlag_amoxicillin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL(L/h) CL = θ1 × Fweight θ1 | CL | 2.18 | L/h | 25.1 (None% RSE) |
@@ -40,6 +42,8 @@ Wu YE, Wang YK, Tang BH, Dong L, Li X, Zhang W et al. Population Pharmacokinetic
 | Fweight = (CW/7)^0.5 θ5 | equation variable | 0.932 |  |  |
 | ka (h−1) | kabs | 0.17 | h−1 |  |
 | tlag [h] | tlag | 0.125 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Wu2021_reference/Amoxicillin_Wu2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

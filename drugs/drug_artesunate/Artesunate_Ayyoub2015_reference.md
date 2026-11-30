@@ -31,6 +31,8 @@ Ayyoub A, Methaneethorn J, Ramharter M, Djimde AA, Tekete M, Duparc S et al. Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_artesunate v_f_artesunate v2_f_artesunate q_f_artesunate kabs_artesunate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 377.0 | liters/day |
@@ -38,6 +40,8 @@ Ayyoub A, Methaneethorn J, Ramharter M, Djimde AA, Tekete M, Duparc S et al. Pop
 | V2/F | V2/F | 2230.0 | liters |
 | Q/F | Q/F | 804.0 | liters/day |
 | Ka | kabs | 17.9 | day−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_artesunate/Artesunate_Ayyoub2015_reference/Artesunate_Ayyoub2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

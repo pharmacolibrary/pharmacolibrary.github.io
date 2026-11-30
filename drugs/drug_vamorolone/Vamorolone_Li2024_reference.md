@@ -28,12 +28,16 @@ Li X, Sabbatini D, Pegoraro E, Bello L, Clemens P, Guglieri M et al. Assessing P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_vamorolone ct_vamorolone r1_vamorolone cl_f_vamorolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V/F | V/F | 119 | L |
 | Tk0 | Ct | 3.14 | h |
 | k0 | R1 | 1.16 | mg/kg/h |
 | CL/F | CL/F | 35.8 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vamorolone/Vamorolone_Li2024_reference/Vamorolone_Li2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

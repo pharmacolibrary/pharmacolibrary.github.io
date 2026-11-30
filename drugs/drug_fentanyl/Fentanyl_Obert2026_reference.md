@@ -33,6 +33,8 @@ Obert DP, McKnite A, Park GH, Watt KM, Reilly CA, Vincent KF et al. Pharmacokine
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fentanyl clfent_sex_fentanyl v1_fentanyl q_fentanyl v2_fentanyl km_norfentanyl vmax_norfentanyl cl_norfentanyl v_norfentanyl theta_vmax_sex_vmax_norfentanyl theta_q27_sex_clnor_norfentanyl kabs_fentanyl tlag_fentanyl"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CLFent (mL/h) | CL | 774 | mL/h | 5 | 0.00843 (20% RSE) |
@@ -48,6 +50,8 @@ Obert DP, McKnite A, Park GH, Watt KM, Reilly CA, Vincent KF et al. Pharmacokine
 | theta_q27_sex_clnor | theta_q27_sex_clnor | -0.445 |  | 27 |  |
 | Pt Number 1 keo Three Doses | kabs | 0.27 | minute -1 |  |  |
 | t1pp ranged from | tlag | 15.0 | min |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fentanyl/Fentanyl_Obert2026_reference/Fentanyl_Obert2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Pfaffendorf C, Dejon-Agobé JC, Edoa JR, Maïga-Ascofaré O, Ahenkan E, Adegnika
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_fosmidomycin v_f_fosmidomycin kabs_fosmidomycin tlag_fosmidomycin fab_fosmidomycin temp_clindamycin_fosmidomycin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F | CL/F | 58.3 | L/h |  |
@@ -41,6 +43,8 @@ Pfaffendorf C, Dejon-Agobé JC, Edoa JR, Maïga-Ascofaré O, Ahenkan E, Adegnika
 | tlag | tlag | 0.105 | h | 10.7 (None% RSE) |
 | F | Fab | 1 |  |  |
 | θTEMP | θTEMP | 6.68 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clindamycin/Clindamycin_Pfaffendorf2026_reference/Clindamycin_Pfaffendorf2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

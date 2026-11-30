@@ -31,12 +31,16 @@ Yoo O, Salman S, Hla TK, Osowicki J, Page-Sharp M, Marsh JA et al. Population ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_benzylpenicillin v1_benzylpenicillin v2_benzylpenicillin cl_benzylpenicillin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | θ | Q | 13.3 | L/h | 2 |  |
 | VC, l.70kg−1 | V1 | 14.6 | l.70kg−1 | 3 | 12 (None% RSE) |
 | Vp, l.70kg−1 | V2 | 5.77 | l.70kg−1 | 4 | 11 (None% RSE) |
 | Difference,CL,Css3, l.h−1where CLCss3 = CL + Difference,CL,Css3 | CL | 12.1 |  | 19 | 10 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_benzylpenicillin/Benzylpenicillin_Yoo2025_reference/Benzylpenicillin_Yoo2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

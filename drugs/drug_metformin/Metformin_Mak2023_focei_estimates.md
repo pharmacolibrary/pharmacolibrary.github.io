@@ -27,6 +27,8 @@ Mak WY, Ooi QX, Cruz CV, Looi I, Yuen KH, Standing JF. Assessment of the nlmixr 
 **Availability:** No model was generated from this record.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_metformin cl_metformin v_metformin frel_metformin d1_metformin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | ka,fasted (h-1) | kabs | 1.30 | h-1 | 66.3 |
@@ -34,6 +36,8 @@ Mak WY, Ooi QX, Cruz CV, Looi I, Yuen KH, Standing JF. Assessment of the nlmixr 
 | V (L) | V | 259 | L | 0.99 |
 | Ffed | Frel | 0.660 |  | 12.9 |
 | Dfasted | D1 | 1.08 |  | 7.5 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Mak2023_focei_estimates/Metformin_Mak2023_focei_estimates_provenance.json" list="off"></dbs-provenance></details>
 
 ## Curated through the ground truth
 

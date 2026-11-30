@@ -29,6 +29,8 @@ Velasque LS, Estrela Rde C, Suarez-Kurtz G, Struchiner CJ. Estimating the geneti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_didanosine v1_didanosine q_didanosine v2_didanosine kabs_didanosine cl_didanosine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Oral clearance | CL/F | 55.1 | l/h |
@@ -37,6 +39,8 @@ Velasque LS, Estrela Rde C, Suarez-Kurtz G, Struchiner CJ. Estimating the geneti
 | peripheral volume | V2 | 62.7 | l |
 | absorption rate constant | kabs | 1.51 | h(-1) |
 | RGC of CL | CL | 0.58 | RGC |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_didanosine/Didanosine_Velasque2005_reference/Didanosine_Velasque2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

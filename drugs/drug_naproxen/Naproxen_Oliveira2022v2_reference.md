@@ -31,10 +31,14 @@ Oliveira GM, Dionísio TJ, Siqueira-Sandrin VS, Ferrari LAL, Bolani B, Parisi VA
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clu_naproxen v_f_naproxen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 0.3 mL/min | CLu | 0.3 | mL/min |
 | V/F (derived from CL·t½/ln2) | V/F | 0.6232 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_naproxen/Naproxen_Oliveira2022v2_reference/Naproxen_Oliveira2022v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

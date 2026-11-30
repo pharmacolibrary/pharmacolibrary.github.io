@@ -33,11 +33,15 @@ Li Y, Connarn JN, Chen J, Tong Z, Palmisano M, Zhou S. Modeling and simulation o
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_enasidenib v_f_enasidenib cl_f_enasidenib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (1/day) | kabs | 22.13 | 1/day |
 | V/F (L) | V/F | 97.7 | L |
 | CL/F (L/day) | CL/F | 9.41 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_enasidenib/Enasidenib_Li2019_reference/Enasidenib_Li2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

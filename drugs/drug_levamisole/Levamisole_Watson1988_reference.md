@@ -30,9 +30,13 @@ Watson AD, Sangster NC, Church DB, Van Gogh H. Levamisole pharmacokinetics and b
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_levamisole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F | Fab | 0.49 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levamisole/Levamisole_Watson1988_reference/Levamisole_Watson1988_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

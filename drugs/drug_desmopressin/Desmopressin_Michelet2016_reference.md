@@ -30,10 +30,14 @@ Michelet R, Dossche L, De Bruyne P, Colin P, Boussery K, Vande Walle J et al. Ef
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_desmopressin cl_f_desmopressin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 1 | equation variable | -4.482 |  |
 | population apparent clearance (CL/F) | CL/F | 4892 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_desmopressin/Desmopressin_Michelet2016_reference/Desmopressin_Michelet2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

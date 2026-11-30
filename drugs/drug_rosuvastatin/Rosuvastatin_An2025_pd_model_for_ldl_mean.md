@@ -31,12 +31,16 @@ An H, Shin D. Population Pharmacokinetics and Pharmacodynamics with Enterohepati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_rosuvastatin clr_rosuvastatin v_rosuvastatin q_rosuvastatin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | ka,R (h−1) | kabs | 92.2 | h−1 | 3.9 | 26.8 (10.8% RSE) |
 | ClR (L/h) | CLR | 1.9 | L/h | 22.2 | 45.2 (48.8% RSE) |
 | Vc,R (L) | V | 4.6 | L | 7.8 |  |
 | QR (L/h) | Q | 36.9 | L/h | 11.8 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rosuvastatin/Rosuvastatin_An2025_pd_model_for_ldl_mean/Rosuvastatin_An2025_pd_model_for_ldl_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

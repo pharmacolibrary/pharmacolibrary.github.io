@@ -31,10 +31,14 @@ Sassen SDT, Mathôt RAA, Pieters R, de Haas V, Kaspers GJL, van den Bos C et al.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_prednisone v_f_prednisone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Θ CL/F (L/h/70 kg) | CL/F | 86.0 | L/h/70 kg |
 | Θ V/F (L/70 kg) | V/F | 695.0 | L/70 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_prednisone/Prednisone_Sassen2020_reference/Prednisone_Sassen2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

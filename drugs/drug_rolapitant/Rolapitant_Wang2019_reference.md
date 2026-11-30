@@ -31,6 +31,8 @@ Wang X, Wang J, Zhang ZY, Kansra V. Population Pharmacokinetics of Rolapitant in
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_rolapitant v1_rolapitant q_rolapitant v2_rolapitant cl_f_m19"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent oral clearance | CL/F | 0.962 | L/h |
@@ -38,6 +40,8 @@ Wang X, Wang J, Zhang ZY, Kansra V. Population Pharmacokinetics of Rolapitant in
 | intercompartment clearance | Q | 2.79 | L/h |
 | peripheral compartment volume of distribution | V2 | 164 | L |
 | apparent metabolite clearance | CL/F | 1.83 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rolapitant/Rolapitant_Wang2019_reference/Rolapitant_Wang2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

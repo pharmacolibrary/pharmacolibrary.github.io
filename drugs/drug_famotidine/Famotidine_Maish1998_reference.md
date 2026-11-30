@@ -27,6 +27,8 @@ Maish WA, McCubbin MM, Letzig LG, Farrar HC, Kearns GL. Pharmacokinetics of famo
 <figure class="pk-models-diagram"><img src="drugs/drug_famotidine/Famotidine_Maish1998_reference/Famotidine_Maish1998_reference.svg" alt="Famotidine_Maish1998_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_famotidine cl_famotidine clr_famotidine fe_famotidine v_f_famotidine fab_famotidine kabs_famotidine tlag_famotidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life (t1/2) | t1/2z | 2.11 | hours |
@@ -37,6 +39,8 @@ Maish WA, McCubbin MM, Letzig LG, Farrar HC, Kearns GL. Pharmacokinetics of famo
 | bioavailability | Fab | 71 | % |
 | k a (1/h) | kabs | 0.956 | 1/h |
 | absorption lag time | tlag | 0.745 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_famotidine/Famotidine_Maish1998_reference/Famotidine_Maish1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

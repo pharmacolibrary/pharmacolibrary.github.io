@@ -31,12 +31,16 @@ Zurawska M, Valadez A, Harlan E, Williamson R, Scheetz MH, Neely MN et al. Pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_piperacillin clnr_piperacillin cl_hd_piperacillin cl_crrt_piperacillin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Vd, L | V | 28.56 | L | 37.3 |
 | Non-renal CL, L/h | CLNR | 0.74 | L/h | 1.35 |
 | CLHD, L/h | CL_HD | 4.2 | L/h |  |
 | CLCRRT, L/h | CL_CRRT | 3.45 | L/h | 4.1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_piperacillin/Piperacillin_Zurawska2026_reference/Piperacillin_Zurawska2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

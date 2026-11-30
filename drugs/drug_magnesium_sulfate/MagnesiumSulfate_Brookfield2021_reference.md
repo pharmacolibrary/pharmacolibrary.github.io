@@ -33,6 +33,8 @@ Brookfield K, Galadanci H, Du L, Wenning L, Mohammed I, Suleiman M et al. Magnes
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_magnesium_sulfate v1_magnesium_sulfate q_magnesium_sulfate v2_magnesium_sulfate kabs_magnesium_sulfate fab_magnesium_sulfate theta_q319_wt_power_magnesium_sulfate theta_q319_wt_power_magnesium_sulfate_2 theta_q1_creatinine_power_magnesium_sulfate"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L/h) | CL | 3.52 | L/h | 2.9 |
@@ -44,6 +46,8 @@ Brookfield K, Galadanci H, Du L, Wenning L, Mohammed I, Suleiman M et al. Magnes
 | theta_q319_wt_power | theta_q319_wt_power | 0.75 |  |  |
 | theta_q319_wt_power | theta_q319_wt_power | 1 |  |  |
 | theta_q1_creatinine_power | theta_q1_creatinine_power | -0.73 |  | 15.5 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_magnesium_sulfate/MagnesiumSulfate_Brookfield2021_reference/MagnesiumSulfate_Brookfield2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -33,10 +33,14 @@ Marchiori J, Sanchez A, Messenger K, Reinhart JM, Beaufrère H, Fonfara S et al.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_glycopyrronium v_glycopyrronium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (mL/kg/h) | CL | 6241.91 | mL/kg/h |
 | Vz (L/kg) | V | 22.38 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glycopyrronium/Glycopyrronium_Marchiori2026_reference/Glycopyrronium_Marchiori2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

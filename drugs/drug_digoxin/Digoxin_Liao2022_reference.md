@@ -31,10 +31,14 @@ Liao M, Beltman J, Giordano H, Harding TC, Maloney L, Simmons AD et al. Clinical
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clu_digoxin v_f_digoxin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The mean (CV%) urinary clearance of total 14C-rucaparib | CLu | 11.4 | L/h |
 | V/F (derived from CL·t½/ln2) | V/F | 425.9701 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_digoxin/Digoxin_Liao2022_reference/Digoxin_Liao2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

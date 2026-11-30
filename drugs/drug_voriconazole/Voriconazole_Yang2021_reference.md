@@ -31,9 +31,13 @@ Yang P, Liu W, Zheng J, Zhang Y, Yang L, He N et al. Predicting the Outcome of V
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_voriconazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 9.16 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_voriconazole/Voriconazole_Yang2021_reference/Voriconazole_Yang2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Daryani VM, Patel YT, Tagen M, Turner DC, Carcaboso AM, Atkinson JM et al. Trans
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vmax_fluorouracil v1_fluorouracil q_fluorouracil v2_fluorouracil fu_fluorouracil v3_fluorouracil theta_q1_category_fluorouracil theta_q303_category_fluorouracil theta_q304_category_fluorouracil cl_fluorouracil kabs_fluorouracil"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Maximum plasma 5-FU elimination rate (V max,plasma,m) | Vmax | 2040 | µmol/hr/kg | 12.2 (None% RSE) |
@@ -44,6 +46,8 @@ Daryani VM, Patel YT, Tagen M, Turner DC, Carcaboso AM, Atkinson JM et al. Trans
 | theta_q304_category | theta_q304_category | 3.24 |  |  |
 | CL5FU (L/h) | CL | 256.0 | L/h |  |
 | absorption rate | kabs | 0.13 | 1/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Daryani2016_reference/Fluorouracil_Daryani2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

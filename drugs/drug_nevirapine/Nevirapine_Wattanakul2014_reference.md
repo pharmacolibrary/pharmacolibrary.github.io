@@ -29,9 +29,13 @@ Wattanakul T, Avihingsanon A, Manosuthi W, Punyawudho B. Population pharmacokine
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_nevirapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance (CL/F) | CL/F | 2.51 | l/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nevirapine/Nevirapine_Wattanakul2014_reference/Nevirapine_Wattanakul2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

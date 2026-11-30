@@ -30,6 +30,8 @@ Das S, Riccobene T, Carrothers TJ, Wright JG, MacPherson M, Cristinacce A et al.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnorm_aztreonam v1_aztreonam auc_aztreonam v2_aztreonam equation_variable_aztreonam bmax_aztreonam cl_aztreonam q_aztreonam kabs_aztreonam v_aztreonam q2_aztreonam v3_aztreonam theta_q356_category_aztreonam theta_clnorm_wt_power_aztreonam theta_v1_wt_power_aztreonam theta_q_wt_power_aztreonam theta_equation_variable_wt_power_aztreonam theta_q1_age_aztreonam theta_cl_sex_aztreonam theta_cl_category_aztreonam theta_cl_crcl_power_aztreonam theta_v1_wt_power_aztreonam_2"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | θ1: CL*WT/70** 0.75 (L/h) | CLnorm | 5.21 | L/h | 3.73 |  |
@@ -54,6 +56,8 @@ Das S, Riccobene T, Carrothers TJ, Wright JG, MacPherson M, Cristinacce A et al.
 | theta_cl_category | theta_cl_category | 20.5 | L/h | 7.9 |  |
 | theta_cl_crcl_power | theta_cl_crcl_power | 1.1 |  | 2.1 |  |
 | theta_v1_wt_power | theta_v1_wt_power | 0.998 |  | 8.2 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aztreonam/Aztreonam_Das2024_reference/Aztreonam_Das2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

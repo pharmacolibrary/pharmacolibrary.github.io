@@ -31,6 +31,8 @@ de Velde F, de Winter BC, Koch BC, van Gelder T, Mouton JW. Non-linear absorptio
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_amoxicillin mtt_amoxicillin vmax_amoxicillin km_amoxicillin v1_amoxicillin cl_amoxicillin q_amoxicillin v2_amoxicillin kabs_amoxicillin tlag_amoxicillin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | BIO | Fab | 0.7 |  | 35.1 (None% RSE) |
@@ -43,6 +45,8 @@ de Velde F, de Winter BC, Koch BC, van Gelder T, Mouton JW. Non-linear absorptio
 | Vp (L) | V2 | 3.02 | L |  |
 | ka (h−1) | kabs | 0.17 | h−1 |  |
 | tlag [h] | tlag | 0.125 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_de2016_reference/Amoxicillin_de2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

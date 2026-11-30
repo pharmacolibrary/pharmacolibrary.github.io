@@ -30,6 +30,8 @@ Ehret GB, Daali Y, Chabert J, Rebsamen M, Wolff A, Forster A et al. Influence of
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_dextromethorphan t1_2_dextromethorphan kfm_dextrorphan kel_dextrorphan v_dextromethorphan v_dextrorphan theta_q22_em_dextromethorphan"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | ka (h-1) | kabs | 2.8 | h-1 | 124 (None% RSE) |
@@ -39,6 +41,8 @@ Ehret GB, Daali Y, Chabert J, Rebsamen M, Wolff A, Forster A et al. Influence of
 | VDM (l) | V | 627 | l | 20 (None% RSE) |
 | VDOR (l) | V | 1700 | l | 63 (None% RSE) |
 | theta_q22_em | theta_q22_em | 0.36 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dextromethorphan/Dextromethorphan_Ehret2013_reference/Dextromethorphan_Ehret2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -33,6 +33,8 @@ Ariano RE, Duke PC, Sitar DS. Population pharmacokinetics of fentanyl in healthy
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fentanyl q_fentanyl v1_fentanyl v2_fentanyl kabs_fentanyl tlag_fentanyl"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLs (L/kg/h) | CL | 2.95 | L/kg/h |
@@ -41,6 +43,8 @@ Ariano RE, Duke PC, Sitar DS. Population pharmacokinetics of fentanyl in healthy
 | Vp (L/kg) | V2 | 2.36 | L/kg |
 | Pt Number 1 keo Three Doses | kabs | 0.27 | minute -1 |
 | t1pp ranged from | tlag | 15.0 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fentanyl/Fentanyl_Ariano2001_elderly/Fentanyl_Ariano2001_elderly_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

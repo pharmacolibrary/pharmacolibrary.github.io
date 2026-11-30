@@ -27,6 +27,8 @@ Tortorici MA, Cohen EE, Pithavala YK, Garrett M, Ruiz-Garcia A, Kim S et al. Pha
 <figure class="pk-models-diagram"><img src="drugs/drug_axitinib/Axitinib_Tortorici2014_reference/Axitinib_Tortorici2014_reference.svg" alt="Axitinib_Tortorici2014_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_axitinib v_axitinib kabs_axitinib fab_axitinib tlag_axitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | systemic clearance | CL | 20.1 | L/h |
@@ -34,6 +36,8 @@ Tortorici MA, Cohen EE, Pithavala YK, Garrett M, Ruiz-Garcia A, Kim S et al. Pha
 | absorption rate constant | kabs | 1.26 | 1/h |
 | absolute bioavailability | Fab | 0.663 |  |
 | lag time | tlag | 0.448 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_axitinib/Axitinib_Tortorici2014_reference/Axitinib_Tortorici2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

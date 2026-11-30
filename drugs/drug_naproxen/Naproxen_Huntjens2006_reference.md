@@ -31,12 +31,16 @@ Huntjens DR, Spalding DJ, Danhof M, Della Pasqua OE. Correlation between in vitr
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_naproxen v1_naproxen v2_naproxen q_naproxen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (ml min À1 ) | CL | 0.211 | ml min À1 |
 | V 1 (ml) | V1 | 47.0 | ml |
 | V 2 (ml) | V2 | 28.7 | ml |
 | Q (ml min À1 ) | Q | 1.7 | ml min À1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_naproxen/Naproxen_Huntjens2006_reference/Naproxen_Huntjens2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

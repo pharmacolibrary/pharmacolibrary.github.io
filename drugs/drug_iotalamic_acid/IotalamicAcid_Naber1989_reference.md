@@ -29,10 +29,14 @@ Naber KG, Sörgel F, Kees F, Schumacher H, Sigl G, Zürcher J et al. [Enoxacin c
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_iotalamic_acid v_iotalamic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clto t (ml/min) | CL | 307.0 | ml/min |
 | V (derived from CL·t½/ln2) | V | 176.72 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_iotalamic_acid/IotalamicAcid_Naber1989_reference/IotalamicAcid_Naber1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

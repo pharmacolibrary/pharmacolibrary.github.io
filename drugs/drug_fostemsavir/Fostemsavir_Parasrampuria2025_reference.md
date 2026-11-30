@@ -31,6 +31,8 @@ Parasrampuria R, Thakkar N, Moore K, Ackerman P, Magee M. Population pharmacokin
 <figure class="pk-models-diagram"><img src="drugs/drug_fostemsavir/Fostemsavir_Parasrampuria2025_reference/Fostemsavir_Parasrampuria2025_reference.svg" alt="Fostemsavir_Parasrampuria2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="clm_f_temsavir v1_f_temsavir q_f_temsavir v2_f_temsavir kabs_temsavir"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (L/h) | CLm/F | 51.0 | L/h | 2.16 |
@@ -38,6 +40,8 @@ Parasrampuria R, Thakkar N, Moore K, Ackerman P, Magee M. Population pharmacokin
 | Q/F (L/h) | Q/F | 2.58 | L/h | 7.13 |
 | V3/F (L) | V2/F | 37.4 | L | 3.95 |
 | Ka (1/h) | kabs | 2.33 | 1/h | 13.3 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fostemsavir/Fostemsavir_Parasrampuria2025_reference/Fostemsavir_Parasrampuria2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

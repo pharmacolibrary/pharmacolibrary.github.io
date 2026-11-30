@@ -29,6 +29,8 @@ Huang Y, Fu SX, Li YS. Pharmacokinetics of m-nisoldipine in rabbits and rats. Zh
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_m_nisoldipine t1_2_m_nisoldipine_2 v_m_nisoldipine cl_m_nisoldipine t1_2z_m_nisoldipine tmax_m_nisoldipine cmax_m_nisoldipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T 1/2 alpha | t1/2α | 4.3 | min |
@@ -38,6 +40,8 @@ Huang Y, Fu SX, Li YS. Pharmacokinetics of m-nisoldipine in rabbits and rats. Zh
 | T 1/2 | t1/2z | 84.8 | min |
 | Tmax | tmax | 31.2 | min |
 | Cmax | Cmax | 49.97 | micrograms/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nisoldipine/Nisoldipine_Huang1990_reference/Nisoldipine_Huang1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

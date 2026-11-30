@@ -31,6 +31,8 @@ Fimbo AM, Mlugu EM, Kitabi EN, Kulwa GS, Iwodyah MA, Mnkugwe RH et al. Populatio
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_albendazole v1_albendazole v2_albendazole q_albendazole kabs_albendazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 7.698 | L/h |
@@ -38,6 +40,8 @@ Fimbo AM, Mlugu EM, Kitabi EN, Kulwa GS, Iwodyah MA, Mnkugwe RH et al. Populatio
 | Vp (L) | V2 | 207.1 | L |
 | Q (L/h) | Q | 20.42 | L/h |
 | Ka (/h) | kabs | 0.7082 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_albendazole/Albendazole_Fimbo2023_reference/Albendazole_Fimbo2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

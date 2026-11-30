@@ -27,12 +27,16 @@ Piotrovsky VK, Huang ML, Van Peer A, Langenaecken C. Effects of demographic vari
 <figure class="pk-models-diagram"><img src="drugs/drug_vorozole/Vorozole_Piotrovsky1998_reference/Vorozole_Piotrovsky1998_reference.svg" alt="Vorozole_Piotrovsky1998_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_vorozole q_vorozole v1_vorozole v2_vorozole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (patients) | CL | 4.8 | l/h |
 | Q (WT coefficient) | Q | 0.17 | L/h |
 | Vc (WT coefficient) | V1 | 0.43 | l/kg |
 | Vp (women) | V2 | 0.64 | l/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vorozole/Vorozole_Piotrovsky1998_reference/Vorozole_Piotrovsky1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

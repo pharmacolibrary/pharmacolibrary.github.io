@@ -31,6 +31,8 @@ Betts A, Clark T, Jasper P, Tolsma J, van der Graaf PH, Graziani EI et al. Use o
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_trastuzumab_emtansine cl_trastuzumab_emtansine v2_trastuzumab_emtansine q_trastuzumab_emtansine kd_trastuzumab_emtansine kel_trastuzumab_emtansine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc (mL/kg) | V1 | 37 | mL/kg |
@@ -39,6 +41,8 @@ Betts A, Clark T, Jasper P, Tolsma J, van der Graaf PH, Graziani EI et al. Use o
 | Q (mL/day/kg) | Q | 12 | mL/day/kg |
 | aKD (nM) | KD | 0.1 | nM |
 | kelADC-ECD complex (day−1) | kel | 32.6 | day−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trastuzumab_emtansine/TrastuzumabEmtansine_Betts2020_t_dm1/TrastuzumabEmtansine_Betts2020_t_dm1_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

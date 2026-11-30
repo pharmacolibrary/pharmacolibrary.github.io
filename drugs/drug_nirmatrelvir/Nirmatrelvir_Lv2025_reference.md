@@ -31,12 +31,16 @@ Lv D, Li S, Li Y, Lin M, Zhai Y, Wu M et al. Population Pharmacokinetic Modeling
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nirmatrelvir v1_nirmatrelvir v2_nirmatrelvir q_nirmatrelvir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 79.7 | L/h |
 | VC(L) | V1 | 139.0 | L |
 | VP (L) | V2 | 31.6 | L |
 | Q (L/h) | Q | 1.24 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nirmatrelvir/Nirmatrelvir_Lv2025_reference/Nirmatrelvir_Lv2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Lemmens HJ, Dyck JB, Shafer SL, Stanski DR. Pharmacokinetic-pharmacodynamic mode
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_fentanyl equation_variable_fentanyl kel_fentanyl t1_2_fentanyl v_fentanyl vss_fentanyl cl_fentanyl kabs_fentanyl tlag_fentanyl"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | α (min-1) | λ1 | 0.628 | min-1 |
@@ -42,6 +44,8 @@ Lemmens HJ, Dyck JB, Shafer SL, Stanski DR. Pharmacokinetic-pharmacodynamic mode
 | CLC (L/min) | CL | 0.483 | L/min |
 | Pt Number 1 keo Three Doses | kabs | 0.27 | minute -1 |
 | t1pp ranged from | tlag | 15.0 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fentanyl/Fentanyl_Lemmens1994_reference/Fentanyl_Lemmens1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

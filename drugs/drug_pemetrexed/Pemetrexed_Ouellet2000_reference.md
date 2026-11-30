@@ -29,11 +29,15 @@ Ouellet D, Periclou AP, Johnson RD, Woodworth JR, Lalonde RL. Population pharmac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_pemetrexed_disodium q_pemetrexed_disodium v2_pemetrexed_disodium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | central volume (V(c)) | V1 | 11.3 | 1 |
 | distributional CL (Q) | Q | 3.21 | l/h |
 | peripheral volume (V(p)) | V2 | 5.2 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pemetrexed/Pemetrexed_Ouellet2000_reference/Pemetrexed_Ouellet2000_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

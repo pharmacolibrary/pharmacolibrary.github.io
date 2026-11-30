@@ -35,6 +35,8 @@ Kozielska M, Johnson M, Pilla Reddy V, Vermeulen A, Li C, Grimwood S et al. Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_risperidone frel_risperidone kabs_risperidone kabs_paliperidone tlag_risperidone tlag_paliperidone v1_risperidone clnorm_risperidone clfm_paliperidone v2_risperidone q_risperidone v1_paliperidone cl_paliperidone v2_paliperidone q_paliperidone"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | FIP-RIS | Fab | 0.413 |  | 12 |
@@ -52,6 +54,8 @@ Kozielska M, Johnson M, Pilla Reddy V, Vermeulen A, Li C, Grimwood S et al. Phar
 | CLPALI (L/h/kg) | CL | 1.04 | L/h/kg | 10 |
 | Vp-PALI (L/kg) | V2 | 0.281 | L/kg | 54 |
 | QPALI (L/h/kg) | Q | 0.245 | L/h/kg | 128 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paliperidone/Paliperidone_Kozielska2012_reference/Paliperidone_Kozielska2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

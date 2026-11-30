@@ -31,11 +31,15 @@ Johnson DH, Venuto C, Ritchie MD, Morse GD, Daar ES, McLaren PJ et al. Genomewid
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_amprenavir v_amprenavir kabs_amprenavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent oral clearance | CL/F | 7.86 | L/h |
 | volume of distribution | V | 86.7 | L |
 | first-order absorption rate constant | kabs | 0.47 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amprenavir/Amprenavir_Johnson2014_reference/Amprenavir_Johnson2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

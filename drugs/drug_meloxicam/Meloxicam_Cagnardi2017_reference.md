@@ -31,11 +31,15 @@ Cagnardi P, Guccione J, Villa R, D'Andrea L, Di Loria A, Ferrante MC et al. Clin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clb_meloxicam v1_meloxicam v2_meloxicam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl B | CLb | 6.0 | mL/kg/h |
 | V 1 | V1 | 94.88 | mL/kg |
 | V 2 | V2 | 101.8 | mL/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_meloxicam/Meloxicam_Cagnardi2017_reference/Meloxicam_Cagnardi2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Björnsson MA, Simonsson US. Modelling of pain intensity and informative dropout
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clu_naproxen v_f_naproxen mtt_naproxen bmax_naproxen km_naproxen frel_naproxen equation_variable_naproxen fu_naproxen kabs_naproxen tlag_naproxen"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CLu/F (l h -1 ) | CLu | 515 | l h -1 | 12.1 |  |
@@ -45,6 +47,8 @@ Björnsson MA, Simonsson US. Modelling of pain intensity and informative dropout
 | sU,prop (%) | fu | 18.6 |  | 11.0 |  |
 | onset rate constant | kabs | 0.237 | h -1 |  |  |
 | T lag (h) Esomeprazole (20 mg) | tlag | 0.0 | h |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_naproxen/Naproxen_Bjrnsson2011_reference/Naproxen_Bjrnsson2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -27,10 +27,14 @@ Bouazza N, Treluyer JM, Foissac F, Urien S, Aikio O, Roze JC et al. Pharmacokine
 <figure class="pk-models-diagram"><img src="drugs/drug_ibuprofen/Ibuprofen_Bouazza2021_reference/Ibuprofen_Bouazza2021_reference.svg" alt="Ibuprofen_Bouazza2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_ibuprofen v_ibuprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (L/h) | CL | 0.346 | L/h |
 | V (L/70kg) | V | 1.99 | L/70kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibuprofen/Ibuprofen_Bouazza2021_reference/Ibuprofen_Bouazza2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

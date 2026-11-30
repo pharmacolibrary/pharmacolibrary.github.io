@@ -31,12 +31,16 @@ Schwieger IM, Szlam F, Hug CC. The pharmacokinetics and pharmacodynamics of keta
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_ketamine cl_ketamine v_ketamine kabs_ketamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 beta | t1/2β | 122 | min |
 | CL | CL | 18.1 | L/h |
 | V (idarucizumab) | V | 6.47 | L |
 | MET absorption rate in rats (ka) | kabs | 0.66 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketamine/Ketamine_Schwieger1991_reference/Ketamine_Schwieger1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

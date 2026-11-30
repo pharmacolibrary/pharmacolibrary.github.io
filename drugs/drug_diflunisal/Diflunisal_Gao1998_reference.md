@@ -27,10 +27,14 @@ Gao L, Xing J, Liu W. [Determination of diflunisal in plasma by RP-HPLC after so
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_diflunisal t1_2_diflunisal_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T1/2 alpha | t1/2α | 1.4 | h |
 | T1/2 beta | t1/2β | 17.85 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diflunisal/Diflunisal_Gao1998_reference/Diflunisal_Gao1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

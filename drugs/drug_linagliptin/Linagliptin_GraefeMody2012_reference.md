@@ -28,6 +28,8 @@ Graefe-Mody U, Retlich S, Friedrich C. Clinical pharmacokinetics and pharmacodyn
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_linagliptin fu_linagliptin fab_linagliptin t1_2z_linagliptin fe_linagliptin kabs_linagliptin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC | AUC | 150 | nmol · h/L |
@@ -36,6 +38,8 @@ Graefe-Mody U, Retlich S, Friedrich C. Clinical pharmacokinetics and pharmacodyn
 | terminal half-life | t1/2z | 100 | hours |
 | excreted in the urine | fe | 5 | % |
 | KA [h -1 ] | kabs | 1.63 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_linagliptin/Linagliptin_GraefeMody2012_reference/Linagliptin_GraefeMody2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

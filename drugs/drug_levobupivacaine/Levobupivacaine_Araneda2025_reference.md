@@ -27,12 +27,16 @@ Araneda A, De la Cuadra JC, Corvetto M, Balde D, Fuente R, Ibacache M et al. Pha
 <figure class="pk-models-diagram"><img src="drugs/drug_levobupivacaine/Levobupivacaine_Araneda2025_reference/Levobupivacaine_Araneda2025_reference.svg" alt="Levobupivacaine_Araneda2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v_levobupivacaine cl_levobupivacaine fab_levobupivacaine t1_2ka_levobupivacaine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean distribution volume | V | 41.9 | L |
 | clearance rate | CL | 0.288 | L min-1 |
 | bioavailability | Fab | 54.3 | % |
 | absorption half-life | t1/2ka | 0.84 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levobupivacaine/Levobupivacaine_Araneda2025_reference/Levobupivacaine_Araneda2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

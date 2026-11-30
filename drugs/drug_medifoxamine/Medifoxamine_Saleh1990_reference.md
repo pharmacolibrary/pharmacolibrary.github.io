@@ -28,11 +28,15 @@ Saleh S, Johnston A, Edeki T, Turner P. Tolerability and kinetics of intravenous
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_medifoxamine cl_medifoxamine v_medifoxamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-line | t1/2z | 1.2 | h |
 | systemic clearance | CL | 1299 | l/min |
 | volume of distribution | V | 1321 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_medifoxamine/Medifoxamine_Saleh1990_reference/Medifoxamine_Saleh1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,12 +29,16 @@ Chupradit S, Wamalwa DC, Maleche-Obimbo E, Kekitiinwa AR, Mwanga-Amumpaire J, Bu
 <figure class="pk-models-diagram"><img src="drugs/drug_abacavir/Abacavir_Chupradit2023_reference/Abacavir_Chupradit2023_reference.svg" alt="Abacavir_Chupradit2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_abacavir v_f_abacavir kabs_abacavir mat_abacavir"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (L/h/12.9kg) | CL/F | 21.40 | L/h/12.9kg | 6.90 |
 | V/F (L/12.9kg) | V/F | 7.20 | L/12.9kg | 10.80 |
 | Ka (/h) | kabs | 0.37 | /h | 3.60 |
 | MAT50 (years) | MAT | 0.483 | years | 26.90 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abacavir/Abacavir_Chupradit2023_reference/Abacavir_Chupradit2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

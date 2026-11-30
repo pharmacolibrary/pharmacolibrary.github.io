@@ -29,12 +29,16 @@ Baiardi G, Cameran Caviglia M, Boni S, Di Paolo A, Marini V, Cangemi G et al. Mu
 <figure class="pk-models-diagram"><img src="drugs/drug_dalbavancin/Dalbavancin_Baiardi2025_reference/Dalbavancin_Baiardi2025_reference.svg" alt="Dalbavancin_Baiardi2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_dalbavancin v1_dalbavancin q_dalbavancin v2_dalbavancin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/h) | CL | 0.0273 | L/h | 5.1 | 8 (13.6% RSE) |
 | V1 (L) | V1 | 3.6 | L | 3.7 | 17 (17.4% RSE) |
 | Q (L/h) | Q | 0.0225 | L/h | 28.4 | 30 (21.2% RSE) |
 | V2 (L) | V2 | 6.4 | L | 11.9 | 34 (15.9% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dalbavancin/Dalbavancin_Baiardi2025_reference/Dalbavancin_Baiardi2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

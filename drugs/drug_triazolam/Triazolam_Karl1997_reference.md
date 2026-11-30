@@ -29,11 +29,15 @@ Karl HW, Milgrom P, Domoto P, Kharasch ED, Coldwell SE, Weinstein P et al. Pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_triazolam kabs_triazolam tlag_triazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Elimination half-life | t1/2z | 213 | minutes |
 | Ka (1/h) | kabs | 5.41 | 1/h |
 | ALAG (h) | tlag | 0.394 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_triazolam/Triazolam_Karl1997_reference/Triazolam_Karl1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

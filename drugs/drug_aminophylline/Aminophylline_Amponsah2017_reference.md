@@ -31,10 +31,14 @@ Amponsah SK, Adjei GO, Enweronu-Laryea C, Bugyei KA, Hadji-Popovski K, Kurtzhals
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_aminophylline v_aminophylline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Population clearance | CL | 0.153 | L/h |
 | Population volume | V | 2.94 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aminophylline/Aminophylline_Amponsah2017_reference/Aminophylline_Amponsah2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

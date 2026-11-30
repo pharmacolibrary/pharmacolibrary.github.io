@@ -32,10 +32,14 @@ Luo X, Zhang Z, Mu R, Hu G, Liu L, Liu X. Simultaneously Predicting the Pharmaco
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_flumazenil cmax_flumazenil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0–t (μg × h/mL) | AUCt | 0.1600 | μg × h/mL |
 | Cmax (ng/mL) | Cmax | 72.1 | ng/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_temocapril/Temocapril_Luo2024_reference/Temocapril_Luo2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Gijsen M, Dreesen E, Annaert P, Nicolai J, Debaveye Y, Wauters J et al. Meropene
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_lithium v1_lithium v2_lithium q_lithium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 14.7 | L/h |
 | Vc (L) | V1 | 25.6 | L |
 | Vp (L) | V2 | 8.02 | L |
 | Q (L/h) | Q | 5.51 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lithium/Lithium_Gijsen2021_reference/Lithium_Gijsen2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

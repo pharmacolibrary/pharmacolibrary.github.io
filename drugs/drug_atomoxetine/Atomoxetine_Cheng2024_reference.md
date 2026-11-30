@@ -31,12 +31,16 @@ Cheng S, Al-Kofahi M, Leeder JS, Brown JT. Population Pharmacokinetic Analysis o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cyp2d6_as_le_0_5_atomoxetine kabs_4_hydroxyatomoxetine kel_4_hydroxyatomoxetine equation_variable_4_hydroxyatomoxetine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | cyp2d6_as_le_0.5 | cyp2d6_as_le_0.5 | 1 | unitless |  |
 | KATR (1/hour) | kabs | 7.35 | 1/hour | 8 |
 | KELR (1/hour) | kel | 0.00211 | 1/hour | 19 |
 | BASE (unitless) | equation variable | 0.0284 | unitless | 14 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atomoxetine/Atomoxetine_Cheng2024_reference/Atomoxetine_Cheng2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

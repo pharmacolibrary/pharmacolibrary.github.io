@@ -33,6 +33,8 @@ Rebello J, Shukla S, Naidu K, Patil J, Morde N, Ducharme MP. Understanding Pulmo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_f_fluticasone_propionate v2_f_fluticasone_propionate v3_f_fluticasone_propionate cl_f_fluticasone_propionate q_f_fluticasone_propionate kabs_fluticasone_propionate tlag_fluticasone_propionate frel_fluticasone_propionate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc/F (*) | V1/F | 70.3 | L |
@@ -43,6 +45,8 @@ Rebello J, Shukla S, Naidu K, Patil J, Morde N, Ducharme MP. Understanding Pulmo
 | kaINHD1c | kabs | 46.8 | 1/h |
 | TlagD1c | tlag | 31.6 | h |
 | Frel | Frel | 34.2 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluticasone/Fluticasone_Rebello2026_reference/Fluticasone_Rebello2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

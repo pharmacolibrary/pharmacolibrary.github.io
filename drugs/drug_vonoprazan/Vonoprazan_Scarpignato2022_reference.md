@@ -30,6 +30,8 @@ Scarpignato C, Leifke E, Smith N, Mulford DJ, Lahu G, Facius A et al. A Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="frel_vonoprazan tlag_vonoprazan kabs_vonoprazan e_vonoprazan cl_vonoprazan creatinine_effect_exp_vonoprazan v2_vonoprazan age_effect_exp_vonoprazan q_vonoprazan v3_vonoprazan theta_q44_food_vonoprazan theta_q319_weight_vonoprazan"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Frel | Frel | 0.389 |  | 4.1 |  |
@@ -44,6 +46,8 @@ Scarpignato C, Leifke E, Smith N, Mulford DJ, Lahu G, Facius A et al. A Populati
 | V3 | V3 | 324 | L | 4.7 |  |
 | theta_q44_food | theta_q44_food | 10.3 |  |  |  |
 | theta_q319_weight | theta_q319_weight | 19.9 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vonoprazan/Vonoprazan_Scarpignato2022_reference/Vonoprazan_Scarpignato2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,11 +29,15 @@ Bachhav SS, Taylor M, Martin A, Green JA, Duparc S, Rolfe K et al. A pharmacomet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tafenoquine auc_tafenoquine cmax_tafenoquine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 3.4 | L/h |
 | area under the concentration-time curve from time zero to infinity (AUC0-inf ) | AUC∞ | 100.7 | ng*h/mL |
 | Cmax | Cmax | 79.7 | ng/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tafenoquine/Tafenoquine_Bachhav2023_reference/Tafenoquine_Bachhav2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

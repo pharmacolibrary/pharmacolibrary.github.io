@@ -35,12 +35,16 @@ Rose TH, Röshammar D, Erichsen L, Grundemar L, Ottesen JT. Characterisation of 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_fsh v_f_fsh ktr_fsh kabs_fsh"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 0.423 | L/h | 15.6 (None% RSE) |
 | V/F (L) | V/F | 24.30 | L | 18.4 (None% RSE) |
 | k tr (h−1) | ktr | 0.329 | h−1 | 83.4 (None% RSE) |
 | k a (h−1) | kabs | 0.148 | h−1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_follitropin/Follitropin_Rose2016_reference/Follitropin_Rose2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

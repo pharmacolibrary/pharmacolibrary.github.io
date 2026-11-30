@@ -35,11 +35,15 @@ Ellis EJ, Ravis WR, Malloy M, Duran SH, Smyth BG. The pharmacokinetics and pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_procainamide cl_procainamide v_procainamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The apparent volume of distribution (VD) | V/F | 1.93 | L/kg |
 | the clearance (CL) | CL | 0.395 | L/h/kg |
 | volume of distribution | V | 2.4 | l/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_procainamide/Procainamide_Ellis1994_reference/Procainamide_Ellis1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

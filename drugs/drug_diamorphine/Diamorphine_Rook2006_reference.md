@@ -28,11 +28,15 @@ Rook EJ, Huitema AD, van den Brink W, van Ree JM, Beijnen JH. Population pharmac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_heroin cl_morphine t1_2z_6_acetylmorphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability of inhaled heroin | Fab | 53 |  |
 | clearances of morphine | CL | 73.6 | L/h |
 | terminal half-life of 6-acetylmorphine | t1/2z | 13 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diamorphine/Diamorphine_Rook2006_reference/Diamorphine_Rook2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

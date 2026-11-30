@@ -29,10 +29,14 @@ Bourguignon L, Goutelle S, Gérard C, Guillermet A, de Saint Martin JB, Maire P 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_amikacin cl_amikacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Volume de distribution moyen (litres) | V | 9.76 | litres |
 | CL | CL | 4.33 | liters/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amikacin/Amikacin_Bourguignon2009_reference/Amikacin_Bourguignon2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

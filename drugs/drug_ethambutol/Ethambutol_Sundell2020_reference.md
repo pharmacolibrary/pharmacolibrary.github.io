@@ -27,12 +27,16 @@ Sundell J, Bienvenu E, Birgersson S, Äbelö A, Ashton M. Population Pharmacokin
 <figure class="pk-models-diagram"><img src="drugs/drug_ethambutol/Ethambutol_Sundell2020_reference/Ethambutol_Sundell2020_reference.svg" alt="Ethambutol_Sundell2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_ethambutol v_ethambutol frel_ethambutol kabs_ethambutol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | oral clearance | CL/F | 77.4 | liters/h |
 | volume of distribution | V | 76.2 | liters |
 | reduction in relative bioavailability | Frel | 50 | % |
 | absorption constant | kabs | 1.61 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ethambutol/Ethambutol_Sundell2020_reference/Ethambutol_Sundell2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

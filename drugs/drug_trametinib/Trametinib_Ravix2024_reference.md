@@ -29,12 +29,16 @@ Ravix A, Bandiera C, Cardoso E, Lata-Pedreira A, Chtioui H, Decosterd LA et al. 
 <figure class="pk-models-diagram"><img src="drugs/drug_trametinib/Trametinib_Ravix2024_reference/Trametinib_Ravix2024_reference.svg" alt="Trametinib_Ravix2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_trametinib v1_trametinib q_trametinib v2_trametinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 4.2 | L/h |
 | central volume (V2) | V1 | 102 | L |
 | intercompartmental clearance (Q) | Q | 35.1 | L/h |
 | peripheral volume (V3) | V2 | 338 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trametinib/Trametinib_Ravix2024_reference/Trametinib_Ravix2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

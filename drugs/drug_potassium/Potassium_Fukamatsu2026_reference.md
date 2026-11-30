@@ -31,11 +31,15 @@ Fukamatsu M, Miyamae M, Kamata R, Takeda K. An ordinary differential equation-ba
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_potassium v1_potassium kabs_potassium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/hr) | CL | 0.005 | L/hr |
 | Vc (L) | V1 | 0.05 | L |
 | ka (1/hr) | kabs | 0.5 | 1/hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_potassium/Potassium_Fukamatsu2026_reference/Potassium_Fukamatsu2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

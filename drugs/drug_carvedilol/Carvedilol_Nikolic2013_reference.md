@@ -29,10 +29,14 @@ Nikolic VN, Jankovic SM, Velickovic-Radovanović R, Apostolović S, Stanojevic D
 <figure class="pk-models-diagram"><img src="drugs/drug_carvedilol/Carvedilol_Nikolic2013_reference/Carvedilol_Nikolic2013_reference.svg" alt="Carvedilol_Nikolic2013_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_carvedilol v_carvedilol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Clearance (L/h)-θ 1 | CL | 10 | L/h | 3.71 |
 | Volume of distribution | V | 832 | L | 132.06 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carvedilol/Carvedilol_Nikolic2013_reference/Carvedilol_Nikolic2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

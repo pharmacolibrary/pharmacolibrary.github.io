@@ -29,12 +29,16 @@ Slayter KL, Ludwig EA, Lew KH, Middleton E, Ferry JJ, Jusko WJ. Oral contracepti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_methylprednisolone t1_2z_methylprednisolone v_methylprednisolone kabs_methylprednisolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Methylprednisolone clearance | CL | 0.298 | L/hr/kg |
 | elimination half-life | t1/2z | 2.2 | hours |
 | THETA(2): Typical V (L) | V | 27.1 | L |
 | fixed absorption rate constant (Ka) | kabs | 0.35 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methylprednisolone/Methylprednisolone_Slayter1996_reference/Methylprednisolone_Slayter1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

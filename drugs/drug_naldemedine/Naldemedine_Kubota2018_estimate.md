@@ -30,6 +30,8 @@ Kubota R, Fukumura K, Wajima T. Population Pharmacokinetics and Exposure-Respons
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_naldemedine v1_f_naldemedine q_f_naldemedine v2_f_naldemedine tlag_naldemedine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | THETA (2) | equation variable | -0.195 |  |  |
@@ -37,6 +39,8 @@ Kubota R, Fukumura K, Wajima T. Population Pharmacokinetics and Exposure-Respons
 | Q/F (L/h) | Q/F | 4.77 | L/h | 46.3 (None% RSE) |
 | Vp/F | V2/F | 41.8 | L | 36.3 (None% RSE) |
 | ALAG (hr) | tlag | 0.195 | hr |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_naldemedine/Naldemedine_Kubota2018_estimate/Naldemedine_Kubota2018_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

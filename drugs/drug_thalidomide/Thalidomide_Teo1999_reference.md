@@ -28,11 +28,15 @@ Teo SK, Colburn WA, Thomas SD. Single-dose oral pharmacokinetics of three formul
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_thalidomide kabs_thalidomide tlag_thalidomide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal half-life | t1/2z | 15 | hours |
 | K a (1/h) | kabs | 0.4 | 1/h |
 | T lag (h) | tlag | 0.73 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_thalidomide/Thalidomide_Teo1999_reference/Thalidomide_Teo1999_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,10 +29,14 @@ Yin OQ, Miller R. Population pharmacokinetics and dose-exposure proportionality 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="frel_edoxaban cl_edoxaban"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Edoxaban relative bioavailability (F 1) | Frel | 67.2 | % |
 | female subjects showing 13.1 % lower CL than male subjects | CL | 13.1 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_edoxaban/Edoxaban_Yin2014_reference/Edoxaban_Yin2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

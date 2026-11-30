@@ -27,10 +27,14 @@ Onita T, Sano Y, Ikawa K, Ishihara N, Tamaki H, Yano T. Population Pharmacokinet
 <figure class="pk-models-diagram"><img src="drugs/drug_sulbactam/Sulbactam_Onita2025_reference/Sulbactam_Onita2025_reference.svg" alt="Sulbactam_Onita2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_sulbactam v_sulbactam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean sulbactam CL (L/h/kg) | CL | 0.31 | L/h/kg |
 | mean V (L/kg) | V | 0.34 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulbactam/Sulbactam_Onita2025_reference/Sulbactam_Onita2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

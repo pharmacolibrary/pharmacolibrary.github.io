@@ -28,10 +28,14 @@ Turcant A, Granry JC, Allain P, Cavellat M. Pharmacokinetics of ornidazole in ne
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_ornidazole v_f_ornidazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T1/2 (1) | t1/2z | 0.31 | h |
 | mean apparent volume of distribution | V/F | 0.961 | /kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ornidazole/Ornidazole_Turcant1987_reference/Ornidazole_Turcant1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

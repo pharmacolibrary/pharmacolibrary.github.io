@@ -33,6 +33,8 @@ Morse JD, Stanescu I, Atkinson HC, Anderson BJ. Population Pharmacokinetic Model
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ibuprofen q_ibuprofen v1_ibuprofen v2_ibuprofen t1_2ka_ibuprofen tlag_ibuprofen fe_ibuprofen equation_variable_ibuprofen fg_ibuprofen kabs_ibuprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h/70 kg) | CL | 24.0 | L/h/70 kg |
@@ -45,6 +47,8 @@ Morse JD, Stanescu I, Atkinson HC, Anderson BJ. Population Pharmacokinetic Model
 | F_FED_TABS (Suspension) | equation variable | 2.52 | Suspension |
 | F_FED_LAG (Suspension) | FG | 2.93 | Suspension |
 | absorption rate constant | kabs | 0.6562 | hour−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibuprofen/Ibuprofen_Morse2022_estimate/Ibuprofen_Morse2022_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -31,10 +31,14 @@ Wong N, Bhagunde P, Nyberg J, Katragadda S, Demissie M, Willemze A et al. Efanes
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_von_willebrand_factor v_von_willebrand_factor"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | population CL | CL | 0.433 | dL/h |
 | V | V | 30.2 | dL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_von_willebrand_factor/VonWillebrandFactor_Wong2025_reference/VonWillebrandFactor_Wong2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

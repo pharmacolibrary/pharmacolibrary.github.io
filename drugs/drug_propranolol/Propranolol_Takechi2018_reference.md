@@ -29,6 +29,8 @@ Takechi T, Kumokawa T, Kato R, Higuchi T, Kaneko T, Ieiri I. Population Pharmaco
 <figure class="pk-models-diagram"><img src="drugs/drug_propranolol/Propranolol_Takechi2018_reference/Propranolol_Takechi2018_reference.svg" alt="Propranolol_Takechi2018_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_propranolol v_f_propranolol kabs_propranolol powerage_for_cl_f_propranolol theta_q319_age_power_propranolol"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CL/F | 9.17 | L/h | 14.5 | 76.7 (29.6% RSE) |
@@ -36,6 +38,8 @@ Takechi T, Kumokawa T, Kato R, Higuchi T, Kaneko T, Ieiri I. Population Pharmaco
 | k a (h -1 ) | kabs | 1.03 | h -1 |  |  |
 | powerage_for_cl_f | powerage_for_cl_f | 1 |  |  |  |
 | theta_q319_age_power | theta_q319_age_power | 1 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_propranolol/Propranolol_Takechi2018_reference/Propranolol_Takechi2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

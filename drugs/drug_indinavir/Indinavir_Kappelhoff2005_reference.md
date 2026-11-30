@@ -31,12 +31,16 @@ Kappelhoff BS, Huitema AD, Sankatsing SU, Meenhorst PL, Van Gorp EC, Mulder JW e
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_indinavir v_indinavir kabs_indinavir tlag_indinavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 10.5 | l h -1 |
 | volume of distribution | V | 96.6 | l |
 | absorption rate constant | kabs | 0.871 | h -1 |
 | absorption lag-time | tlag | 0.485 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_indinavir/Indinavir_Kappelhoff2005_reference/Indinavir_Kappelhoff2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

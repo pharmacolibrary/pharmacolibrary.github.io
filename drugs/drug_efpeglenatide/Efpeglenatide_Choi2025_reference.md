@@ -31,12 +31,16 @@ Choi S, Seo J, Park S, Kim NY, Kim H, Lim HS. Population pharmacokinetics of efp
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_efpeglenatide v1_efpeglenatide v2_efpeglenatide kabs_efpeglenatide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 0.044 | L/h |
 | VC | V1 | 2.8 | L |
 | VP | V2 | 3.96 | L |
 | ka | kabs | 0.006 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_efpeglenatide/Efpeglenatide_Choi2025_reference/Efpeglenatide_Choi2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

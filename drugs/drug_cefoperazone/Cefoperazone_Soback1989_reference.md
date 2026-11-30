@@ -32,6 +32,8 @@ Soback S, Ziv G. Pharmacokinetics of single doses of cefoperazone given by the i
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_cefoperazone cl_cefoperazone vss_cefoperazone mat_cefoperazone fab_cefoperazone v_cefoperazone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The terminal halflife of cefoperazone | t1/2z | 127.9 | min |
@@ -40,6 +42,8 @@ Soback S, Ziv G. Pharmacokinetics of single doses of cefoperazone given by the i
 | The estimated mean absorption time | MAT | 53.1 | min |
 | the estimated bioavailability after intramuscular administration | Fab | 76.3 | per cent |
 | Vd | V | 20.9 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefoperazone/Cefoperazone_Soback1989_reference/Cefoperazone_Soback1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

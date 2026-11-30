@@ -29,12 +29,16 @@ Hirabatake M, Mizuno T, Kato H, Hashida T. Everolimus pharmacokinetics and expos
 <figure class="pk-models-diagram"><img src="drugs/drug_everolimus/Everolimus_Hirabatake2022_reference/Everolimus_Hirabatake2022_reference.svg" alt="Everolimus_Hirabatake2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_everolimus v1_everolimus q_everolimus v2_everolimus"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h/70 kg) | CL | 11.7 | L/h/70 kg |
 | V1 (L/70 kg) | V1 | 54.0 | L/70 kg |
 | Q (L/h/70 kg) | Q | 42.2 | L/h/70 kg |
 | V2 (L/70 kg) | V2 | 309.4 | L/70 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_everolimus/Everolimus_Hirabatake2022_reference/Everolimus_Hirabatake2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

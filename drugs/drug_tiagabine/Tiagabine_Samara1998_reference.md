@@ -29,9 +29,13 @@ Samara EE, Gustavson LE, El-Shourbagy T, Locke C, Granneman GR, Sommerville KW. 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tiagabine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | central clearance value in patients receiving AEDs known to induce hepatic drug metabolism | CL | 21.4 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tiagabine/Tiagabine_Samara1998_reference/Tiagabine_Samara1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

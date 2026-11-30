@@ -33,12 +33,16 @@ Landoni MF, Cunningham FM, Lees P. Pharmacokinetics and pharmacodynamics of keto
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_ketoprofen v_ketoprofen clb_ketoprofen kabs_ketoprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life (t1/2 beta) | t1/2β | 0.42 | h |
 | volume of distribution (Vd) | V | 0.2 | L/kg |
 | Body clearance (ClB) | CLb | 0.33 | L/kg/h |
 | Ka | kabs | 5.63 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketoprofen/Ketoprofen_Landoni1995_reference/Ketoprofen_Landoni1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

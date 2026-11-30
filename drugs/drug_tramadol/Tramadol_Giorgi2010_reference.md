@@ -33,6 +33,8 @@ Giorgi M, Del Carlo S, Łebkowska-Wieruszewska B, Kowalski CJ, Saccomanni G. Pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_tramadol k12_tramadol k21_tramadol t1_2ka_tramadol cl_tramadol aumc_tramadol mrt_tramadol vss_tramadol v1_tramadol v_tramadol kabs_tramadol tlag_tramadol auc_tramadol tmax_tramadol cmax_tramadol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K 10 | kel | 1.18 | 1/h |
@@ -50,6 +52,8 @@ Giorgi M, Del Carlo S, Łebkowska-Wieruszewska B, Kowalski CJ, Saccomanni G. Pha
 | AUC 0-∞ | AUC∞ | 3.59 | h*μg/mL |
 | Tmax | tmax | 0.34 | h |
 | Cmax | Cmax | 2.52 | μg/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tramadol/Tramadol_Giorgi2010_reference/Tramadol_Giorgi2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

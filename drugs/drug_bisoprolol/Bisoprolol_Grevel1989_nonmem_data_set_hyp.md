@@ -31,11 +31,15 @@ Grevel J, Thomas P, Whiting B. Population pharmacokinetic analysis of bisoprolol
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_bisoprolol kabs_bisoprolol vss_bisoprolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc (L) | V | 67.5 | L |
 | ka (h-1) | kabs | 0.67 | h-1 |
 | Vss (L) | Vss | 235 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bisoprolol/Bisoprolol_Grevel1989_nonmem_data_set_hyp/Bisoprolol_Grevel1989_nonmem_data_set_hyp_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

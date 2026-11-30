@@ -33,6 +33,8 @@ Eudy-Byrne R, Riggs M, Hawi A, Sciascia T, Rohatagi S. A population pharmacokine
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_nalbuphine v2_f_nalbuphine v3_f_nalbuphine q_f_nalbuphine kabs_nalbuphine d1_nalbuphine theta_v2_f_wt_v2_f_nalbuphine theta_q314_age_power_nalbuphine theta_q_f_age_power_nalbuphine theta_v3_f_age_v3_f_nalbuphine v_f_nalbuphine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CL/F | 573 | L/h | 14.3 | None (None% RSE) |
@@ -46,6 +48,8 @@ Eudy-Byrne R, Riggs M, Hawi A, Sciascia T, Rohatagi S. A population pharmacokine
 | theta_q_f_age_power | theta_q_f_age_power | 5.31 |  | 39.5 |  |
 | theta_v3_f_age_v3_f | theta_v3_f_age_v3_f | 0.00398 |  | 5.84E+04 |  |
 | Vd/F | V/F | 2570.0 | L |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nalbuphine/Nalbuphine_EudyByrne2023_reference/Nalbuphine_EudyByrne2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

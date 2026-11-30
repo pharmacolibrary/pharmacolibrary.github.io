@@ -28,12 +28,16 @@ Scher HI, Jodrell DI, Iversen JM, Curley T, Tong W, Egorin MJ et al. Use of adap
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_suramin v2_suramin t1_2_suramin t1_2z_suramin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean volume of the central compartment | V1 | 4.5 | liters/m2 |
 | volume of the peripheral compartment | V2 | 10.6 | liters/m2 |
 | distributional half-life | t1/2α | 25 | h |
 | elimination half-life | t1/2z | 29.7 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_suramin_sodium/SuraminSodium_Scher1992_reference/SuraminSodium_Scher1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

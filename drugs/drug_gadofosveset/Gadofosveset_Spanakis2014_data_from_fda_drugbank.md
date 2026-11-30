@@ -30,12 +30,16 @@ Spanakis M, Marias K. In silico evaluation of gadofosveset pharmacokinetics in d
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fu_gadofosveset fe_gadofosveset auc_ratio_gadofosveset cl_gadofosveset"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | fu | fu | 0.12 |  |
 | fe (72 h) | fe | 0.94 |  |
 | AUC fold increase in moderate renal impairment | AUC ratio | 1.75 |  |
 | Oncology CL | CL | 0.50 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gadofosveset/Gadofosveset_Spanakis2014_data_from_fda_drugbank/Gadofosveset_Spanakis2014_data_from_fda_drugbank_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

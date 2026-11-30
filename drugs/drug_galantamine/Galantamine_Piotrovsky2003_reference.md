@@ -27,10 +27,14 @@ Piotrovsky V, Van Peer A, Van Osselaer N, Armstrong M, Aerssens J. Galantamine p
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_galantamine clm_f_galantamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Median clearance in male and female patients with Alzheimer's disease (AD) was 14.8 and 12.4 L/h, respectively. | CL | 14.8 | L/h |
 | Metabolic clearance was reduced by 60% in patients with moderate or severe hepatic dysfunction (Pugh score 7 or higher). | CLm/F | 60 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_galantamine/Galantamine_Piotrovsky2003_reference/Galantamine_Piotrovsky2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

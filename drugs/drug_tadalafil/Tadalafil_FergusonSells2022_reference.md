@@ -31,10 +31,14 @@ Ferguson-Sells L, Velez de Mendizabal N, Li B, Small D. Population Pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_tadalafil fe_tadalafil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (h-1) | kabs | 0.860 | h-1 |
 | Fe | fe | 1 | % SEE |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tadalafil/Tadalafil_FergusonSells2022_reference/Tadalafil_FergusonSells2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

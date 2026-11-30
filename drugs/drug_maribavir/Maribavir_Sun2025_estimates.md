@@ -29,6 +29,8 @@ Sun K, Jomphe C, Gosselin NH, Pheng L, Durairaj C, Hang Y et al. Population Phar
 <figure class="pk-models-diagram"><img src="drugs/drug_maribavir/Maribavir_Sun2025_estimates/Maribavir_Sun2025_estimates.svg" alt="Maribavir_Sun2025_estimates diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="fab_maribavir tlag_maribavir kabs_maribavir cl_f_maribavir v1_f_maribavir q_f_maribavir v2_f_maribavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F | Fab | 1 |  |
@@ -38,6 +40,8 @@ Sun K, Jomphe C, Gosselin NH, Pheng L, Durairaj C, Hang Y et al. Population Phar
 | Vc/F (L) | V1/F | 17.8 | L |
 | Q/F (L/h) | Q/F | 1.24 | L/h |
 | Vp/F (L) | V2/F | 7.10 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_maribavir/Maribavir_Sun2025_estimates/Maribavir_Sun2025_estimates_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

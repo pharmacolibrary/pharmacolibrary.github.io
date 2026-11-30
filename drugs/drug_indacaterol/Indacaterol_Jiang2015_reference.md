@@ -31,10 +31,14 @@ Jiang J, Li L, Yin H, Woessner R, Emotte C, Li R et al. Single- and multiple-dos
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_indacaterol v_f_indacaterol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C L/F (L/h) | CL/F | 67.9 | L/h |
 | V z/F (L) | V/F | 11050.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_indacaterol/Indacaterol_Jiang2015_reference/Indacaterol_Jiang2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

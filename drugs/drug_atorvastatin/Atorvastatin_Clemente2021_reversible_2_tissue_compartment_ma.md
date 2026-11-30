@@ -31,6 +31,8 @@ Clemente GS, Antunes IF, Sijbesma JWA, van Waarde A, Lammertsma AA, Dömling A e
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k12_atorvastatin q2_atorvastatin k21_atorvastatin k31_atorvastatin k14_atorvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K1 (mL/cm3/min) | k12 | 0.185 | mL/cm3/min |
@@ -38,6 +40,8 @@ Clemente GS, Antunes IF, Sijbesma JWA, van Waarde A, Lammertsma AA, Dömling A e
 | SE % (k2) | k21 | 15.394 | 18F |
 | SE % (k3) | k31 | 23.520 | 18F |
 | SE % (k4) | k14 | 32.197 | 18F |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atorvastatin/Atorvastatin_Clemente2021_reversible_2_tissue_compartment_ma/Atorvastatin_Clemente2021_reversible_2_tissue_compartment_ma_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

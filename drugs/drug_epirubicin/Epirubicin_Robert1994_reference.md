@@ -27,11 +27,15 @@ Robert J. Clinical pharmacokinetics of epirubicin. Clinical pharmacokinetics 26(
 <figure class="pk-models-diagram"><img src="drugs/drug_epirubicin/Epirubicin_Robert1994_reference/Epirubicin_Robert1994_reference.svg" alt="Epirubicin_Robert1994_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_epirubicin cl_epirubicin vss_epirubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | median half-life values | t1/2z | 3.2 | minutes |
 | Total plasma clearance | CL | 46 | L/h/m2 |
 | volume of distribution at steady-state | Vss | 1000 | L/m2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_epirubicin/Epirubicin_Robert1994_reference/Epirubicin_Robert1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,6 +32,8 @@ Kuchimanchi M, Bockbrader H, Dolphin N, Epling D, Quinlan L, Chapel S et al. Dev
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_monomethyl_fumarate v_monomethyl_fumarate kabs_monomethyl_fumarate cl_2_hydroxyethyl_succinimide kabs_2_hydroxyethyl_succinimide"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | 1 | CLm/F | 13.5 | L/h | 3.1 |
@@ -39,6 +41,8 @@ Kuchimanchi M, Bockbrader H, Dolphin N, Epling D, Quinlan L, Chapel S et al. Dev
 | 3 | kabs | 5.04 | 1/h | 2.5 |
 | 6 | CL | 3.24 | L/h | 2.4 |
 | 7 | kabs | 1.49 | 1/h | 1.2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diroximel_fumarate/DiroximelFumarate_Kuchimanchi2022_reference/DiroximelFumarate_Kuchimanchi2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

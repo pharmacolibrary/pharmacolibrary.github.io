@@ -31,12 +31,16 @@ Lynn AM, Bradford H, Kantor ED, Andrew M, Vicini P, Anderson GD. Ketorolac trome
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_ketorolac_r_and_s_isomers v2_ketorolac_r_and_s_isomers cl_ketorolac_r_and_s_isomers t1_2_ketorolac_r_and_s_isomers"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | central volume of distribution | V1 | 1130 | ml |
 | peripheral volume of distribution | V2 | 626 | ml |
 | clearance from the central compartment | CL | 7.4 | ml·min(-1) |
 | elimination half-lives | t1/2β | 191 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketorolac/Ketorolac_Lynn2011_reference/Ketorolac_Lynn2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

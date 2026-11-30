@@ -29,12 +29,16 @@ van der Stoep MYEC, Zwaveling J, Bertaina A, Locatelli F, Guchelaar HJ, Lankeste
 <figure class="pk-models-diagram"><img src="drugs/drug_treosulfan/Treosulfan_van2019_base/Treosulfan_van2019_base.svg" alt="Treosulfan_van2019_base diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_treosulfan v1_treosulfan q_treosulfan v2_treosulfan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (L/h) | CL | 5.94 | L/h |
 | V1 (L/) | V1 | 0.77 | L/ |
 | Q (L/h) | Q | 24.6 | L/h |
 | V2 (L) | V2 | 8.73 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_treosulfan/Treosulfan_van2019_base/Treosulfan_van2019_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

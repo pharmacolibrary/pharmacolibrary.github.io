@@ -28,6 +28,8 @@ Gibson TP, Granneman GR, Kallal JE, Sennello LT. Cefsulodin kinetics in renal im
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_cefsulodin t1_2z_cefsulodin cl_cefsulodin clr_cefsulodin q_cefsulodin ct_cefsulodin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Steady-state volume of distribution | Vss | 0.26 | l/kg |
@@ -36,6 +38,8 @@ Gibson TP, Granneman GR, Kallal JE, Sennello LT. Cefsulodin kinetics in renal im
 | renal clearance (ClR) | CLR | 1.09 | ml/kg/ in |
 | average plasma flow | Q | 122 | ml/min |
 | plasma drug concentration | Ct | 60 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefsulodin/Cefsulodin_Gibson1982_reference/Cefsulodin_Gibson1982_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Elghazali M, Barezaik IM, Abdel Hadi AA, Eltayeb FM, Al Masri J, Wasfi IA. The p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_tramadol t1_2_tramadol_2 cl_tramadol vss_tramadol auc_tramadol cmax_tramadol tmax_tramadol t1_2ka_tramadol v_tramadol fab_tramadol kabs_tramadol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | distribution half-life (t(1/2)(alpha)) | t1/2α | 0.22 | h |
@@ -44,6 +46,8 @@ Elghazali M, Barezaik IM, Abdel Hadi AA, Eltayeb FM, Al Masri J, Wasfi IA. The p
 | (Vd(area)) | V | 8.94 | L kg(-1) |
 | mean systemic bioavailability (F) | Fab | 101.62 | % |
 | kₐ | kabs | 0.65 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tramadol/Tramadol_Elghazali2008_reference/Tramadol_Elghazali2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

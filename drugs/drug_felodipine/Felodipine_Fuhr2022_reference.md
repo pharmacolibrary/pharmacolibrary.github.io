@@ -30,6 +30,8 @@ Fuhr LM, Marok FZ, Mees M, Mahfoud F, Selzer D, Lehr T. A Physiologically Based 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_felodipine fu_felodipine kcat_cyp3a4_felodipine cl_dehydrofelodipine theta_q1_cyp3a4_felodipine theta_cl_cyp3a4_dehydrofelodipine tlag_felodipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MW | MW | 384.25 | g/mol |
@@ -39,6 +41,8 @@ Fuhr LM, Marok FZ, Mees M, Mahfoud F, Selzer D, Lehr T. A Physiologically Based 
 | theta_q1_cyp3a4 | theta_q1_cyp3a4 | 2.81 |  |
 | theta_cl_cyp3a4 | theta_cl_cyp3a4 | 35.74 |  |
 | tlag (h) | tlag | 0.4 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_felodipine/Felodipine_Fuhr2022_reference/Felodipine_Fuhr2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

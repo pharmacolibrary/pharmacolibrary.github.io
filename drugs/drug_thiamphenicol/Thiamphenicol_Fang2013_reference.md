@@ -30,6 +30,8 @@ Fang W, Li G, Zhou S, Li X, Hu L, Zhou J. Pharmacokinetics and tissue distributi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_thiamphenicol_and_florfenicol tmax_thiamphenicol_and_florfenicol t1_2ka_thiamphenicol_and_florfenicol t1_2_thiamphenicol_and_florfenicol auct_thiamphenicol_and_florfenicol mrt_thiamphenicol_and_florfenicol t1_2z_thiamphenicol_and_florfenicol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max | Cmax | 7.96 | μg/mL |
@@ -39,6 +41,8 @@ Fang W, Li G, Zhou S, Li X, Hu L, Zhou J. Pharmacokinetics and tissue distributi
 | AUC0-t | AUCt | 29.10 | mg/kg·h |
 | MRT0-t | MRT | 9.77 | h |
 | t 1/2z | t1/2z | 6.84 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_thiamphenicol/Thiamphenicol_Fang2013_reference/Thiamphenicol_Fang2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

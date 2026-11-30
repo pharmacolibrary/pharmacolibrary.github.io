@@ -34,12 +34,16 @@ Huff MW, Telford DE, Barrett PH. Dietary fish oil plus lovastatin decreases both
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v2_apo_b_in_vldl_and_ldl v3_apo_b_in_vldl_and_ldl c0_apo_b_in_vldl_and_ldl 1_apo_b_in_vldl_and_ldl"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | M(2) | V2 | 0.08 |  |
 | M(3) | V3 | 0.010 |  |
 | L(0,5)† | C0 | 8.56 |  |
 | L(0,2) | λ1 | 0.654 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lovastatin/Lovastatin_Huff1992_reference/Lovastatin_Huff1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

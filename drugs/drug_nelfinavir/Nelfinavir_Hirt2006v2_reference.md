@@ -28,6 +28,8 @@ Hirt D, Urien S, Jullien V, Firtion G, Rey E, Pons G et al. Age-related effects 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nelfinavir v_nelfinavir kabs_nelfinavir clfm_m8 kel_m8"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | nelfinavir total clearance | CL | 0.93 | liters/h/kg |
@@ -35,6 +37,8 @@ Hirt D, Urien S, Jullien V, Firtion G, Rey E, Pons G et al. Age-related effects 
 | absorption rate | kabs | 0.5 | h(-1) |
 | formation clearance fraction to hydroxy-tert-butylamide (M8) | CLfm | 0.025 | M8 |
 | M8 elimination rate | kel | 1.88 | h(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nelfinavir/Nelfinavir_Hirt2006v2_reference/Nelfinavir_Hirt2006v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

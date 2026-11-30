@@ -31,11 +31,15 @@ Yu L, Mao F, Chen S, Yu K, Hu Y, Chen J et al. Development and validation of a p
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_brivaracetam v_brivaracetam kabs_brivaracetam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 1.92 | L/h |
 | volume of distribution | V | 0.6 | L/kg |
 | Ka | kabs | 6.47 | h− 1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brivaracetam/Brivaracetam_Yu2026_reference/Brivaracetam_Yu2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

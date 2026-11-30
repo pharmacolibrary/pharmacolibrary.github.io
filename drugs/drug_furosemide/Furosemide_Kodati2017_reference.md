@@ -27,11 +27,15 @@ Kodati D, Yellu N. Population pharmacokinetic modeling of furosemide in patients
 <figure class="pk-models-diagram"><img src="drugs/drug_furosemide/Furosemide_Kodati2017_reference/Furosemide_Kodati2017_reference.svg" alt="Furosemide_Kodati2017_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_furosemide v_f_furosemide kabs_furosemide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 15.054 | L/h |
 | Vd/F | V/F | 4.419 | L |
 | Ka (h−1) | kabs | 4.51 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_furosemide/Furosemide_Kodati2017_reference/Furosemide_Kodati2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

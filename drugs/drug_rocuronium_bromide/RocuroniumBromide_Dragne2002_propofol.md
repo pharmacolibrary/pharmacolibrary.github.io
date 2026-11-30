@@ -31,6 +31,8 @@ Dragne A, Varin F, Plaud B, Donati F. Rocuronium pharmacokinetic-pharmacodynamic
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_rocuronium_bromide c0_rocuronium_bromide 1_rocuronium_bromide kel_rocuronium_bromide t1_2_rocuronium_bromide t1_2_rocuronium_bromide_2 t1_2_rocuronium_bromide_3 cl_rocuronium_bromide v_rocuronium_bromide vss_rocuronium_bromide ct_rocuronium_bromide cmax_rocuronium_bromide tmax_rocuronium_bromide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A (ng·mL⁻¹) | equation variable | 5987 | ng·mL⁻¹ |
@@ -46,6 +48,8 @@ Dragne A, Varin F, Plaud B, Donati F. Rocuronium pharmacokinetic-pharmacodynamic
 | Cp60 (ng·mL⁻¹) | Ct | 323 | ng·mL⁻¹ |
 | Cmax (ng·mL⁻¹) | Cmax | 18667 | ng·mL⁻¹ |
 | Tmax (min) | tmax | 0.60 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rocuronium_bromide/RocuroniumBromide_Dragne2002_propofol/RocuroniumBromide_Dragne2002_propofol_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

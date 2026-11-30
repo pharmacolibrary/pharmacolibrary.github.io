@@ -33,6 +33,8 @@ Kotila OA, Ajayi DT, Masimirembwa C, Thelingwani R, Odetunde A, Falusi AG et al.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_dapsone tmax_dapsone auclast_dapsone auc_dapsone kel_dapsone t1_2z_dapsone cl_f_dapsone v_f_dapsone kabs_dapsone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (µg/mL) | Cmax | 1.18 | µg/mL |
@@ -44,6 +46,8 @@ Kotila OA, Ajayi DT, Masimirembwa C, Thelingwani R, Odetunde A, Falusi AG et al.
 | Cl/F (L/h) | CL/F | 1.52 | L/h |
 | Vz/F (L) | V/F | 55.56 | L |
 | k a | kabs | 0.09 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dapsone/Dapsone_Kotila2023_median/Dapsone_Kotila2023_median_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

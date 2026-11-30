@@ -33,11 +33,15 @@ Venkatakrishnan K, Culm KE, Ehrenberg BL, Harmatz JS, Corbett KE, Fleishaker JC 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vm_f_n_desmethyl_adinazolam t1_2z_n_desmethyl_adinazolam clm_f_n_desmethyl_adinazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution (L), | Vm/F | 106 | L |
 | elimination half-life (hours), | t1/2z | 2.9 | hours |
 | clearance (mL/min), | CLm/F | 444 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_adinazolam/Adinazolam_Venkatakrishnan2005_reference/Adinazolam_Venkatakrishnan2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

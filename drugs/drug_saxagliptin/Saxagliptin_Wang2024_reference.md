@@ -34,6 +34,8 @@ Wang T, Tao T, Liu Y, Dong J, Ni S, Liu Y et al. Pharmacokinetic/Pharmacodynamic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_saxagliptin tmax_saxagliptin auc_saxagliptin t1_2ka_saxagliptin t1_2_saxagliptin t1_2_saxagliptin_2 v_saxagliptin v2_saxagliptin cl_saxagliptin q_saxagliptin k12_saxagliptin k21_saxagliptin v1_5_hydroxy_saxagliptin v2_5_hydroxy_saxagliptin cl_5_hydroxy_saxagliptin q_5_hydroxy_saxagliptin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Cmax (ng/mL) | Cmax | 3716.88 | ng/mL | 28.56 |
@@ -52,6 +54,8 @@ Wang T, Tao T, Liu Y, Dong J, Ni S, Liu Y et al. Pharmacokinetic/Pharmacodynamic
 | V2 (ml/kg) | V2 | 137.81 | ml/kg | 9.46 |
 | CL (ml/h/kg) | CL | 882.19 | ml/h/kg | 22.60 |
 | CL2 (ml/h/kg) | Q | 471.60 | ml/h/kg | 12.06 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_saxagliptin/Saxagliptin_Wang2024_reference/Saxagliptin_Wang2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

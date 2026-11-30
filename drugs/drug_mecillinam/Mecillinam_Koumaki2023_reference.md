@@ -31,12 +31,16 @@ Koumaki V, Dokoumetzidis A, Angelerou MGF, Baka S, Balakrishnan I, Tsakris A. Ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_mecillinam v1_mecillinam q_mecillinam v2_mecillinam"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (mL/min/kg) | CL | 3.45 | mL/min/kg | 17.1 | 10.2 (None% RSE) |
 | V1 (mL/kg) | V1 | 123.12 | mL/kg | 35.6 | 27.8 (None% RSE) |
 | Q (mL/min/kg) | Q | 6.74 | mL/min/kg | 43.4 |  |
 | V2 (mL/kg) | V2 | 80.56 | mL/kg | 35.6 | 36.0 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mecillinam/Mecillinam_Koumaki2023_reference/Mecillinam_Koumaki2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

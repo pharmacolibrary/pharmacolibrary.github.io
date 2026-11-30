@@ -33,6 +33,8 @@ Höffken G, Lode H, Prinzing C, Borner K, Koeppe P. Pharmacokinetics of ciproflo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_ciprofloxacin tmax_ciprofloxacin v_ciprofloxacin t1_2_ciprofloxacin t1_2_ciprofloxacin_2 auc_ciprofloxacin cl_ciprofloxacin kabs_ciprofloxacin tlag_ciprofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (mg/liter) | Cmax | 2.65 | mg/liter |
@@ -44,6 +46,8 @@ Höffken G, Lode H, Prinzing C, Borner K, Koeppe P. Pharmacokinetics of ciproflo
 | CL | CL | 12.9 | L/h |
 | Ka (h−1) | kabs | 1.0 | h−1 |
 | t LAG | tlag | 0.33 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Hffken1985_750_mg_oral_ly/Ciprofloxacin_Hffken1985_750_mg_oral_ly_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

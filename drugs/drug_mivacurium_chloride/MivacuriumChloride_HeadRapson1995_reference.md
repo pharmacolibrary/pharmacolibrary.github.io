@@ -28,9 +28,13 @@ Head-Rapson AG, Devlin JC, Parker CJ, Hunter JM. Pharmacokinetics and pharmacody
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_mivacurium_chloride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | creatinine clearance | CL | 66 | ml min-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mivacurium_chloride/MivacuriumChloride_HeadRapson1995_reference/MivacuriumChloride_HeadRapson1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

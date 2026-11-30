@@ -31,9 +31,13 @@ Fouad A, McGrath C, Buyukyanbolu E, Kuti JL. Ex vivo assessment and simulation t
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_cefepime_taniborbactam"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Effluent flow rate (L/h)a | Q | 0.79 |  | 0.04 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_taniborbactam/Taniborbactam_Fouad2025_reference/Taniborbactam_Fouad2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Huo J, Liu Y, Yang J, Chen M, Yang L, Wang L et al. Dosing Optimization of Lamot
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_valproic_acid v_f_valproic_acid kabs_valproic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F typical value of LTG estimated by the final model was | CL/F | 2.42 | L/h |
 | V/F | V/F | 68.8 | L |
 | Ka | kabs | 1.93 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_valproic_acid/ValproicAcid_Huo2025_reference/ValproicAcid_Huo2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

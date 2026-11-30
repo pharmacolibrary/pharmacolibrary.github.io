@@ -27,10 +27,14 @@ Kraft WK. Buprenorphine in Neonatal Abstinence Syndrome. Clinical pharmacology a
 <figure class="pk-models-diagram"><img src="drugs/drug_buprenorphine/Buprenorphine_Kraft2018_reference/Buprenorphine_Kraft2018_reference.svg" alt="Buprenorphine_Kraft2018_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_buprenorphine v_buprenorphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean clearance | CL | 3.5 | L/hr/kg |
 | V (derived from CL·t½/ln2) | V | 8836.5071 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_buprenorphine/Buprenorphine_Kraft2018_reference/Buprenorphine_Kraft2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

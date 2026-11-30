@@ -31,6 +31,8 @@ Birgersson S, Van Toi P, Truong NT, Dung NT, Ashton M, Hien TT et al. Population
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_artemisinin v_f_artemisinin n_transit_artemisinin mtt_artemisinin fab_artemisinin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CL/F | 417 | L/h | 9.32 |  |
@@ -38,6 +40,8 @@ Birgersson S, Van Toi P, Truong NT, Dung NT, Ashton M, Hien TT et al. Population
 | Nr. trans comp | n_transit | 7 |  |  |  |
 | MTT (h) | MTT | 0.787 | h | 5.97 |  |
 | F (%) | Fab | 100 |  |  | 34.3 (52.3% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_artemisinin/Artemisinin_Birgersson2016_reference/Artemisinin_Birgersson2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

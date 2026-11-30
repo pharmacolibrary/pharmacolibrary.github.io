@@ -28,10 +28,14 @@ Neef C, Jelliffe RW, van Laar T, Loohuis T, Essink AW, Janssen EN. Comparison of
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_apomorphine kabs_apomorphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean Kel | kel | 1.5341 | h-1 |
 | Ka | kabs | 20.5 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_apomorphine/Apomorphine_Neef1994_reference/Apomorphine_Neef1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

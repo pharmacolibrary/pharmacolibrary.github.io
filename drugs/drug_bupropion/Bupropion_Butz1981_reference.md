@@ -29,9 +29,13 @@ Butz RF, Schroeder DH, Welch RM, Mehta NB, Phillips AP, Findlay JW. Radioimmunoa
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_bupropion"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean terminal phase half-life of bupropion | t1/2z | 1.73 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bupropion/Bupropion_Butz1981_reference/Bupropion_Butz1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Zhu M, Wang MX, Li ZR, Wang W, Su X, Jiao Z. Population Pharmacokinetics of Rope
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ropeginterferon_alfa_2b impact_of_body_weight_ropeginterferon_alfa_2b v_f_ropeginterferon_alfa_2b kabs_ropeginterferon_alfa_2b tlag_ropeginterferon_alfa_2b kint_ropeginterferon_alfa_2b kd_ropeginterferon_alfa_2b"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/day) | CL/F | 0.778 | L/day | 12 | 35.7 (14% RSE) |
@@ -42,6 +44,8 @@ Zhu M, Wang MX, Li ZR, Wang W, Su X, Jiao Z. Population Pharmacokinetics of Rope
 | tlag (h) | tlag | 0.426 | h | 9 |  |
 | kint (h−1) | kint | 0.0788 | h−1 |  |  |
 | KD (ng/ml) | KD | 0.142 | ng/ml |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ropeginterferon_alfa_2b/RopeginterferonAlfa2b_Zhu2021_reference/RopeginterferonAlfa2b_Zhu2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

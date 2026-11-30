@@ -33,12 +33,16 @@ Kramer WG, Feldman S, Broughton A, Strong JE, Hall SW, Holoye PY. The pharmacoki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_bleomycin t1_2z_bleomycin v_bleomycin q_bleomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | β (hr-1) | kel | .371 | hr-1 |
 | t₁/₂ (hr) | t1/2z | 2.03 | hr |
 | Vdβ (liters/kg) | V | .354 | liters/kg |
 | Q (ml/min/1.73 m2) | Q | 76.9 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bleomycin/Bleomycin_Kramer1978_ii/Bleomycin_Kramer1978_ii_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

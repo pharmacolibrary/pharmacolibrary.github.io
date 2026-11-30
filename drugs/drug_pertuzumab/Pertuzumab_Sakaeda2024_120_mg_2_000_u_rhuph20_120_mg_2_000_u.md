@@ -31,6 +31,8 @@ Sakaeda M, Kotani N, Yoneya T, Zheng Y, Habara Y. [Pharmacological properties an
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_pertuzumab cmax_pertuzumab t1_2z_pertuzumab auc_pertuzumab auct_pertuzumab mrt_pertuzumab cl_pertuzumab v_pertuzumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tmax (h) | tmax | 24 | h |
@@ -41,6 +43,8 @@ Sakaeda M, Kotani N, Yoneya T, Zheng Y, Habara Y. [Pharmacological properties an
 | MRT (h) | MRT | 570 | h |
 | CL | CL | 0.235 | L/day |
 | PertuzumabFuc+SA+ | V | 57.3 | mL/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pertuzumab/Pertuzumab_Sakaeda2024_120_mg_2_000_u_rhuph20_120_mg_2_000_u/Pertuzumab_Sakaeda2024_120_mg_2_000_u_rhuph20_120_mg_2_000_u_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

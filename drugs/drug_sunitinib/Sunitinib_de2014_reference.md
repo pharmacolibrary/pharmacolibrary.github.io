@@ -31,11 +31,15 @@ de Wit D, van Erp NP, Khosravan R, Wiltshire R, Allred R, Demetri GD et al. Effe
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_sunitinib v_f_sunitinib kabs_sunitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Major gastrectomy (n = 45) CL/F | CL/F | 42.7 | L/hr |
 | Vd/F θ 2 Apparent volume of distribution | V/F | 173.0 | L |
 | ka | kabs | 13.92 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sunitinib/Sunitinib_de2014_reference/Sunitinib_de2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

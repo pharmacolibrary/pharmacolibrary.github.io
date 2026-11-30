@@ -29,12 +29,16 @@ Franken LG, Masman AD, de Winter BC, Koch BC, Baar FP, Tibboel D et al. Pharmaco
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_flunitrazepam v1_flunitrazepam v2_flunitrazepam kabs_flunitrazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance (morphine) | CL | 37.2 | L/h |
 | V1 (central morphine compartment) | V1 | 185.0 | L |
 | V2 (peripheral morphine compartment) | V2 | 243.0 | L |
 | Ka (subcutaneous injection) | kabs | 10.0 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flunitrazepam/Flunitrazepam_Franken2016_reference/Flunitrazepam_Franken2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

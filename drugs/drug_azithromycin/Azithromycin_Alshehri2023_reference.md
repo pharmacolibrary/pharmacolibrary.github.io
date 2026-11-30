@@ -29,6 +29,8 @@ Alshehri A, Chhonker YS, Bala V, Edi C, Bjerum CM, Koudou BG et al. Population p
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_azithromycin v1_f_azithromycin q_f_azithromycin tlag_azithromycin kabs_azithromycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 7.02 | liters/h |
@@ -36,6 +38,8 @@ Alshehri A, Chhonker YS, Bala V, Edi C, Bjerum CM, Koudou BG et al. Population p
 | Q/F | Q/F | 9.11 | liters/h |
 | Tlag | tlag | 0.75 | h |
 | Ka | kabs | 0.71 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azithromycin/Azithromycin_Alshehri2023_reference/Azithromycin_Alshehri2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

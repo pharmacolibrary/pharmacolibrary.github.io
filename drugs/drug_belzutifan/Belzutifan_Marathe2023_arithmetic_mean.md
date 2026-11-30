@@ -33,6 +33,8 @@ Marathe DD, Jauslin PM, Kleijn HJ, de Miranda Silva C, Chain A, Bateman T et al.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_belzutifan v_f_belzutifan kabs_belzutifan auct_belzutifan cmin_belzutifan cmax_belzutifan tmax_belzutifan t1_2_belzutifan t1_2_belzutifan_2 t1_2z_belzutifan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 8.15 | L/h |
@@ -45,6 +47,8 @@ Marathe DD, Jauslin PM, Kleijn HJ, de Miranda Silva C, Chain A, Bateman T et al.
 | t 1/2 alpha (h) | t1/2α | 2.77 | h |
 | t 1/2 beta (h) | t1/2β | 15.29 | h |
 | t 1/2 eff (h) | t1/2z | 13.42 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_belzutifan/Belzutifan_Marathe2023_arithmetic_mean/Belzutifan_Marathe2023_arithmetic_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

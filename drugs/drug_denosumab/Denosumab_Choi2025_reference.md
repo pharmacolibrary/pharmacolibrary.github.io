@@ -31,6 +31,8 @@ Choi S, Park S, Jung J, Baek S, Lim HS. Population pharmacokinetics/pharmacodyna
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_denosumab q_f_denosumab v1_f_denosumab v2_f_denosumab v_denosumab cl_f_denosumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka | kabs | 0.014 | h-1 |
@@ -39,6 +41,8 @@ Choi S, Park S, Jung J, Baek S, Lim HS. Population pharmacokinetics/pharmacodyna
 | VP/F | V2/F | 6.06 | L |
 | steady-state volume of distribution | V | 7.64 | L |
 | CL/F | CL/F | 247.79 | mL/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_denosumab/Denosumab_Choi2025_reference/Denosumab_Choi2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Ji XW, Xue F, Kang ZS, Zhong W, Kuan IH, Yang XP et al. Model-Informed Drug Deve
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ertapenem v1_ertapenem v2_ertapenem q_ertapenem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (ml/h) | CL | 0.913 | ml/h |
 | V1 (ml) | V1 | 3.62 | ml |
 | V2 | V2 | 1.65 | ml |
 | Q | Q | 0.09 | ml/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ertapenem/Ertapenem_Ji2020_reference/Ertapenem_Ji2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

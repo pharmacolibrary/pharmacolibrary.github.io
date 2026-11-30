@@ -33,6 +33,8 @@ Anderson BJ, Pons G, Autret-Leca E, Allegaert K, Boccard E. Pediatric intravenou
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_paracetamol v1_paracetamol q_paracetamol v2_paracetamol kabs_paracetamol v2_f_paracetamol equation_variable_paracetamol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLstd/Foral (l h-1 70 kg-1) | CLm/F | 16.3 | l h-1 70 kg-1 | 5.7 |
@@ -42,6 +44,8 @@ Anderson BJ, Pons G, Autret-Leca E, Allegaert K, Boccard E. Pediatric intravenou
 | T1/2hyd (h) = ln(2)/Ka | kabs | 0.007 |  | 13.1 |
 | Fiv/oral | V2/F | 0.499 | a | 6.2 |
 | βCL | equation variable | 0.885 |  | 3.8 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paracetamol/Paracetamol_Anderson2005_estimate/Paracetamol_Anderson2005_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Bäck SE, Krutzén E, Nilsson-Ehle P. Contrast media as markers for glomerular f
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_iothalamic_acid v_iothalamic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Plasma clearance (metrizoate) | CL | 191 | ml/min |
 | volume of distribution | V | 0.21 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_iotalamic_acid/IotalamicAcid_Bck1988_reference/IotalamicAcid_Bck1988_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

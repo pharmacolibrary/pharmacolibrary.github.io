@@ -29,12 +29,16 @@ Salman S, Rogerson SJ, Kose K, Griffin S, Gomorai S, Baiwog F et al. Pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_azithromycin cl_azithromycin kabs_azithromycin tlag_azithromycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | increase in the volume of distribution of the central compartment relative to bioavailability | V | 86 | % |
 | Clearance (L/h) | CL | 18.1 | L/h |
 | Ka | kabs | 0.71 | 1/h |
 | Tlag | tlag | 0.75 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azithromycin/Azithromycin_Salman2010_reference/Azithromycin_Salman2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

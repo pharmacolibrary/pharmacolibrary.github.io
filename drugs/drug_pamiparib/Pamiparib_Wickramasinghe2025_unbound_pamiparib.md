@@ -30,6 +30,8 @@ Wickramasinghe C, Kim S, Jiang Y, Bao X, Yue Y, Jiang J et al. Population Pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_pamiparib v2_f_pamiparib cl_f_pamiparib fu_pamiparib c0_pamiparib vmax_pamiparib v_f_pamiparib theta_q319_age_pamiparib"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | θ1 (Ka) (h−1) | kabs | 1.86 | h−1 | 380 (None% RSE) |
@@ -40,6 +42,8 @@ Wickramasinghe C, Kim S, Jiang Y, Bao X, Yue Y, Jiang J et al. Population Pharma
 | V/F_SD | Vmax | 0.35 |  |  |
 | TV_V/F (L) | V/F | 1060 | L | 41 (None% RSE) |
 | theta_q319_age | theta_q319_age | -0.016 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_unbound_pamiparib/Pamiparib_Wickramasinghe2025_unbound_pamiparib_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,6 +29,8 @@ Gatti G, Papa P, Torre D, Andreoni M, Poggio A, Bassetti M et al. Population pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_rifabutin cl_f_rifabutin v1_rifabutin q_rifabutin v2_rifabutin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption rate constant | kabs | 0.201 | /h |
@@ -36,6 +38,8 @@ Gatti G, Papa P, Torre D, Andreoni M, Poggio A, Bassetti M et al. Population pha
 | volume of the central compartment/bioavailability | V1 | 231 | liters |
 | intercompartmental clearance | Q | 60.3 | liters/h |
 | volume of the peripheral compartment/bioavailability (Vp/F | V2 | 1050 | liters |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rifabutin/Rifabutin_Gatti1998_reference/Rifabutin_Gatti1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Burk M, Peters U. Disopyramide kinetics in renal impairment: determinants of int
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnorm_disopyramide cl_disopyramide clr_disopyramide cl_hd_disopyramide vss_disopyramide kel_disopyramide t1_2_disopyramide v_disopyramide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clcr BSA (ml/min/ 1.73 m²) | CLnorm | 34.6 | ml/min/ 1.73 m² |
@@ -41,6 +43,8 @@ Burk M, Peters U. Disopyramide kinetics in renal impairment: determinants of int
 | kelβ (hr⁻¹) | kel | 0.070 | hr⁻¹ |
 | t1/2β (hr) | t1/2β | 12.3 | hr |
 | 2 | V | 32.7 | (liters) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_disopyramide/Disopyramide_Burk1983_reference/Disopyramide_Burk1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

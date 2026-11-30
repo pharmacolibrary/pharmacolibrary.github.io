@@ -31,6 +31,8 @@ Alghamdi WA, Alsultan A, Al-Shaer MH, An G, Ahmed S, Alkabab Y et al. Cycloserin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_cycloserine kabs_cycloserine v_f_cycloserine cl_f_cycloserine cl_cycloserine theta_q26_crcl_power_cycloserine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Tlag (h) | tlag | 0.326 | h | 10.6 |
@@ -39,6 +41,8 @@ Alghamdi WA, Alsultan A, Al-Shaer MH, An G, Ahmed S, Alkabab Y et al. Cycloserin
 | CL/F (liter/h) | CL/F | 2.00 | liter/h | 3.58 |
 | βCL, patients (vs HS) | CL | -0.660 | vs HS | 18.7 |
 | theta_q26_crcl_power | theta_q26_crcl_power | 0.413 |  | 18.1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cycloserine/Cycloserine_Alghamdi2019_reference/Cycloserine_Alghamdi2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

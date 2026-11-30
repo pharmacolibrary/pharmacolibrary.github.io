@@ -33,6 +33,8 @@ Rathi C, Collins J, Struemper H, Opalinska J, Jewell RC, Ferron-Brady G. Populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_belantamab_mafodotin_adc v1_belantamab_mafodotin_adc q_belantamab_mafodotin_adc v2_belantamab_mafodotin_adc t1_2z_belantamab_mafodotin_adc allometric_exponent_belantamab_mafodotin_adc equation_variable_belantamab_mafodotin_adc theta_v1_sex_belantamab_mafodotin_adc"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | TVCL (L/day) | CL | 0.94 | L/day |
@@ -43,6 +45,8 @@ Rathi C, Collins J, Struemper H, Opalinska J, Jewell RC, Ferron-Brady G. Populat
 | Effect of BWT on V1 (θV1_BWT) | allometric_exponent | 0.50 | θV1_BWT |
 | Effect of BIGG on CL (θCL_BIGG) | equation variable | 0.13 | θCL_BIGG |
 | theta_v1_sex | theta_v1_sex | 1.14 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Rathi2021_reference/BelantamabMafodotin_Rathi2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

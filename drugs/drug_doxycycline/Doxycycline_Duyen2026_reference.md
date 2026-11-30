@@ -33,6 +33,8 @@ Duyen HTK, Thinh NQ, Oanh DTH, Viet LQ, Scippo ML, Douny C et al. Pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_doxycycline t1_2_doxycycline cmax_doxycycline tmax_doxycycline cl_f_doxycycline v_f_doxycycline auc_doxycycline kel_doxycycline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k a | kabs | 1.68 |  |
@@ -43,6 +45,8 @@ Duyen HTK, Thinh NQ, Oanh DTH, Viet LQ, Scippo ML, Douny C et al. Pharmacokineti
 | V d /F | V/F | 14.61 |  |
 | AUC 0-inf | AUC∞ | 9.45 |  |
 | k el | kel | 0.15 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxycycline/Doxycycline_Duyen2026_reference/Doxycycline_Duyen2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

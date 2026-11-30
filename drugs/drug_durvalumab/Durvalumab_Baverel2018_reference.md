@@ -31,11 +31,15 @@ Baverel PG, Dubois VFS, Jin CY, Zheng Y, Song X, Jin X et al. Population Pharmac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_durvalumab v1_durvalumab v2_durvalumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | decrease in clearance from baseline | CL | 16.9 | % |
 | V1 | V1 | 3.51 | L |
 | V2 | V2 | 3.45 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_durvalumab/Durvalumab_Baverel2018_reference/Durvalumab_Baverel2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

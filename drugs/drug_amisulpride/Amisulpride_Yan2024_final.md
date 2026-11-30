@@ -31,11 +31,15 @@ Yan D, Ju G, Liu X, Shao Q, Zhang Y, Wang N et al. External Validation of the Po
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_amisulpride cl_f_amisulpride v_f_amisulpride"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | ka (1/h) | kabs | 0.18 | 1/h |  |
 | CL/F (1/h) | CL/F | 45.1 | L/h | 0.043 (None% RSE) |
 | V/F (L) | V/F | 466 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amisulpride/Amisulpride_Yan2024_final/Amisulpride_Yan2024_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

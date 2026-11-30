@@ -32,9 +32,13 @@ Mugwanya KK, Saina M, Mugo NR, MaWhinney S, Morrow M, Schaafsma TT et al. Adhere
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_tenofovir_diphosphate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | creatinine clearance estimated by the Cockcroft–Gault equation | CLm/F | 132 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tenofovir_disoproxil/TenofovirDisoproxil_Mugwanya2025_reference/TenofovirDisoproxil_Mugwanya2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

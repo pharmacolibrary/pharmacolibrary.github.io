@@ -33,12 +33,16 @@ Li Z, Kovshova T, Malinovskaya J, Knoll J, Shanehsazzadeh S, Osipova N et al. Bl
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_doxorubicin kout_peripheral_doxorubicin kel_doxorubicin v_doxorubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | kperi_in (h⁻¹) | equation variable | 1.98 | h⁻¹ |
 | kperi_out (h⁻¹) | kout_peripheral | 0.025 | h⁻¹ |
 | ke_plasma (h⁻¹) | kel | 4.12 | h⁻¹ |
 | Vplasma (mL) | V | 13.38 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Li2024_doxorubicin_solution_6_mg_kg/Doxorubicin_Li2024_doxorubicin_solution_6_mg_kg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Häselbarth V, Doevendans JE, Wolf M. Kinetics and bioavailability of mexiletine
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_mexiletine tlag_mexiletine tmax_mexiletine cmax_mexiletine auc_mexiletine auc_mexiletine_2 v_mexiletine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k01 (hr)⁻¹ | kel | 1.172 | 1/h |
@@ -39,6 +41,8 @@ Häselbarth V, Doevendans JE, Wolf M. Kinetics and bioavailability of mexiletine
 | AUC₀^∞ (µg/ml/hr) | AUC∞ | 5.556 | µg/ml/hr |
 | AUC₀ᶜ (µg/ml/hr) | AUC | 5.070 | µg/ml/hr |
 | volume of distribution | V | 74.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mexiletine/Mexiletine_Hselbarth1981_subject_3/Mexiletine_Hselbarth1981_subject_3_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

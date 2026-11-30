@@ -33,10 +33,14 @@ Milevoj N, Lampreht Tratar U, Kosjek T, Kržan M, Torrigiani F, Serša G et al. 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_bleomycin v_bleomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 7.04 | ml/kg/min |
 | Vd | V | 224.5 | ml/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bleomycin/Bleomycin_Milevoj2026_reference/Bleomycin_Milevoj2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

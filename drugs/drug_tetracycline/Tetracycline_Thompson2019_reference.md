@@ -31,11 +31,15 @@ Thompson EJ, Wu H, Melloni C, Balevic S, Sullivan JE, Laughon M et al. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tetracycline v_tetracycline kabs_tetracycline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL 70 kg (liters/h) | CL | 3.32 | liters/h |
 | V 70 kg (liters) | V | 96.8 | liters |
 | K a (h Ϫ1 ) c | kabs | 0.414 | h Ϫ1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tetracycline/Tetracycline_Thompson2019_reference/Tetracycline_Thompson2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

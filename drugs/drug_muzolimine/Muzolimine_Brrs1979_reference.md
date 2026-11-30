@@ -28,10 +28,14 @@ Brørs O, Jacobsen S, Arnesen E. Pharmacokinetics of a single oral dose of muzol
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_muzolimine t1_2_muzolimine_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t 1/2 a | t1/2α | 3.6 | h |
 | t 1/2 beta | t1/2β | 13.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_muzolimine/Muzolimine_Brrs1979_reference/Muzolimine_Brrs1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

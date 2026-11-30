@@ -27,10 +27,14 @@ Dong M, Emoto C, Fukuda T, Arnold DE, Mehta PA, Marsh RA et al. Model-informed p
 <figure class="pk-models-diagram"><img src="drugs/drug_alemtuzumab/Alemtuzumab_Dong2022_reference/Alemtuzumab_Dong2022_reference.svg" alt="Alemtuzumab_Dong2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_alemtuzumab v_alemtuzumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 0.08 | L/h/70 kg |
 | volume of distribution | V | 17.4 | L/70 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alemtuzumab/Alemtuzumab_Dong2022_reference/Alemtuzumab_Dong2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

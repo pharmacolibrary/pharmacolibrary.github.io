@@ -31,10 +31,14 @@ Hill KD, Maharaj AR, Li JS, Thompson E, Barker PCA, Hornik CP. A Randomized, Con
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ambrisentan v_ambrisentan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 1 | L/hr/70 kg |
 | volume of distribution | V | 13.7 | L/70 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ambrisentan/Ambrisentan_Hill2020_reference/Ambrisentan_Hill2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

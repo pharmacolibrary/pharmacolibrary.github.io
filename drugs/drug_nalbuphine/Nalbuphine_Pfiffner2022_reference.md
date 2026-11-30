@@ -31,6 +31,8 @@ Pfiffner M, Berger-Olah E, Vonbach P, Pfister M, Gotta V. Pharmacometric Analysi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_nalbuphine kabs_nalbuphine theta_q22_category_nalbuphine theta_q63_category_nalbuphine theta_q30_category_nalbuphine cl_nalbuphine v_nalbuphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F | Fab | 18.5 | n = 38 individuals |
@@ -40,6 +42,8 @@ Pfiffner M, Berger-Olah E, Vonbach P, Pfister M, Gotta V. Pharmacometric Analysi
 | theta_q30_category | theta_q30_category | 15.4 |  |
 | CL | CL | 33.42 | L/h |
 | Vd | V | 137.69 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nalbuphine/Nalbuphine_Pfiffner2022_reference/Nalbuphine_Pfiffner2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

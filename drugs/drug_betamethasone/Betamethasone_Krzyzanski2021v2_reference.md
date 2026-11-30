@@ -33,6 +33,8 @@ Krzyzanski W, Milad MA, Jobe AH, Peppard T, Bies RR, Jusko WJ. Population pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_betamethasone v_f_betamethasone kabs_betamethasone fr_betamethasone fab_betamethasone cl_f_betamethasone"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/FIM, L/h | CLm/F | 9.29 | L/h | 8.6 |
@@ -41,6 +43,8 @@ Krzyzanski W, Milad MA, Jobe AH, Peppard T, Bies RR, Jusko WJ. Population pharma
 | Fr | FR | 1.04 |  | 9.7 |
 | Fra | Fab | 0.819 |  | 9.1 |
 | CLD/FIM, L/h | CL/F | 0.538 | L/h | 4.1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_betamethasone/Betamethasone_Krzyzanski2021v2_reference/Betamethasone_Krzyzanski2021v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

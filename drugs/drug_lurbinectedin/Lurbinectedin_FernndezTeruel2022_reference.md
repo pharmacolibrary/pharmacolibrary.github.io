@@ -29,11 +29,15 @@ Fernández-Teruel C, Fudio S, Lubomirov R. Integrated exposure-response analysis
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_lurbinectedin cl_lurbinectedin v_lurbinectedin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | SlopeAUCu (ng·h/L) | AUC | 0.000873 | ng·h/L | 19.9 |
 | CLtot | CL | 11.2 | L/h |  |
 | volume of distribution | V | 347.7 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lurbinectedin/Lurbinectedin_FernndezTeruel2022_reference/Lurbinectedin_FernndezTeruel2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

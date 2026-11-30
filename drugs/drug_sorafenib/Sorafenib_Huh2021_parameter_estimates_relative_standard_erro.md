@@ -31,6 +31,8 @@ Huh KY, Hwang S, Park SY, Lim HJ, Jin M, Oh J et al. Population Pharmacokinetic 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="frel_sorafenib mtt_sorafenib n_transit_sorafenib kabs_sorafenib cl_sorafenib v_sorafenib fab_sorafenib kel_sorafenib t1_2z_sorafenib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Relative bioavailability † | Frel | 1.62 |  | 8.7 |
@@ -42,6 +44,8 @@ Huh KY, Hwang S, Park SY, Lim HJ, Jin M, Oh J et al. Population Pharmacokinetic 
 | Fent | Fab | 0.215 |  | 13.5 |
 | kEhc (h−1) | kel | 0.212 | h−1 | 6.8 |
 | Tgb1 (h) | t1/2z | 8.14 | h | 0.3 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sorafenib/Sorafenib_Huh2021_parameter_estimates_relative_standard_erro/Sorafenib_Huh2021_parameter_estimates_relative_standard_erro_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

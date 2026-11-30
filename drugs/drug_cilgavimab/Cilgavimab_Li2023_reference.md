@@ -31,10 +31,14 @@ Li S, Wu X, Li N, Cao G, Wang J, Chen Y et al. Safety, tolerability, pharmacokin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cilgavimab v_cilgavimab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (mL/h) | CL | 1.38 | mL/h |
 | Vd (mL) | V | 4924.82 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cilgavimab/Cilgavimab_Li2023_reference/Cilgavimab_Li2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

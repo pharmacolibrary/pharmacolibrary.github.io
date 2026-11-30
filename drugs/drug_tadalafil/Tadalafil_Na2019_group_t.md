@@ -35,11 +35,15 @@ Na YG, Byeon JJ, Huh HW, Kim MK, Shin YG, Lee HK et al. Effect of Ticagrelor, a 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_tadalafil kel_tadalafil v_f_tadalafil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (1/h) | kabs | 1.14 | 1/h |
 | Ke (1/h) | kel | 0.13 | 1/h |
 | V/F (L/kg) | V/F | 3.36 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tadalafil/Tadalafil_Na2019_group_t/Tadalafil_Na2019_group_t_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,10 +29,14 @@ Lin T, Whigham T, Fernando I, Choi MR, Wang Q, Silverman JA. Population pharmaco
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pegaspargase v1_pegaspargase"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (mL/h) | CL | 146.0 | mL/h |
 | Central compartment V (mL) | V1 | 445.0 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pegaspargase/Pegaspargase_Lin2023_reference/Pegaspargase_Lin2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

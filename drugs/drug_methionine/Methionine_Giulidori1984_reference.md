@@ -30,11 +30,15 @@ Giulidori P, Cortellaro M, Moreo G, Stramentinoli G. Pharmacokinetics of S-adeno
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_s_adenosyl_l_methionine t1_2z_s_adenosyl_l_methionine clb_s_adenosyl_l_methionine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent volume of distribution (100 mg dose) | V/F | 407 | ml/kg |
 | terminal half-life (100 mg dose) | t1/2z | 81 | min |
 | body clearance (100 mg dose) | CLb | 3.7 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methionine/Methionine_Giulidori1984_reference/Methionine_Giulidori1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Li N, Zhang J, Zhang W, Xu Z, Yao X, He A et al. Safety, Tolerability, and Pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_cilgavimab v_cilgavimab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/(F) (L/day) Tixagevimab | CL/F | 0.05091 | L/day |
 | Vz (L) Tixagevimab | V | 4.5 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cilgavimab/Cilgavimab_Li2025_reference/Cilgavimab_Li2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

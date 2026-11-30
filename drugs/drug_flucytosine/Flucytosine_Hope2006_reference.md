@@ -31,11 +31,15 @@ Hope WW, Warn PA, Sharp A, Howard S, Kasai M, Louie A et al. Derivation of an in
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_flucytosine cl_flucytosine kabs_flucytosine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of the central compartment | V | 0.022 | liter |
 | clearance | CL | 0.021 | liter/h |
 | Ka | kabs | 19.58 | h Ϫ1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flucytosine/Flucytosine_Hope2006_reference/Flucytosine_Hope2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

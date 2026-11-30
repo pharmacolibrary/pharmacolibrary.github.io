@@ -33,6 +33,8 @@ Mellon G, Hammas K, Burdet C, Duval X, Carette C, El-Helali N et al. Population 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_amoxicillin mtt_amoxicillin ktr_amoxicillin kabs_amoxicillin v1_amoxicillin cl_amoxicillin v2_amoxicillin q_amoxicillin t1_2ka_amoxicillin cl_ratio_amoxicillin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | F (%) | Fab | 79.7 | % | 5 |
@@ -45,6 +47,8 @@ Mellon G, Hammas K, Burdet C, Duval X, Carette C, El-Helali N et al. Population 
 | Q (L/h) | Q | 4.2 | L/h | 12 |
 | x Ka | t1/2ka | 0.25 |  | 20 |
 | x Q | CL_ratio | 0.59 |  | 16 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Mellon2020_value/Amoxicillin_Mellon2020_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

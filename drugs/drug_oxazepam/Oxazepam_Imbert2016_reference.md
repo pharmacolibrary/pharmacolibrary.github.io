@@ -29,6 +29,8 @@ Imbert B, Marsot A, Liachenko N, Simon N. Population Pharmacokinetics of High-Do
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_oxazepam v_f_oxazepam d1_oxazepam v_oxazepam t1_2z_oxazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 6.8 | L/h |
@@ -36,6 +38,8 @@ Imbert B, Marsot A, Liachenko N, Simon N. Population Pharmacokinetics of High-Do
 | duration of absorption (D1) | D1 | 2 | hours |
 | V | V | 69 | L |
 | elimination half-life | t1/2z | 16 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxazepam/Oxazepam_Imbert2016_reference/Oxazepam_Imbert2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

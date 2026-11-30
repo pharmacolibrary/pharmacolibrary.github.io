@@ -31,6 +31,8 @@ Bartels C, Jain M, Yu J, Tillmann HC, Vaidya S. Population Pharmacokinetic Analy
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v2_f_mometasone_furoate kabs_mometasone_furoate d1_mometasone_furoate body_weight_on_cl_f_mometasone_furoate body_weight_on_vc_f_mometasone_furoate body_weight_on_q_f_mometasone_furoate body_weight_on_vp_f_mometasone_furoate cl_f_mometasone_furoate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vp/F (L) | V2/F | 1300 | L |
@@ -41,6 +43,8 @@ Bartels C, Jain M, Yu J, Tillmann HC, Vaidya S. Population Pharmacokinetic Analy
 | body_weight_on_q_f | body_weight_on_q_f | 0.75 |  |
 | body_weight_on_vp_f | body_weight_on_vp_f | 1 |  |
 | Cl/F (ml/min) | CL/F | 370.0 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mometasone/Mometasone_Bartels2021_reference/Mometasone_Bartels2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

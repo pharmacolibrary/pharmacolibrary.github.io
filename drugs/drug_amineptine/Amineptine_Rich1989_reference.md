@@ -31,10 +31,14 @@ Riché C, Lachatre G, Guedes Y, Mocaër E, Nicot G. Pharmacokinetics of aminepti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_amineptine cl_f_amineptine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean apparent volume of distribution | V/F | 2.4 | L/kg |
 | mean apparent plasma clearance of amineptine | CL/F | 124.8 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amineptine/Amineptine_Rich1989_reference/Amineptine_Rich1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

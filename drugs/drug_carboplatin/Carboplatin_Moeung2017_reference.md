@@ -29,10 +29,14 @@ Moeung S, Chevreau C, Broutin S, Guitton J, Lelièvre B, Ciccolini J et al. Ther
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_carboplatin auc_carboplatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | target AUC | AUCt | 24 | mg.min/mL |
 | mean actual AUC | AUC | 24.4 | mg.min/mL per cycle |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carboplatin/Carboplatin_Moeung2017_reference/Carboplatin_Moeung2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

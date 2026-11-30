@@ -31,6 +31,8 @@ Chong CD, Logothetis CJ, Savaraj N, Fritsche HA, Gietner AM, Samuels ML. The cor
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="css_vinblastine auc_vinblastine t1_2z_vinblastine clnorm_f_vinblastine vnorm_vinblastine v_f_vinblastine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Steady state vinblastine concentration (ng/mL) | Css | .02 | ng/mL |
@@ -39,6 +41,8 @@ Chong CD, Logothetis CJ, Savaraj N, Fritsche HA, Gietner AM, Samuels ML. The cor
 | CLs (L/kg/h) | CLnorm/F | .07 | L/kg/h |
 | Vds (L/kg) | Vnorm | .07 | L/kg |
 | apparent Vd | V/F | 75.0 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vinblastine/Vinblastine_Chong1988_reference/Vinblastine_Chong1988_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

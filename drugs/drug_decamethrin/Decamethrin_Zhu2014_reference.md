@@ -30,11 +30,15 @@ Zhu P, Fan S, Zou JH, Miao H, Li JG, Zhang GW et al. Application of gas chromato
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_deltamethrin cmax_deltamethrin tmax_deltamethrin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0-72 h | AUCt | 555.33 | h*mg/L |
 | Cmax | Cmax | 17.861 | ng/mL |
 | Tmax | tmax | 6.004 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_decamethrin/Decamethrin_Zhu2014_reference/Decamethrin_Zhu2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

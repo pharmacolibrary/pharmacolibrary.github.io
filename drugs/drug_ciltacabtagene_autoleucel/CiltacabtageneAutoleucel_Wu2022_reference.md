@@ -32,6 +32,8 @@ Wu LS, Su Y, Li C, Zhou W, Jackson CC, Sun YN et al. Population-based cellular k
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_car_transgene mtt_car_transgene 1_car_transgene kel_car_transgene cmax_car_transgene auc_car_transgene tmax_car_transgene"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | T lag, days | tlag | 4.99 | days | 0.0454 (None% RSE) |
@@ -41,6 +43,8 @@ Wu LS, Su Y, Li C, Zhou W, Jackson CC, Sun YN et al. Population-based cellular k
 | C max, copies/μg genomic DNA | Cmax | 5560 |  |  |
 | AUC0–28d, day⋅copies/μg genomic DNA | AUC | 1150000 |  |  |
 | T max, days | tmax | 14.1 | days |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciltacabtagene_autoleucel/CiltacabtageneAutoleucel_Wu2022_reference/CiltacabtageneAutoleucel_Wu2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

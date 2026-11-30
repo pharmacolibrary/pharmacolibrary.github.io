@@ -29,11 +29,15 @@ An G, Ohls RK, Christensen RD, Widness JA, Mock DM, Veng-Pedersen P. Population 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_darbepoetin_alfa kabs_darbepoetin_alfa v_darbepoetin_alfa"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance of Darbe | CL | 0.05 | L/h/kg |
 | absorption rate (i.e., ka) of Darbe | kabs | 0.062 | L/h |
 | Vz (L) | V | 16.23 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_darbepoetin_alfa/DarbepoetinAlfa_An2017_reference/DarbepoetinAlfa_An2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

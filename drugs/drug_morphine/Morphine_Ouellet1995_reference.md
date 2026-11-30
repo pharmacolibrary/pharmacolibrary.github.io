@@ -33,11 +33,15 @@ Ouellet DM, Pollack GM. A pharmacokinetic-pharmacodynamic model of tolerance to 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_morphine kel_morphine v_morphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | γ | t1/2γ | 2.61 |  |
 | k10 (day-1)c | kel | 0.128 | day-1 |
 | distribution volume | V | 0.6 | l.kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_morphine/Morphine_Ouellet1995_reference/Morphine_Ouellet1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

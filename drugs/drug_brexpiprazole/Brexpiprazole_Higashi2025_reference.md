@@ -31,6 +31,8 @@ Higashi K, Sasaki T, Aoki K, Sekine D, Maeda K, Shiomi Y et al. Population pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clint_brexpiprazole cl_f_brexpiprazole v_f_brexpiprazole ktr_brexpiprazole allometric_exponent_brexpiprazole effect_of_extensive_cyp2d6_brexpiprazole theta_cl_f_age_brexpiprazole theta_cl_f_egfr_brexpiprazole"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Apparent clearance intermediate | CLint | 0.74 |  | 52.8 (None% RSE) |
@@ -41,6 +43,8 @@ Higashi K, Sasaki T, Aoki K, Sekine D, Maeda K, Shiomi Y et al. Population pharm
 | effect_of_extensive_cyp2d6 | effect_of_extensive_cyp2d6 | 0.56 |  |  |
 | theta_cl_f_age | theta_cl_f_age | -0.30 |  |  |
 | theta_cl_f_egfr | theta_cl_f_egfr | 0.4 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brexpiprazole/Brexpiprazole_Higashi2025_reference/Brexpiprazole_Higashi2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

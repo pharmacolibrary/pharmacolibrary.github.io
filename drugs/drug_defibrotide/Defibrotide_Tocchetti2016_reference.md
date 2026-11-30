@@ -27,10 +27,14 @@ Tocchetti P, Tudone E, Marier JF, Marbury TC, Zomorodi K, Eller M. Pharmacokinet
 <figure class="pk-models-diagram"><img src="drugs/drug_defibrotide/Defibrotide_Tocchetti2016_reference/Defibrotide_Tocchetti2016_reference.svg" alt="Defibrotide_Tocchetti2016_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_defibrotide v_defibrotide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL, L/h | CL | 5.87 | L/h |
 | V (derived from CL·t½/ln2) | V | 6.0297 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_defibrotide/Defibrotide_Tocchetti2016_reference/Defibrotide_Tocchetti2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

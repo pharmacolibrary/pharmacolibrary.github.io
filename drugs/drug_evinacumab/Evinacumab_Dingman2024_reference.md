@@ -30,10 +30,14 @@ Dingman R, Bihorel S, Gusarova V, Mendell J, Pordy R. Evinacumab: Mechanism of a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_evinacumab cl_evinacumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | steady‐state volume of distribution | V | 4.7 | L |
 | CL, L/day for 74.1 kg subject | CL | 0.0955 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_evinacumab/Evinacumab_Dingman2024_reference/Evinacumab_Dingman2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

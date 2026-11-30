@@ -32,6 +32,8 @@ Martínez MA, Ares I, Rodríguez JL, Martínez M, Martínez-Larrañaga MR, Isea 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_pefloxacin 1_pefloxacin kel_pefloxacin kabs_pefloxacin t1_2_pefloxacin t1_2ka_pefloxacin v_pefloxacin q_pefloxacin q2_pefloxacin auc_pefloxacin fab_pefloxacin mrt_pefloxacin cl_pefloxacin cmax_pefloxacin tmax_pefloxacin t1_2_n_demethyl_pefloxacin t1_2_pefloxacin_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A1 (μg/mL) | equation variable | 16.33 | μg/mL |
@@ -51,6 +53,8 @@ Martínez MA, Ares I, Rodríguez JL, Martínez M, Martínez-Larrañaga MR, Isea 
 | TMAX (h) | tmax | 2.01 | h |
 | T½α (h) | t1/2α | 1.25 | h |
 | t½β (h) | t1/2β | 10.93 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pefloxacin/Pefloxacin_Martnez2017_oral/Pefloxacin_Martnez2017_oral_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

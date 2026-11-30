@@ -31,12 +31,16 @@ Li S, Dvorak CC, Lu Y, Chan D, Gobburu JVS, Long-Boyle J et al. Population Pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_melphalan v1_melphalan v2_melphalan q_melphalan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 19.1 | L/h/25 kg |
 | volume of the central compartment | V1 | 8.5 | L/25 kg |
 | volume of the peripheral compartment | V2 | 5.8 | L/25 kg |
 | intercompartmental clearance | Q | 12.4 | L/h/25 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_melphalan/Melphalan_Li2022_reference/Melphalan_Li2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ White K, Aldurdunji M, Harris J, Ortori C, Paine S. Alfaxalone population pharma
 <figure class="pk-models-diagram"><img src="drugs/drug_alfaxalone/Alfaxalone_White2022_female/Alfaxalone_White2022_female.svg" alt="Alfaxalone_White2022_female diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_alfaxalone t1_2z_alfaxalone mrt_alfaxalone vss_alfaxalone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (ml/min/kg) | CL | 36.8 | ml/min/kg |
 | T½ (min) | t1/2z | 64.7 | min |
 | MRT (min) | MRT | 93.3 | min |
 | Vdss (L/kg) | Vss | 3.0 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alfaxalone/Alfaxalone_White2022_female/Alfaxalone_White2022_female_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

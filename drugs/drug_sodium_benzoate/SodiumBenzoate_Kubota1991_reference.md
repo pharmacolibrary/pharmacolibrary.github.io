@@ -30,9 +30,13 @@ Kubota K, Ishizaki T. Dose-dependent pharmacokinetics of benzoic acid following 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_ratio_benzoic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean AUCs of benzoic acid after the dose of 80 mg/kg of sodium benzoate | AUC ratio | 3.7 | -times greater than after 40 mg/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_benzoate/SodiumBenzoate_Kubota1991_reference/SodiumBenzoate_Kubota1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

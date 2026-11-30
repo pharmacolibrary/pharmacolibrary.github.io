@@ -29,10 +29,14 @@ Urien S, Firtion G, Anderson ST, Hirt D, Solas C, Peytavin G et al. Lopinavir/ri
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_lopinavir_ritonavir v_lopinavir_ritonavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance (CL/F) | CL | 5.87 | h(-1) |
 | distribution volume (V/F) | V | 91.7 | 70 kg(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lopinavir/Lopinavir_Urien2011_reference/Lopinavir_Urien2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

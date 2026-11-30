@@ -33,6 +33,8 @@ Verrest L, Roseboom IC, Wasunna M, Mbui J, Njenga S, Musa AM et al. Population p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_paromomycin v1_paromomycin q_paromomycin v2_paromomycin kabs_paromomycin fab_paromomycin theta_q319_weight_power_paromomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 2.62 | L/h |
@@ -42,6 +44,8 @@ Verrest L, Roseboom IC, Wasunna M, Mbui J, Njenga S, Musa AM et al. Population p
 | ka (h−1) | kabs | 2.05 | h−1 |
 | F1 | Fab | 1 |  |
 | theta_q319_weight_power | theta_q319_weight_power | -2.40 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paromomycin/Paromomycin_Verrest2023_reference/Paromomycin_Verrest2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

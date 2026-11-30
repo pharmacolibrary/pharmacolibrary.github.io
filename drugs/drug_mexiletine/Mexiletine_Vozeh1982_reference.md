@@ -30,11 +30,15 @@ Vozeh S, Katz G, Steiner V, Follath F. Population pharmacokinetic parameters in 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vnorm_mexiletine kabs_mexiletine v_mexiletine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Vd [1/kg] | Vnorm | 5.3 | 1/kg |  |
 | ka [h-1] | kabs | 3.1 | h-1 | 0.54 (None% RSE) |
 | volume of distribution | V | 74.0 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mexiletine/Mexiletine_Vozeh1982_reference/Mexiletine_Vozeh1982_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

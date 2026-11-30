@@ -31,10 +31,14 @@ Deshpande D, Magombedze G, Srivastava S, Gumbo T. Antibacterial action of penici
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_rifabutin v_rifabutin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | extracellular clearance | CL | 0.07 | L/h |
 | volume | V | 0.31 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rifabutin/Rifabutin_Deshpande2024_reference/Rifabutin_Deshpande2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

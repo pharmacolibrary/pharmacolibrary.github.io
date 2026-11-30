@@ -31,10 +31,14 @@ Li X, Wang Y, Zhu X, Zheng L. Clinical study of drug-drug interaction between om
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_omeprazole v_f_omeprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl/F | CL/F | 167.56 | L/h |
 | VZ/F | V/F | 3580.8 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omeprazole/Omeprazole_Li2022_reference/Omeprazole_Li2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,6 +32,8 @@ Wójcicki J, Gawrońska-Szklarz B, Kardel-Mizerska T, Kustróm B. Effect of unil
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_salicylate t1_2z_salicylate kel_salicylate v_salicylate kabs_salicylate tlag_salicylate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC | AUC | 131 | % |
@@ -40,6 +42,8 @@ Wójcicki J, Gawrońska-Szklarz B, Kardel-Mizerska T, Kustróm B. Effect of unil
 | Vd (area), liter/kg | V | 0.168 | liter/kg |
 | ka capsule (h−1) | kabs | 0.22 | h−1 |
 | Lag0 (h) | tlag | 2.81 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_potassium_salicylate/PotassiumSalicylate_Wjcicki1981_reference/PotassiumSalicylate_Wjcicki1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

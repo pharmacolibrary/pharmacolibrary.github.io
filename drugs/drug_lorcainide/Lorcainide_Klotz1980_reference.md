@@ -29,10 +29,14 @@ Klotz U, Golbs E. The pharmacokinetics and tissue distribution of the new antiar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_lorcainide cl_lorcainide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T1/2(alpha) | t1/2z | 0.48 | h |
 | total plasma clearance | CL | 121.5 | ml/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lorcainide/Lorcainide_Klotz1980_reference/Lorcainide_Klotz1980_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

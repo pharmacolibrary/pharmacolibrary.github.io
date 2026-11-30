@@ -31,6 +31,8 @@ Gregoire N, Desfrere L, Roze JC, Kibleur Y, Koehne P. Population pharmacokinetic
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_s_ibuprofen v_s_ibuprofen cl_s_ibuprofen t1_2z_s_ibuprofen kel_r_ibuprofen equation_variable_r_ibuprofen kfm_s_ibuprofen v1_r_ibuprofen clr_r_ibuprofen t1_2z_r_ibuprofen kabs_ibuprofen"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Kel1, h-1 | kel | 0.020 | h-1 | 58 (None% RSE) |
@@ -44,6 +46,8 @@ Gregoire N, Desfrere L, Roze JC, Kibleur Y, Koehne P. Population pharmacokinetic
 | CLR, b mL/h/kg | CLR | 25.5 | mL/h/kg |  |
 | T1/2,R, b h | t1/2z | 8.3 | b h |  |
 | absorption rate constant | kabs | 0.6562 | hour−1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibuprofen/Ibuprofen_Gregoire2008_reference/Ibuprofen_Gregoire2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

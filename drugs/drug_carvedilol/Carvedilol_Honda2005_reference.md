@@ -33,11 +33,15 @@ Honda M, Nozawa T, Igarashi N, Inoue H, Arakawa R, Ogura Y et al. Effect of CYP2
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_r_and_s_carvedilol q3_r_and_s_carvedilol cl_r_and_s_carvedilol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | q 1 (l/h/kg) | Q | 1.01 | l/h/kg |
 | q 3 | Q3 | 2.13 |  |
 | plasma clearance | CL | 36.5 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carvedilol/Carvedilol_Honda2005_reference/Carvedilol_Honda2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

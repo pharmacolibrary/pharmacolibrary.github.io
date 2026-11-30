@@ -31,6 +31,8 @@ Hong T, Han S, Lee J, Jeon S, Yim DS. Comparison of oral absorption models for p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pregabalin v2_f_pregabalin q_f_pregabalin v3_f_pregabalin mtt_pregabalin n_transit_pregabalin clt_f_pregabalin v_f_pregabalin kabs_pregabalin tlag_pregabalin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | θCLCR | CL | 0.511 |  | 8.96 |  |
@@ -43,6 +45,8 @@ Hong T, Han S, Lee J, Jeon S, Yim DS. Comparison of oral absorption models for p
 | u 2 Apparent volume of distribution (L) | V/F | 109.0 | L |  |  |
 | Absorption rate constant (k a ) | kabs | 2.0 | h À1 |  |  |
 | Lag time (hour) | tlag | 0.495 | hour |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pregabalin/Pregabalin_Hong2016_reference/Pregabalin_Hong2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

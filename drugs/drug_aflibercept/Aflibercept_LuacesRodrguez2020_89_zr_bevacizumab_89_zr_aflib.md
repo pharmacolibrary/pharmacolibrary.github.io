@@ -31,6 +31,8 @@ Luaces-Rodríguez A, Del Amo EM, Mondelo-García C, Gómez-Lado N, Gonzalez F, R
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_aflibercept 1_aflibercept_2 kel_aflibercept t1_2_aflibercept t1_2_aflibercept_2 t1_2_aflibercept_3 auc_aflibercept cl_aflibercept v_aflibercept"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | α (day -1 ) | λ1 | 1.05 | day -1 |
@@ -42,6 +44,8 @@ Luaces-Rodríguez A, Del Amo EM, Mondelo-García C, Gómez-Lado N, Gonzalez F, R
 | AUC 0 ∞ (% activity•day) 175.25 ± 9.03 * | AUC∞ | 138.37 |  |
 | ocular clearance | CL | 49.35 | µL•day -1 |
 | volume of distribution | V | 58.71 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aflibercept/Aflibercept_LuacesRodrguez2020_89_zr_bevacizumab_89_zr_aflib/Aflibercept_LuacesRodrguez2020_89_zr_bevacizumab_89_zr_aflib_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

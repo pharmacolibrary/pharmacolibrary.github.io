@@ -31,6 +31,8 @@ Nikanjam M, Stewart CF, Takimoto CH, Synold TW, Beaty O, Fouladi M et al. Popula
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clh_platinum_ultrafiltrate clr_platinum_ultrafiltrate cl_platinum_ultrafiltrate auc_platinum_ultrafiltrate auct_platinum_ultrafiltrate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Median CL (Hepatic) | CLH | 0.58 | L/h |
@@ -38,6 +40,8 @@ Nikanjam M, Stewart CF, Takimoto CH, Synold TW, Beaty O, Fouladi M et al. Popula
 | Median CL (Peds1) | CL | 0.78 | L/h |
 | median AUC (2-6 years) | AUC | 14.2 | ng·h/mL |
 | median AUC (6-12 years) | AUCt | 16.8 | µg h/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxaliplatin/Oxaliplatin_Nikanjam2015_reference/Oxaliplatin_Nikanjam2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

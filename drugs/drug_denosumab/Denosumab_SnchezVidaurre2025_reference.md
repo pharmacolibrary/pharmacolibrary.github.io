@@ -31,6 +31,8 @@ Sánchez-Vidaurre S, Paravisini A, Queiruga-Parada J. Population PK Modeling of 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_denosumab v_f_denosumab cl_f_denosumab cl_denosumab km_denosumab vmax_denosumab v_denosumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | KA (1/day) | kabs | 0.406 | 1/day |
@@ -40,6 +42,8 @@ Sánchez-Vidaurre S, Paravisini A, Queiruga-Parada J. Population PK Modeling of 
 | Km (ng/mL) | Km | 0.124 | ng/mL |
 | Vm (ng/day) | Vmax | 0.139 | ng/day |
 | Study~V | V | -0.534 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_denosumab/Denosumab_SnchezVidaurre2025_reference/Denosumab_SnchezVidaurre2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

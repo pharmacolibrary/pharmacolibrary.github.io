@@ -28,11 +28,15 @@ Chotsiri P, Gutman JR, Ahmed R, Poespoprodjo JR, Syafruddin D, Khairallah C et a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_cycloguanil v1_f_cycloguanil q_f_cycloguanil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (liters/h) | CL/F | 49.0 | liters/h |
 | VC/F (liters) | V1/F | 2190.0 | liters |
 | Q1/F (liters/h) | Q/F | 244.0 | liters/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cycloguanil/Cycloguanil_Chotsiri2021_reference/Cycloguanil_Chotsiri2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

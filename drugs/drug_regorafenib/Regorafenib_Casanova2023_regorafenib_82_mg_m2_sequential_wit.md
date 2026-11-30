@@ -30,10 +30,14 @@ Casanova M, Bautista F, Campbell-Hewson Q, Makin G, Marshall LV, Verschuur AC et
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_regorafenib decreased_appetite_regorafenib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Any | equation variable | 13 |  |
 | decreased_appetite | decreased_appetite | 3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_regorafenib/Regorafenib_Casanova2023_regorafenib_82_mg_m2_sequential_wit/Regorafenib_Casanova2023_regorafenib_82_mg_m2_sequential_wit_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,9 +29,13 @@ Okada Y, Seo T, Ishitsu T, Wanibuchi A, Hashimoto N, Higa Y et al. Population es
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_zonisamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 1.22 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zonisamide/Zonisamide_Okada2008_reference/Zonisamide_Okada2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

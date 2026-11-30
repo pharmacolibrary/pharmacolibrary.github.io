@@ -29,12 +29,16 @@ Gibiansky L, Ravva P, Parrott NJ, Bhardwaj R, Zwanziger E, Grimsey P et al. Mech
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_aminohippuric_acid v1_aminohippuric_acid v2_aminohippuric_acid q_aminohippuric_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 197.0 | L/hour |
 | central volume | V1 | 20.6 | L |
 | peripheral volume | V2 | 131.0 | L |
 | intercompartment clearance | Q | 83.2 | L/hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aminohippuric_acid/AminohippuricAcid_Gibiansky2020_reference/AminohippuricAcid_Gibiansky2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

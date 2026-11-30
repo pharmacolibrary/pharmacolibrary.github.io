@@ -31,11 +31,15 @@ Mathis A, Sale M, Cornpropst M, Sheridan WP, Ma SC. Population pharmacokinetic m
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_berotralstat cmax_berotralstat aucss_berotralstat"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC, initial dose (ng*h/ml) | AUC | 644 | ng*h/ml |
 | Cmax, initial dose (ng/ml) | Cmax | 51 | ng/ml |
 | AUC, steady state (ng*h/ml) | AUCSS | 2211 | ng*h/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_berotralstat/Berotralstat_Mathis2022_low_weight_adults_60_80_kg/Berotralstat_Mathis2022_low_weight_adults_60_80_kg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -35,12 +35,16 @@ Kosinsky Y, Peskov K, Stanski DR, Wetmore D, Vinetz J. Semi-Mechanistic Pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_foy_251 fab_foy_251 v_foy_251 kel_foy_251"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | ka, 1/h | kabs | 0.67 | 1/h | 5.78 |
 | Fbio | Fab | 0.051 |  | 4.66 |
 | Vd, L | V | 22.36 | L | 7.07 |
 | kel, 1/h | kel | 1.22 | 1/h | 4.70 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_camostat/Camostat_Kosinsky2022_reference/Camostat_Kosinsky2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

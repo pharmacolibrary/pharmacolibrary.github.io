@@ -31,6 +31,8 @@ Zhanel GG, Cheung D, Adam H, Zelenitsky S, Golden A, Schweizer F et al. Review o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_eravacycline cmax_eravacycline vss_eravacycline t1_2z_eravacycline cl_eravacycline v_eravacycline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Oral bioavailability of eravacycline | Fab | 28 | % |
@@ -39,6 +41,8 @@ Zhanel GG, Cheung D, Adam H, Zelenitsky S, Golden A, Schweizer F et al. Review o
 | mean terminal elimination half-life (t ½) | t1/2z | 48 | h |
 | mean total clearance (CL) | CL | 13.5 | L/h |
 | volume of distribution | V | 0.58 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eravacycline/Eravacycline_Zhanel2016_reference/Eravacycline_Zhanel2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

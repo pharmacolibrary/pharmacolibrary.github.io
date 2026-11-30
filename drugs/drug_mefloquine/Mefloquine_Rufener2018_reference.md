@@ -35,6 +35,8 @@ Rufener R, Ritler D, Zielinski J, Dick L, da Silva ET, da Silva Araujo A et al. 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_mefloquine cl_f_mefloquine q_f_mefloquine v1_f_mefloquine v2_f_mefloquine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k a | kabs | 0.3 | h -1 |
@@ -42,6 +44,8 @@ Rufener R, Ritler D, Zielinski J, Dick L, da Silva ET, da Silva Araujo A et al. 
 | CL d /F | Q/F | 0.027 | L/h |
 | V 1 /F | V1/F | 1.04 | L |
 | V 2 /F | V2/F | 7.39 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mefloquine/Mefloquine_Rufener2018_reference/Mefloquine_Rufener2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

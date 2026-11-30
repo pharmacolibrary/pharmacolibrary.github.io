@@ -31,12 +31,16 @@ Trenk D, Mosler A, Kirch W, Meinertz T, Jähnchen E. Pharmacokinetics and pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_ketanserin cl_ketanserin vss_ketanserin fab_ketanserin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean terminal half-life | t1/2z | 15.6 | h |
 | Total clearance | CL | 0.39 | L/kg/h |
 | volume of distribution at steady state | Vss | 3.3 | L/kg |
 | bioavailability | Fab | 0.51 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketanserin/Ketanserin_Trenk1983_reference/Ketanserin_Trenk1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Kovalenko P, Davis JD, Li M, Rippley R, Ardeleanu M, Shumel B et al. Base and Co
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_dupilumab kel_dupilumab cl_dupilumab cl_bmi_dupilumab theta_v1_weight_power_dupilumab theta_v1_albumin_power_dupilumab theta_q319_weight_power_dupilumab theta_cl_albumin_power_dupilumab theta_cl_race_cl_white_dupilumab theta_kel_bmi_power_dupilumab theta_kel_race_ke_white_dupilumab kabs_dupilumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc (L) | V | 2.74 | L |
@@ -47,6 +49,8 @@ Kovalenko P, Davis JD, Li M, Rippley R, Ardeleanu M, Shumel B et al. Base and Co
 | theta_kel_bmi_power | theta_kel_bmi_power | 0.368 |  |
 | theta_kel_race_ke_white | theta_kel_race_ke_white | -0.123 |  |
 | ka (1/day) | kabs | 0.548 | 1/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dupilumab/Dupilumab_Kovalenko2020_population_estimates/Dupilumab_Kovalenko2020_population_estimates_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

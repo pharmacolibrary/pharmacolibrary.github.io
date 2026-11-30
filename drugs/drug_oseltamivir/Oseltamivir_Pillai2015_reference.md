@@ -31,12 +31,16 @@ Pillai VC, Han K, Beigi RH, Hankins GD, Clark S, Hebert MF et al. Population pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_ratio_oseltamivir_carboxylate cl_oseltamivir_carboxylate v_oseltamivir_carboxylate kabs_oseltamivir_carboxylate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | systemic exposure of oseltamivir carboxylate (OC, active metabolite of OS) was reduced approximately | AUC ratio | 30 | % |
 | Cl (L/min/kg) | CL | 0.16 | L/min/kg |
 | Vd (L/kg) | V | 27.0 | L/kg |
 | ka | kabs | 1.01 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oseltamivir/Oseltamivir_Pillai2015_reference/Oseltamivir_Pillai2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

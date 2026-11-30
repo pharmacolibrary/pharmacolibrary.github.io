@@ -33,6 +33,8 @@ Ekstrand C, Nostell K, Gehring R, Bondesson U, Bröjer J. The disposition of tri
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_sulfadiazine cl_sulfadiazine q_sulfadiazine 1_sulfadiazine kel_sulfadiazine t1_2_sulfadiazine t1_2_sulfadiazine_2 vss_sulfadiazine auct_sulfadiazine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc | V1 | 0.47 | L/kg |
@@ -44,6 +46,8 @@ Ekstrand C, Nostell K, Gehring R, Bondesson U, Bröjer J. The disposition of tri
 | t 1/2 β | t1/2β | 5.3 | h |
 | Vss | Vss | 0.61 | L/kg |
 | 24 h fAUC | AUCt | 246.8 | μg·h/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulfadiazine/Sulfadiazine_Ekstrand2022_reference/Sulfadiazine_Ekstrand2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

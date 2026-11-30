@@ -30,6 +30,8 @@ Nakao K, Kobuchi S, Marutani S, Iwazaki A, Tamiya A, Isa S et al. Population pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_afatinib cl_afatinib equation_variable_afatinib v_afatinib age_afatinib"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | ka (1/h) | kabs | 0.60 | 1/h | 92.9 (None% RSE) |
@@ -37,6 +39,8 @@ Nakao K, Kobuchi S, Marutani S, Iwazaki A, Tamiya A, Isa S et al. Population pha
 | θCcr (min/mL) | equation variable | 0.0013 | min/mL |  |
 | θV (L) | V | 795.8 | L |  |
 | θAge | θAge | -0.004 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_afatinib/Afatinib_Nakao2019_reference/Afatinib_Nakao2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

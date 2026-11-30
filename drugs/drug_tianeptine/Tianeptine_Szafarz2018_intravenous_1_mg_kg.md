@@ -35,6 +35,8 @@ Szafarz M, Wencel A, Pociecha K, Fedak FA, Wlaź P, Wyska E. Pharmacokinetic stu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_tianeptine kel_tianeptine t1_2z_tianeptine v_tianeptine auc_tianeptine cl_f_tianeptine vss_tianeptine mrt_tianeptine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t max (h) | tmax | 86.6 | h |
@@ -45,6 +47,8 @@ Szafarz M, Wencel A, Pociecha K, Fedak FA, Wlaź P, Wyska E. Pharmacokinetic stu
 | CL/(CL/F) (L/h/kg) | CL/F | 21.39 | L/h/kg |
 | V ss (L/kg) | Vss | 55.64 | L/kg |
 | MRT (h) | MRT | 32.64 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tianeptine/Tianeptine_Szafarz2018_intravenous_1_mg_kg/Tianeptine_Szafarz2018_intravenous_1_mg_kg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

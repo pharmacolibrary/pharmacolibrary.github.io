@@ -30,9 +30,13 @@ Higuchi K, Yamashita D, Kashihara Y, Kakara M, Hirota T, Hirakawa M et al. Popul
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_phenytoin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CLm/F | 1.99 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fosphenytoin/Fosphenytoin_Higuchi2019_reference/Fosphenytoin_Higuchi2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

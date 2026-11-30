@@ -29,6 +29,8 @@ Mei S, Li X, Jiang X, Yu K, Lin S, Zhao Z. Population Pharmacokinetics of High-D
 <figure class="pk-models-diagram"><img src="drugs/drug_methotrexate/Methotrexate_Mei2018_reference/Methotrexate_Mei2018_reference.svg" alt="Methotrexate_Mei2018_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v1_methotrexate cl_methotrexate v2_methotrexate q_methotrexate allometric_exponent_methotrexate theta_v1_age_methotrexate tlag_methotrexate"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Vc (L) | V1 | 24.75 | L | 23.65 | 42.72 (None% RSE) |
@@ -38,6 +40,8 @@ Mei S, Li X, Jiang X, Yu K, Lin S, Zhao Z. Population Pharmacokinetics of High-D
 | BSA on CL (L/h) | allometric_exponent | 1.14 | L/h | 31.14 |  |
 | theta_v1_age | theta_v1_age | 0.80 |  | 37.99 |  |
 | t lag,oral | tlag | 0.36 | hour |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Mei2018_reference/Methotrexate_Mei2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

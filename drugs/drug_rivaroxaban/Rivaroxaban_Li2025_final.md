@@ -31,10 +31,14 @@ Li TY, Liu X, Tang L, Cai W, Zhang J, Su Y et al. Dose Optimization of Rivaroxab
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_rivaroxaban dclamiodarone_rivaroxaban"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | tvV(L) | V | 30.714 | L | 2.19 |
 | dCLamiodarone | dCLamiodarone | -0.124 |  | 30.51 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rivaroxaban/Rivaroxaban_Li2025_final/Rivaroxaban_Li2025_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

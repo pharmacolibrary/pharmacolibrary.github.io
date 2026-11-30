@@ -27,6 +27,8 @@ Schäfer-Korting M, Korting HC, Maass L, Klesel N, Grigoleit HG, Mutschler E. Ce
 <figure class="pk-models-diagram"><img src="drugs/drug_cefodizime/Cefodizime_SchferKorting1986_reference/Cefodizime_SchferKorting1986_reference.svg" alt="Cefodizime_SchferKorting1986_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_cefodizime v_cefodizime cl_cefodizime clr_cefodizime vss_cefodizime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal half-life | t1/2z | 181 | min |
@@ -34,6 +36,8 @@ Schäfer-Korting M, Korting HC, Maass L, Klesel N, Grigoleit HG, Mutschler E. Ce
 | serum clearance | CL | 59 | ml/min |
 | renal clearance | CLR | 33 | ml/min |
 | Vdss | Vss | 68.9 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefodizime/Cefodizime_SchferKorting1986_reference/Cefodizime_SchferKorting1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

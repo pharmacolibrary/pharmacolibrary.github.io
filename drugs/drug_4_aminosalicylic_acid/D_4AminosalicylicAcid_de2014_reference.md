@@ -29,12 +29,16 @@ LizanneDe Kock Division of Clinical Pharmacology Faculty of Medicine and Health 
 <figure class="pk-models-diagram"><img src="drugs/drug_4_aminosalicylic_acid/D_4AminosalicylicAcid_de2014_reference/D_4AminosalicylicAcid_de2014_reference.svg" alt="D_4AminosalicylicAcid_de2014_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_para_aminosalicylic_acid v_f_para_aminosalicylic_acid ktr_para_aminosalicylic_acid n_transit_para_aminosalicylic_acid"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Apparent oral clearance (CL/F, liters/h) | CL/F | 9.42 | liters/h | 6.6 |
 | Apparent volume of distribution (V/F, liters) | V/F | 51.8 | liters | 6.7 |
 | Transit rate constant (K tr , h Ϫ1 ) | ktr | 0.65 | h Ϫ1 | 6.8 |
 | Number of transit compartments | n_transit | 3 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_4_aminosalicylic_acid/D_4AminosalicylicAcid_de2014_reference/D_4AminosalicylicAcid_de2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

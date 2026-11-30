@@ -31,10 +31,14 @@ Day RO, Kamel B, Kannangara DR, Williams KM, Graham GG. Xanthine oxidoreductase 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_allopurinol v_f_allopurinol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The apparent oral clearance (CL/F) | CL/F | 11.0 | l/h |
 | The apparent volume of distribution | V/F | 50.0 | litres |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_allopurinol/Allopurinol_Day2016_reference/Allopurinol_Day2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

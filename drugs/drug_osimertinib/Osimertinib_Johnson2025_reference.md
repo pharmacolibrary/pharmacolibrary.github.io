@@ -31,6 +31,8 @@ Johnson M, Lin YW, Schmidt H, Sunnaker M, Van Maanen E, Huang X et al. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_osimertinib cl_f_az5104 v_f_osimertinib v1_f_az5104 kabs_osimertinib effect_of_baseline_albumin_on_clparent_f_osimertinib effect_of_baseline_body_weight_on_clparent_f_osimertinib effect_of_baseline_albumin_on_clmetabolite_f_az5104 clm_f_az5104 effect_of_baseline_albumin_on_vparent_f_osimertinib effect_of_baseline_albumin_on_vmetabolite_f_az5104 theta_clm_f_body_weight_az5104 theta_q63_body_weight_osimertinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLparent/F (L/h) | CL/F | 14.3 | L/h |
@@ -46,6 +48,8 @@ Johnson M, Lin YW, Schmidt H, Sunnaker M, Van Maanen E, Huang X et al. Populatio
 | effect_of_baseline_albumin_on_vmetabolite_f | effect_of_baseline_albumin_on_vmetabolite_f | -0.831 |  |
 | theta_clm_f_body_weight | theta_clm_f_body_weight | 0.822 |  |
 | theta_q63_body_weight | theta_q63_body_weight | 0.814 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_osimertinib/Osimertinib_Johnson2025_reference/Osimertinib_Johnson2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

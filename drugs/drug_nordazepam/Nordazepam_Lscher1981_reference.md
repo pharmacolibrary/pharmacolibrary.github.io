@@ -30,11 +30,15 @@ Löscher W, Frey HH. Pharmacokinetics of diazepam in the dog. Archives internati
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_diazepam t1_2z_oxazepam fab_diazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t0.5(beta) | t1/2β | 3.2 | hr |
 | Oxazepam half-life | t1/2z | 5.7 | hr |
 | Oral bioavailability | Fab | 74-100% | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nordazepam/Nordazepam_Lscher1981_reference/Nordazepam_Lscher1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Findlay JW, Fowle AS, Butz RF, Jones EC, Weatherley BC, Welch RM et al. Comparat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_codeine tmax_codeine auc_codeine cl_codeine v_codeine tlag_codeine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (ng ml-1) | Cmax | 57.1 | ng ml-1 |
@@ -39,6 +41,8 @@ Findlay JW, Fowle AS, Butz RF, Jones EC, Weatherley BC, Welch RM et al. Comparat
 | clearance (CL/F) | CL | 1286 | ml min-1 |
 | mean volume of distribution | V | 6.0 | L/kg |
 | tlapo | tlag | 2.35 | (h) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_codeine/Codeine_Findlay1986_reference/Codeine_Findlay1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

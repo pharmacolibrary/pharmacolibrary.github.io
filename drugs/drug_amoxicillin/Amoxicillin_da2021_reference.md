@@ -31,6 +31,8 @@ da Silva Neto MJJ, MacKay G, Agaram R, MacLeod M, Watson DG, Thomson AH. Evaluat
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_amoxicillin v_amoxicillin ajbw_amoxicillin kabs_amoxicillin tlag_amoxicillin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θCL | CL | 3.22 | L/h | 7.0 |
@@ -38,6 +40,8 @@ da Silva Neto MJJ, MacKay G, Agaram R, MacLeod M, Watson DG, Thomson AH. Evaluat
 | θAJBW | θAJBW | 0.0449 |  |  |
 | ka (h−1) | kabs | 0.17 | h−1 |  |
 | tlag [h] | tlag | 0.125 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_da2021_reference/Amoxicillin_da2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,12 +32,16 @@ Hidiroglou M. Pharmacokinetic profile of plasma tocopherol following intramuscul
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_alpha_tocopherol t1_2z_alpha_tocopherol mrt_alpha_tocopherol auc_alpha_tocopherol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption rate constant, Ka1 | kabs | 0.29 | /h |
 | elimination half-life | t1/2z | 42.4 | /h |
 | mean residence time | MRT | 46 | h |
 | area under the curve | AUC | 290 | micrograms/h per ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tocopherol/Tocopherol_Hidiroglou1996_reference/Tocopherol_Hidiroglou1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

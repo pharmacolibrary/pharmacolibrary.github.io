@@ -30,12 +30,16 @@ Marouille AL, Petit E, Kaderbhaï C, Desmoulins I, Hennequin A, Mayeur D et al. 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_neutrophils_anc v_f_neutrophils_anc kabs_neutrophils_anc tlag_neutrophils_anc"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl/F (L/h) | CL/F | 57.13 | L/h |
 | V/F (L) | V/F | 1580 | L |
 | ka (h−1) | kabs | 0.187 | h−1 |
 | Tlag(h) (fix) | tlag | 0.658 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_palbociclib/Palbociclib_Marouille2021_final_final_population_pk_model_wi/Palbociclib_Marouille2021_final_final_population_pk_model_wi_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

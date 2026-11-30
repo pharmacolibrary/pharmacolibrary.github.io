@@ -33,6 +33,8 @@ Zou P, Atluri A, Chang P, Goedecke M, Leil TA. Population pharmacokinetics and p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_edoxaban kabs_edoxaban v1_f_edoxaban q_f_edoxaban v2_f_edoxaban ktr_edoxaban theta_q22_egfr_edoxaban"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Apparent clearance, CL/F (L/h) a | CL/F | 42.87 | L/h |
@@ -42,6 +44,8 @@ Zou P, Atluri A, Chang P, Goedecke M, Leil TA. Population pharmacokinetics and p
 | Apparent peripheral compartment volume, Vp/F (L) | V2/F | 343.5 | L |
 | Transit rate constant, Ktr (1/h) | ktr | 47.5 | 1/h |
 | theta_q22_egfr | theta_q22_egfr | 0.268 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_edoxaban/Edoxaban_Zou2025_reference/Edoxaban_Zou2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

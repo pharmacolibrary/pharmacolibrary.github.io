@@ -33,6 +33,8 @@ Kim G, Moon HK, Kim T, Yun SH, Yun HY, Hong JH et al. Safety Evaluation and Popu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_gba cmax_gba auclast_gba auc_gba cl_f_gba v_gba"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Half-life (h) | t1/2z | 1.012 | h |
@@ -41,6 +43,8 @@ Kim G, Moon HK, Kim T, Yun SH, Yun HY, Hong JH et al. Safety Evaluation and Popu
 | AUCinf (h × ng/mL) | AUC∞ | 156.5 | h × ng/mL |
 | CL/F (L/h) | CL/F | 141.7 | L/h |
 | Vd (h) | V | 1046 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_camostat/Camostat_Kim2023_reference/Camostat_Kim2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

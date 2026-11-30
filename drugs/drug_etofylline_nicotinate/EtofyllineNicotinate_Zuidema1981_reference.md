@@ -26,6 +26,8 @@ Zuidema J, Verhoeven J, Merkus FW. Pharmacokinetics of etofylline after intraven
 <figure class="pk-models-diagram"><img src="drugs/drug_etofylline_nicotinate/EtofyllineNicotinate_Zuidema1981_reference/EtofyllineNicotinate_Zuidema1981_reference.svg" alt="EtofyllineNicotinate_Zuidema1981_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kel_etofylline t1_2_etofylline v_etofylline cl_etofylline clr_etofylline fab_etofylline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | beta | kel | 0.175 | h(-1) |
@@ -34,6 +36,8 @@ Zuidema J, Verhoeven J, Merkus FW. Pharmacokinetics of etofylline after intraven
 | total body clearance | CL | 0.106 | l.kg(-1).h(-1) |
 | renal clearance | CLR | 0.017 | l.kg(-1).h(-1) |
 | bioavailability | Fab | 80 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etofylline_nicotinate/EtofyllineNicotinate_Zuidema1981_reference/EtofyllineNicotinate_Zuidema1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

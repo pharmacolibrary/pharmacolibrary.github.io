@@ -31,12 +31,16 @@ Luo X, Wang S, Li D, Wen J, Sun N, Fan G. Population pharmacokinetics of tigecyc
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tigecycline q2_tigecycline equation_variable_tigecycline v_tigecycline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Theta1 | CL | 8.75 | L/h |
 | Theta2 | Q2 | 54.7 | L/h |
 | Theta4 | equation variable | 0.0033 |  |
 | volume | V | 364.0 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tigecycline/Tigecycline_Luo2023_reference/Tigecycline_Luo2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

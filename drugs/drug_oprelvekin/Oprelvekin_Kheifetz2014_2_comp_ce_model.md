@@ -33,6 +33,8 @@ Kheifetz Y, Elishmereni M, Agur Z. Complex pattern of interleukin-11-induced inf
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_oprelvekin v1_oprelvekin q_oprelvekin v2_oprelvekin kabs_oprelvekin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL, l·h⁻¹ | CL | 14.7 | l·h⁻¹ |
@@ -40,6 +42,8 @@ Kheifetz Y, Elishmereni M, Agur Z. Complex pattern of interleukin-11-induced inf
 | Q, l·h⁻¹ | Q | 0.458 | l·h⁻¹ |
 | V₂, l | V2 | 10.9 | l |
 | ka (1/h) | kabs | 0.152 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_2_comp_ce_model/Oprelvekin_Kheifetz2014_2_comp_ce_model_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

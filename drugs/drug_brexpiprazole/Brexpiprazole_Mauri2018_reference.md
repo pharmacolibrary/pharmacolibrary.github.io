@@ -33,10 +33,14 @@ Mauri MC, Paletta S, Di Pace C, Reggiori A, Cirnigliaro G, Valli I et al. Clinic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_brexpiprazole v_brexpiprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean plasma clearance of RSP | CL | 5.4 | mL/min/kg |
 | volume of distribution | V | 1.1 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brexpiprazole/Brexpiprazole_Mauri2018_reference/Brexpiprazole_Mauri2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Bilal M, El Tabei L, Büsker S, Krauss C, Fuhr U, Taubert M. Clinical Pharmacoki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cefiderocol v1_cefiderocol q_cefiderocol v2_cefiderocol q3_cefiderocol v3_cefiderocol theta_v1_body_weight_cefiderocol theta_v1_albumin_cefiderocol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 4.04 | L/h |
@@ -43,6 +45,8 @@ Bilal M, El Tabei L, Büsker S, Krauss C, Fuhr U, Taubert M. Clinical Pharmacoki
 | V3 (L) | V3 | 0.798 | L |
 | theta_v1_body_weight | theta_v1_body_weight | 0.580 |  |
 | theta_v1_albumin | theta_v1_albumin | 0.617 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefiderocol/Cefiderocol_Bilal2021_final/Cefiderocol_Bilal2021_final_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

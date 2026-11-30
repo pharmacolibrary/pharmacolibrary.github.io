@@ -31,12 +31,16 @@ Gupta N, Wang X, Offman E, Prohn M, Narasimhan N, Kerstein D et al. Population P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_crizotinib v1_f_crizotinib v2_f_crizotinib q_f_crizotinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 10.6 | L/h |
 | V1/F | V1/F | 207.0 | L |
 | V2/F | V2/F | 114.0 | L |
 | Q1/F | Q/F | 12.6 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_crizotinib/Crizotinib_Gupta2021_reference/Crizotinib_Gupta2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

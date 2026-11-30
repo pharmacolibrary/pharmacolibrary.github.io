@@ -31,11 +31,15 @@ Gwilt PR, Pankaskie MC, Thornburg JE, Zustiak R, Shoenthal DR. Pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_methyprylon cl_f_methyprylon vss_methyprylon"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | half-life | t1/2z | 9.2 | h |
 | apparent clearance | CL/F | 11.91 | mL/h/kg |
 | apparent steady-state volume of distribution | Vss | 0.97 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methyprylon/Methyprylon_Gwilt1985_reference/Methyprylon_Gwilt1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

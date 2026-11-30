@@ -28,11 +28,15 @@ Struemper H, Chen C, Cai W. Population pharmacokinetics of belimumab following i
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_belimumab vss_belimumab cl_belimumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal half-life | t1/2z | 19.4 | days |
 | steady-state volume of distribution (Vss) | Vss | 5.29 | L |
 | CL | CL | 215 | mL/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_belimumab/Belimumab_Struemper2013_reference/Belimumab_Struemper2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

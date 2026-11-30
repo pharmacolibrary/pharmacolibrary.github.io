@@ -30,12 +30,16 @@ Czock D, Scholle C, Rasche FM, Schaarschmidt D, Keller F. Pharmacokinetics of va
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_ganciclovir cmax_ganciclovir tmax_ganciclovir t1_2z_ganciclovir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ganciclovir bioavailability | Fab | 60 |  |
 | maximum concentration [C(max)] | Cmax | 8.5 | microg/mL |
 | time to maximum concentration [T(max)] | tmax | 4.3 | hours |
 | t(1/2) | t1/2z | 68.1 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_valganciclovir/Valganciclovir_Czock2002_reference/Valganciclovir_Czock2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

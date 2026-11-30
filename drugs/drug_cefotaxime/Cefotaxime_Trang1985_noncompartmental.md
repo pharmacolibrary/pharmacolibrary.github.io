@@ -33,6 +33,8 @@ Trang JM, Jacobs RF, Kearns GL, Brown AL, Wells TG, Underwood FL et al. Cefotaxi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_cefotaxime t1_2z_cefotaxime vss_cefotaxime cl_cefotaxime clr_cefotaxime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean ± SDᵃ Kₑₗ or 1/MRT (1/h) | kel | 0.954 | 1/h |
@@ -40,6 +42,8 @@ Trang JM, Jacobs RF, Kearns GL, Brown AL, Wells TG, Underwood FL et al. Cefotaxi
 | Mean ± SDᵃ V or Vₛₛ (liter/kg) | Vss | 0.361 | liter/kg |
 | Mean ± SDᵃ CL (liter/h per kg) | CL | 0.289 | L/h/kg |
 | Mean ± SDᵃ CLᴿ (liter/h per kg) | CLR | 0.174 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefotaxime/Cefotaxime_Trang1985_noncompartmental/Cefotaxime_Trang1985_noncompartmental_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

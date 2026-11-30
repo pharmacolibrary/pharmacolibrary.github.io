@@ -30,6 +30,8 @@ Wang X, Mallikaarjun S, Gibiansky E. Population Pharmacokinetic Analysis of Dela
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_delamanid v2_f_delamanid q_f_delamanid v3_f_delamanid t1_2ka_delamanid tlag_delamanid f_1_pm_delamanid v_delamanid v3_delamanid fg_delamanid cl_delamanid theta_q49_pm_delamanid theta_tlag_pm_delamanid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (liters/h) | CL/F | 1 | liters/h |
@@ -45,6 +47,8 @@ Wang X, Mallikaarjun S, Gibiansky E. Population Pharmacokinetic Analysis of Dela
 | CL ALBϽ3.4 | CL | 17 | L/h |
 | theta_q49_pm | theta_q49_pm | 9 |  |
 | theta_tlag_pm | theta_tlag_pm | 10 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_delamanid/Delamanid_Wang2020_reference/Delamanid_Wang2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

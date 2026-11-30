@@ -33,10 +33,14 @@ Harrison SA, Mayo PR, Hobbs TM, Canizares C, Foster EP, Zhao C et al. Rencofilst
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_macrogol v1_f_macrogol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance after oral administration (CL/F) | CL/F | 4.3 | L/h |
 | volume central compartment after oral administration (VC/F) | V1/F | 202.1 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_macrogol/Macrogol_Harrison2022_reference/Macrogol_Harrison2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

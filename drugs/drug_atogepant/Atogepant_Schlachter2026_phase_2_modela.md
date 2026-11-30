@@ -33,6 +33,8 @@ Schlachter L, Stodtmann S, Voelkner A, Jonsson F, Lagraauw HM, Boinpally RR. Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_atogepant cl_f_atogepant v1_f_atogepant q_f_atogepant v2_atogepant q2_f_atogepant v3_f_atogepant tlag_atogepant theta_q87_weight_power_atogepant theta_kabs_weight_power_atogepant"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Absorption rate constant [ka (/h)] | kabs | 1.31 | 1/h |
@@ -45,6 +47,8 @@ Schlachter L, Stodtmann S, Voelkner A, Jonsson F, Lagraauw HM, Boinpally RR. Pop
 | Lag time [ALAG (h)] | tlag | 0.298 | h |
 | theta_q87_weight_power | theta_q87_weight_power | 0.163 |  |
 | theta_kabs_weight_power | theta_kabs_weight_power | -0.252 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atogepant/Atogepant_Schlachter2026_phase_2_modela/Atogepant_Schlachter2026_phase_2_modela_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

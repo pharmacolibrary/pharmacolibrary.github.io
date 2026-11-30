@@ -31,10 +31,14 @@ Doshi S, Gisleskog PO, Zhang Y, Zhu M, Oliner KS, Loh E et al. Rilotumumab expos
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kd_rilotumumab cl_pd_rilotumumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k d (per year per mg) | KD | 0.0527 | per year per mg |
 | k PD (per year) | CL_PD | 18.3 | per year |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_capecitabine/Capecitabine_Doshi2015_typical_value/Capecitabine_Doshi2015_typical_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

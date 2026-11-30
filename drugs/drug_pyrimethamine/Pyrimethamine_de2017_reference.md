@@ -32,6 +32,8 @@ de Kock M, Tarning J, Workman L, Nyunt MM, Adam I, Barnes KI et al. Pharmacokine
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_pyrimethamine cl_f_pyrimethamine v1_f_pyrimethamine kabs_pyrimethamine q2_f_pyrimethamine v2_f_pyrimethamine kp_pyrimethamine cl_ratio_pyrimethamine cl_pyrimethamine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | F | Fab | 1 |  |  |
@@ -43,6 +45,8 @@ de Kock M, Tarning J, Workman L, Nyunt MM, Adam I, Barnes KI et al. Pharmacokine
 | θRBC/PL [fraction of one] | Kp | 0.324 |  |  |
 | Change in CL when non‐pregnant [%] | CL_ratio | 21.2 |  |  |
 | Difference in clearance in Mozambique [%] | CL | -20.2 |  | 12.3 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pyrimethamine/Pyrimethamine_de2017_reference/Pyrimethamine_de2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

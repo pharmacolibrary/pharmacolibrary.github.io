@@ -29,6 +29,8 @@ Choi S, Jeon S, Han S. Population pharmacokinetic analysis of metformin administ
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_metformin v1_f_metformin q_f_metformin v2_f_metformin t1_2ka_metformin fab_metformin d1_metformin kabs_metformin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 76.7 | L/h |
@@ -39,6 +41,8 @@ Choi S, Jeon S, Han S. Population pharmacokinetic analysis of metformin administ
 | F1 | Fab | 0.289 |  |
 | D2 (1/h) | D1 | 4.49 | 1/h |
 | Ka (h -1 ) Absorption rate constant | kabs | 0.41 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Choi2018_reference/Metformin_Choi2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

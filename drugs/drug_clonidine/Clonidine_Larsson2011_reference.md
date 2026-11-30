@@ -31,6 +31,8 @@ Larsson P, Nordlinder A, Bergendahl HT, Lönnqvist PA, Eksborg S, Almenrader N e
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnorm_clonidine v1_clonidine q_clonidine v2_clonidine tlag_clonidine fab_clonidine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL std (lAEh per 70 kg) | CLnorm | 17.9 | L/h | 30.3 (None% RSE) |
@@ -39,6 +41,8 @@ Larsson P, Nordlinder A, Bergendahl HT, Lönnqvist PA, Eksborg S, Almenrader N e
 | V2 std (lAE70 kg )1 ) | V2 | 113 | L | 33.9 (None% RSE) |
 | Tlag | tlag | 0.148 | h | 91.2 (None% RSE) |
 | F with oral | Fab | 0.554 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clonidine/Clonidine_Larsson2011_reference/Clonidine_Larsson2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

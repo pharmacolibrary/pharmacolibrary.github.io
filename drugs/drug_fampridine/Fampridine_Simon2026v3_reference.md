@@ -31,11 +31,15 @@ Simon N, von Fabeck K. Residual Error Coding in NONMEM Can Mislead Diagnostic Re
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fampridine v_fampridine kabs_fampridine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | TVCL | CL | 5.0 | L/h |
 | TVV | V | 50.0 | L |
 | KA | kabs | 1.0 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fampridine/Fampridine_Simon2026v3_reference/Fampridine_Simon2026v3_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

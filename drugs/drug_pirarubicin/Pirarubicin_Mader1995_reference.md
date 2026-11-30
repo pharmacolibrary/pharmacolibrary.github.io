@@ -29,12 +29,16 @@ Mader RM, Zilg H, Schlappack O, Steger GG, Baur M, Greifenberg B et al. Pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_thp_adm_pirarubicin t1_2_thp_adm_pirarubicin_2 auc_dose_thp_adm_pirarubicin clnorm_thp_adm_pirarubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | half-life of the first disposition phase (t1/2 alpha) | t1/2α | 3.15 | min |
 | terminal elimination half-life (t1/2 gamma) | t1/2γ | 13.9 | h |
 | mean area under the curve (AUC) of THP-ADM | AUC/dose | 12.2 | ng h ml-1mg-1 m-2 |
 | mean plasma clearance | CLnorm | 86.9 | L/h/70 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pirarubicin/Pirarubicin_Mader1995_reference/Pirarubicin_Mader1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

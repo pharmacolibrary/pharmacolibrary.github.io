@@ -31,10 +31,14 @@ Watt KM, Hornik CP, Balevic SJ, Mundakel G, Cotten CM, Harper B et al. Pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ticarcillin kabs_ticarcillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 0.05 | L/kg/h |
 | absorption rate constant (K a) | kabs | 0.781 | hour−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ticarcillin/Ticarcillin_Watt2019_reference/Ticarcillin_Watt2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -35,6 +35,8 @@ Eichler F, Poźniak B, Machnik M, Schenk I, Wingender A, Baudisch N et al. Pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_cannabidiol v1_f_cannabidiol q_cannabidiol v2_f_cannabidiol q3_cannabidiol v3_f_cannabidiol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl/F (L/h/kg) | CL/F | 10.75 | L/h/kg |
@@ -43,6 +45,8 @@ Eichler F, Poźniak B, Machnik M, Schenk I, Wingender A, Baudisch N et al. Pharm
 | V2/F (L/kg) | V2/F | 313.17 | L/kg |
 | Q3 (L/h/kg) | Q3 | 38.23 | L/h/kg |
 | V3/F (L/kg) | V3/F | 241.98 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cannabidiol/Cannabidiol_Eichler2023_population_value/Cannabidiol_Eichler2023_population_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

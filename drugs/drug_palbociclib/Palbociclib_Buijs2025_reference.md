@@ -30,12 +30,16 @@ Buijs SM, Mohmaed Ali MI, Oomen-de Hoop E, Braal CL, Wortelboer N, van Ommen-Nij
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="p_for_trend_palbociclib cl_palbociclib v1_palbociclib v2_palbociclib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | p_for_trend | p_for_trend | 0.88 |  |
 | CL | CL | 62.6 | l/h |
 | V1 | V1 | 2370 | l |
 | V2 | V2 | 682 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_palbociclib/Palbociclib_Buijs2025_reference/Palbociclib_Buijs2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

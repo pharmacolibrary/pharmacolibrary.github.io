@@ -31,11 +31,15 @@ Li Q, Wang K, Shi HY, Wu YE, Zhou Y, Kan M et al. Developmental Pharmacogenetics
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_montelukast cyp2c8_1b_g_271cgt_a_montelukast slco2b1_c_935ggt_a_montelukast"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Montelukast clearance (L/h) | CL | 0.83 | L/h |
 | cyp2c8_1b_g._271cgt_a | cyp2c8_1b_g._271cgt_a | 46 |  |
 | slco2b1_c.935ggt_a | slco2b1_c.935ggt_a | 21 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_montelukast/Montelukast_Li2019_reference/Montelukast_Li2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

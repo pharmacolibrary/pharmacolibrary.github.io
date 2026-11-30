@@ -33,11 +33,15 @@ Sullivan J, Blea J, McKemie DS, Kass PH, Knych HK. Pharmacokinetics and Anti-Inf
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_betamethasone tmax_betamethasone t1_2z_betamethasone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 6.43 | ng/mL |
 | Tmax | tmax | 0.75 | h |
 | terminal half-life | t1/2z | 30.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_betamethasone/Betamethasone_Sullivan2026_reference/Betamethasone_Sullivan2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

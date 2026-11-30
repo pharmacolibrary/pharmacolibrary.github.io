@@ -31,11 +31,15 @@ Klein P, Aungaroon G, Biton V, Liow KK, Phillips S, Wychowski T et al. Pharmacok
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_brivaracetam v_brivaracetam kabs_brivaracetam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 8.23 | L/h |
 | V (derived from CL·t½/ln2) | V | 1.5317 | L |
 | absorption rate constant for the slow absorption component | kabs | 5.37 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brivaracetam/Brivaracetam_Klein2026_reference/Brivaracetam_Klein2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

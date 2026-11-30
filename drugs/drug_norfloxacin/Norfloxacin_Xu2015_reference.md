@@ -31,6 +31,8 @@ Xu N, Ai X, Liu Y, Yang Q. Comparative pharmacokinetics of norfloxacin nicotinat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_norfloxacin_nicotinate t1_2_norfloxacin_nicotinate_2 cmax_norfloxacin_nicotinate tmax_norfloxacin_nicotinate auc_norfloxacin_nicotinate cl_norfloxacin_nicotinate v_norfloxacin_nicotinate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | distribution half-life (t1/2α ) | t1/2α | 1.58 | h |
@@ -40,6 +42,8 @@ Xu N, Ai X, Liu Y, Yang Q. Comparative pharmacokinetics of norfloxacin nicotinat
 | area under the concentration-time curve (AUC) | AUC | 103072.36 | h·μg/L |
 | CL | CL | 0.19 | L/h/kg |
 | Vd(area) | V | 2.36 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_norfloxacin/Norfloxacin_Xu2015_reference/Norfloxacin_Xu2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

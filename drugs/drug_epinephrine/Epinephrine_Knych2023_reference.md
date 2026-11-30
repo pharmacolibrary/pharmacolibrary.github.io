@@ -30,12 +30,16 @@ Knych HK, Katzman S, McKemie DS, Arthur RM, Blea J. Pharmacokinetics and metabol
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_epinephrine v_epinephrine v2_epinephrine kabs_epinephrine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | tvCl (mL/min) | CL | 15.0 | mL/min |
 | tvV (L) | V | 410.4 | L |
 | tvV2 (L) | V2 | 1579.7 | L |
 | tvKa (1/h) | kabs | 1.92 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_epinephrine/Epinephrine_Knych2023_reference/Epinephrine_Knych2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

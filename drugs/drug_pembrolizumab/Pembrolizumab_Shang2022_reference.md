@@ -30,12 +30,16 @@ Shang J, Huang L, Huang J, Ren X, Liu Y, Feng Y. Population pharmacokinetic mode
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_pembrolizumab v2_pembrolizumab vc_pembrolizumab cl_pembrolizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Q (L/Day) | Q | 0.795 | L/Day |
 | VP(L) | V2 | 4.06 | L |
 | VC | VC | 3.48 | L |
 | CL | CL | 0.22 | L/Day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pembrolizumab/Pembrolizumab_Shang2022_reference/Pembrolizumab_Shang2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

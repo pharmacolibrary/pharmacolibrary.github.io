@@ -31,10 +31,14 @@ Ji SH, Huh KY, Oh J, Jeong HJ, Jang YE, Kim EH et al. Conventional reversal of r
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sugammadex v_sugammadex"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 0.07 | L/min |
 | volume of distribution | V | 8.8 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sugammadex/Sugammadex_Ji2023v2_reference/Sugammadex_Ji2023v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

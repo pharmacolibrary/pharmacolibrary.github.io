@@ -31,11 +31,15 @@ Bailey JM, Lu W, Levy JH, Ramsay JG, Shore-Lesserson L, Prielipp RC et al. Clevi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_clevidipine cl_clevidipine t1_2z_clevidipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution | V | 32.4 | l |
 | clearance | CL | 4.3 | l/min |
 | half-life | t1/2z | 0.6 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clevidipine/Clevidipine_Bailey2002_reference/Clevidipine_Bailey2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -27,11 +27,15 @@ Kolowrat S, Riley C, Lam K, Thomson L, Stickle DF, Kraft WK. Real-World Impact o
 <figure class="pk-models-diagram"><img src="drugs/drug_amiodarone/Amiodarone_Kolowrat2025_reference/Amiodarone_Kolowrat2025_reference.svg" alt="Amiodarone_Kolowrat2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_amiodarone v_f_amiodarone kabs_amiodarone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 1.32 | L/h |
 | V/F (L) | V/F | 43.45 | L |
 | K a (h−1) | kabs | 0.82 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amiodarone/Amiodarone_Kolowrat2025_reference/Amiodarone_Kolowrat2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

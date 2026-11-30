@@ -31,12 +31,16 @@ Corvaisier S, Charpiat B, Mounier C, Wallon M, Leboucher G, Al Kurdi M et al. Po
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_sulfadoxine_pyrimethamine v_sulfadoxine_pyrimethamine kel_sulfadoxine_pyrimethamine t1_2z_sulfadoxine_pyrimethamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean absorption rate constants | kabs | 0.915 | h(-1) |
 | volumes of distribution | V | 4.379 | liters/kg |
 | elimination rate constants | kel | 0.00839 | h(-1) |
 | half-lives | t1/2z | 5.5 | days |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulfadoxine/Sulfadoxine_Corvaisier2004_reference/Sulfadoxine_Corvaisier2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

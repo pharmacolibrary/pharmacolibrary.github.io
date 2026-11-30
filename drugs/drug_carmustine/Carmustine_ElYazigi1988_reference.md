@@ -31,11 +31,15 @@ El-Yazigi A, Martin CR. Capillary gas chromatography and thermionic N-P-specific
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_bcnu kel_bcnu cl_bcnu"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | alpha | λ1 | 2.898 | hr-1 |
 | beta | kel | 0.1228 | hr-1 |
 | total-body clearance | CL | 7.211 | liters/hr.kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carmustine/Carmustine_ElYazigi1988_reference/Carmustine_ElYazigi1988_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

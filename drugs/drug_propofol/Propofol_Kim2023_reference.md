@@ -29,6 +29,8 @@ Kim KM, Choi BM, Noh GJ. Population pharmacokinetic and pharmacodynamic model of
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_propofol v2_propofol v3_propofol cl_propofol q_propofol t1_2_propofol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1 | V1 | 8.36 | L |
@@ -37,6 +39,8 @@ Kim KM, Choi BM, Noh GJ. Population pharmacokinetic and pharmacodynamic model of
 | Cl | CL | 1.26 | L/min |
 | Q1 | Q | 0.917 | L/min |
 | γ | t1/2γ | 2.89 | /min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_propofol/Propofol_Kim2023_reference/Propofol_Kim2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

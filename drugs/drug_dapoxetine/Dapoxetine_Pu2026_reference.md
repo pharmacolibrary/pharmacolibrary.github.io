@@ -31,6 +31,8 @@ Pu L, Wu T, Bai F, Lu H, Wang Y, Gao Y et al. Population Pharmacokinetics of Dap
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_dapoxetine q_f_dapoxetine v1_f_dapoxetine v2_f_dapoxetine tlag_dapoxetine kabs_dapoxetine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 37.8 | L/h |
@@ -39,6 +41,8 @@ Pu L, Wu T, Bai F, Lu H, Wang Y, Gao Y et al. Population Pharmacokinetics of Dap
 | Vp/F | V2/F | 191.7 | L |
 | Tlag | tlag | 0.68 | h |
 | ka | kabs | 1.29 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dapoxetine/Dapoxetine_Pu2026_reference/Dapoxetine_Pu2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

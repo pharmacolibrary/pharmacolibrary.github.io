@@ -31,6 +31,8 @@ Klünder B, Mittapalli RK, Mohamed MF, Friedel A, Noertersheuser P, Othman AA. P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_upadacitinib v1_f_upadacitinib q_f_upadacitinib v2_f_upadacitinib kabs_upadacitinib tlag_upadacitinib auc_ext_upadacitinib d1_upadacitinib cl_ratio_upadacitinib km_upadacitinib theta_cl_f_creatinine_power_upadacitinib theta_q319_weight_power_upadacitinib theta_q319_weight_power_upadacitinib_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 40.9 | L/h |
@@ -46,6 +48,8 @@ Klünder B, Mittapalli RK, Mohamed MF, Friedel A, Noertersheuser P, Othman AA. P
 | theta_cl_f_creatinine_power | theta_cl_f_creatinine_power | 0.256 |  |
 | theta_q319_weight_power | theta_q319_weight_power | 0.804 |  |
 | theta_q319_weight_power | theta_q319_weight_power | 0.132 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_upadacitinib/Upadacitinib_Klnder2019_reference/Upadacitinib_Klnder2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

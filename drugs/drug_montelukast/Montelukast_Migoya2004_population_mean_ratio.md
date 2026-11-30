@@ -31,9 +31,13 @@ Migoya E, Kearns GL, Hartford A, Zhao J, van Adelsberg J, Tozzi CA et al. Pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_montelukast"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F for montelukast clearance in pediatric patients | CL | 20.7 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_montelukast/Montelukast_Migoya2004_population_mean_ratio/Montelukast_Migoya2004_population_mean_ratio_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

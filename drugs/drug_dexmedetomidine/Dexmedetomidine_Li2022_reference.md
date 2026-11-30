@@ -29,6 +29,8 @@ Li BL, Guan YP, Yuen VM, Wei W, Huang M, Zhang MZ et al. Population Pharmacokine
 <figure class="pk-models-diagram"><img src="drugs/drug_dexmedetomidine/Dexmedetomidine_Li2022_reference/Dexmedetomidine_Li2022_reference.svg" alt="Dexmedetomidine_Li2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_dexmedetomidine v1_f_dexmedetomidine q_f_dexmedetomidine v2_f_dexmedetomidine kabs_dexmedetomidine tlag_dexmedetomidine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h/[WT/70]^0.75)† | CL/F | 52.2 | L/h | 42.7 (None% RSE) |
@@ -37,6 +39,8 @@ Li BL, Guan YP, Yuen VM, Wei W, Huang M, Zhang MZ et al. Population Pharmacokine
 | V2/F (L/[WT/70]) | V2/F | 70.2 | L | 27.3 (None% RSE) |
 | Ka (h−1) | kabs | 1.5 | h−1 | 59.2 (None% RSE) |
 | TIag (h) | tlag | 0.03 | h | 36.0 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexmedetomidine/Dexmedetomidine_Li2022_reference/Dexmedetomidine_Li2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

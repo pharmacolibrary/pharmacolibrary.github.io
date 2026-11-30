@@ -31,6 +31,8 @@ Auler Júnior JO, Espada EB, Crivelli E, Quintavalle TB, Kurata A, Stolf NA et a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_diclofenac tmax_diclofenac auct_diclofenac 1_diclofenac k12_diclofenac k21_diclofenac v_diclofenac kel_diclofenac t1_2_diclofenac cl_diclofenac kabs_diclofenac tlag_diclofenac"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CMAX (ng/ml) | Cmax | 1811 | ng/ml |
@@ -45,6 +47,8 @@ Auler Júnior JO, Espada EB, Crivelli E, Quintavalle TB, Kurata A, Stolf NA et a
 | CLT (ml min-1 kg-1) | CL | 5.03 | ml min-1 kg-1 |
 | k a (h À1 ) | kabs | 0.94 | h À1 |
 | Lag time 1 | tlag | 0.0 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diclofenac/Diclofenac_Auler1997_control/Diclofenac_Auler1997_control_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,12 +33,16 @@ Grimm HP, Schumacher V, Schäfer M, Imhof-Jung S, Freskgård PO, Brady K et al. 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sodium_nitrite v1_sodium_nitrite v2_sodium_nitrite q_sodium_nitrite"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (Trontinemab, Cynomolgus monkey) | CL | 1.01 | mL/h/kg |
 | Vcen (Trontinemab, Cynomolgus monkey) | V1 | 45.4 | mL/kg |
 | Vper (Trontinemab, Cynomolgus monkey) | V2 | 63.2 | mL/kg |
 | Q (Trontinemab, Cynomolgus monkey) | Q | 0.746 | mL/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_nitrite/SodiumNitrite_Grimm2023_reference/SodiumNitrite_Grimm2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

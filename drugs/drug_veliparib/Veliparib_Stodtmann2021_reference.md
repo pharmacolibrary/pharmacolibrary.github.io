@@ -31,6 +31,8 @@ Stodtmann S, Nuthalapati S, Eckert D, Kasichayanula S, Joshi R, Bach BA et al. A
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_veliparib v_f_veliparib kabs_veliparib albumin_on_cl_f_veliparib creatinine_clearance_on_cl_f_veliparib strong_inhibitors_of_cyp2d6_on_cl_f_veliparib albumin_on_vc_f_veliparib body_weight_on_vc_f_veliparib theta_kabs_fed_veliparib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/day) | CL/F | 479 | L/day |
@@ -42,6 +44,8 @@ Stodtmann S, Nuthalapati S, Eckert D, Kasichayanula S, Joshi R, Bach BA et al. A
 | albumin_on_vc_f | albumin_on_vc_f | 0.260 |  |
 | body_weight_on_vc_f | body_weight_on_vc_f | 0.505 |  |
 | theta_kabs_fed | theta_kabs_fed | 0.356 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_veliparib/Veliparib_Stodtmann2021_reference/Veliparib_Stodtmann2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Simpson JA, Hughes D, Manyando C, Bojang K, Aarons L, Winstanley P et al. Popula
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_chlorproguanil cl_f_chlorproguanil q_f_chlorproguanil v1_f_chlorproguanil v2_f_chlorproguanil auc_chlorproguanil t1_2z_chlorproguanil v_f_dapsone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k a (h -1 ) | kabs | 0.09 | h -1 |
@@ -43,6 +45,8 @@ Simpson JA, Hughes D, Manyando C, Bojang K, Aarons L, Winstanley P et al. Popula
 | AUC (ng ml -1 h -1 ) = | AUC | 3105 |  |
 | t 1/2 elim (h) | t1/2z | 34.7 | h |
 | V/F (l) | V/F | 76.96 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dapsone/Dapsone_Simpson2006v2_reference/Dapsone_Simpson2006v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

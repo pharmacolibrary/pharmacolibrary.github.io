@@ -37,6 +37,8 @@ Ström L, Dalin F, Domberg M, Stenlund C, Bondesson U, Hedeland M et al. Topical
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_atropine v2_atropine cl_atropine q_atropine fab_atropine kabs_atropine t1_2ka_atropine t1_2_atropine t1_2_atropine_2 vss_atropine mrt_atropine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | tvVc | V1 | 0.646 | L/kg | 28.03 |
@@ -50,6 +52,8 @@ Ström L, Dalin F, Domberg M, Stenlund C, Bondesson U, Hedeland M et al. Topical
 | Half-life_alpha (initial phase) | t1/2α | 0.077 | h | 20.77 |
 | Vss (steady-state volume of distribution) | Vss | 1.747 | L/kg | 15.99 |
 | MRT (Mean residence time (IV) | MRT | 0.884 | h | 16.16 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atropine/Atropine_Strm2021_reference/Atropine_Strm2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

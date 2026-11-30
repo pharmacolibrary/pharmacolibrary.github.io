@@ -31,10 +31,14 @@ Ferguson-Sells L, Velez de Mendizabal N, Li B, Small D. Population Pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_bosentan v_f_bosentan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean CL/F | CL/F | 3.4 | L/h |
 | mean V/F | V/F | 77.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bosentan/Bosentan_FergusonSells2022_reference/Bosentan_FergusonSells2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

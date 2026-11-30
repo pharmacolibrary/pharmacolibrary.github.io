@@ -33,10 +33,14 @@ Chen JC, Yang F, Li GH, Duan MH, Li ZE, Dai Y et al. Pharmacokinetics of Danoflo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_escherichia_coli v_escherichia_coli"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl | CL | 446.86 | mL/h/kg |
 | VZ | V | 6590.63 | mL/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_escherichia_coli/EscherichiaColi_Chen2023_reference/EscherichiaColi_Chen2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

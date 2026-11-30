@@ -31,6 +31,8 @@ van den Berg SPH, Toorop AA, Hooijberg F, Wolbink G, Voelkner NMF, Gelissen LMY 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_natalizumab v1_natalizumab v2_natalizumab q_natalizumab vmax_natalizumab km_natalizumab theta_q319_wt_natalizumab theta_q319_wt_natalizumab_2 kabs_natalizumab tlag_natalizumab"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Clearance (CL, L/d) | CL | 0.164 | L/d | 22.8 (16.6% RSE) |
@@ -43,6 +45,8 @@ van den Berg SPH, Toorop AA, Hooijberg F, Wolbink G, Voelkner NMF, Gelissen LMY 
 | theta_q319_wt | theta_q319_wt | 0.26 |  |  |
 | absorption rate constant of the SC formulation | kabs | 0.213 | /day |  |
 | Lag | tlag | 2.61 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_natalizumab/Natalizumab_van2025_reference/Natalizumab_van2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

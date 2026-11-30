@@ -27,11 +27,15 @@ Chamberlain JM, Capparelli EV, Brown KM, Vance CW, Lillis K, Mahajan P et al. Ph
 <figure class="pk-models-diagram"><img src="drugs/drug_lorazepam/Lorazepam_Chamberlain2012_reference/Lorazepam_Chamberlain2012_reference.svg" alt="Lorazepam_Chamberlain2012_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_lorazepam t1_2z_lorazepam v_lorazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 1.2 | mL/min/kg |
 | half-life | t1/2z | 16.8 | hours |
 | volume of distribution | V | 1.5 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lorazepam/Lorazepam_Chamberlain2012_reference/Lorazepam_Chamberlain2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

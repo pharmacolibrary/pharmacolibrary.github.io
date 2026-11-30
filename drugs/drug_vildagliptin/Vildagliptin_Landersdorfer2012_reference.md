@@ -29,11 +29,15 @@ Landersdorfer CB, He YL, Jusko WJ. Mechanism-based population pharmacokinetic mo
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_vildagliptin v1_vildagliptin t1_2z_vildagliptin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | non-saturable clearance | CL | 36 | l h−1 |
 | central volume of distribution | V1 | 22 | l |
 | half-life of hydrolysis | t1/2z | 6.3 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vildagliptin/Vildagliptin_Landersdorfer2012_reference/Vildagliptin_Landersdorfer2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

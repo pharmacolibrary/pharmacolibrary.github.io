@@ -27,12 +27,16 @@ Brossard P. Emapalumab in Patients With Macrophage Activation Syndrome Associate
 <figure class="pk-models-diagram"><img src="drugs/drug_emapalumab/Emapalumab_Brossard2025_reference/Emapalumab_Brossard2025_reference.svg" alt="Emapalumab_Brossard2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_emapalumab v1_emapalumab v2_emapalumab q_emapalumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLL Typical value, L/h | CL | 0.0143 | L/h |
 | V1 Typical value, L | V1 | 3.08 | L |
 | V2 Typical value, L | V2 | 4.28 | L |
 | Q Typical value, L/h | Q | 0.105 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_emapalumab/Emapalumab_Brossard2025_reference/Emapalumab_Brossard2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

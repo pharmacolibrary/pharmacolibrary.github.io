@@ -30,6 +30,8 @@ Qi Y, Chan ML, Mould DR, Larimore K, Fisheleva E, Cherukuri A et al. Development
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_vosoritide v_f_vosoritide kabs_vosoritide 2_vosoritide theta_cl_f_weight_vosoritide theta_v_f_weight_vosoritide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 47.47 | L/h |
@@ -38,6 +40,8 @@ Qi Y, Chan ML, Mould DR, Larimore K, Fisheleva E, Cherukuri A et al. Development
 | Ka2 (1/h) | λ2 | 0.06 | units |
 | theta_cl_f_weight | theta_cl_f_weight | 0.356 |  |
 | theta_v_f_weight | theta_v_f_weight | 1.09 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vosoritide/Vosoritide_Qi2024_typical_value/Vosoritide_Qi2024_typical_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

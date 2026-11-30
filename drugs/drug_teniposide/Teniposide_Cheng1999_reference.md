@@ -28,12 +28,16 @@ Cheng A, Peng Z, Hong Z. [A pharmacokinetic study of teniposide in intraperitone
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_ratio_teniposide auc_ratio_teniposide t1_2_teniposide cl_teniposide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ratio of Cmax between peritoneal fluid and plasma | Cmax_ratio | 13.46 |  |
 | ratio of AUC between peritoneal fluid and plasma | AUC ratio | 7.65 |  |
 | elimination half-lives (T1/2 beta) in the peritoneum | t1/2β | 5.28 | hours |
 | a lower etoposide clearance (3.92 | CL | 3.92 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_teniposide/Teniposide_Cheng1999_reference/Teniposide_Cheng1999_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Kaka JS, Hayton WL. Pharmacokinetics of ketamine and two metabolites in the dog.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_ketamine t1_2_ketamine_2 cl_ketamine fu_ketamine v_ketamine kabs_ketamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t 1/2)alpha | t1/2α | 1.95 | min |
@@ -39,6 +41,8 @@ Kaka JS, Hayton WL. Pharmacokinetics of ketamine and two metabolites in the dog.
 | Plasma protein binding | fu | 53.5 | % |
 | V (idarucizumab) | V | 6.47 | L |
 | MET absorption rate in rats (ka) | kabs | 0.66 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketamine/Ketamine_Kaka1980_reference/Ketamine_Kaka1980_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

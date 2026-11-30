@@ -35,6 +35,8 @@ Meredith PA, Elliott HL, Reid JL, Francis RJ. The pharmacokinetics and angiotens
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_cilazaprilat kabs_cilazaprilat equation_variable_cilazaprilat v_f_cilazaprilat t1_2z_cilazaprilat clm_f_cilazaprilat ct_cilazaprilat"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Fitted coefficients: ke (h-1) | kel | 0.60 | h-1 |
@@ -44,6 +46,8 @@ Meredith PA, Elliott HL, Reid JL, Francis RJ. The pharmacokinetics and angiotens
 | Derived parameters: t1/2 (h) | t1/2z | 1.4 | h |
 | Derived parameters: CL/F (initial) (l h-1) | CLm/F | 16.0 | l h-1 |
 | Derived parameters: Ct,90 (ng ml-1) | Ct | 3.0 | ng ml-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cilazapril/Cilazapril_Meredith1989_reference/Cilazapril_Meredith1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,10 +29,14 @@ Zhou H, Chen TL, Marino M, Lau H, Miller T, Kalafsky G et al. Population PK and 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tau_interdialytic_octreotide kabs_octreotide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | tau | tau_interdialytic | 1680 | h |
 | ka | kabs | 1.0 | hr-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_octreotide/Octreotide_Zhou2000_reference/Octreotide_Zhou2000_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

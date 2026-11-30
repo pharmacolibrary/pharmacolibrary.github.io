@@ -28,9 +28,13 @@ Bellanti F, Del Vecchio GC, Putti MC, Maggio A, Filosa A, Cosmi C et al. Populat
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_deferiprone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | median (5-95th quantiles) AUC | AUC | 340.6 | μmol l-1 h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_deferiprone/Deferiprone_Bellanti2017_reference/Deferiprone_Bellanti2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

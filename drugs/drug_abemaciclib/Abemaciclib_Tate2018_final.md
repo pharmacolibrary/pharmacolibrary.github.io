@@ -30,6 +30,8 @@ Tate SC, Sykes AK, Kulanthaivel P, Chan EM, Turner PK, Cronier DM. A Population 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="frel_abemaciclib kabs_abemaciclib kel_abemaciclib cl_f_abemaciclib v_f_abemaciclib theta_frel_albumin_abemaciclib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F rel,i | Frel | 1 | %SEE [%ηS] |
@@ -38,6 +40,8 @@ Tate SC, Sykes AK, Kulanthaivel P, Chan EM, Turner PK, Cronier DM. A Population 
 | CL/F (L/h) | CL/F | 35.9 | L/h |
 | V d/F (L) | V/F | 1050 | L |
 | theta_frel_albumin | theta_frel_albumin | -1.32 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abemaciclib/Abemaciclib_Tate2018_final/Abemaciclib_Tate2018_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

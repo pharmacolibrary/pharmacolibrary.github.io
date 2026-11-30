@@ -33,6 +33,8 @@ Puszkiel A, Dalenc F, Tafzi N, Marquet P, Debled M, Jacot W et al. Identificatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_letrozole v_f_letrozole cl_f_letrozole effect_of_cyp2a6_sm_on_letrozole effect_of_missing_cyp2a6_letrozole theta_q22_cyp2a6_letrozole"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | k a (h -1 ) | kabs | 2.12 | h -1 | 55 |
@@ -41,6 +43,8 @@ Puszkiel A, Dalenc F, Tafzi N, Marquet P, Debled M, Jacot W et al. Identificatio
 | effect_of_cyp2a6_sm_on | effect_of_cyp2a6_sm_on | 0.54 |  |  |
 | effect_of_missing_cyp2a6 | effect_of_missing_cyp2a6 | 0.85 |  |  |
 | theta_q22_cyp2a6 | theta_q22_cyp2a6 | 0.79 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_letrozole/Letrozole_Puszkiel2024_reference/Letrozole_Puszkiel2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

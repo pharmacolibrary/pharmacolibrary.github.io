@@ -29,10 +29,14 @@ Bragg P, Zwass MS, Lau M, Fisher DM. Opioid pharmacodynamics in neonatal dogs: d
 <figure class="pk-models-diagram"><img src="drugs/drug_morphine/Morphine_Bragg1995_reference/Morphine_Bragg1995_reference.svg" alt="Morphine_Bragg1995_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_morphine v1_morphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl, ml·kg-1·min-1 | CL | 80.4 | ml·kg-1·min-1 |
 | V1, ml/kg | V1 | 243 | ml/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_morphine/Morphine_Bragg1995_reference/Morphine_Bragg1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

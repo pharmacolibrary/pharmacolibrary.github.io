@@ -29,12 +29,16 @@ Agoram B, Heatherington AC, Gastonguay MR. Development and evaluation of a popul
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_darbepoetin_alfa vss_darbepoetin_alfa fab_darbepoetin_alfa v_darbepoetin_alfa"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 2010 | mL/day |
 | steady-state volume of distribution | Vss | 3390 | mL |
 | bioavailability | Fab | 44.3 | % |
 | Vz (L) | V | 16.23 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_darbepoetin_alfa/DarbepoetinAlfa_Agoram2006_reference/DarbepoetinAlfa_Agoram2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

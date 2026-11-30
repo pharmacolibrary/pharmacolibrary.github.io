@@ -30,11 +30,15 @@ Munkholm P, Hey H, Rasmussen SN, Johansen PB. Antibiotic activity in serum follo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_fusidic_acid css_fusidic_acid cl_fusidic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | peak concentrations | Cmax | 30 | micrograms/ml |
 | trough concentration at steady state | Css | 8.4 | micrograms/ml |
 | total clearances of antibiotic activity | CL | 2.0 | l/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fusidic_acid/FusidicAcid_Munkholm1994_reference/FusidicAcid_Munkholm1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

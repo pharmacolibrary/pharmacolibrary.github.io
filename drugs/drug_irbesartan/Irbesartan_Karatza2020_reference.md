@@ -27,6 +27,8 @@ Karatza E, Karalis V. Delay differential equations for the description of Irbesa
 <figure class="pk-models-diagram"><img src="drugs/drug_irbesartan/Irbesartan_Karatza2020_reference/Irbesartan_Karatza2020_reference.svg" alt="Irbesartan_Karatza2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_irbesartan v1_f_irbesartan v2_f_irbesartan cl_f_irbesartan q_f_irbesartan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka | kabs | 0.304 | h-1 |
@@ -34,6 +36,8 @@ Karatza E, Karalis V. Delay differential equations for the description of Irbesa
 | V2/F | V2/F | 85.8 | L |
 | CL/F | CL/F | 13.5 | L/h |
 | Q/F | Q/F | 17.7 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_irbesartan/Irbesartan_Karatza2020_reference/Irbesartan_Karatza2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Barranco-Garduño LM, Buendía-Roldan I, Rodriguez JJ, González-Ramírez R, Cer
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_pirfenidone d1_pirfenidone"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | THETA (4) | equation variable | 0.26 |  | 31.23 |
 | THETA (7) | D1 | 0.02 | h | 27.53 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pirfenidone/Pirfenidone_BarrancoGarduo2020_reference/Pirfenidone_BarrancoGarduo2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

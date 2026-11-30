@@ -31,11 +31,15 @@ Guan XF, Li DY, Yin WJ, Ding JJ, Zhou LY, Wang JL et al. Population Pharmacokine
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_diltiazem v_f_diltiazem cl_f_diltiazem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The absorption rate constant (K a) | kabs | 1.96 | /h |
 | V/F | V/F | 3550 | L |
 | apparent oral clearance (CL/F) | CL/F | 92.4 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diltiazem/Diltiazem_Guan2018_reference/Diltiazem_Guan2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,10 +33,14 @@ Bao SS, Tang PF, Gao NY, Xiao ZX, Qian JC, Zheng L et al. Effect of apatinib on 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tramadol v_f_tramadol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLz/F (L/h/kg) | CL/F | 28.327 | L/h/kg |
 | Vz/F (L/kg) | V/F | 9.824 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tramadol/Tramadol_Bao2023_reference/Tramadol_Bao2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

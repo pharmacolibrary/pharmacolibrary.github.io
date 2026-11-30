@@ -30,6 +30,8 @@ Gibiansky E, Gibiansky L, Carlile DJ, Jamois C, Buchheit V, Frey N. Population P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_obinutuzumab clint_obinutuzumab v1_obinutuzumab v2_obinutuzumab q_obinutuzumab theta_cl_sex_clt_obinutuzumab theta_clint_sex_clint_obinutuzumab theta_cl_wt_power_obinutuzumab theta_v1_sex_v1_obinutuzumab theta_v1_wt_v1_obinutuzumab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CLt (L/day) | CL | 0.196 | L/day | 0.231 |  |
@@ -42,6 +44,8 @@ Gibiansky E, Gibiansky L, Carlile DJ, Jamois C, Buchheit V, Frey N. Population P
 | theta_cl_wt_power | theta_cl_wt_power | 0.437 |  | 0.615 |  |
 | theta_v1_sex_v1 | theta_v1_sex_v1 | 1.14 |  | 1.18 |  |
 | theta_v1_wt_v1 | theta_v1_wt_v1 | 0.293 |  | 0.383 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_obinutuzumab/Obinutuzumab_Gibiansky2014_reference/Obinutuzumab_Gibiansky2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

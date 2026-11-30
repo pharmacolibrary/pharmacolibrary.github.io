@@ -33,6 +33,8 @@ Zuo P, Collins J, Okour M, Barth A, Shortino D, Yates P et al. Population Pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_zanamivir v1_zanamivir q_zanamivir v2_zanamivir theta_cl_crcl_power_zanamivir theta_cl_crcl_power_zanamivir_2 theta_q312_wt_power_zanamivir theta_q900_wt_power_zanamivir"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL, L/hour | CL | 6.83 | L/hour | 3.12 (None% RSE) |
@@ -43,6 +45,8 @@ Zuo P, Collins J, Okour M, Barth A, Shortino D, Yates P et al. Population Pharma
 | theta_cl_crcl_power | theta_cl_crcl_power | 0.00923 |  |  |
 | theta_q312_wt_power | theta_q312_wt_power | 0.712 |  |  |
 | theta_q900_wt_power | theta_q900_wt_power | 0.659 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zanamivir/Zanamivir_Zuo2020_final/Zanamivir_Zuo2020_final_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

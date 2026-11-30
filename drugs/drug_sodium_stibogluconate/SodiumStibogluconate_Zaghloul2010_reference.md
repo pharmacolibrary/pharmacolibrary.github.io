@@ -31,11 +31,15 @@ Zaghloul IY, Radwan MA, Al Jaser MH, Al Issa R. Clinical efficacy and pharmacoki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_antimony t1_2z_antimony clr_antimony"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean absorption half-life | t1/2ka | 0.21 | hours |
 | half-life | t1/2z | 9.4 | hours |
 | mean CL(r) | CLR | 4.88 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_stibogluconate/SodiumStibogluconate_Zaghloul2010_reference/SodiumStibogluconate_Zaghloul2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,11 +29,15 @@ Albanell-Fernández M. Echinocandins Pharmacokinetics: A Comprehensive Review of
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_rezafungin_acetate v1_rezafungin_acetate v2_rezafungin_acetate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | predicted CL for caspofungin (adults, 3-CMT model [40]) | CL | 0.78 | L/h |
 | Vc for caspofungin (adults, 3-CMT models) | V1 | 9.36 | L |
 | Vp for caspofungin (adults, 3-CMT models) | V2 | 4.87 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rezafungin_acetate/RezafunginAcetate_AlbanellFernndez2025_reference/RezafunginAcetate_AlbanellFernndez2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Soback S. Pharmacokinetics of single doses of cefoxitin given by the intravenous
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_cefoxitin t1_2z_cefoxitin cl_cefoxitin vss_cefoxitin mrt_cefoxitin mat_cefoxitin v_cefoxitin kabs_cefoxitin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cefoxitin | equation variable | 20 | mg/kg |
@@ -43,6 +45,8 @@ Soback S. Pharmacokinetics of single doses of cefoxitin given by the intravenous
 | The mean absorption time (MAT) | MAT | 50.6 | min |
 | cefoxitin volume of distribution | V | 19.5 | L |
 | Ka (h−1) | kabs | 9.78 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefoxitin/Cefoxitin_Soback1988_reference/Cefoxitin_Soback1988_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

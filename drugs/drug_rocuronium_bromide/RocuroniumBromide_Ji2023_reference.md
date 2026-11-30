@@ -31,12 +31,16 @@ Ji SH, Huh KY, Oh J, Jeong HJ, Jang YE, Kim EH et al. Reversal of rocuronium-ind
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_rocuronium_bromide v1_rocuronium_bromide v2_rocuronium_bromide q_rocuronium_bromide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L∙min−1) | CL | 0.07 | L∙min−1 |
 | V 1 (L) | V1 | 1.49 | L |
 | V 2 (L) | V2 | 2.26 | L |
 | Q 1 (L∙min−1) | Q | 0.188 | L∙min−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rocuronium_bromide/RocuroniumBromide_Ji2023_reference/RocuroniumBromide_Ji2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

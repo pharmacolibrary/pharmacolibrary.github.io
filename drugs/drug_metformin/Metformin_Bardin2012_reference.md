@@ -29,11 +29,15 @@ Bardin C, Nobecourt E, Larger E, Chast F, Treluyer JM, Urien S. Population pharm
 <figure class="pk-models-diagram"><img src="drugs/drug_metformin/Metformin_Bardin2012_reference/Metformin_Bardin2012_reference.svg" alt="Metformin_Bardin2012_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_metformin v_f_metformin kabs_metformin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F ( L/h/60 kg LBW) | CL/F | 55.8 | L/h/60 kg LBW | 6 |
 | V/F (L/60 kg LBW) | V/F | 558 | L/60 kg LBW | 22 |
 | ka (h -1 ) | kabs | 0.51 | h -1 | 36 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Bardin2012_reference/Metformin_Bardin2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

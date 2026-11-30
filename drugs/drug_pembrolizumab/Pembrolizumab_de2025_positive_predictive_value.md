@@ -30,10 +30,14 @@ de Vries F, Otten LS, Piet B, Franssen EJF, Smit AAJ, van den Heuvel MM et al. E
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pembrolizumab v_pembrolizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance at first dose | CL | 0.39 | L/day |
 | volume of distribution | V | 6.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pembrolizumab/Pembrolizumab_de2025_positive_predictive_value/Pembrolizumab_de2025_positive_predictive_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

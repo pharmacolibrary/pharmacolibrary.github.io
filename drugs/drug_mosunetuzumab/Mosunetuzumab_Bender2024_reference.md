@@ -30,6 +30,8 @@ Bender B, Li CC, Marchand M, Turner DC, Li F, Vadhavkar S et al. Population phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clb_mosunetuzumab v1_mosunetuzumab cl_mosunetuzumab ktr_mosunetuzumab v2_mosunetuzumab q_mosunetuzumab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CLbase (L/day) | CLb | 1.08 | L/day | 5.6 |  |
@@ -38,6 +40,8 @@ Bender B, Li CC, Marchand M, Turner DC, Li F, Vadhavkar S et al. Population phar
 | HLtrans (day) | ktr | 16.3 | day | 7.1 |  |
 | V2 (L) | V2 | 6.17 | L | 3.6 | 0.0621 (16.7% RSE) |
 | Q (L/day) | Q | 1.46 | L/day | 3.7 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mosunetuzumab/Mosunetuzumab_Bender2024_reference/Mosunetuzumab_Bender2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

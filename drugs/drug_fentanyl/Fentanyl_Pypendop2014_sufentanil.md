@@ -31,6 +31,8 @@ Pypendop BH, Brosnan RJ, Majewski-Tiedeken CR, Stanley SD, Ilkiw JE. Pharmacokin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_sufentanil t1_2_sufentanil_2 t1_2_sufentanil_3 v2_sufentanil v3_sufentanil cl_sufentanil clnorm_sufentanil k13_sufentanil mrt_sufentanil v_fentanyl kabs_fentanyl tlag_fentanyl"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t 1/2a (min)* | t1/2α | 0.5 | min |
@@ -45,6 +47,8 @@ Pypendop BH, Brosnan RJ, Majewski-Tiedeken CR, Stanley SD, Ilkiw JE. Pharmacokin
 | V" (litre) | V | 269.7 | litre |
 | Pt Number 1 keo Three Doses | kabs | 0.27 | minute -1 |
 | t1pp ranged from | tlag | 15.0 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fentanyl/Fentanyl_Pypendop2014_sufentanil/Fentanyl_Pypendop2014_sufentanil_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

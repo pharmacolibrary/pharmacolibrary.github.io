@@ -31,6 +31,8 @@ Noormohamed FH, Youle MS, Higgs CJ, Kook KA, Hawkins DA, Lant AF et al. Pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_thalidomide cmax_thalidomide tmax_thalidomide v_f_thalidomide cl_f_thalidomide kabs_thalidomide tlag_thalidomide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean absorption half-life | t1/2ka | 0.95 | hr |
@@ -40,6 +42,8 @@ Noormohamed FH, Youle MS, Higgs CJ, Kook KA, Hawkins DA, Lant AF et al. Pharmaco
 | Cl/F | CL/F | 10.4 | liters/hr |
 | K a (1/h) | kabs | 0.4 | 1/h |
 | T lag (h) | tlag | 0.73 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_thalidomide/Thalidomide_Noormohamed1999_reference/Thalidomide_Noormohamed1999_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

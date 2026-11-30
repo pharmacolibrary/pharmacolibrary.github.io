@@ -33,6 +33,8 @@ Forrest A, Ballow CH, Nix DE, Birmingham MC, Schentag JJ. Development of a popul
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ciprofloxacin q_ciprofloxacin v_ciprofloxacin vss_ciprofloxacin kabs_ciprofloxacin tlag_ciprofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL T (liters/h) | CL | 17 | liters/h |
@@ -41,6 +43,8 @@ Forrest A, Ballow CH, Nix DE, Birmingham MC, Schentag JJ. Development of a popul
 | V ss (liters) | Vss | 113 | liters |
 | Ka (h−1) | kabs | 1.0 | h−1 |
 | t LAG | tlag | 0.33 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Forrest1993_oss3_c/Ciprofloxacin_Forrest1993_oss3_c_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

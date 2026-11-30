@@ -33,6 +33,8 @@ Blesch KS, Gieschke R, Tsukamoto Y, Reigner BG, Burger HU, Steimer JL. Clinical 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_5_fluorouracil tlag_5_fluorouracil v_5_h_dfur cl_5_h_dfur v_5_fluorouracil clm_f_5_fluorouracil v1_5_fbal cl_5_fbal km_5_fbal clr_5_fbal v2_f_5_fbal"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | KA | kabs | 1.09 | l/h |
@@ -46,6 +48,8 @@ Blesch KS, Gieschke R, Tsukamoto Y, Reigner BG, Burger HU, Steimer JL. Clinical 
 | BSAV3 | Km | 0.812 |  |
 | CLRCL3 | CLR | 0.615 |  |
 | CLRV3 | V2/F | 0.394 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Blesch2003_reference/Fluorouracil_Blesch2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

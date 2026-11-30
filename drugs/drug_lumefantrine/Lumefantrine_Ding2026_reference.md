@@ -33,6 +33,8 @@ Ding J, Hoglund RM, van der Pluijm RW, Callery JJ, Peto TJ, Tripura R et al. Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mtt_lumefantrine n_transit_lumefantrine fab_lumefantrine cl_f_lumefantrine v1_f_lumefantrine q_f_lumefantrine v2_f_lumefantrine cl_f_desbutyllumefantrine v1_f_desbutyllumefantrine q_f_desbutyllumefantrine cl_f_artemether v1_f_artemether q_f_artemether v3_f_artemether cl_f_dihydroartemisinin v1_f_dihydroartemisinin kabs_amodiaquine cl_f_amodiaquine q_f_amodiaquine cl_f_desethylamodiaquine v1_f_desethylamodiaquine q_f_desethylamodiaquine v2_f_desethylamodiaquine q2_f_desethylamodiaquine v3_f_desethylamodiaquine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Mean transit time (h) | MTT | 5.43 | h | 62.7 (15.7% RSE) |
@@ -60,6 +62,8 @@ Ding J, Hoglund RM, van der Pluijm RW, Callery JJ, Peto TJ, Tripura R et al. Pop
 | Vp1/F DEAQ (L) | V2/F | 1640 | L |  |
 | Q2/F DEAQ (L/h) | Q2/F | 37.3 | L/h |  |
 | Vp2/F DEAQ (L) | V3/F | 6440 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lumefantrine/Lumefantrine_Ding2026_reference/Lumefantrine_Ding2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

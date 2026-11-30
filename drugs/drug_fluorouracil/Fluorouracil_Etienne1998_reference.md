@@ -31,11 +31,15 @@ Etienne MC, Chatelut E, Pivot X, Lavit M, Pujol A, Canal P et al. Co-variables i
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="age_5_fluorouracil sex_0_if_female_1_if_male_5_fluorouracil hepatic_metastases_5_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | age | age | 293 |  |
 | sex_0_if_female_1_if_male | sex_0_if_female_1_if_male | 2 |  |
 | hepatic_metastases | hepatic_metastases | 0 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Etienne1998_reference/Fluorouracil_Etienne1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

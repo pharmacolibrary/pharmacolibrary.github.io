@@ -31,12 +31,16 @@ Tan Z, Völler S, Yin A, Rieborn A, Gelderblom H, van der Hulle T et al. Model-I
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_pazopanib cl_f_pazopanib kabs_pazopanib tlag_pazopanib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V/F | V/F | 46 | L |
 | CL/F | CL/F | 17.7 | L/h |
 | k a | kabs | 1.8 | 1/h |
 | Tlag | tlag | 0.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pazopanib/Pazopanib_Tan2025_reference/Pazopanib_Tan2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

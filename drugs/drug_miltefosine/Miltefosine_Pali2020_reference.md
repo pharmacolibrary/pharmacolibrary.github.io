@@ -29,6 +29,8 @@ Palić S, Kip AE, Beijnen JH, Mbui J, Musa A, Solomos A et al. Characterizing th
 <figure class="pk-models-diagram"><img src="drugs/drug_miltefosine/Miltefosine_Pali2020_reference/Miltefosine_Pali2020_reference.svg" alt="Miltefosine_Pali2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_miltefosine v1_f_miltefosine kabs_miltefosine q_f_miltefosine v2_f_miltefosine fab_miltefosine frel_miltefosine theta_q319_weight_power_miltefosine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/day) | CL/F | 2.44 | L/day |
@@ -39,6 +41,8 @@ Palić S, Kip AE, Beijnen JH, Mbui J, Musa A, Solomos A et al. Characterizing th
 | F | Fab | 1 |  |
 | relative decrease F first week | Frel | -0.69 |  |
 | theta_q319_weight_power | theta_q319_weight_power | -1.72 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_miltefosine/Miltefosine_Pali2020_reference/Miltefosine_Pali2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

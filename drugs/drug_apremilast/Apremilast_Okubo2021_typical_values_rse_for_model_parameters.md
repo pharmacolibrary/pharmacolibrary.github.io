@@ -29,12 +29,16 @@ Okubo Y, Ohtsuki M, Komine M, Imafuku S, Kassir N, Petric R et al. Population ph
 <figure class="pk-models-diagram"><img src="drugs/drug_apremilast/Apremilast_Okubo2021_typical_values_rse_for_model_parameters/Apremilast_Okubo2021_typical_values_rse_for_model_parameters.svg" alt="Apremilast_Okubo2021_typical_values_rse_for_model_parameters diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_apremilast v_f_apremilast kabs_apremilast tlag_apremilast"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F, L/h | CL/F | 9.25 | L/h | 3.4 |
 | Vc/F, L | V/F | 115 | L | 2.2 |
 | Ka, h−1 | kabs | 1.83 | h−1 | 11.7 |
 | Lag, h | tlag | 0.290 | h | 11.7 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_apremilast/Apremilast_Okubo2021_typical_values_rse_for_model_parameters/Apremilast_Okubo2021_typical_values_rse_for_model_parameters_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

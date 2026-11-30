@@ -30,10 +30,14 @@ Elliott HL, Meredith PA, Sumner DJ, Reid JL. Comparison of the clinical pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_labetalol v_labetalol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t12 ,Z | CL | 947.0 | ml/min |
 | V (derived from CL·t½/ln2) | V | 1278.7933 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_labetalol/Labetalol_Elliott1984_reference/Labetalol_Elliott1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

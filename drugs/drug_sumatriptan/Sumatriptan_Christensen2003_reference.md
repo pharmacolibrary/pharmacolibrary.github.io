@@ -27,6 +27,8 @@ Christensen ML, Mottern RK, Jabbour JT, Fuseau E. Pharmacokinetics of sumatripta
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_sumatriptan auc_sumatriptan t1_2z_sumatriptan cl_f_sumatriptan v_f_sumatriptan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 13.9 | ng/mL |
@@ -34,6 +36,8 @@ Christensen ML, Mottern RK, Jabbour JT, Fuseau E. Pharmacokinetics of sumatripta
 | t1/2 | t1/2z | 2.0 | hours |
 | CL/F | CL/F | 316 | L |
 | Vd/F | V/F | 1070 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sumatriptan/Sumatriptan_Christensen2003_reference/Sumatriptan_Christensen2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

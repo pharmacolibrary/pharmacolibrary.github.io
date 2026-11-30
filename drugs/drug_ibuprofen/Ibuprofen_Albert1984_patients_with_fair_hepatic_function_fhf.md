@@ -31,6 +31,8 @@ Albert KS, Gernaat CM. Pharmacokinetics of ibuprofen. The American journal of me
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_ibuprofen tmax_ibuprofen auc_ibuprofen t1_2z_ibuprofen cmax_sulindac tmax_sulindac auc_sulindac cmax_sulindac_sulfide tmax_sulindac_sulfide auc_sulindac_sulfide cmax_sulindac_sulfone tmax_sulindac_sulfone auc_sulindac_sulfone v_ibuprofen cl_ibuprofen kabs_ibuprofen tlag_ibuprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 22.0 | g/ml |
@@ -50,6 +52,8 @@ Albert KS, Gernaat CM. Pharmacokinetics of ibuprofen. The American journal of me
 | Cl | CL | 2.06 | ml/kg/h |
 | absorption rate constant | kabs | 0.6562 | hour−1 |
 | T lag | tlag | 0.1 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibuprofen/Ibuprofen_Albert1984_patients_with_fair_hepatic_function_fhf/Ibuprofen_Albert1984_patients_with_fair_hepatic_function_fhf_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

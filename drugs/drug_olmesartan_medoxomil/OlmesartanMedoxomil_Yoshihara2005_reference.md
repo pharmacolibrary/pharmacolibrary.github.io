@@ -30,6 +30,8 @@ Yoshihara K, Gao Y, Shiga H, Wada DR, Hisaoka M. Population pharmacokinetics of 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_olmesartan kabs_olmesartan kel_olmesartan k21_olmesartan tlag_olmesartan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 6.66 | L/h |
@@ -37,6 +39,8 @@ Yoshihara K, Gao Y, Shiga H, Wada DR, Hisaoka M. Population pharmacokinetics of 
 | elimination rate constant | kel | 0.193 | h-1 |
 | rate constant from the central to peripheral compartment | k21 | 0.061 | h-1 |
 | absorption lag-time | tlag | 0.427 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_olmesartan_medoxomil/OlmesartanMedoxomil_Yoshihara2005_reference/OlmesartanMedoxomil_Yoshihara2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

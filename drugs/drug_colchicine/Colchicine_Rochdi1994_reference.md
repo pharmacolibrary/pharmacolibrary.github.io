@@ -28,6 +28,8 @@ Rochdi M, Sabouraud A, Girre C, Venet R, Scherrmann JM. Pharmacokinetics and abs
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_colchicine t1_2_colchicine v_colchicine vss_colchicine cl_colchicine cmax_colchicine fab_colchicine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 lambda 1 | λ1 | 9.2 | min |
@@ -37,6 +39,8 @@ Rochdi M, Sabouraud A, Girre C, Venet R, Scherrmann JM. Pharmacokinetics and abs
 | Total body clearance | CL | 10.5 | l.h-1 |
 | Maximal plasma concentration | Cmax | 5.5 | ng.ml-1 |
 | Mean absolute bioavailability of the tablet | Fab | 44 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_colchicine/Colchicine_Rochdi1994_reference/Colchicine_Rochdi1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

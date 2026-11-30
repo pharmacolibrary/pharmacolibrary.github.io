@@ -33,12 +33,16 @@ Arora P, Gudelsky G, Desai PB. Gender-based differences in brain and plasma phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_letrozole cmax_letrozole auct_letrozole cl_letrozole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Half- life -t1/2 (h) | t1/2z | 34.00 | h |
 | Cmax (ng/ml) | Cmax | 1200 | ng/ml |
 | AUC 0–72 (h.ng/ml) | AUCt | 54390 | h.ng/ml |
 | systemic clearance of letrozole female rats at steady state | CL | 39.3 | ml/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_letrozole/Letrozole_Arora2021_females/Letrozole_Arora2021_females_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

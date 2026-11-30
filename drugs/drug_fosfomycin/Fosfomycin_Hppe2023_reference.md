@@ -30,12 +30,16 @@ Hüppe T, Götz KM, Meiser A, de Faria Fernandes A, Maurer F, Groesdonk HV et al
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_fosfomycin v_fosfomycin q_fosfomycin vmax_fosfomycin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLRenal a [L/h] (\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\Theta_{{{\text{CL}}_{{{\text{Renal}}}} }}$$\end{document}ΘCLRenal) | CLR | 0.263 | L/h | 16 |
 | VC b [L] (\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\Theta_{{{\text{V}}_{{\text{C}}} }}$$\end{document}ΘVC) | V | 18.20 | L | 23 |
 | Q [L/h] (\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\Theta_{{\text{Q}}}$$\end{document}ΘQ) | Q | 5.08 | L/h |  |
 | K0Ad [mL/min] (\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\Theta_{{{\text{V}}_{{{\text{K}}0{\text{A}}}} }}$$\end{document}ΘVK0A) | Vmax | 0.0288 | \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\Theta_{{{\text{V}}_{{{\text{K}}0{\text{A}}}} }}$$\end{document}ΘVK0A | 9 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fosfomycin/Fosfomycin_Hppe2023_reference/Fosfomycin_Hppe2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

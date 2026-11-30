@@ -31,6 +31,8 @@ Tikiso T, McIlleron H, Burger D, Gibb D, Rabie H, Lee J et al. Abacavir pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_abacavir cl_f_abacavir cl_abacavir v_f_abacavir kabs_abacavir tlag_abacavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 3TC + LPV/r (4:4) + RIF | equation variable | 101 | 4:4 |
@@ -39,6 +41,8 @@ Tikiso T, McIlleron H, Burger D, Gibb D, Rabie H, Lee J et al. Abacavir pharmaco
 | V/F | V/F | 17.4 | l |
 | ka | kabs | 2.24 | h-1 |
 | absorption tlag | tlag | 0.263 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abacavir/Abacavir_Tikiso2022_abacavir_pooled_analysis_combined/Abacavir_Tikiso2022_abacavir_pooled_analysis_combined_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

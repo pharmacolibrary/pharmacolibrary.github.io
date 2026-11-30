@@ -31,6 +31,8 @@ Wade JR, Parker G, Kosutic G, Feagen BG, Sandborn WJ, Laveille C et al. Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_certolizumab_pegol cl_f_certolizumab_pegol v_f_certolizumab_pegol albumin_1_on_cl_7_certolizumab_pegol albumin_2_on_cl_8_certolizumab_pegol cl_certolizumab_pegol allometric_exponent_certolizumab_pegol race_b_on_v_14_certolizumab_pegol theta_q61_race_certolizumab_pegol theta_q61_race_certolizumab_pegol_2"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | KA (/day), θ1 | kabs | 0.200 | 1/day | 0.01 | 50.1 (None% RSE) |
@@ -43,6 +45,8 @@ Wade JR, Parker G, Kosutic G, Feagen BG, Sandborn WJ, Laveille C et al. Populati
 | race_b_on_v_14 | race_b_on_v_14 | 0.265 |  | 52.0 |  |
 | theta_q61_race | theta_q61_race | -0.250 |  | 15.5 |  |
 | theta_q61_race | theta_q61_race | 0.415 |  | 65.0 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_certolizumab_pegol/CertolizumabPegol_Wade2015_reference/CertolizumabPegol_Wade2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

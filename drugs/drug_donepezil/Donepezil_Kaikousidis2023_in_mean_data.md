@@ -33,6 +33,8 @@ Kaikousidis C, Papakyriakopoulou P, Dokoumetzidis A, Valsami G. Donepezil Brain 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_donepezil d1_donepezil mtt_donepezil ktr_donepezil v1_donepezil v2_donepezil k12_donepezil kabs_donepezil ki0_donepezil k21_donepezil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tlag (min) | tlag | 4.06 | min |
@@ -45,6 +47,8 @@ Kaikousidis C, Papakyriakopoulou P, Dokoumetzidis A, Valsami G. Donepezil Brain 
 | ka (1/min) | kabs | 0.173 | 1/min |
 | k20 (1/min) | ki0 | 0.046 | 1/min |
 | b2 | k21 | 0.043 | 1/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_donepezil/Donepezil_Kaikousidis2023_in_mean_data/Donepezil_Kaikousidis2023_in_mean_data_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

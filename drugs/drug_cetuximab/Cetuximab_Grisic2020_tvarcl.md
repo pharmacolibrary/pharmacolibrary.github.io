@@ -33,6 +33,8 @@ Grisic AM, Khandelwal A, Bertolino M, Huisinga W, Girard P, Kloft C. Semimechani
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cetuximab v1_cetuximab q_cetuximab v2_cetuximab equation_variable_cetuximab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | LCL, L/h (RSE%) | CL | 0.0262 | L/h |
@@ -40,6 +42,8 @@ Grisic AM, Khandelwal A, Bertolino M, Huisinga W, Girard P, Kloft C. Semimechani
 | Q, L/h (RSE%) | Q | 0.0282 | L/h |
 | V 2, L (RSE%) | V2 | 1.65 | L |
 | T 50, weeks (RSE%) | equation variable | 7.26 | RSE% |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cetuximab/Cetuximab_Grisic2020_tvarcl/Cetuximab_Grisic2020_tvarcl_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

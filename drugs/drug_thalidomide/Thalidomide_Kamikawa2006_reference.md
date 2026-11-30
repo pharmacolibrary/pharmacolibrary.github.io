@@ -27,12 +27,16 @@ Kamikawa R, Ikawa K, Morikawa N, Asaoku H, Iwato K, Sasaki A. The pharmacokineti
 <figure class="pk-models-diagram"><img src="drugs/drug_thalidomide/Thalidomide_Kamikawa2006_reference/Thalidomide_Kamikawa2006_reference.svg" alt="Thalidomide_Kamikawa2006_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_thalidomide v_f_thalidomide tlag_thalidomide kabs_thalidomide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (l/h) | CL/F | 5.54 | l/h |
 | Vd/F (l) | V/F | 42.2 | l |
 | T lag (h) | tlag | 0.73 | h |
 | K a (1/h) | kabs | 0.4 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_thalidomide/Thalidomide_Kamikawa2006_reference/Thalidomide_Kamikawa2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

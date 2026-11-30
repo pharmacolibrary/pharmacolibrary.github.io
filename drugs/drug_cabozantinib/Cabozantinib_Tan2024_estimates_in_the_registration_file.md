@@ -33,6 +33,8 @@ Tan Z, Völler S, Yin A, Rieborn A, Gelderblom AJ, van der Hulle T et al. Popula
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_cabozantinib fab_cabozantinib v1_f_cabozantinib v2_f_cabozantinib q_f_cabozantinib kabs_cabozantinib tlag_cabozantinib dose_exponent_on_ka1_cabozantinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 2.23 | L/h |
@@ -43,6 +45,8 @@ Tan Z, Völler S, Yin A, Rieborn A, Gelderblom AJ, van der Hulle T et al. Popula
 | Ka1 (/h)* | kabs | 0.568 | 1/h |
 | ALAG1 (h)* | tlag | 0.459 | h |
 | dose_exponent_on_ka1 | dose_exponent_on_ka1 | -0.5 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cabozantinib/Cabozantinib_Tan2024_estimates_in_the_registration_file/Cabozantinib_Tan2024_estimates_in_the_registration_file_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

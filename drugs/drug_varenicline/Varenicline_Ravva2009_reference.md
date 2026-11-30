@@ -31,6 +31,8 @@ Ravva P, Gastonguay MR, Tensfeldt TG, Faessel HM. Population pharmacokinetic ana
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_varenicline clr_varenicline equation_variable_varenicline v2_varenicline v3_varenicline q2_varenicline t1_2ka_varenicline t1_2_varenicline other_varenicline"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | θ_CL | CL | 10.4 | l h⁻¹ | None (None% RSE) |
@@ -42,6 +44,8 @@ Ravva P, Gastonguay MR, Tensfeldt TG, Faessel HM. Population pharmacokinetic ana
 | θ_ka | t1/2ka | 1.69 | h⁻¹ |  |
 | θ_Al原因ag | t1/2α | 0.43 | h |  |
 | θ_other | θ_other | 0.71 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_varenicline/Varenicline_Ravva2009_reference/Varenicline_Ravva2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

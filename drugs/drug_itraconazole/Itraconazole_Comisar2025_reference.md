@@ -27,6 +27,8 @@ Comisar CM, Hughes JH, Francis J, Chinda Y, Sano Y, Muto C et al. Population Pha
 <figure class="pk-models-diagram"><img src="drugs/drug_itraconazole/Itraconazole_Comisar2025_reference/Itraconazole_Comisar2025_reference.svg" alt="Itraconazole_Comisar2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_itraconazole v1_f_itraconazole v2_f_itraconazole q_f_itraconazole kabs_itraconazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 24.1 | L/h |
@@ -34,6 +36,8 @@ Comisar CM, Hughes JH, Francis J, Chinda Y, Sano Y, Muto C et al. Population Pha
 | Vp/F | V2/F | 46.0 | L |
 | Q/F | Q/F | 3.94 | L/h |
 | ka | kabs | 3.86 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_itraconazole/Itraconazole_Comisar2025_reference/Itraconazole_Comisar2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

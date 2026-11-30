@@ -31,6 +31,8 @@ Nelson RL. The comparative clinical pharmacology and pharmacokinetics of vindesi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_vinblastine t1_2_vinblastine_2 t1_2_vinblastine_3 v1_vinblastine v3_f_vinblastine cl_vinblastine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t₁/₂α, hr | t1/2α | 0.062 | hr |
@@ -39,6 +41,8 @@ Nelson RL. The comparative clinical pharmacology and pharmacokinetics of vindesi
 | Vc, liter/kg | V1 | 0.696 | liter/kg |
 | VDγ, liter/kg | V3/F | 27.3 | liter/kg |
 | CLserum, liter/kg/hr | CL | 0.740 | liter/kg/hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vinblastine/Vinblastine_Nelson1982_vinblastine/Vinblastine_Nelson1982_vinblastine_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

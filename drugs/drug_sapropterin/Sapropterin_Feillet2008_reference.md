@@ -31,11 +31,15 @@ Feillet F, Clarke L, Meli C, Lipson M, Morris AA, Harmatz P et al. Pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_sapropterin v_sapropterin t1_2z_sapropterin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance | CL/F | 2100 | L/h/70 kg |
 | central volume of distribution | V | 8350 | L/70 kg |
 | terminal half-life of sapropterin | t1/2z | 6.69 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sapropterin/Sapropterin_Feillet2008_reference/Sapropterin_Feillet2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

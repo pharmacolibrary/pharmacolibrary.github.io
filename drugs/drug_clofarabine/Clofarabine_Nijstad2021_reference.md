@@ -31,10 +31,14 @@ Nijstad AL, Nierkens S, Lindemans CA, Boelens JJ, Bierings M, Versluys AB et al.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnr_clofarabine clr_clofarabine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLnon − renal,70kg (L/h) | CLNR | 24.0 | L/h |
 | CLrenal,70kg (L/h) | CLR | 29.8 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clofarabine/Clofarabine_Nijstad2021_reference/Clofarabine_Nijstad2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

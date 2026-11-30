@@ -30,6 +30,8 @@ Yu RZ, Collins JW, Hall S, Ackermann EJ, Geary RS, Monia BP et al. Population Ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_inotersen v1_inotersen kabs_inotersen v2_inotersen q_inotersen equation_variable_inotersen"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Clearance, CL (L/h) | CL | 3.4 | L/h | 5.23 | 0.071 (21.3% RSE) |
@@ -38,6 +40,8 @@ Yu RZ, Collins JW, Hall S, Ackermann EJ, Geary RS, Monia BP et al. Population Ph
 | Peripheral volume, Vp (L) | V2 | 230 | L | 13.8 |  |
 | Intercompartmental clearance, Q (L/h) | Q | 0.266 | L/h | 9.61 |  |
 | Lean body mass ∼ CL/Q | equation variable | 1 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_inotersen/Inotersen_Yu2020v2_reference/Inotersen_Yu2020v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

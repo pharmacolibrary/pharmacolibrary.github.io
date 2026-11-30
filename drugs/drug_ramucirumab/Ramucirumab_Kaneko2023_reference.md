@@ -29,10 +29,14 @@ Kaneko T, Doki K, Yamada T, Yamamoto Y, Moriwaki T, Suzuki Y et al. Effect of ma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ramucirumab ctrough_ramucirumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The estimated ramucirumab clearance was significantly higher in patients with massive ascites than in those with no/mild ascites | CL | 0.02 | L/h |
 | The estimated trough ramucirumab concentrations were significantly lower in patients with massive ascites than in those with no/mild ascites after the first dose | Ctrough | 26.4 | μg/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ramucirumab/Ramucirumab_Kaneko2023_reference/Ramucirumab_Kaneko2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

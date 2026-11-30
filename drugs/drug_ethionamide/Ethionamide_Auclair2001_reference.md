@@ -29,11 +29,15 @@ Auclair B, Nix DE, Adam RD, James GT, Peloquin CA. Pharmacokinetics of ethionami
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_ethionamide kabs_ethionamide tlag_ethionamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC(0-infinity) | AUC | 91 | % |
 | absorption rate constant (k a ) | kabs | 1.02 | h Ϫ1 |
 | T lag | tlag | 0.43 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ethionamide/Ethionamide_Auclair2001_reference/Ethionamide_Auclair2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

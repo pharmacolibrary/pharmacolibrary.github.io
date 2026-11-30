@@ -29,11 +29,15 @@ Asskali F, Förster H. [The accumulation of different substituted hydroxyethyl s
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_hydroxyethylstarch cl_hydroxyethylstarch v_hydroxyethylstarch"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T1/2 | t1/2z | 20 | h |
 | Plasma clearance | CL | 4.86 | ml/min |
 | V | V | 21.7 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydroxyethylstarch/Hydroxyethylstarch_Asskali1999_reference/Hydroxyethylstarch_Asskali1999_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

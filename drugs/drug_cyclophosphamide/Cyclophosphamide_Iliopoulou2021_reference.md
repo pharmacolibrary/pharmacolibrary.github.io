@@ -31,11 +31,15 @@ Iliopoulou VN, Charkoftaki G, Cooper JC, Dokoumetzidis A, Joy MS. Population pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cyclophosphamide v_cyclophosphamide kabs_cyclophosphamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total clearance | CL | 13.3 | l/h |
 | central volume of distribution | V | 59.8 | l |
 | K a | kabs | 0.773 | day -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cyclophosphamide/Cyclophosphamide_Iliopoulou2021_reference/Cyclophosphamide_Iliopoulou2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

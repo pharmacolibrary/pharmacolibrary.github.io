@@ -33,6 +33,8 @@ Vega-Villa K, Pluta R, Lonser R, Woo S. Quantitative Systems Pharmacology Model 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_nitrite q_nitrate cl_nitrite equation_variable_nitrite v1_nitrite cl_nitrate v1_nitrate kcomp_nitrate v2_nitrite v2_nitrate v_methemoglobin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | kPT_NO2 (min−1) | Q | 0.108 | min−1 | 9 (None% RSE) |
@@ -46,6 +48,8 @@ Vega-Villa K, Pluta R, Lonser R, Woo S. Quantitative Systems Pharmacology Model 
 | V_R_NO2 (l) | V2 | 5.816 | l | 37 (None% RSE) |
 | V_R_NO3 (l) | V2 | 4.391 | l |  |
 | V_R_MetHb (l) | V | 3.284 | l | 50 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_nitrite/SodiumNitrite_VegaVilla2013_reference/SodiumNitrite_VegaVilla2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Duwal S, Seeler D, Dickinson L, Khoo S, von Kleist M. The Utility of Efavirenz-b
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_etravirine v_f_etravirine kabs_etravirine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/Fbio | CL/F | 11.9 | L/h |
 | V/Fbio | V/F | 282.0 | L |
 | ka | kabs | 0.6 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etravirine/Etravirine_Duwal2019_reference/Etravirine_Duwal2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Shah RV, Kipper K, Baker EH, Barker CIS, Oldfield I, Philips BJ et al. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_benzylpenicillin v1_benzylpenicillin v2_f_benzylpenicillin q_benzylpenicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θCL | CL | 24.0 | L/h/70 kg |
 | θV1 | V1 | 15.1 | L/70 kg |
 | θV2 | V2/F | 9.8 | L/70 kg |
 | θQ | Q | 11.1 | L/h/70 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_benzylpenicillin/Benzylpenicillin_Shah2023_reference/Benzylpenicillin_Shah2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

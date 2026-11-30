@@ -30,6 +30,8 @@ Baek IH, Yun MH, Yun HY, Kwon KI. Pharmacokinetic/pharmacodynamic modeling of th
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_atenolol cmax_atenolol tmax_atenolol v_f_atenolol cl_atenolol kel_atenolol kabs_atenolol t1_2_atenolol t1_2_atenolol_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC&lt;0-24hr&gt; (μg h/mL) | AUCt | 3.05 | μg h/mL |
@@ -41,6 +43,8 @@ Baek IH, Yun MH, Yun HY, Kwon KI. Pharmacokinetic/pharmacodynamic modeling of th
 | K&lt;pc&gt; (h⁻¹) | kabs | 0.91 | h⁻¹ |
 | T&lt;1/α&gt; (h) | t1/2α | 0.88 | h |
 | T&lt;1/β&gt; (h) | t1/2β | 4.83 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atenolol/Atenolol_Baek2008_atenolol_50_mg/Atenolol_Baek2008_atenolol_50_mg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

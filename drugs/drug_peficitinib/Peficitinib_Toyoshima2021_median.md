@@ -30,6 +30,8 @@ Toyoshima J, Shibata M, Kaibara A, Kaneko Y, Izutsu H, Nishimura T. Population p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_peficitinib cl_peficitinib v1_peficitinib v2_peficitinib q_peficitinib kabs_peficitinib tlag_peficitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Structural PK (t) | equation variable | 91.6 | t |
@@ -39,6 +41,8 @@ Toyoshima J, Shibata M, Kaibara A, Kaneko Y, Izutsu H, Nishimura T. Population p
 | Q (L/h) | Q | 10.2 | L/h |
 | Ka (L/h) | kabs | 5.83 | L/h |
 | ALAG (h) | tlag | 0.132 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_peficitinib/Peficitinib_Toyoshima2021_median/Peficitinib_Toyoshima2021_median_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

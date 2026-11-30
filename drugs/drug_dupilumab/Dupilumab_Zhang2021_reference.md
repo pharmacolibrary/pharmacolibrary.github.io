@@ -31,6 +31,8 @@ Zhang L, Gao Y, Li M, Xu C, Davis JD, Kanamaluru V et al. Population pharmacokin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_dupilumab v2_dupilumab k31_dupilumab vmax_dupilumab km_dupilumab t1_2ka_dupilumab kabs_dupilumab theta_q319_weight_power_dupilumab theta_kel_ada_dupilumab theta_q335_weight_power_dupilumab theta_q319_weight_power_dupilumab_2 theta_v2_albumin_power_dupilumab theta_q319_weight_power_dupilumab_3"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Typical value of K e (θ1, 1/day) | kel | 0.0418 | 1/day | 0.0419 |
@@ -46,6 +48,8 @@ Zhang L, Gao Y, Li M, Xu C, Davis JD, Kanamaluru V et al. Population pharmacokin
 | theta_q319_weight_power | theta_q319_weight_power | 0.667 |  | 0.665 |
 | theta_v2_albumin_power | theta_v2_albumin_power | -0.484 |  | -0.482 |
 | theta_q319_weight_power | theta_q319_weight_power | 0.224 |  | 0.222 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dupilumab/Dupilumab_Zhang2021_reference/Dupilumab_Zhang2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

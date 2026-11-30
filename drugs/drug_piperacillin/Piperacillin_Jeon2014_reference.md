@@ -29,10 +29,14 @@ Jeon S, Han S, Lee J, Hong T, Paek J, Woo H et al. Population pharmacokinetic an
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v2_piperacillin q_piperacillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | peripheral volume (liters) | V2 | 16.1 | liters |
 | intercompartmental clearance (liters/h) | Q | 0.636 | liters/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_piperacillin/Piperacillin_Jeon2014_reference/Piperacillin_Jeon2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

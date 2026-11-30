@@ -29,11 +29,15 @@ van Kesteren C, Benders MJ, Groenendaal F, van Bel F, Ververs FF, Rademaker CM. 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_allopurinol cl_allopurinol kabs_allopurinol"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | V (L/kg) | V | 0.79 | L/kg | 42 (None% RSE) |
 | CL (L/h/kg) | CL | 0.078 | L/h/kg | 60 (None% RSE) |
 | K α (h À1 ) | kabs | 1.09 | h À1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_allopurinol/Allopurinol_van2006_reference/Allopurinol_van2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

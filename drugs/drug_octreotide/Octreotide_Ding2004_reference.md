@@ -28,6 +28,8 @@ Ding JS, Peng WX, Zhang ZH, Li HD, Jiang XH. [Determination of octreotide in hum
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_octreotide tmax_octreotide t1_2z_octreotide auc_octreotide frel_octreotide kabs_octreotide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C(max) | Cmax | 19 | ng/mL |
@@ -36,6 +38,8 @@ Ding JS, Peng WX, Zhang ZH, Li HD, Jiang XH. [Determination of octreotide in hum
 | AUC(0-7 h) | AUC | 50 | ng·h/mL |
 | relative bioavailability of domestic to imported injection | Frel | 101 | % |
 | ka | kabs | 1.0 | hr-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_octreotide/Octreotide_Ding2004_reference/Octreotide_Ding2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

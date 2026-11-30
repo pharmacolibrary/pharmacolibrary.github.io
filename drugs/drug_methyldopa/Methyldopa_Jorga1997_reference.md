@@ -31,12 +31,16 @@ Jorga KM, Sedek G, Fotteler B, Zürcher G, Nielsen T, Aitken JW. Optimizing levo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_tolcapone tmax_tolcapone auc_tolcapone t1_2z_tolcapone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C_max (μg · ml⁻¹) | Cmax | 1.3 | μg · ml⁻¹ |
 | t_max (hr) | tmax | 0.6 | hr |
 | AUC (hr · μg · ml⁻¹) | AUC | 2.2 | hr · μg · ml⁻¹ |
 | t_1/2 (hr) | t1/2z | 1.7 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methyldopa/Methyldopa_Jorga1997_reference/Methyldopa_Jorga1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

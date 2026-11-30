@@ -29,6 +29,8 @@ Zhanel GG, Esquivel J, Zelenitsky S, Lawrence CK, Adam HJ, Golden A et al. Omada
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_omadacycline t1_2z_omadacycline cl_omadacycline fu_omadacycline fab_omadacycline cmax_omadacycline auc_omadacycline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution (Vd) | V | 190 | L |
@@ -38,6 +40,8 @@ Zhanel GG, Esquivel J, Zelenitsky S, Lawrence CK, Adam HJ, Golden A et al. Omada
 | Oral bioavailability of omadacycline | Fab | 34.5 | % |
 | maximum plasma concentration (Cmax) | Cmax | 0.5 | mg/L |
 | area under the plasma concentration-time curve from 0 to infinity (AUC0-∞) | AUC∞ | 9.6 | mg h/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omadacycline/Omadacycline_Zhanel2020_reference/Omadacycline_Zhanel2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

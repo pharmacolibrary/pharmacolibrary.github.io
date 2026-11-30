@@ -33,6 +33,8 @@ Anderson BJ, Pons G, Autret-Leca E, Allegaert K, Boccard E. Pediatric intravenou
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_paracetamol v2_paracetamol v_f_paracetamol kabs_paracetamol tlag_paracetamol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | PWR exponent for clearance | CLm/F | 0.75 |  |
@@ -40,6 +42,8 @@ Anderson BJ, Pons G, Autret-Leca E, Allegaert K, Boccard E. Pediatric intravenou
 | Vd/F | V/F | 0.16 | L/kg |
 | ka | kabs | 9.76 | h -1 |
 | Tlag | tlag | 4.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paracetamol/Paracetamol_Anderson2005_reference/Paracetamol_Anderson2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

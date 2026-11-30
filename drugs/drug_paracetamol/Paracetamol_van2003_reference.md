@@ -31,6 +31,8 @@ van der Marel CD, Anderson BJ, van Lingen RA, Holford NH, Pluim MA, Jansman FG e
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_paracetamol tlag_paracetamol equation_variable_paracetamol v_f_paracetamol kabs_paracetamol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | F elixir | AUC | 1 |  |  |
@@ -38,6 +40,8 @@ van der Marel CD, Anderson BJ, van Lingen RA, Holford NH, Pluim MA, Jansman FG e
 | Tabs capsule | equation variable | 0.724 |  | 10.1 |
 | Vd/F | V/F | 0.16 | L/kg |  |
 | ka | kabs | 9.76 | h -1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paracetamol/Paracetamol_van2003_reference/Paracetamol_van2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

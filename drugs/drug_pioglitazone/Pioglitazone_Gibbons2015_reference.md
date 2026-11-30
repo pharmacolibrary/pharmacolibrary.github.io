@@ -30,6 +30,8 @@ Gibbons JA, de Vries M, Krauwinkel W, Ohtsu Y, Noukens J, van der Walt JS et al.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_enzalutamide cmax_enzalutamide ctrough_enzalutamide auct_enzalutamide cl_f_enzalutamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC∞ (ng·h/mL) | AUC∞ | 30.0 | ng·h/mL |
@@ -37,6 +39,8 @@ Gibbons JA, de Vries M, Krauwinkel W, Ohtsu Y, Noukens J, van der Walt JS et al.
 | C trough (μg/mL)a | Ctrough | 12.0 | μg/mL |
 | AUCτ (μg·h/mL)a | AUCt | 322 | μg·h/mL |
 | CL/F (L/h)a | CL/F | 0.52 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pioglitazone/Pioglitazone_Gibbons2015_reference/Pioglitazone_Gibbons2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

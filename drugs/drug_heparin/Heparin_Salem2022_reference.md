@@ -31,11 +31,15 @@ Salem AM, Niu T, Li C, Moffett BS, Ivaturi V, Gopalakrishnan M. Reassessing the 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_unfractionated_heparin v_unfractionated_heparin kabs_unfractionated_heparin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 3.28 | L/h |
 | Vd | V | 8.83 | L/50 kg |
 | Ka (h -1 ) | kabs | 0.079 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_heparin/Heparin_Salem2022_reference/Heparin_Salem2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

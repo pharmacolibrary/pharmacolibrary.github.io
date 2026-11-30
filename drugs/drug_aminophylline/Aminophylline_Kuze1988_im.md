@@ -35,6 +35,8 @@ Kuze T, Miyazaki H, Taneike T. [Theophylline: pharmacokinetics, metabolism and u
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_theophylline kel_theophylline k12_theophylline k21_theophylline v1_theophylline v2_theophylline v_theophylline cl_theophylline auc_theophylline t1_2_theophylline t1_2_theophylline_2 fab_theophylline kabs_theophylline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | α | λ1 | 10.273 | mg/kg |
@@ -50,6 +52,8 @@ Kuze T, Miyazaki H, Taneike T. [Theophylline: pharmacokinetics, metabolism and u
 | T₁/₂β | t1/2β | 5.941 | mg/kg |
 | F | Fab | 1.019 |  |
 | Ka | kabs | 4.707 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aminophylline/Aminophylline_Kuze1988_im/Aminophylline_Kuze1988_im_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

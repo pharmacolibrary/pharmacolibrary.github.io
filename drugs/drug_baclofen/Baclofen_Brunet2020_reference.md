@@ -29,6 +29,8 @@ Brunet M, Léger M, Billat PA, Lelièvre B, Lerolle N, Boels D et al. Baclofen s
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_baclofen kabs_baclofen kel_baclofen v_f_baclofen tlag_baclofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F | Fab | 0.61 |  |
@@ -36,6 +38,8 @@ Brunet M, Léger M, Billat PA, Lelièvre B, Lerolle N, Boels D et al. Baclofen s
 | Ke | kel | 0.32 | 1/h |
 | V1/F | V/F | 16.5 | L |
 | Lag time | tlag | 1.58 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_baclofen/Baclofen_Brunet2020_reference/Baclofen_Brunet2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Wright DF, Stamp LK, Merriman TR, Barclay ML, Duffull SB, Holford NH. The popula
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_oxypurinol v1_oxypurinol v2_oxypurinol q_oxypurinol kabs_oxypurinol v_oxypurinol fab_oxypurinol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLallo (L/h) | CLm/F | 49.6 | L/h |
@@ -42,6 +44,8 @@ Wright DF, Stamp LK, Merriman TR, Barclay ML, Duffull SB, Holford NH. The popula
 | ka (h−1) | kabs | 1.6 | h−1 |
 | Voxy (L) | V | 41.4 | L |
 | F | Fab | 0.85 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_allopurinol/Allopurinol_Wright2013_final/Allopurinol_Wright2013_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

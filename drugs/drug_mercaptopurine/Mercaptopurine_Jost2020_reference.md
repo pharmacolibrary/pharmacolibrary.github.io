@@ -32,12 +32,16 @@ Jost F, Zierk J, Le TTT, Raupach T, Rauh M, Suttorp M et al. Model-Based Simulat
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ktr_absolute_neutrophil_count slope_absolute_neutrophil_count t1_2_absolute_neutrophil_count add_error_absolute_neutrophil_count"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k tr | ktr | 7.19 |  |
 | slope | slope | 67.8 |  |
 | γ | t1/2γ | 16.5 |  |
 | Proportional additive error | add_error | 0.226 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mercaptopurine/Mercaptopurine_Jost2020_reference/Mercaptopurine_Jost2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

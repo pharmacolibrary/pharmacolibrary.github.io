@@ -31,6 +31,8 @@ Bardol M, Norman E, Lagercrantz H, Fellman V, Standing JF. Fentanyl dosage for p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fentanyl v1_fentanyl q_fentanyl v2_fentanyl kabs_fentanyl tlag_fentanyl"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/h/70kg) | CL | 94.0 | L/h/70kg | 18 | 95.1 (28% RSE) |
@@ -39,6 +41,8 @@ Bardol M, Norman E, Lagercrantz H, Fellman V, Standing JF. Fentanyl dosage for p
 | V2 (L/70kg) | V2 | 17.1 | L/70kg | 28 |  |
 | Pt Number 1 keo Three Doses | kabs | 0.27 | minute -1 |  |  |
 | t1pp ranged from | tlag | 15.0 | min |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fentanyl/Fentanyl_Bardol2025_reference/Fentanyl_Bardol2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -27,6 +27,8 @@ Wang K, Feng L, Zhang J, Zou Q, Xu F, Sun Z et al. Population Pharmacokinetic An
 <figure class="pk-models-diagram"><img src="drugs/drug_glucose/Glucose_Wang2023_reference/Glucose_Wang2023_reference.svg" alt="Glucose_Wang2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_glucose v1_f_glucose v2_f_glucose q_f_glucose kabs_glucose"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 10.4 | L/h |
@@ -34,6 +36,8 @@ Wang K, Feng L, Zhang J, Zou Q, Xu F, Sun Z et al. Population Pharmacokinetic An
 | Vp/F (L) | V2/F | 26.5 | L |
 | Q/F (L/h) | Q/F | 3.02 | L/h |
 | Ka (h−1) | kabs | 3.29 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glucose/Glucose_Wang2023_reference/Glucose_Wang2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

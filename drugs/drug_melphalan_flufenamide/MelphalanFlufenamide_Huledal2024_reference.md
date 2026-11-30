@@ -30,12 +30,16 @@ Huledal G, Ruiz-Garcia A, Kawakatsu S, Wang X, Sjöberg P, Gullbo J et al. Pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_melphalan t1_2_melphalan_2 clm_f_melphalan vss_melphalan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | half-life in the α phase of the curve | t1/2α | 1.24 | minutes |
 | half-life in the β phase of the curve | t1/2β | 26.7 | minutes |
 | clearance | CLm/F | 13.4 | L/min |
 | central and deep peripheral volumes of distribution | Vss | 2.7 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_melphalan_flufenamide/MelphalanFlufenamide_Huledal2024_reference/MelphalanFlufenamide_Huledal2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,10 +33,14 @@ Ramakrishnan R, Migoya E, Knorr B. A population pharmacokinetic model for montel
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_montelukast cl_montelukast"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | steady-state volume of distribution | V | 8.2 | L |
 | clearance | CL | 43 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_montelukast/Montelukast_Ramakrishnan2005_reference/Montelukast_Ramakrishnan2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

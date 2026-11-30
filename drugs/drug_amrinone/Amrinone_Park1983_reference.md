@@ -28,11 +28,15 @@ Park GB, Kershner RP, Angellotti J, Williams RL, Benet LZ, Edelson J. Oral bioav
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_amrinone kel_amrinone t1_2z_amrinone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability | Fab | 0.93 |  |
 | apparent first-order terminal elimination rate constant, beta | kel | 0.19 | hr-1 |
 | half-life | t1/2z | 3.6 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amrinone/Amrinone_Park1983_reference/Amrinone_Park1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

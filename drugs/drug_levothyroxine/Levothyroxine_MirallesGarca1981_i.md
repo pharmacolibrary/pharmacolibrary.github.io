@@ -33,6 +33,8 @@ Miralles-García JM, García-Iglesias C, Garcá-Díez LC, De Pablo-Dávilà F. T
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_triiodothyronine_t3_or_thyroxine_t4 kel_triiodothyronine_t3_or_thyroxine_t4 t1_2_triiodothyronine_t3_or_thyroxine_t4 t1_2_triiodothyronine_t3_or_thyroxine_t4_2 k12_triiodothyronine_t3_or_thyroxine_t4 k21_triiodothyronine_t3_or_thyroxine_t4 k13_triiodothyronine_t3_or_thyroxine_t4 v1_triiodothyronine_t3_or_thyroxine_t4 v2_triiodothyronine_t3_or_thyroxine_t4 vss_triiodothyronine_t3_or_thyroxine_t4 r1_triiodothyronine_t3_or_thyroxine_t4 auc_dose_triiodothyronine_t3_or_thyroxine_t4"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | α (h⁻¹) | λ1 | 0.315 | h⁻¹ |
@@ -47,6 +49,8 @@ Miralles-García JM, García-Iglesias C, Garcá-Díez LC, De Pablo-Dávilà F. T
 | Vdss (l) | Vss | 9.78 | l |
 | m (ng/100) | R1 | 50 | ng/100 |
 | t (µg/d/kg) | AUC/dose | 0.516 | µg/d/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levothyroxine/Levothyroxine_MirallesGarca1981_i/Levothyroxine_MirallesGarca1981_i_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

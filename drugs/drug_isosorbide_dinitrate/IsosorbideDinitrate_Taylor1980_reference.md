@@ -29,10 +29,14 @@ Taylor T, Chasseaud LF, Doyle E, Darragh A, O'Kelly DA, Fitzgerald D. Pharmacoki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_isosorbide_dinitrate v_isosorbide_dinitrate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | systemic clearances of drug after infusion | CL | 0.32 | l min-1 |
 | V | V | 30.3 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_isosorbide_dinitrate/IsosorbideDinitrate_Taylor1980_reference/IsosorbideDinitrate_Taylor1980_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

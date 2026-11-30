@@ -29,6 +29,8 @@ Ikawa K, Kikuchi E, Kikuchi J, Nishimura M, Derendorf H, Morikawa N. Pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_telithromycin cl_telithromycin kabs_telithromycin v1_f_telithromycin cl_f_telithromycin k12_telithromycin auc_ratio_telithromycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | distribution volumes of central, peripheral and ELF compartments (V1 /F, V2 /F and V3 /F) | V/F | 204.7 | L |
@@ -38,6 +40,8 @@ Ikawa K, Kikuchi E, Kikuchi J, Nishimura M, Derendorf H, Morikawa N. Pharmacokin
 | CL/F | CL/F | 89.5 | L/h |
 | K12 , K21 , K13 and K31 | k12 | 0.0026 | 1/h |
 | mean ELF/serum ratio in the area under drug concentration-time curve (AUC) | AUC ratio | 7.8 | ratio |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_telithromycin/Telithromycin_Ikawa2014_reference/Telithromycin_Ikawa2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

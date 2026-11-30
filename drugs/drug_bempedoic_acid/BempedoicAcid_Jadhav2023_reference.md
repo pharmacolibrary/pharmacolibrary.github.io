@@ -33,6 +33,8 @@ Jadhav SB, Amore BM, Bockbrader H, Crass RL, Chapel S, Sasiela WJ et al. Populat
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_bempedoic_acid v1_f_bempedoic_acid kabs_bempedoic_acid kcomp_bempedoic_acid egfr_bempedoic_acid age_bempedoic_acid"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F, L/h | CL/F | 0.755 | L/h | 2.6 | 29.7 (None% RSE) |
@@ -41,6 +43,8 @@ Jadhav SB, Amore BM, Bockbrader H, Crass RL, Chapel S, Sasiela WJ et al. Populat
 | K23, h−1 | kcomp | 0.184 | h−1 | 8.3 |  |
 | egfr | egfr | 0.574 |  | 6.3 |  |
 | age | age | 0.743 |  | 15.9 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bempedoic_acid/BempedoicAcid_Jadhav2023_reference/BempedoicAcid_Jadhav2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

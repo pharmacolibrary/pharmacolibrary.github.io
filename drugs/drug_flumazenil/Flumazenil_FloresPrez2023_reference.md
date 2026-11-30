@@ -29,12 +29,16 @@ Flores-Pérez C, Moreno-Rocha LA, Chávez-Pacheco JL, Noguez-Méndez NA, Flores-
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_flumazenil v1_flumazenil v2_flumazenil q_flumazenil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (mL/min) | CL | 0.48 | mL/min |
 | V1 (mL) | V1 | 23.59 | mL |
 | V2 (mL) | V2 | 6792.42 | mL |
 | Q (mL/min) | Q | 5091.62 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flumazenil/Flumazenil_FloresPrez2023_reference/Flumazenil_FloresPrez2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

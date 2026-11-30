@@ -31,6 +31,8 @@ Nelson RL. The comparative clinical pharmacology and pharmacokinetics of vindesi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k12_vinblastine k21_vinblastine k13_vinblastine k31_vinblastine ki0_vinblastine v_vinblastine t1_2_vinblastine t1_2_vinblastine_2 t1_2_vinblastine_3"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k₁₂ (hr⁻¹) | k12 | 4.42 | hr⁻¹ |
@@ -42,6 +44,8 @@ Nelson RL. The comparative clinical pharmacology and pharmacokinetics of vindesi
 | t₁/₂α (hr) | t1/2α | 0.077 | hr |
 | t₁/₂β (hr) | t1/2β | 2.27 | hr |
 | t₁/₂γ (hr) | t1/2γ | 85.0 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vinblastine/Vinblastine_Nelson1982_reference/Vinblastine_Nelson1982_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

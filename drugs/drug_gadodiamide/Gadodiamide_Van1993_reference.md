@@ -27,11 +27,15 @@ Van Wagoner M, Worah D. Gadodiamide injection. First human experience with the n
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_gadodiamide cl_gadodiamide v_gadodiamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | serum elimination half-life | t1/2z | 70 | minutes |
 | 2–6 y Clearance | CL | 0.12 | L/h/kg |
 | Vdtotal | V | 0.2 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gadodiamide/Gadodiamide_Van1993_reference/Gadodiamide_Van1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

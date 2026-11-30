@@ -30,6 +30,8 @@ Bursi R, Piana C, Grevel J, Huntjens D, Boesl I. Evaluation of the Population Ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kfm_glycinexylidide k31_glycinexylidide ki0_glycinexylidide ki0_2_6_xylidine v1_lidocaine theta_q47_category_glycinexylidide theta_k31_bmi_glycinexylidide theta_q47_category_2_6_xylidine theta_v1_category_lidocaine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | k 23 (h−1) | kfm | 1.93 | h−1 | 0.175 |
@@ -41,6 +43,8 @@ Bursi R, Piana C, Grevel J, Huntjens D, Boesl I. Evaluation of the Population Ph
 | theta_k31_bmi | theta_k31_bmi | 0.938 |  | 0.309 |
 | theta_q47_category | theta_q47_category | 0.667 |  | 0.0383 |
 | theta_v1_category | theta_v1_category | 1320 |  | 99.5 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lidocaine/Lidocaine_Bursi2017_reference/Lidocaine_Bursi2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

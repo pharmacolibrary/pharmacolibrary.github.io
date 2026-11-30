@@ -32,11 +32,15 @@ Ding TL, Benet LZ. Comparative bioavailability and pharmacokinetic studies of az
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_6_mercaptopurine clm_norm_f_6_mercaptopurine vm_norm_f_6_mercaptopurine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean terminal half-life | t1/2z | 41.6 | min |
 | plasma clearance (CLp) | CLm,norm/F | 48.4 | ml/min/kg |
 | volume of distribution (Vdss) | Vm,norm/F | 1.76 | liters/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azathioprine/Azathioprine_Ding1979_reference/Azathioprine_Ding1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

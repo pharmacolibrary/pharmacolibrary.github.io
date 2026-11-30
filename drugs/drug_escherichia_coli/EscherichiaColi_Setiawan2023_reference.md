@@ -27,10 +27,14 @@ Setiawan E, Cotta MO, Abdul-Aziz MH, Widjanarko D, Sosilya H, Lukas DL et al. Po
 <figure class="pk-models-diagram"><img src="drugs/drug_escherichia_coli/EscherichiaColi_Setiawan2023_reference/EscherichiaColi_Setiawan2023_reference.svg" alt="EscherichiaColi_Setiawan2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_escherichia_coli v_escherichia_coli"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 5.58 | L/h |
 | V (L) | V | 12.6 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_escherichia_coli/EscherichiaColi_Setiawan2023_reference/EscherichiaColi_Setiawan2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

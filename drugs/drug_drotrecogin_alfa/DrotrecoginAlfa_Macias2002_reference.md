@@ -28,11 +28,15 @@ Macias WL, Dhainaut JF, Yan SC, Helterbrand JD, Seger M, Johnson G et al. Pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="css_drotrecogin_alfa_activated cl_drotrecogin_alfa_activated v_drotrecogin_alfa_activated"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | median C(ss) | Css | 44.9 | ng/mL |
 | median plasma clearance (CL(p)) | CL | 40.1 | L/h |
 | V (L) | V | 7.9 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_drotrecogin_alfa/DrotrecoginAlfa_Macias2002_reference/DrotrecoginAlfa_Macias2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

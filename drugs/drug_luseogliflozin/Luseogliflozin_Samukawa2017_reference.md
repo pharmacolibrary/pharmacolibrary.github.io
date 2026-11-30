@@ -33,12 +33,16 @@ Samukawa Y, Mutoh M, Chen S, Mizui N. Mechanism-Based Pharmacokinetic-Pharmacody
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_luseogliflozin v_luseogliflozin cl_luseogliflozin kabs_luseogliflozin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | oral clearance | CL/F | 2.78 | L/h |
 | volume of distribution of central compartment | V | 21.1 | L |
 | inter-compartmental clearance | CL | 3.69 | L/h |
 | absorption rate constant | kabs | 20.3 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_luseogliflozin/Luseogliflozin_Samukawa2017_reference/Luseogliflozin_Samukawa2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

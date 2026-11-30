@@ -31,12 +31,16 @@ Taylor T, Chasseaud LF, Major R, Doyle E, Darragh A. Isosorbide 5-mononitrate ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_isosorbide_5_mononitrate clm_f_isosorbide_5_mononitrate v_isosorbide_5_mononitrate cmax_isosorbide_5_mononitrate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life | t1/2z | 4.2 | h |
 | systemic clearance | CLm/F | 132 | ml min-1 |
 | volume of distribution | V | 48.4 | L |
 | peak plasma isosorbide 5-mononitrate concentration | Cmax | 191 | ng ml-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_isosorbide_dinitrate/IsosorbideDinitrate_Taylor1981_reference/IsosorbideDinitrate_Taylor1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

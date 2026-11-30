@@ -31,12 +31,16 @@ Nie X, Gao X, Gao J, Heng T, Zhang Y, Sun Y et al. Population pharmacokinetics o
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_atracurium v1_atracurium v2_atracurium q_atracurium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 33.42 | L/h |
 | V1 | V1 | 32.5 | L |
 | V2 | V2 | 83.5 | L |
 | Q | Q | 245.0 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atracurium/Atracurium_Nie2023_reference/Atracurium_Nie2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -35,6 +35,8 @@ Yousef AM, Melhem M, Xue B, Arafat T, Reynolds DK, Van Wart SA. Population pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_clopidogrel_im v_f_clopidogrel_im q2_f_clopidogrel_im tlag_clopidogrel_im cl_f_clopidogrel_im kabs_clopidogrel_im"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (l/h) | CLm/F | 5.96 | l/h | 20.8 |
@@ -43,6 +45,8 @@ Yousef AM, Melhem M, Xue B, Arafat T, Reynolds DK, Van Wart SA. Population pharm
 | ET 1 (h) | tlag | 2.19 | h | 46.0 |
 | CL/F (L/h/kg) | CL/F | 0.309 | L/h/kg |  |
 | ka (1/h) | kabs | 5.95 | 1/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clopidogrel/Clopidogrel_Yousef2013_reference/Clopidogrel_Yousef2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Fillastre JP, Leroy A, Humbert G. Ofloxacin pharmacokinetics in renal failure. A
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_ofloxacin tmax_ofloxacin auc_ofloxacin v_f_ofloxacin kabs_ofloxacin t1_2z_ofloxacin cl_f_ofloxacin clr_ofloxacin fab_ofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (μg/ml) | Cmax | 1.71 | μg/ml |
@@ -42,6 +44,8 @@ Fillastre JP, Leroy A, Humbert G. Ofloxacin pharmacokinetics in renal failure. A
 | CL/F ml/min per 1.73 m² | CL/F | 50.6 |  |
 | CLR ml/min per 1.73 m² | CLR | 13.7 |  |
 | Urine, 24 h (%) | Fab | 11.8 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ofloxacin/Ofloxacin_Fillastre1987_group_iii/Ofloxacin_Fillastre1987_group_iii_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

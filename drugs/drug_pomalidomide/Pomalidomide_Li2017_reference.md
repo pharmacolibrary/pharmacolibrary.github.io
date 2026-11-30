@@ -31,6 +31,8 @@ Li Y, Wang X, O'Mara E, Dimopoulos MA, Sonneveld P, Weisel KC et al. Population 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_pomalidomide v_f_pomalidomide clnorm_f_pomalidomide cl_ratio_pomalidomide cl_f_pomalidomide tlag_pomalidomide q2_pomalidomide clint_pomalidomide"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Ka (1/h) | kabs | 0.526 |  |  |
@@ -41,6 +43,8 @@ Li Y, Wang X, O'Mara E, Dimopoulos MA, Sonneveld P, Weisel KC et al. Population 
 | Tlag (h) | tlag | 0.183 | h |  |
 | δ2 | Q2 | 0.221 |  |  |
 | Intercept (L/h) | CLint | 2.577 | L/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pomalidomide/Pomalidomide_Li2017_reference/Pomalidomide_Li2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

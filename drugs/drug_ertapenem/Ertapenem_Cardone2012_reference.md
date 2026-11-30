@@ -29,12 +29,16 @@ Cardone KE, Grabe DW, Kulawy RW, Daoui R, Roglieri J, Meola S et al. Ertapenem p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_f_ertapenem cl_ertapenem v_f_ertapenem auc_ratio_ertapenem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent volume in the central compartment | V1/F | 2.78 | liters |
 | clearance | CL | 0.24 | liters/hr |
 | apparent volume in the peritoneal cavity | V/F | 5.81 | liters |
 | AUC(Peritoneal)/AUC(Serum) ratio | AUC ratio | 1.039 | ratio |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ertapenem/Ertapenem_Cardone2012_reference/Ertapenem_Cardone2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

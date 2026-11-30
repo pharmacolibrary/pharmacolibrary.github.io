@@ -28,12 +28,16 @@ Jain M, Kumar S, Battaglia M, Davies S, Rower J, Reilly C et al. Population Phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_amiloride cl_f_amiloride v_f_amiloride fab_amiloride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | slow absorption rate constant | kabs | 0.136 | h-1 |
 | apparent clearance | CL/F | 19 | L/h |
 | apparent central volume of distribution | V/F | 9.83 | L |
 | nasal bioavailability fraction | Fab | 0.133 | uncertainty |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amiloride/Amiloride_Jain2026_reference/Amiloride_Jain2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

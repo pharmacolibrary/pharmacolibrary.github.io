@@ -31,6 +31,8 @@ Notsu Y, Shimizu M, Sasaki T, Nakano A, Ota M, Yoshida S et al. Simple pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_atomoxetine q3_atomoxetine kabs_atomoxetine v1_atomoxetine kel_atomoxetine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 1 | equation variable | 66 |  |
@@ -38,6 +40,8 @@ Notsu Y, Shimizu M, Sasaki T, Nakano A, Ota M, Yoshida S et al. Simple pharmacok
 | 7 | kabs | 1 |  |
 | 8 | V1 | 57.4 |  |
 | 13 | kel | 0.157 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atomoxetine/Atomoxetine_Notsu2020_reference/Atomoxetine_Notsu2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

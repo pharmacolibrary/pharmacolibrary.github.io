@@ -29,6 +29,8 @@ Ladebo L, Foster DJR, Abuhelwa AY, Upton RN, Kongstad KT, Drewes AM et al. Popul
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_oxycodone kabs_oxycodone t1_2ka_oxycodone t1_2z_oxycodone cl_oxycodone v_oxycodone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption lag | tlag | 0.23 | hour |
@@ -37,6 +39,8 @@ Ladebo L, Foster DJR, Abuhelwa AY, Upton RN, Kongstad KT, Drewes AM et al. Popul
 | half-life | t1/2z | 14 | minutes |
 | CL | CL | 38.03 | L/h |
 | V d | V | 250.75 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxycodone/Oxycodone_Ladebo2020_reference/Oxycodone_Ladebo2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

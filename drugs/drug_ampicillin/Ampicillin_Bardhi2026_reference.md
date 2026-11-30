@@ -29,10 +29,14 @@ Bardhi A, Scala-Bertola J, Gehring R, Mariella J, Freccero F, Scarpellini R et a
 <figure class="pk-models-diagram"><img src="drugs/drug_ampicillin/Ampicillin_Bardhi2026_reference/Ampicillin_Bardhi2026_reference.svg" alt="Ampicillin_Bardhi2026_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_ampicillin v_ampicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl | CL | 0.33 | L/h/kg |
 | Vd | V | 0.44 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ampicillin/Ampicillin_Bardhi2026_reference/Ampicillin_Bardhi2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Terranova N, Jansen M, Falk M, Hendriks BS. Population pharmacokinetics of ATR i
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_gemcitabine v1_gemcitabine v2_gemcitabine q_gemcitabine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance CL [L/h] | CL | 65.0 | L/h |
 | Central volume V1 [L] | V1 | 118.0 | L |
 | Peripheral volume V2 [L] | V2 | 1030.0 | L |
 | Intercompartmental clearance Q [L/h] | Q | 29.0 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gemcitabine/Gemcitabine_Terranova2021_reference/Gemcitabine_Terranova2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

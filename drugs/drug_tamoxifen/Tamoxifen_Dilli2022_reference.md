@@ -31,11 +31,15 @@ Dilli Batcha JS, Raju AP, Matcha S, Raj S EA, Udupa KS, Gota V et al. Factors In
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_tamoxifen cl_tamoxifen tlag_tamoxifen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tamoxifen’s volume of distribution (Vd) during the steady state in the central compartment for the two-compartment model ranged from | V1 | 753 | L |
 | the average edoxaban clearance was | CL | 32.0 | l/h |
 | sediment for | tlag | 50.0 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tamoxifen/Tamoxifen_Dilli2022_reference/Tamoxifen_Dilli2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

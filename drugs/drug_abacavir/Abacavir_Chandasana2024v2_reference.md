@@ -31,6 +31,8 @@ Chandasana H, van Dijkman SC, Mehta R, Bush M, Rabie H, Flynn P et al. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_abacavir v2_f_abacavir kabs_abacavir q_f_abacavir v3_f_abacavir fab_abacavir v1_f_abacavir fe_abacavir t1_2z_abacavir tlag_abacavir theta_cl_f_wt_power_abacavir theta_q354_wt_power_abacavir theta_cl_f_wt_power_abacavir_2 theta_q76_wt_power_abacavir theta_cl_f_wt_power_abacavir_3 theta_q900_wt_power_abacavir"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Apparent clearance, CL/F [L/h] | CL/F | 16.3 | L/h | 3.62 | 36.3 (None% RSE) |
@@ -49,6 +51,8 @@ Chandasana H, van Dijkman SC, Mehta R, Bush M, Rabie H, Flynn P et al. Populatio
 | theta_q76_wt_power | theta_q76_wt_power | 0.556 |  | 3.87 |  |
 | theta_cl_f_wt_power | theta_cl_f_wt_power | 0.758 |  | 7.07 |  |
 | theta_q900_wt_power | theta_q900_wt_power | 0.677 |  | 8.98 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abacavir/Abacavir_Chandasana2024v2_reference/Abacavir_Chandasana2024v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

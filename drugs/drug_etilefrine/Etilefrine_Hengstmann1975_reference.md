@@ -28,11 +28,15 @@ Hengstmann JH, Weyand U, Dengler HJ. The physiological disposition of etilefrine
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_etilefrine v2_etilefrine t1_2z_etilefrine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability factor | Fab | 0.55 |  |
 | Vd, beta | V2 | 160 | 1 |
 | half life | t1/2z | 2 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etilefrine/Etilefrine_Hengstmann1975_reference/Etilefrine_Hengstmann1975_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

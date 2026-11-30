@@ -31,11 +31,15 @@ Caldwell JE, Canfell PC, Castagnoli KP, Lynam DP, Fahey MR, Fisher DM et al. The
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_pipecuronium cl_pipecuronium t1_2z_pipecuronium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution at steady state | Vss | 309 | ml.kg-1 |
 | plasma clearance | CL | 2.4 | min |
 | elimination half-life | t1/2z | 137 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pipecuronium_bromide/PipecuroniumBromide_Caldwell1989_reference/PipecuroniumBromide_Caldwell1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

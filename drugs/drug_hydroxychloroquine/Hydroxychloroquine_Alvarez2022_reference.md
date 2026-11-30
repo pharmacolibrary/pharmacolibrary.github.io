@@ -31,6 +31,8 @@ Alvarez JC, Davido B, Moine P, Etting I, Annane D, Larabi IA et al. Population P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_hydroxychloroquine kabs_hydroxychloroquine cl_f_hydroxychloroquine v2_f_hydroxychloroquine clfm_desethylchloroquine cl_desethylchloroquine clfm_desethylhydroxychloroquine cl_desethylhydroxychloroquine clfm_didesethylchloroquine cl_didesethylchloroquine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Lag (fixed) | tlag | 0.389 | h |  |  |
@@ -43,6 +45,8 @@ Alvarez JC, Davido B, Moine P, Etting I, Annane D, Larabi IA et al. Population P
 | CL DesHCQ | CL | 8.89 | L/h | 27.8 |  |
 | CL HCQ_DiDesCQ | CLfm | 1.84 | L/h | 10.8 |  |
 | CL DiDesCQ | CL | 11.6 | L/h | 27.2 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydroxychloroquine/Hydroxychloroquine_Alvarez2022_reference/Hydroxychloroquine_Alvarez2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,9 +29,13 @@ Ouellet D, Kassir N, Chiu J, Mouksassi MS, Leonowens C, Cox D et al. Population 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_trametinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Trametinib oral clearance was lower in women relative to men | CL/F | 1.26 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trametinib/Trametinib_Ouellet2016_reference/Trametinib_Ouellet2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

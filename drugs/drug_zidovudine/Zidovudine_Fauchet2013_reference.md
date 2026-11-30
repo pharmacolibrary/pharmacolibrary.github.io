@@ -31,6 +31,8 @@ Fauchet F, Treluyer JM, Frange P, Urien S, Foissac F, Bouazza N et al. Populatio
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_zidovudine cl_zidovudine v_f_zidovudine kfm_3_azido_3_deoxy_5_glucuronylthymidine kel_3_azido_3_deoxy_5_glucuronylthymidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption rate | kabs | 2.86 | h(-1) |
@@ -38,6 +40,8 @@ Fauchet F, Treluyer JM, Frange P, Urien S, Foissac F, Bouazza N et al. Populatio
 | apparent volume of distribution | V/F | 229 | liters |
 | metabolic formation rate constant | kfm | 12.6 | h(-1) |
 | elimination rate constant of G-ZDV | kel | 2.27 | h(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zidovudine/Zidovudine_Fauchet2013_reference/Zidovudine_Fauchet2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

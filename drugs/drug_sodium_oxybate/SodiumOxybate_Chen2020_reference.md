@@ -30,6 +30,8 @@ Chen C, Rosen CL, Ruoff C, Boyce LH, Parvataneni R, Zomorodi K et al. Population
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vmax_sodium_oxybate km_sodium_oxybate v1_sodium_oxybate v2_sodium_oxybate kabs_sodium_oxybate fab_sodium_oxybate kcomp_sodium_oxybate theta_q319_na_power_sodium_oxybate theta_q319_na_power_sodium_oxybate_2 theta_vmax_na_sodium_oxybate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vmax (mg/h) | Vmax | 1508 | mg/h |
@@ -42,6 +44,8 @@ Chen C, Rosen CL, Ruoff C, Boyce LH, Parvataneni R, Zomorodi K et al. Population
 | theta_q319_na_power | theta_q319_na_power | 0.650 |  |
 | theta_q319_na_power | theta_q319_na_power | 0.633 |  |
 | theta_vmax_na | theta_vmax_na | -0.177 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_oxybate/SodiumOxybate_Chen2020_reference/SodiumOxybate_Chen2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

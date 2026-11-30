@@ -28,6 +28,8 @@ Arboix M, Puigdemont A, Moya A, Cinca J. Pharmacokinetics of intravenous propafe
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_propafenone t1_2_propafenone_2 kel_propafenone v2_propafenone cl_propafenone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t 1/2 alpha | t1/2α | 2.8 | min |
@@ -35,6 +37,8 @@ Arboix M, Puigdemont A, Moya A, Cinca J. Pharmacokinetics of intravenous propafe
 | Kel | kel | 0.12 | 1/h |
 | Vd beta | V2 | 1.6 | 1/kg |
 | Cl | CL | 1.03 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_propafenone/Propafenone_Arboix1985_reference/Propafenone_Arboix1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,9 +31,13 @@ Damoiseaux D, Li W, Martínez-Chávez A, Beijnen JH, Schinkel AH, Huitema ADR et
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_lorlatinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Literature model | AUC∞ | 310 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lorlatinib/Lorlatinib_Damoiseaux2022v2_reference/Lorlatinib_Damoiseaux2022v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

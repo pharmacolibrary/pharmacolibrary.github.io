@@ -35,6 +35,8 @@ Sano Y, Shoji S, Shahin M, Sweeney K, Darekar A, Malhotra BK. Population Pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_5_hydroxymethyl_tolterodine v_f_5_hydroxymethyl_tolterodine kabs_5_hydroxymethyl_tolterodine tlag_5_hydroxymethyl_tolterodine fe_5_hydroxymethyl_tolterodine theta_cl_f_weight_5_hydroxymethyl_tolterodine theta_q76_weight_5_hydroxymethyl_tolterodine theta_cl_f_cyp2d6_5_hydroxymethyl_tolterodine theta_cl_f_sex_5_hydroxymethyl_tolterodine theta_q76_sex_5_hydroxymethyl_tolterodine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F, L/h | CLm/F | 71.4 | L/h | 6.7 | 0.298 (None% RSE) |
@@ -47,6 +49,8 @@ Sano Y, Shoji S, Shahin M, Sweeney K, Darekar A, Malhotra BK. Population Pharmac
 | theta_cl_f_cyp2d6 | theta_cl_f_cyp2d6 | 0.534 |  | 12.5 |  |
 | theta_cl_f_sex | theta_cl_f_sex | 0.862 |  | 8.52 |  |
 | theta_q76_sex | theta_q76_sex | 0.635 |  | 30.6 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolterodine/Tolterodine_Sano2023_reference/Tolterodine_Sano2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

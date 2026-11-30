@@ -35,6 +35,8 @@ Sunkaraneni S, Ludwig E, Fiedler-Kelly J, Hopkins S, Galluppi G, Blum D. Modelin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_eslicarbazepine v_f_eslicarbazepine frel_eslicarbazepine theta_q22_category_eslicarbazepine theta_q49_category_eslicarbazepine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL: apparent elimination clearance (L/h) | CLm/F | 2.92 | L/h |
@@ -42,6 +44,8 @@ Sunkaraneni S, Ludwig E, Fiedler-Kelly J, Hopkins S, Galluppi G, Blum D. Modelin
 | F1: relative bioavailability during carbamazepine use (–) | Frel | 6.76 |  |
 | theta_q22_category | theta_q22_category | 25.6 |  |
 | theta_q49_category | theta_q49_category | 0.895 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eslicarbazepine/Eslicarbazepine_Sunkaraneni2018v2_reference/Eslicarbazepine_Sunkaraneni2018v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

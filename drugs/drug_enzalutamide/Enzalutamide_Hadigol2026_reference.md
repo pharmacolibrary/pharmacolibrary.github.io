@@ -33,6 +33,8 @@ Hadigol M, Williams JH, Shi H, Yang DZ, Hoffman J, Wang DD. Population Pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_enzalutamide v_f_enzalutamide q_f_enzalutamide kabs_enzalutamide fe_enzalutamide body_weight_effect_on_cle_fe_enzalutamide body_weight_effect_on_vce_fe_enzalutamide cl_n_desmethyl_enzalutamide v1_n_desmethyl_enzalutamide q_n_desmethyl_enzalutamide v2_n_desmethyl_enzalutamide fm_n_desmethyl_enzalutamide effect_of_body_weight_on_vcn_n_desmethyl_enzalutamide cl_talazoparib v1_f_talazoparib q_talazoparib equation_variable_talazoparib kabs_talazoparib theta_cl_f_age_enzalutamide theta_v_f_age_enzalutamide theta_q319_body_weight_n_desmethyl_enzalutamide"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θ CLe/Fe (L/h) | CL/F | 0.425 | L/h | 0.74 |
@@ -56,6 +58,8 @@ Hadigol M, Williams JH, Shi H, Yang DZ, Hoffman J, Wang DD. Population Pharmacok
 | theta_cl_f_age | theta_cl_f_age | -0.003 |  | 27.53 |
 | theta_v_f_age | theta_v_f_age | 1.223 |  | 22.17 |
 | theta_q319_body_weight | theta_q319_body_weight | 0.006 |  | 9.42 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_enzalutamide/Enzalutamide_Hadigol2026_reference/Enzalutamide_Hadigol2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

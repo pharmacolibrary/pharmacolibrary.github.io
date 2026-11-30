@@ -33,12 +33,16 @@ Butterworth J, Lin YA, Prielipp R, Bennett J, James R. The pharmacokinetics and 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_protamine cl_protamine t1_2z_protamine v_protamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution at steady state | Vss | 12.3 | L |
 | clearance | CL | 2.2 | L/min |
 | t1/2 | t1/2z | 7.4 | min |
 | V UFH-C | V | 3.04 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_protamine/Protamine_Butterworth2002_reference/Protamine_Butterworth2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

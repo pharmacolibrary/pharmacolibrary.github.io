@@ -31,6 +31,8 @@ Sáez-Belló M, Mangas-Sanjuán V, Martínez-Gómez MA, López-Montenegro Soria 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_capecitabine kabs_capecitabine cl_capecitabine q_capecitabine v2_capecitabine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t lag (h) | tlag | 0.28 | h |
@@ -38,6 +40,8 @@ Sáez-Belló M, Mangas-Sanjuán V, Martínez-Gómez MA, López-Montenegro Soria 
 | CL 0 CAP (L/h) | CL | 294 | L/h |
 | CL 2 (%) | Q | 67 | % |
 | V 2 (%) | V2 | 55 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_capecitabine/Capecitabine_SezBell2021_population_pk_model_estimates_shrin/Capecitabine_SezBell2021_population_pk_model_estimates_shrin_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

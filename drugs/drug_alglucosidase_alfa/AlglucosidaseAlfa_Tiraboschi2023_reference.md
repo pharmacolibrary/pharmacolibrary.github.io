@@ -31,10 +31,14 @@ Tiraboschi G, Marchionni D, Tuffal G, Fabre D, Martinez JM, Haack KA et al. Popu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_alglucosidase_alfa v1_alglucosidase_alfa"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.783 | L/h |
 | V1 | V1 | 3.29 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alglucosidase_alfa/AlglucosidaseAlfa_Tiraboschi2023_reference/AlglucosidaseAlfa_Tiraboschi2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

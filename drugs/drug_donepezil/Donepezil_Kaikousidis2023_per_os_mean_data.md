@@ -33,6 +33,8 @@ Kaikousidis C, Papakyriakopoulou P, Dokoumetzidis A, Valsami G. Donepezil Brain 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k12_donepezil ki0_donepezil kcomp_donepezil v_donepezil k21_donepezil equation_variable_donepezil kabs_donepezil tlag_donepezil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k12 (1/min) | k12 | 0.059 | 1/min |
@@ -43,6 +45,8 @@ Kaikousidis C, Papakyriakopoulou P, Dokoumetzidis A, Valsami G. Donepezil Brain 
 | a2 | equation variable | 0.004 |  |
 | Absorption rate constant, /hour | kabs | 2.73 | /hour |
 | Lag time, hours | tlag | 0.54 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_donepezil/Donepezil_Kaikousidis2023_per_os_mean_data/Donepezil_Kaikousidis2023_per_os_mean_data_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

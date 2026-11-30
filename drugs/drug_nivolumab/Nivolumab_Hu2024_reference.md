@@ -29,6 +29,8 @@ Hu Z, Liu S, Zhao Y, Du S, Hamuro L, Shen J et al. Nivolumab and ipilimumab popu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nivolumab v_nivolumab q_nivolumab cl_egfr_nivolumab vc_sex_nivolumab cl_pd_nivolumab theta_cl_sex_cl_nivolumab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL0 REF (mL/h) | CL | 9.66 | mL/h | 0.279 | 0.147 (0.00853% RSE) |
@@ -38,6 +40,8 @@ Hu Z, Liu S, Zhao Y, Du S, Hamuro L, Shen J et al. Nivolumab and ipilimumab popu
 | vc_sex | vc_sex | 0.0195 |  | 0.0186 |  |
 | CL PEDST | CL_PD | -0.580 |  | 0.0893 |  |
 | theta_cl_sex_cl | theta_cl_sex_cl | -0.0998 |  | 0.0184 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nivolumab/Nivolumab_Hu2024_reference/Nivolumab_Hu2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

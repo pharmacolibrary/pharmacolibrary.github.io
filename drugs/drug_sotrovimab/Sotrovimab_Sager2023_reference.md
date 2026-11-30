@@ -33,6 +33,8 @@ Sager JE, El-Zailik A, Passarell J, Roepcke S, Li X, Aldinger M et al. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sotrovimab v1_sotrovimab q_sotrovimab v2_sotrovimab power_of_bmi_effect_sotrovimab proportional_shift_in_female_participants_sotrovimab fab_sotrovimab theta_q319_body_weight_power_sotrovimab theta_q49_bmi_absorption_rate_in_male_participants_with_of_30_41_kg_m2_l_h_sotrovimab theta_q900_category_sotrovimab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Elimination clearance in participants of 83.6 kg (L/day) | CL | 1.33 | L/day |
@@ -45,6 +47,8 @@ Sager JE, El-Zailik A, Passarell J, Roepcke S, Li X, Aldinger M et al. Populatio
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 6.08 |  |
 | theta_q49_bmi_absorption_rate_in_male_participants_with_of_30.41_kg_m2_l_h | theta_q49_bmi_absorption_rate_in_male_participants_with_of_30.41_kg_m2_l_h | 4.67 |  |
 | theta_q900_category | theta_q900_category | 16.4 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sotrovimab/Sotrovimab_Sager2023_reference/Sotrovimab_Sager2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

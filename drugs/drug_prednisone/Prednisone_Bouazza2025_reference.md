@@ -33,12 +33,16 @@ Bouazza N, Semeraro M, Lui G, Froelicher-Bournaud L, Choupeaux L, Treluyer JM et
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_prednisolone kabs_prednisolone clm_f_prednisolone v_f_prednisolone"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Tlag (h) | tlag | 0.17 | h | 2 |
 | ka (h−1) | kabs | 1.19 | h−1 | 1 |
 | CLU/F (L.h−1.70 kg−1) | CLm/F | 54.3 | L.h−1.70 kg−1 | 7 |
 | VU/F (L.70 kg−1) | V/F | 235 | L.70 kg−1 | 8 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_prednisone/Prednisone_Bouazza2025_reference/Prednisone_Bouazza2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

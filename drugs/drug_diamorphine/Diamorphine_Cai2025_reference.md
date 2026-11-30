@@ -32,6 +32,8 @@ Cai L, Zhai J, Ji B, Han F, Niu T, Wang L et al. Intranasal diamorphine populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_morphine v1_morphine v2_morphine q_morphine clfm_morphine kel_morphine kp_morphine cl_morphine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Ka [h⁻¹ per 70 kg] | kabs | 3.70 | 1/h | 0.609 (16.1% RSE) |
@@ -42,6 +44,8 @@ Cai L, Zhai J, Ji B, Han F, Niu T, Wang L et al. Intranasal diamorphine populati
 | K3p [h⁻¹/per 70 kg] | kel | 23.9 | 1/h | 0.125 (80.0% RSE) |
 | Kp3 [h⁻¹/per 70 kg] | Kp | 3.07 |  | 0.385 (29.6% RSE) |
 | CL [L/h/per 70 kg] | CL | 139 | L/h | 0.297 (36.7% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diamorphine/Diamorphine_Cai2025_reference/Diamorphine_Cai2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

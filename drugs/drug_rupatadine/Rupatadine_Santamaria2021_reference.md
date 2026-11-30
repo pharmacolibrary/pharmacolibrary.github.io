@@ -31,6 +31,8 @@ Santamaria E, Izquierdo I, Valle M. Rupatadine Oral Solution Titration by Body W
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_rupatadine tlag_rupatadine v1_f_rupatadine q_f_rupatadine v2_f_rupatadine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Ka (h−1) | kabs | 0.498 | h−1 | 12.0 |  |
@@ -38,6 +40,8 @@ Santamaria E, Izquierdo I, Valle M. Rupatadine Oral Solution Titration by Body W
 | Vc/F (L) | V1/F | 118 | L | 40.0 | 139.6 (39% RSE) |
 | CLd/F (L/h) | Q/F | 210 | L/h | 23.1 |  |
 | Vp/F (L) | V2/F | 3730 | L | 46.9 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rupatadine/Rupatadine_Santamaria2021_reference/Rupatadine_Santamaria2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

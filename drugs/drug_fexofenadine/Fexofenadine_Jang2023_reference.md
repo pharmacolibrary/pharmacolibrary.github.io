@@ -33,12 +33,16 @@ Jang JH, Jeong SH, Lee YB. Quantitative assessment of the relevance of organic-a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_fexofenadine d1_fexofenadine v_f_fexofenadine cl_f_fexofenadine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C | equation variable | 0.03 |  |
 | D | D1 | 0.45 | h |
 | V/F (L) | V/F | 259.19 | L |
 | CL/F (L/h) | CL/F | 75.87 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fexofenadine/Fexofenadine_Jang2023_reference/Fexofenadine_Jang2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

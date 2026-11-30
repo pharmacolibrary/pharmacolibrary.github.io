@@ -35,6 +35,8 @@ Carceles CM, Escudero E, Baggot JD. Comparative pharmacokinetics of amoxicillin/
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_amoxicillin 1_amoxicillin 2_amoxicillin t1_2_amoxicillin t1_2_amoxicillin_2 vss_amoxicillin auc_amoxicillin cl_amoxicillin mrt_amoxicillin v_amoxicillin kabs_amoxicillin tlag_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C₁ (mg/L) | equation variable | 225.40 | mg/L |
@@ -49,6 +51,8 @@ Carceles CM, Escudero E, Baggot JD. Comparative pharmacokinetics of amoxicillin/
 | Vd | V | 29.4 | L/70kg |
 | ka (h−1) | kabs | 0.17 | h−1 |
 | tlag [h] | tlag | 0.125 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Carceles1995v2_amoxicillin_sheep/Amoxicillin_Carceles1995v2_amoxicillin_sheep_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

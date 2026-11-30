@@ -33,6 +33,8 @@ Pene Dumitrescu T, Santos LL, Hughes SC, Pereira AI, Young GC, Hussey E et al. A
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_umeclidinium_bromide cl_umeclidinium_bromide v2_umeclidinium_bromide q_umeclidinium_bromide kabs_umeclidinium_bromide fab_umeclidinium_bromide tlag_umeclidinium_bromide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1 (L) | V1 | 7.56 | L |
@@ -42,6 +44,8 @@ Pene Dumitrescu T, Santos LL, Hughes SC, Pereira AI, Young GC, Hussey E et al. A
 | Ka (1/h) | kabs | 0.0934 | units |
 | F1 | Fab | 0.312 |  |
 | Tlag (h) | tlag | 10.6 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_umeclidinium_bromide/UmeclidiniumBromide_Pene2016_reference/UmeclidiniumBromide_Pene2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

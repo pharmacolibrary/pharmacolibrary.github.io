@@ -35,6 +35,8 @@ Kotschwar JL, Coetzee JF, Anderson DE, Gehring R, KuKanich B, Apley MD. Analgesi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_salicylate t1_2z_salicylate kel_salicylate c0_salicylate clb_salicylate v_salicylate mrt_salicylate kabs_salicylate tlag_salicylate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC (min × mg/L) | AUC | 12099.0 | min × mg/L |
@@ -46,6 +48,8 @@ Kotschwar JL, Coetzee JF, Anderson DE, Gehring R, KuKanich B, Apley MD. Analgesi
 | MRT (min) | MRT | 53.2 | min |
 | ka capsule (h−1) | kabs | 0.22 | h−1 |
 | Lag0 (h) | tlag | 2.81 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_potassium_salicylate/PotassiumSalicylate_Kotschwar2009_mean_se/PotassiumSalicylate_Kotschwar2009_mean_se_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

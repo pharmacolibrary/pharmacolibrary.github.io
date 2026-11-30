@@ -27,10 +27,14 @@ Yee KL, Kleijn HJ, Zajic S, Dorr MB, Wrishko RE. A time-to-event analysis of the
 <figure class="pk-models-diagram"><img src="drugs/drug_bezlotoxumab/Bezlotoxumab_Yee2020_reference/Bezlotoxumab_Yee2020_reference.svg" alt="Bezlotoxumab_Yee2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_bezlotoxumab v_bezlotoxumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | low clearance | CL | 0.317 | L/day |
 | limited volume of distribution | V | 7.33 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bezlotoxumab/Bezlotoxumab_Yee2020_reference/Bezlotoxumab_Yee2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,6 +32,8 @@ Bach T, Murry DJ, Stebounova LV, Deye G, Winokur P, An G. Population Pharmacokin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fenbendazole v2_fenbendazole kabs_fenbendazole v_f_fenbendazole kfm_oxfendazole_sulfone fm_oxfendazole_sulfone kel_oxfendazole_sulfone fm_fenbendazole kel_fenbendazole"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θ1 | CL | 0.541 | L/h | 2.1 |
@@ -43,6 +45,8 @@ Bach T, Murry DJ, Stebounova LV, Deye G, Winokur P, An G. Population Pharmacokin
 | ke,OXF-SO2 (h−1) | kel | 0.105 | h−1 | 5.1 |
 | FM2 | fm | 0.000162 |  | 13.2 |
 | ke,FEN (h−1) | kel | 0.0942 | h−1 | 12.7 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fenbendazole/Fenbendazole_Bach2021_reference/Fenbendazole_Bach2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

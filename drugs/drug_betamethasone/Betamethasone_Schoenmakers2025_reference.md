@@ -29,10 +29,14 @@ Schoenmakers S, Li L, Kluivers ACM, Broekhuizen M, Harhangi MS, Danser AHJ et al
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_betamethasone auc_betamethasone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Betamethasone clearance in early-onset pre-eclamptic women | CL | 9.35 | L/h |
 | maternal betamethasone exposure | AUC | 1567 | ng*h/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_betamethasone/Betamethasone_Schoenmakers2025_reference/Betamethasone_Schoenmakers2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

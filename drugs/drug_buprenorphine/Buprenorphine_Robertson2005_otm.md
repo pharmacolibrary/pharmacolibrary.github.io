@@ -35,10 +35,14 @@ Robertson SA, Lascelles BD, Taylor PM, Sear JW. PK-PD modeling of buprenorphine 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_buprenorphine cl_buprenorphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent Vd ss | V | 4.81 | L/kg |
 | Cl | CL | 9.3 | mL/kg/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_buprenorphine/Buprenorphine_Robertson2005_otm/Buprenorphine_Robertson2005_otm_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

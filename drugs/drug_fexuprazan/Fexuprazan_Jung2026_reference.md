@@ -31,9 +31,13 @@ Jung W, Lee J, Jeon H, Sung T, Yun HY, Lee S et al. A Mechanism-Based Multi-Leve
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_fexuprazan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 4 | equation variable | 1.090 | unit |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fexuprazan/Fexuprazan_Jung2026_reference/Fexuprazan_Jung2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

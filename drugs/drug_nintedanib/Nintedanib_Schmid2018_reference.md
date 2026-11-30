@@ -29,12 +29,16 @@ Schmid U, Doege C, Dallinger C, Freiwald M. Population pharmacokinetics of ninte
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_nintedanib tlag_nintedanib cl_nintedanib vss_nintedanib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption rate | kabs | 0.0814 | h-1 |
 | lag time | tlag | 0.689 | h |
 | apparent total clearance | CL | 994 | L/h |
 | apparent volume of distribution at steady state | Vss | 265 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nintedanib/Nintedanib_Schmid2018_reference/Nintedanib_Schmid2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

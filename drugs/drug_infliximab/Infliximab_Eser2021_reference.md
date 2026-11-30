@@ -33,6 +33,8 @@ Eser A, Reinisch W, Schreiber S, Ahmad T, Boulos S, Mould DR. Increased Inductio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_infliximab v1_infliximab q_infliximab v2_infliximab effect_of_weight_on_baseline_cl_infliximab effect_of_albumin_on_baseline_cl_infliximab effect_of_patient_sex_on_baseline_cl_infliximab theta_v1_weight_infliximab theta_q_weight_infliximab theta_v2_weight_infliximab theta_cl_ada_infliximab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Baseline CL, L/day | CL | 0.266 | L/day | 1.5 |
@@ -46,6 +48,8 @@ Eser A, Reinisch W, Schreiber S, Ahmad T, Boulos S, Mould DR. Increased Inductio
 | theta_q_weight | theta_q_weight | 0.75 |  |  |
 | theta_v2_weight | theta_v2_weight | 1 |  |  |
 | theta_cl_ada | theta_cl_ada | 0.307 |  | 10.3 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_infliximab/Infliximab_Eser2021_reference/Infliximab_Eser2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

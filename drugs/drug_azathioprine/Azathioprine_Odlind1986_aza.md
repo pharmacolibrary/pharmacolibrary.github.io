@@ -31,11 +31,15 @@ Odlind B, Hartvig P, Lindström B, Lönnerholm G, Tufveson G, Grefberg N. Serum 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kd_azathioprine cl_azathioprine v_azathioprine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | KD | KD | 0.7 |  |
 | mean total plasma clearance (Cl) | CL | 6.9 | l./min |
 | mean VD | V | 438 | l. |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azathioprine/Azathioprine_Odlind1986_aza/Azathioprine_Odlind1986_aza_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

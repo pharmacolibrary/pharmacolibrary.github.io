@@ -29,12 +29,16 @@ Sinxadi PZ, van der Walt JS, McIlleron HM, Badri M, Smith PJ, Dave JA et al. Lac
 <figure class="pk-models-diagram"><img src="drugs/drug_stavudine/Stavudine_Sinxadi2010_reference/Stavudine_Sinxadi2010_reference.svg" alt="Stavudine_Sinxadi2010_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_stavudine v_f_stavudine kabs_stavudine tlag_stavudine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance | CL/F | 17.8 | L/h/70 kg |
 | apparent volume of distribution | V/F | 33.5 | L/kg |
 | first-order absorption rate constant | kabs | 11.1 | /h |
 | absorption lag time | tlag | 0.41 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_stavudine/Stavudine_Sinxadi2010_reference/Stavudine_Sinxadi2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

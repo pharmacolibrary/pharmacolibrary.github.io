@@ -29,9 +29,13 @@ Hu Y, Chen R, Ye Z, Wei F, Lin K, Liu J et al. Population Pharmacokinetic Modeli
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_lenvatinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance of lenvatinib in Chinese patients with advanced HCC | CL | 5.3 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lenvatinib/Lenvatinib_Hu2022_reference/Lenvatinib_Hu2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

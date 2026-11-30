@@ -28,9 +28,13 @@ Nielsen-Kudsk F, Pedersen AK. Pharmacokinetics of dipyridamole. Acta pharmacolog
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_dipyridamole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption rate constant | kabs | 0.07 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dipyridamole/Dipyridamole_NielsenKudsk1979_reference/Dipyridamole_NielsenKudsk1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,6 +32,8 @@ Kaleem Z, Khan JA, Mushtaq Z, Altaf S, Javed I. Assessment of potential interact
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_simvastatin equation_variable_simvastatin v_simvastatin clb_simvastatin auc_simvastatin kabs_simvastatin tlag_simvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max | Cmax | 2.47 | ng mL -1 |
@@ -41,6 +43,8 @@ Kaleem Z, Khan JA, Mushtaq Z, Altaf S, Javed I. Assessment of potential interact
 | AUC (0-10) | AUC | 15.10 | ng.hr.mL-1 |
 | Rate of absorption (Ka) (hour -1 ) | kabs | 0.3 | hour -1 |
 | LAG (hr) | tlag | 0.212 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_simvastatin/Simvastatin_Kaleem2018_simvastatin_20_mg_alone/Simvastatin_Kaleem2018_simvastatin_20_mg_alone_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

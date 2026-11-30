@@ -31,6 +31,8 @@ Helmers H, Van Peer A, Woestenborghs R, Noorduin H, Heykants J. Alfentanil kinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_alfentanil vss_alfentanil v_alfentanil cl_alfentanil t1_2z_alfentanil v2_alfentanil q_alfentanil tlag_alfentanil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Apparent volumes of distribution of the central compartment ... in young adults and in elderly subjects | V1 | 201 | ml/kg |
@@ -41,6 +43,8 @@ Helmers H, Van Peer A, Woestenborghs R, Noorduin H, Heykants J. Alfentanil kinet
 | Fentanyl Mean v 2 | V2 | 275.7 | litre |
 | central clearance | Q | 41.2 | ml/min/kg |
 | t lag , min | tlag | 0.96 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alfentanil/Alfentanil_Helmers1984_reference/Alfentanil_Helmers1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

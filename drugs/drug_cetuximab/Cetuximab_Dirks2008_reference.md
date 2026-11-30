@@ -29,6 +29,8 @@ Dirks NL, Nolting A, Kovar A, Meibohm B. Population pharmacokinetics of cetuxima
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_cetuximab kel_cetuximab v1_cetuximab v2_cetuximab q_cetuximab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V(max) | V | 4.38 | mg/h |
@@ -36,6 +38,8 @@ Dirks NL, Nolting A, Kovar A, Meibohm B. Population pharmacokinetics of cetuxima
 | central compartment volume V(1) | V1 | 2.83 | L |
 | peripheral compartment volume | V2 | 2.43 | L |
 | intercompartmental clearance | Q | 0.103 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cetuximab/Cetuximab_Dirks2008_reference/Cetuximab_Dirks2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

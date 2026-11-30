@@ -27,12 +27,16 @@ Dumas T, Mehr S, Avila R, Doman A, Kestenberg K, Melamed I. Pharmacokinetic Mode
 <figure class="pk-models-diagram"><img src="drugs/drug_ginkgo_folium/GinkgoFolium_Dumas2026_reference/GinkgoFolium_Dumas2026_reference.svg" alt="GinkgoFolium_Dumas2026_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_ginkgo_folium v1_ginkgo_folium v2_ginkgo_folium q_ginkgo_folium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/day) | CL | 0.0969 | L/day |
 | Vc (L) | V1 | 3.25 | L |
 | Vp (L) | V2 | 4.55 | L |
 | Q (L/day) | Q | 0.432 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ginkgo_folium/GinkgoFolium_Dumas2026_reference/GinkgoFolium_Dumas2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Mehta K, Storopoli J, Ramwani N, Quattrocchi E, Gobburu J, Weber T et al. Pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_burosumab v1_f_burosumab kabs_burosumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | systemic clearance (CL) | CL | 0.012 | L/h |
 | apparent volume of central compartment of pharmacokinetic model (Vc) | V1/F | 7.45 | L |
 | absorption rate constant for typical patients | kabs | 0.016 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_burosumab/Burosumab_Mehta2025_reference/Burosumab_Mehta2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

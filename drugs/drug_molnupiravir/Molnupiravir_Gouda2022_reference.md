@@ -35,6 +35,8 @@ Gouda AS, Marzouk HM, Rezk MR, Salem AM, Morsi MI, Nouman EG et al. A validated 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ktr_nhc mtt_nhc kabs_nhc clm_f_nhc v_nhc theta_q319_wt_power_nhc theta_q319_wt_power_nhc_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ktr | ktr | 14.4 | 1/h |
@@ -44,6 +46,8 @@ Gouda AS, Marzouk HM, Rezk MR, Salem AM, Morsi MI, Nouman EG et al. A validated 
 | Vd/Fb | V | 118.1 | L |
 | theta_q319_wt_power | theta_q319_wt_power | 0.75 |  |
 | theta_q319_wt_power | theta_q319_wt_power | 1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_molnupiravir/Molnupiravir_Gouda2022_reference/Molnupiravir_Gouda2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

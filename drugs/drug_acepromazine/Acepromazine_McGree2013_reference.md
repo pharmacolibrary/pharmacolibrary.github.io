@@ -37,12 +37,16 @@ McGree JM, Noble G, Schneiders F, Dunstan AJ, McKinney AR, Boston R et al. A Bay
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_2_1_hydroxyethyl_promazine fe_2_1_hydroxyethyl_promazine v_2_1_hydroxyethyl_promazine kfm_2_1_hydroxyethyl_promazine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Cl/FPM (L/hr) | CLm/F | 769 | L/hr | 0.09 (None% RSE) |
 | FE | fe | 0.0856 |  | 0.11 (None% RSE) |
 | V/FPM (L) | V | 6874 | L | 0.07 (None% RSE) |
 | k12 | kfm | 35.87 | 1/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_acepromazine/Acepromazine_McGree2013_reference/Acepromazine_McGree2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

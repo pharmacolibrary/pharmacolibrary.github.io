@@ -31,10 +31,14 @@ Poweleit EA, Taylor ZL, Mizuno T, Vaughn SE, Desta Z, Strawn JR et al. Escitalop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_escitalopram v_f_escitalopram"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The final escitalopram model estimated CL/F | CL/F | 14.2 | L/h/1.73 m2 |
 | The final escitalopram model estimated V/F | V/F | 428 | L/1.73 m2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_escitalopram/Escitalopram_Poweleit2023_reference/Escitalopram_Poweleit2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

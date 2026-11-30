@@ -33,6 +33,8 @@ Hahn J, Yang S, Min KL, Kim D, Jin BH, Park C et al. Population pharmacokinetics
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sufentanil v1_sufentanil v2_sufentanil q_sufentanil temp_sufentanil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ΘCL | CL | 37.8 | L/h |
@@ -40,6 +42,8 @@ Hahn J, Yang S, Min KL, Kim D, Jin BH, Park C et al. Population pharmacokinetics
 | ΘV2 | V2 | 1640 | L |
 | ΘQ | Q | 41 | L/h |
 | ΘTemp | ΘTemp | 0.207 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sufentanil/Sufentanil_Hahn2019_final/Sufentanil_Hahn2019_final_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

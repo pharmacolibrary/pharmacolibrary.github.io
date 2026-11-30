@@ -30,12 +30,16 @@ Kandadi Muralidharan K, Tong X, Kowalski KG, Rajagovindan R, Lin L, Budd Haberla
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="effect_of_age_aducanumab theta_q314_weight_aducanumab theta_q314_race_aducanumab theta_q314_sex_aducanumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | effect_of_age | effect_of_age | 0.207 |  |
 | theta_q314_weight | theta_q314_weight | 0.561 |  |
 | theta_q314_race | theta_q314_race | 0.125 |  |
 | theta_q314_sex | theta_q314_sex | 0.134 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aducanumab/Aducanumab_Kandadi2022_reference/Aducanumab_Kandadi2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

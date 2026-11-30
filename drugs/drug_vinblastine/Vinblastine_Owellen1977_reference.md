@@ -28,6 +28,8 @@ Owellen RJ, Hartke CA, Hains FO. Pharmacokinetics and metabolism of vinblastine 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_vinblastine v1_vinblastine t1_2_vinblastine_2 v2_vinblastine t1_2_vinblastine_3 cl_vinblastine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | alpha phase: t1/2 | t1/2α | 3.9 | min |
@@ -36,6 +38,8 @@ Owellen RJ, Hartke CA, Hains FO. Pharmacokinetics and metabolism of vinblastine 
 | Vbeta | V2 | 79.0 | liters |
 | gamma phase:t1/2 | t1/2γ | 1173.0 | min |
 | Systemic clearance | CL | 46.2 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vinblastine/Vinblastine_Owellen1977_reference/Vinblastine_Owellen1977_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

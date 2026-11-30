@@ -30,9 +30,13 @@ Hovd MH, Mariussen E, Uggerud H, Lashkarivand A, Christensen H, Ringstad G et al
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_gadobutrol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tlag | tlag | 0.74 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gadobutrol/Gadobutrol_Hovd2022_reference/Gadobutrol_Hovd2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

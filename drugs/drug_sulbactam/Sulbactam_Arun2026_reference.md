@@ -31,10 +31,14 @@ Arun B, Liu E, Vallé Q, Sharma R, Bui NM, Mezcord V et al. Ampicillin/Sulbactam
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sulbactam v_sulbactam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLa(mL/h) | CL | 60.0 | mL/h |
 | V (derived from CL·t½/ln2) | V | 0.2597 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulbactam/Sulbactam_Arun2026_reference/Sulbactam_Arun2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

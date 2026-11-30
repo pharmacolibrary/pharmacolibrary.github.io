@@ -29,6 +29,8 @@ Healy P, Marano M, Montibeller M, Goffredo BM, Pontrelli G, Della Pasqua O. Use 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_lorazepam auc_lorazepam cl_lorazepam v1_lorazepam v_lorazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 563.8 | ng/mL |
@@ -36,6 +38,8 @@ Healy P, Marano M, Montibeller M, Goffredo BM, Pontrelli G, Della Pasqua O. Use 
 | clearance (CL) | CL | 0.232 | L/h/kg |
 | central volume of distribution (Vc) | V1 | 1.15 | L |
 | volume of distribution | V | 1.37 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lorazepam/Lorazepam_Healy2025_mean/Lorazepam_Healy2025_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Hopkins AM, Wiese MD, Proudman SM, O'Doherty CE, Foster D, Upton RN. Semiphysiol
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="qh_leflunomide q_leflunomide v_leflunomide vh_leflunomide vnorm_leflunomide v1_teriflunomide kabs_teriflunomide kabs_teriflunomide_2 kel_teriflunomide v_teriflunomide clfm_teriflunomide kfm_teriflunomide fm_teriflunomide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | QCO (L/day/70 kg FFM) | QH | 8640 | L/day/70kg |
@@ -45,6 +47,8 @@ Hopkins AM, Wiese MD, Proudman SM, O'Doherty CE, Foster D, Upton RN. Semiphysiol
 | CLM (L/day/70 kg FFM) | CLfm | 566.4 | L/day/70kg |
 | MFCLL (θ1) | kfm | 0.7 |  |
 | LGTFU (θ2) | fm | -6.14 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_leflunomide/Leflunomide_Hopkins2015_initial_literature_estimate/Leflunomide_Hopkins2015_initial_literature_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

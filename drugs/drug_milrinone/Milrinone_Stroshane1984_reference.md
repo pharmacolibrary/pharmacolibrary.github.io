@@ -29,6 +29,8 @@ Stroshane RM, Koss RF, Biddlecome CE, Luczkowec C, Edelson J. Oral and intraveno
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_milrinone kel_milrinone t1_2z_milrinone clr_milrinone cl_milrinone v_milrinone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean bioavailability | Fab | 0.92 | area under the plasma concentration versus time curves |
@@ -37,6 +39,8 @@ Stroshane RM, Koss RF, Biddlecome CE, Luczkowec C, Edelson J. Oral and intraveno
 | renal clearance | CLR | 21.1 | L/h |
 | total body clearance | CL | 25.9 | L/h |
 | Volume of distribution (L) | V | 314.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_milrinone/Milrinone_Stroshane1984_reference/Milrinone_Stroshane1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

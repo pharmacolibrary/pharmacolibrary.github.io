@@ -31,6 +31,8 @@ Feng Y, Pollock BG, Ferrell RE, Kimak MA, Reynolds CF, Bies RR. Paroxetine: popu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vmax_paroxetine km_paroxetine v2_paroxetine v3_paroxetine q_paroxetine kabs_paroxetine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Vm (µg h⁻¹) | Vmax | 208 | µg h⁻¹ |  |
@@ -39,6 +41,8 @@ Feng Y, Pollock BG, Ferrell RE, Kimak MA, Reynolds CF, Bies RR. Paroxetine: popu
 | V3 (l) | V3 | 2350 | l |  |
 | Q (l h⁻¹) | Q | 1.33 | l h⁻¹ |  |
 | Ka (h⁻¹) | kabs | 9.24 | h⁻¹ |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paroxetine/Paroxetine_Feng2006_base/Paroxetine_Feng2006_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

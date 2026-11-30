@@ -31,11 +31,15 @@ Yu L, Mao F, Chen S, Liu J, Xiao J, Chen M et al. Development and Validation of 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_perampanel v_perampanel kabs_perampanel"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 0.177 | L/h |
 | V (L) | V | 227 | L |
 | KAa | kabs | 3.37 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_perampanel/Perampanel_Yu2025_reference/Perampanel_Yu2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

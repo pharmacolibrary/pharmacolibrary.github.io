@@ -35,6 +35,8 @@ Papich MG. Ciprofloxacin Pharmacokinetics in Clinical Canine Patients. Journal o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_ciprofloxacin v_f_ciprofloxacin kel_ciprofloxacin allometric_exponent_ciprofloxacin tmax_ciprofloxacin auc_ciprofloxacin cmax_ciprofloxacin cl_f_ciprofloxacin t1_2ka_ciprofloxacin t1_2_ratio_ciprofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ K a | kabs | 0.39 | 1/h |
@@ -47,6 +49,8 @@ Papich MG. Ciprofloxacin Pharmacokinetics in Clinical Canine Patients. Journal o
 | CL/F | CL/F | 1.71 | L/kg/h |
 | K a T 1/2 | t1/2ka | 1.78 | hour |
 | K e T 1/2 | t1/2_ratio | 4.35 | hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Papich2017_reference/Ciprofloxacin_Papich2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

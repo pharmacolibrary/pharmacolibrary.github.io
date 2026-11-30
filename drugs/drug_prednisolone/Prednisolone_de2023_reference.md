@@ -33,6 +33,8 @@ de Truchis C, Bouazza N, Foissac F, Charbit M, Dehoux L, Lui G et al. Prednisolo
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_prednisolone tlag_prednisolone v_prednisolone clm_norm_f_prednisolone bmax_prednisolone kd_prednisolone"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Ktr (h-1) | kabs | 12.5 | h-1 | 4 |
@@ -41,6 +43,8 @@ de Truchis C, Bouazza N, Foissac F, Charbit M, Dehoux L, Lui G et al. Prednisolo
 | CLU (L/h/70 kg) | CLm,norm/F | 27.6 | L/h/70 kg | 11 |
 | Bmax | Bmax | 6.77 |  |  |
 | K1 (nmol) | KD | 0.0095 | nmol |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_prednisolone/Prednisolone_de2023_reference/Prednisolone_de2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

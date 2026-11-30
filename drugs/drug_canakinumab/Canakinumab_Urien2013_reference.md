@@ -31,11 +31,15 @@ Urien S, Bardin C, Bader-Meunier B, Mouy R, Compeyrot-Lacassagne S, Foissac F et
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_canakinumab v_f_canakinumab kabs_canakinumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L h-1 70 kg-1) | CL/F | 6.24 | L h-1 70 kg-1 |
 | V/F (L) | V/F | 65.2 | L |
 | Ka (h-1) | kabs | 0.38 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_canakinumab/Canakinumab_Urien2013_reference/Canakinumab_Urien2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Moes DJ, Press RR, den Hartigh J, van der Straaten T, de Fijter JW, Guchelaar HJ
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_everolimus cl_f_everolimus v_f_everolimus kel_everolimus"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC(12) | AUC | 120 | μg · h/L |
 | oral clearance | CL/F | 17.9 | L/h |
 | V(1)/F | V/F | 148 | L |
 | k(a) | kel | 7.36 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_everolimus/Everolimus_Moes2012_reference/Everolimus_Moes2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

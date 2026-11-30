@@ -28,11 +28,15 @@ Yu M, Gao Z, Dai X, Gong H, Zhang L, Chen X et al. Population Pharmacokinetic an
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_apatinib_rivoceranib v_f_apatinib_rivoceranib ec50_apatinib_rivoceranib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 57.8 | L/h |
 | apparent volume at steady-state | V/F | 112.5 | L |
 | midpoint dose for the decrease in bioavailability | EC50 | 766 | mg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rivoceranib/Rivoceranib_Yu2017_reference/Rivoceranib_Yu2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

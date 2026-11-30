@@ -29,6 +29,8 @@ Wenk M, Spring P, Vozeh S, Follath F. Multicompartment pharmacokinetics of netil
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_netilmicin t1_2_netilmicin_2 vss_netilmicin cl_netilmicin clr_netilmicin v_netilmicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t 1/2 beta | t1/2β | 1.99 | h |
@@ -37,6 +39,8 @@ Wenk M, Spring P, Vozeh S, Follath F. Multicompartment pharmacokinetics of netil
 | NM plasma clearance | CL | 91 | ml/min |
 | renal clearance | CLR | 67 | ml/min |
 | Vd | V | 28.0 | liters |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_netilmicin/Netilmicin_Wenk1979_reference/Netilmicin_Wenk1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

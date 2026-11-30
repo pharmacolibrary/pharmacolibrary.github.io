@@ -33,6 +33,8 @@ de Jong BT, Eleveld DJ, Mason KP, Struys MMRF. Clinical Pharmacokinetics and Pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_remimazolam v2_remimazolam v3_remimazolam cl_remimazolam q_remimazolam q2_remimazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1 (L) | V1 | 5.36 | L |
@@ -41,6 +43,8 @@ de Jong BT, Eleveld DJ, Mason KP, Struys MMRF. Clinical Pharmacokinetics and Pha
 | CL (L/min) | CL | 1.25 | L/min |
 | Q2 (L/min) | Q | 0.74 | L/min |
 | Q3 (L/min) | Q2 | 0.39 | L/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_remimazolam/Remimazolam_de2025_vellinga_38/Remimazolam_de2025_vellinga_38_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

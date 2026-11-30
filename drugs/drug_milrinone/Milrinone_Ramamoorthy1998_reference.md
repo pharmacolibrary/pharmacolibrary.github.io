@@ -29,11 +29,15 @@ Ramamoorthy C, Anderson GD, Williams GD, Lynn AM. Pharmacokinetics and side effe
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v2_milrinone cl_milrinone v_milrinone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volumes of distribution (Vbeta) in infants | V2 | 0.9 | L/kg |
 | milrinone clearance in infants | CL | 3.8 | L/h |
 | Volume of distribution (L) | V | 314.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_milrinone/Milrinone_Ramamoorthy1998_reference/Milrinone_Ramamoorthy1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

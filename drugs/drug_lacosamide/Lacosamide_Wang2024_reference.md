@@ -31,10 +31,14 @@ Wang J, Mei Y, Liang S, Li SC, Chen C, Nie G et al. How to handle a missed or de
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_lacosamide v_f_lacosamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance (CL) | CL/F | 1.91 | L·h-1 |
 | apparent volume of distribution (Vd) | V/F | 56.53 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lacosamide/Lacosamide_Wang2024_reference/Lacosamide_Wang2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

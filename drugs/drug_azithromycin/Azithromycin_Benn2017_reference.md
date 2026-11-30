@@ -33,6 +33,8 @@ Benn K, Salman S, Page-Sharp M, Davis TME, Buttery JP. Bradycardia and Hypotherm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_azithromycin v1_azithromycin q_azithromycin v2_azithromycin t1_2_azithromycin t1_2z_azithromycin auc_azithromycin kabs_azithromycin tlag_azithromycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance (L/h) | CL | 18.1 | L/h |
@@ -44,6 +46,8 @@ Benn K, Salman S, Page-Sharp M, Davis TME, Buttery JP. Bradycardia and Hypotherm
 | Total area under the curve to infinity (μg.h/L) | AUC∞ | 18.785 | μg.h/L |
 | Ka | kabs | 0.71 | 1/h |
 | Tlag | tlag | 0.75 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azithromycin/Azithromycin_Benn2017_reference/Azithromycin_Benn2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

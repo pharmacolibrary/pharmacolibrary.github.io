@@ -30,6 +30,8 @@ Anadón A, Martinez-Larrañaga MR, Fernandez-Cruz ML, Diaz MJ, Fernandez MC, Mar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_deltamethrin t1_2z_4_ho_deltamethrin v2_deltamethrin v_deltamethrin cl_deltamethrin tmax_deltamethrin fab_deltamethrin kp_deltamethrin auc_ratio_deltamethrin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 theta (deltamethrin, iv, plasma) | t1/2z | 33.0 | hr |
@@ -41,6 +43,8 @@ Anadón A, Martinez-Larrañaga MR, Fernandez-Cruz ML, Diaz MJ, Fernandez MC, Mar
 | oral bioavailability (deltamethrin) | Fab | 14.43 | % |
 | AUCtissue/AUCplasma (deltamethrin, medulla oblongata) | Kp | 2.32 | deltamethrin, medulla oblongata |
 | AUCtissue/AUCplasma (deltamethrin, hypothalamus) | AUC ratio | 295.3 | deltamethrin, hypothalamus |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_decamethrin/Decamethrin_Anadn1996_reference/Decamethrin_Anadn1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

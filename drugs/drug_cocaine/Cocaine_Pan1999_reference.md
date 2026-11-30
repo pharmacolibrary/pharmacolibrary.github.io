@@ -30,10 +30,14 @@ Pan WJ, Hedaya MA. Cocaine and alcohol interactions in the rat: effect on cocain
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_cocaine kel_cocaine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | cocaine systemic bioavailability after ip administration | Fab | 0.55 | to 0. |
 | cocaine elimination half-life | kel | 26.3 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cocaine/Cocaine_Pan1999_reference/Cocaine_Pan1999_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

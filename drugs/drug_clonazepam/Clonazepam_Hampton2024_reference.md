@@ -33,11 +33,15 @@ Hampton CE, Kleine SA, Smith JS, Mulon PY, Smith CK, Shanks GA et al. Pharmacoki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_clonazepam mrt_clonazepam v_f_clonazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Elimination half-life | t1/2z | 7.3 | h |
 | mean residence time | MRT | 7.4 | h |
 | apparent volume of distribution | V/F | 5.7 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clonazepam/Clonazepam_Hampton2024_reference/Clonazepam_Hampton2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

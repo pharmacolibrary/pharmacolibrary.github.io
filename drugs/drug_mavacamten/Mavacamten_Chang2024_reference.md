@@ -30,9 +30,13 @@ Chang P, Perera V, Salinger DH, Merali S, Thanneer N, Back H et al. Characteriza
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_mavacamten"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F | Fab | 1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mavacamten/Mavacamten_Chang2024_reference/Mavacamten_Chang2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

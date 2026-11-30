@@ -31,12 +31,16 @@ Sjögren E, Hedeland M, Bondesson U, Lennernäs H. Effects of verapamil on the p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_fexofenadine eh_fexofenadine fe_fexofenadine auc_ratio_fexofenadine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal half-life | t1/2z | 1.7 | h |
 | liver extraction | EH | 3 | % |
 | fraction of the administered dose of unchanged FEX excreted into the bile | fe | 25 | % |
 | bile exposure | AUC ratio | 100 | times |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fexofenadine/Fexofenadine_Sjgren2014_reference/Fexofenadine_Sjgren2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

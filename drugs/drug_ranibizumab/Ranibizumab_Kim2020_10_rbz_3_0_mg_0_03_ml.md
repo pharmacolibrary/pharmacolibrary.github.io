@@ -33,6 +33,8 @@ Kim HM, Park YJ, Lee S, Son JY, Hong HK, Ham MH et al. Intraocular Pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_ranibizumab mrt_ranibizumab cmax_ranibizumab tmax_ranibizumab v_f_ranibizumab cl_f_ranibizumab kabs_ranibizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t 1/2 (h) | t1/2z | 53.36 | h |
@@ -42,6 +44,8 @@ Kim HM, Park YJ, Lee S, Son JY, Hong HK, Ham MH et al. Intraocular Pharmacokinet
 | V/F (mL) | V/F | 10.03 | mL |
 | CL/F (mL/h) | CL/F | 0.130 | mL/h |
 | KA | kabs | 0.0528 | days−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ranibizumab/Ranibizumab_Kim2020_10_rbz_3_0_mg_0_03_ml/Ranibizumab_Kim2020_10_rbz_3_0_mg_0_03_ml_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

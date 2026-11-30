@@ -31,10 +31,14 @@ Kuti JL, Kim A, Cloutier DJ, Nicolau DP. Evaluation of Plazomicin, Tigecycline, 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_plazomicin v1_plazomicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tigecycline 3 CL (L/h) | CL | 22.3 | L/h |
 | Tigecycline 5 Vc (L) | V1 | 89.1 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_plazomicin/Plazomicin_Kuti2019v2_reference/Plazomicin_Kuti2019v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

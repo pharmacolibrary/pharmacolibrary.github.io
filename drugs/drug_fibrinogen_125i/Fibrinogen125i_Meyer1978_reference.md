@@ -30,9 +30,13 @@ Meyer EC, Ottaviano R, Higgins JJ. Fibrinogen clearance from alveoli. Journal of
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_fibrinogen_125i"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | concentrations of isosmolar, citrated [125I]RIF ranging from | equation variable | 0.75 | mg/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fibrinogen_125i/Fibrinogen125i_Meyer1978_reference/Fibrinogen125i_Meyer1978_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

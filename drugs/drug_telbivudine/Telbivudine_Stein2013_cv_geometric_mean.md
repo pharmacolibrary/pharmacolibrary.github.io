@@ -30,6 +30,8 @@ Stein DS, Ke J, Uy G, Bosheva M, Qi Y, Praestgaard J. Phase I, open-label, singl
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_telbivudine auct_telbivudine auc_telbivudine t1_2z_telbivudine cl_f_telbivudine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (ng/ml) | Cmax | 34.1 | ng/ml |
@@ -37,6 +39,8 @@ Stein DS, Ke J, Uy G, Bosheva M, Qi Y, Praestgaard J. Phase I, open-label, singl
 | AUC0–inf (ng · h/ml) | AUC∞ | 28.8 | ng · h/ml |
 | t1/2 (h)b | t1/2z | 18.2 | h |
 | CL/F (ml/h) | CL/F | 28.8 | ml/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_telbivudine/Telbivudine_Stein2013_cv_geometric_mean/Telbivudine_Stein2013_cv_geometric_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

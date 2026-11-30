@@ -31,11 +31,15 @@ van der Walt JS, Wilkins J, Khandelwal A, Venkatakrishnan K, Gao W, Milenković-
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="theta_q302_category_anti_drug_antibodies theta_q67_category_anti_drug_antibodies cl_avelumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | theta_q302_category | theta_q302_category | 0.00461 |  |
 | theta_q67_category | theta_q67_category | 0.139 |  |
 | ADA effect on clearance (minimum) | CL | 8.5 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_avelumab/Avelumab_van2025_base/Avelumab_van2025_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Boşnak C, Metan G, Zarakolu P, Karakulak EA, Pınar A, Göker H et al. Determin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_methylene_blue v_f_methylene_blue"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 4.77 | L/h |
 | V/F (L) | V/F | 97.57 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methylene_blue/MethyleneBlue_Bonak2026_reference/MethyleneBlue_Bonak2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

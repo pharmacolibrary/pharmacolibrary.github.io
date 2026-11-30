@@ -28,9 +28,13 @@ Gibiansky L, Passey C, Roy A, Bello A, Gupta M. Model-based pharmacokinetic anal
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_elotuzumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | effect on model parameters | equation variable | 20 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_elotuzumab/Elotuzumab_Gibiansky2016_reference/Elotuzumab_Gibiansky2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,6 +29,8 @@ Tunblad K, Lindbom L, McFadyen L, Jonsson EN, Marshall S, Karlsson MO. The use o
 <figure class="pk-models-diagram"><img src="drugs/drug_dofetilide/Dofetilide_Tunblad2008_final/Dofetilide_Tunblad2008_final.svg" alt="Dofetilide_Tunblad2008_final diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_dofetilide v_f_dofetilide kabs_dofetilide creatinine_clearance_on_cl_f_dofetilide theta_v_f_weight_dofetilide"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 15.5 | L/h | 19 (8.4% RSE) |
@@ -36,6 +38,8 @@ Tunblad K, Lindbom L, McFadyen L, Jonsson EN, Marshall S, Karlsson MO. The use o
 | Ka (h -1 ) | kabs | 1.4 | h -1 |  |
 | creatinine_clearance_on_cl_f | creatinine_clearance_on_cl_f | +0.90 |  |  |
 | theta_v_f_weight | theta_v_f_weight | +0.70 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dofetilide/Dofetilide_Tunblad2008_final/Dofetilide_Tunblad2008_final_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

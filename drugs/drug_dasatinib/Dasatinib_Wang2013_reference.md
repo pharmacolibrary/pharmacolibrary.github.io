@@ -33,6 +33,8 @@ Wang X, Roy A, Hochhaus A, Kantarjian HM, Chen TT, Shah NP. Differential effects
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_dasatinib v1_f_dasatinib q_f_dasatinib v2_f_dasatinib kabs_dasatinib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | (CL/F)TV (L/h) | CL/F | 296 | L/h | 6.42 |
@@ -40,6 +42,8 @@ Wang X, Roy A, Hochhaus A, Kantarjian HM, Chen TT, Shah NP. Differential effects
 | (Q/F)TV (L/h) | Q/F | 119 | L/h | 6.05 |
 | (Vp/F)TV (L) | V2/F | 1030 | L | 38.9 |
 | KATV (1/h) | kabs | 2.1 | 1/h | 0.15 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dasatinib/Dasatinib_Wang2013_reference/Dasatinib_Wang2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

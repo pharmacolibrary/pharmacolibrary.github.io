@@ -31,6 +31,8 @@ Gobburu JV, Tammara V, Lesko L, Jhee SS, Sramek JJ, Cutler NR et al. Pharmacokin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_rivastigmine v_rivastigmine frel_rivastigmine cl_zns_114_666 v_zns_114_666 t1_2_zns_114_666"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance | CL/F | 120 | L/h |
@@ -39,6 +41,8 @@ Gobburu JV, Tammara V, Lesko L, Jhee SS, Sramek JJ, Cutler NR et al. Pharmacokin
 | clearance | CL | 100 | L/h |
 | volume of distribution | V | 256 | L |
 | equilibration half-life | t1/2α | 0.2 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rivastigmine/Rivastigmine_Gobburu2001_reference/Rivastigmine_Gobburu2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

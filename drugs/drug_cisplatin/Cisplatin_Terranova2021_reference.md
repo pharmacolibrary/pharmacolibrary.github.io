@@ -27,12 +27,16 @@ Terranova N, Jansen M, Falk M, Hendriks BS. Population pharmacokinetics of ATR i
 <figure class="pk-models-diagram"><img src="drugs/drug_cisplatin/Cisplatin_Terranova2021_reference/Cisplatin_Terranova2021_reference.svg" alt="Cisplatin_Terranova2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_cisplatin v1_cisplatin v2_cisplatin q_cisplatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 65.0 | L/h |
 | V1 | V1 | 118.0 | L |
 | V2 | V2 | 1030.0 | L |
 | intercompartmental CL (Q) | Q | 295.0 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cisplatin/Cisplatin_Terranova2021_reference/Cisplatin_Terranova2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

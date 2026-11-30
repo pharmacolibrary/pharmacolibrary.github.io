@@ -29,6 +29,8 @@ Rouster-Stevens KA, Gursahaney A, Ngai KL, Daru JA, Pachman LM. Pharmacokinetic 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_prednisolone_methylprednisolone cmax_prednisolone_methylprednisolone t1_2z_prednisolone_methylprednisolone cl_prednisolone_methylprednisolone v_prednisolone_methylprednisolone kabs_prednisolone_methylprednisolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean AUC of IVMP | AUC | 116.72 | microg x ml/hour |
@@ -37,6 +39,8 @@ Rouster-Stevens KA, Gursahaney A, Ngai KL, Daru JA, Pachman LM. Pharmacokinetic 
 | GCV/VGCV CL | CL | 0.06 | L/h |
 | THETA(2): Typical V (L) | V | 27.1 | L |
 | fixed absorption rate constant (Ka) | kabs | 0.35 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methylprednisolone/Methylprednisolone_RousterStevens2008_reference/Methylprednisolone_RousterStevens2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

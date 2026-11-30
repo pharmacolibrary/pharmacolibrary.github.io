@@ -32,6 +32,8 @@ Knych HK, Weiner D, McKemie DS, Traynham M, Blea J. Population pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_butorphanol v_f_butorphanol v2_f_butorphanol v3_f_butorphanol cl_f_butorphanol q3_f_butorphanol"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | tvKa (1/h) | kabs | 6.28 | 1/h | 22.4 | 0.412 (None% RSE) |
@@ -40,6 +42,8 @@ Knych HK, Weiner D, McKemie DS, Traynham M, Blea J. Population pharmacokinetics 
 | tvV3/F (L/kg) | V3/F | 0.368 | L/kg | 22.4 |  |
 | tvCl/F (mL/min/kg) | CL/F | 9.85 | mL/min/kg | 7.09 |  |
 | tvCl2/F (mL/min/kg) | Q3/F | 0.667 | mL/min/kg | 25.3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_butorphanol/Butorphanol_Knych2024_reference/Butorphanol_Knych2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

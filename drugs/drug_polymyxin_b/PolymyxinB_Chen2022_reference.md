@@ -31,12 +31,16 @@ Chen N, Guo J, Xie J, Xu M, Hao X, Ma K et al. Population pharmacokinetics of po
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_polymyxin_b v2_polymyxin_b q_polymyxin_b total_clearance_polymyxin_b"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | central compartment distribution volume | V1 | 13.4 | L |
 | peripheral compartment distribution volume | V2 | 51.6 | L |
 | distribution clearance | Q | 8.78 | L/h |
 | total clearance | total clearance | 2.43 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_polymyxin_b/PolymyxinB_Chen2022_reference/PolymyxinB_Chen2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

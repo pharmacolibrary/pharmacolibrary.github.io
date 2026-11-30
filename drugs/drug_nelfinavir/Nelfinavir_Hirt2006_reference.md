@@ -30,6 +30,8 @@ Hirt D, Treluyer JM, Jullien V, Firtion G, Chappuy H, Rey E et al. Pregnancy-rel
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_nelfinavir tlag_nelfinavir v_nelfinavir cl_nelfinavir cl_f_m8 clfm_m8 kel_m8 equation_variable_m8 km_m8"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka (h⁻¹) | kabs | 0.83 | h⁻¹ |
@@ -41,6 +43,8 @@ Hirt D, Treluyer JM, Jullien V, Firtion G, Chappuy H, Rey E et al. Pregnancy-rel
 | kM0 (h⁻¹) | kel | 3.3 | h⁻¹ |
 | kM00,0PREG | equation variable | 0.51 |  |
 | kM00,0BW | Km | 1.18 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nelfinavir/Nelfinavir_Hirt2006_reference/Nelfinavir_Hirt2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Sethi VS, Surratt P, Spurr CL. Pharmacokinetics of vincristine, vinblastine, and
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_vinblastine t1_2_vinblastine_2 v1_vinblastine v_vinblastine cl_vinblastine kel_vinblastine k12_vinblastine k21_vinblastine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | alpha t1/2 (min) | t1/2α | 1.9 | min |
@@ -43,6 +45,8 @@ Sethi VS, Surratt P, Spurr CL. Pharmacokinetics of vincristine, vinblastine, and
 | k10 (min-1) | kel | 0.054 | min-1 |
 | k12 (min-1) | k12 | 0.281 | min-1 |
 | k21 (min-1) | k21 | 0.031 | min-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vinblastine/Vinblastine_Sethi1984_reference/Vinblastine_Sethi1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

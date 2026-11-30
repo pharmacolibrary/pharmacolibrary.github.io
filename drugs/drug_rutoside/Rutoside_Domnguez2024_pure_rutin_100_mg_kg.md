@@ -33,6 +33,8 @@ Domínguez Moré GP, Rey DP, Valderrama IH, Ospina LF, Aragón DM. Rutin and Phy
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_quercetin cmax_quercetin tmax_rutin v_f_quercetin cl_f_quercetin kel_rutin mrt_rutin auc_dose_rutin cmax_dose_quercetin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0–∞ (ng ·h/mL) | AUC∞ | 9278.77 | ng ·h/mL |
@@ -44,6 +46,8 @@ Domínguez Moré GP, Rey DP, Valderrama IH, Ospina LF, Aragón DM. Rutin and Phy
 | MRT (h) | MRT | 21.70 | h |
 | AUC0–∞/dose (h/L/kg) | AUC/dose | 0.093 | h/L/kg |
 | Cmax/dose (L−1/kg) | Cmax/dose | 0.0064 | L−1/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rutoside/Rutoside_Domnguez2024_pure_rutin_100_mg_kg/Rutoside_Domnguez2024_pure_rutin_100_mg_kg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

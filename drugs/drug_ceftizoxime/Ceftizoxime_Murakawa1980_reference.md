@@ -33,9 +33,13 @@ Murakawa T, Sakamoto H, Fukada S, Nakamoto S, Hirose T, Itoh N et al. Pharmacoki
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_ceftizoxime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC (yg * h/ml) | AUC | 5.45 | yg * h/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ceftizoxime/Ceftizoxime_Murakawa1980_reference/Ceftizoxime_Murakawa1980_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

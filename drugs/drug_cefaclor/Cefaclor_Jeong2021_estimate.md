@@ -33,12 +33,16 @@ Jeong SH, Jang JH, Cho HY, Lee YB. Population Pharmacokinetic Analysis of Cefacl
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_cefaclor cl_f_cefaclor tlag_cefaclor kabs_cefaclor"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | tvV/F | V/F | 22593.260 | mL |
 | tvCL/F | CL/F | 27166.883 | mL/h |
 | tvTlag | tlag | 0.245 | h |
 | tvKa | kabs | 5.203 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefaclor/Cefaclor_Jeong2021_estimate/Cefaclor_Jeong2021_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

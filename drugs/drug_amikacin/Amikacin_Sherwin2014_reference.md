@@ -31,6 +31,8 @@ Sherwin CM, Wead S, Stockmann C, Healy D, Spigarelli MG, Neely A et al. Amikacin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnorm_amikacin v_amikacin q_amikacin v2_amikacin cl_amikacin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Clearance (CL), L/h/70 kg | CLnorm | 5.57 | L/h/70 kg | 8.6 |  |
@@ -38,6 +40,8 @@ Sherwin CM, Wead S, Stockmann C, Healy D, Spigarelli MG, Neely A et al. Amikacin
 | Intercompartmental clearance (Q), L/h/70 kg | Q | 3.96 | L/h/70 kg | 14.2 | 0.003 (None% RSE) |
 | Volume of distribution in the peripheral | V2 | 57.1 | L/70 kg | 34.3 |  |
 | CL | CL | 4.33 | liters/h |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amikacin/Amikacin_Sherwin2014_reference/Amikacin_Sherwin2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

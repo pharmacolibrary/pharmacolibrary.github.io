@@ -29,9 +29,13 @@ Lu D, Joshi A, Wang B, Olsen S, Yi JH, Krop IE et al. An integrated multiple-ana
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_trastuzumab_emtansine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The deconjugation clearance of T-DM1 | CL | 0.4 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trastuzumab_emtansine/TrastuzumabEmtansine_Lu2013_reference/TrastuzumabEmtansine_Lu2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

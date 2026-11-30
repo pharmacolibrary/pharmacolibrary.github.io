@@ -33,6 +33,8 @@ Dreesen E, Kantasiripitak W, Detrez I, Stefanović S, Vermeire S, Ferrante M et 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_golimumab cl_f_golimumab v1_f_golimumab q_f_golimumab v2_f_golimumab equation_variable_golimumab"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | k a , d -1 | kabs | 0.473 | d -1 |  |
@@ -41,6 +43,8 @@ Dreesen E, Kantasiripitak W, Detrez I, Stefanović S, Vermeire S, Ferrante M et 
 | Q/F, L/d | Q/F | 0.430 | L/d |  |
 | V p /F, L | V2/F | 4.48 | L |  |
 | When no PREV | equation variable | 3.85 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_golimumab/Golimumab_Dreesen2020_reference/Golimumab_Dreesen2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

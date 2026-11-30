@@ -28,11 +28,15 @@ Maharaj AR, Montana MC, Hornik CP, Kharasch ED. Opioid use in treated and untrea
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_remifentanil e_remifentanil cl_remifentanil"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | q g | equation variable | 2.38 |  |  |
 | e | E | 0.535 |  | 2 (None% RSE) |
 | N CL (L min ¡1 ) | CL | 1.0 | L/min |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_remifentanil/Remifentanil_Maharaj2025_reference/Remifentanil_Maharaj2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

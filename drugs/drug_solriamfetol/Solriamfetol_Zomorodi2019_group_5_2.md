@@ -30,11 +30,15 @@ Zomorodi K, Chen D, Lee L, Lasseter K, Marbury T. Single-Dose Pharmacokinetics a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_solriamfetol auct_solriamfetol auc_solriamfetol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max , ng/mL | Cmax | 389.9 | ng/mL |
 | AUC t | AUCt | 457.2 | ng·h/mL |
 | AUC Ý | AUC | 1496.5 | ng·h/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_solriamfetol/Solriamfetol_Zomorodi2019_group_5_2/Solriamfetol_Zomorodi2019_group_5_2_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

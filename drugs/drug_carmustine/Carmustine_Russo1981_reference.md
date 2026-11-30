@@ -32,11 +32,15 @@ Russo R, Bartosek I, Piazza E, Santi AM, Libretti A, Garattini S. Differential p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_bcnu v_bcnu cl_bcnu"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | half-life of BCNU added to plasma in vitro | t1/2z | 1413 | mins |
 | Mean distribution volume | V | 2.59 | liters/kg |
 | plasma clearance | CL | 16.7 | ml/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carmustine/Carmustine_Russo1981_reference/Carmustine_Russo1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

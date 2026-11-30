@@ -30,6 +30,8 @@ Zhai J, Qin Y, Zhu J, Song Y, Shen Z, Du X et al. Pharmacokinetics of obinutuzum
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_obinutuzumab cmax_dose_obinutuzumab ctrough_obinutuzumab auct_obinutuzumab auc_dose_obinutuzumab cl_obinutuzumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max (μg ml−1) | Cmax | 0.751 | μg ml−1 |
@@ -38,6 +40,8 @@ Zhai J, Qin Y, Zhu J, Song Y, Shen Z, Du X et al. Pharmacokinetics of obinutuzum
 | AUC 21d (day·μg ml−1) | AUCt | 11.4 | day·μg ml−1 |
 | AUC 21d/dose (day·μg ml−1 mg−1) | AUC/dose | 9.35 | day·μg ml−1 mg−1 |
 | CLss | CL | 0.584 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_obinutuzumab/Obinutuzumab_Zhai2017_jo21900_b_phase_i/Obinutuzumab_Zhai2017_jo21900_b_phase_i_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

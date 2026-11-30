@@ -27,11 +27,15 @@ Kim MS, Lee N, Lee A, Chae YJ, Chung SJ, Lee KR. Model-Based Prediction of Acid 
 <figure class="pk-models-diagram"><img src="drugs/drug_fexuprazan/Fexuprazan_Kim2022_reference/Fexuprazan_Kim2022_reference.svg" alt="Fexuprazan_Kim2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_fexuprazan v_f_fexuprazan kabs_fexuprazan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLSS/F | CL/F | 1810.0 | mL/min |
 | Vd/F | V/F | 736000.0 | mL |
 | Ka | kabs | 0.00928 | min−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fexuprazan/Fexuprazan_Kim2022_reference/Fexuprazan_Kim2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Ruiz-Garcia A, Tan W, Li J, Haughey M, Masters J, Hibma J et al. Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dacomitinib v_dacomitinib q_dacomitinib vss_dacomitinib mtt_dacomitinib kabs_dacomitinib frel_dacomitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance (CL, L/h) | CL | 29.893 | L/h |
@@ -39,6 +41,8 @@ Ruiz-Garcia A, Tan W, Li J, Haughey M, Masters J, Hibma J et al. Pharmacokinetic
 | Mean Transit Time (MTT, h) | MTT | 12.033 | h |
 | Absorption Rate constant (ka, h−1) | kabs | 0.259 | h−1 |
 | PPI on F | Frel | -0.487 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_parameter_estimate/Dacomitinib_RuizGarcia2020_parameter_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

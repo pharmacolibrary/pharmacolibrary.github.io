@@ -31,11 +31,15 @@ Tolbert D, Larsen F. A Comprehensive Overview of the Clinical Pharmacokinetics o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_clobazam v_clobazam clb_clobazam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total CLB clearance following a 20‐mg oral CLB dose | CL | 0.36 | mg/min•kg |
 | Volume of distribution at steady state for CLB | V | 102 | L |
 | t½ was 36 hours for CLB | CLb | 36 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clobazam/Clobazam_Tolbert2019_reference/Clobazam_Tolbert2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

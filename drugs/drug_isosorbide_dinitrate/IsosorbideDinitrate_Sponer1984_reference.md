@@ -30,11 +30,15 @@ Sponer G, Kühnle HF, Strein K, Bartsch W, Endele R, Dietmann K. Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_isosorbide_5_mononitrate cl_isosorbide_5_mononitrate v_isosorbide_5_mononitrate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability | Fab | 71.5 | % |
 | CL | CL | 13.2 | L/h |
 | V | V | 30.3 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_isosorbide_dinitrate/IsosorbideDinitrate_Sponer1984_reference/IsosorbideDinitrate_Sponer1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

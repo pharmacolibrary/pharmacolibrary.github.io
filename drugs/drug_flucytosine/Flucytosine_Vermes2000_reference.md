@@ -29,12 +29,16 @@ Vermes A, Math t RA, van der Sijs IH, Dankert J, Guchelaar HJ. Population pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_flucytosine k12_flucytosine k21_flucytosine v_flucytosine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k(elr) | kel | 0.000858 | 1/h |
 | k12 | k12 | 0.0313 | h(-1) |
 | k21 | k21 | 0.0353 | h(-1) |
 | Vd | V | 0.541 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flucytosine/Flucytosine_Vermes2000_reference/Flucytosine_Vermes2000_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,11 +29,15 @@ Schmulenson E, Zimmermann N, Müller L, Kapsa S, Sihinevich I, Jaehde U. Influen
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fluorouracil v_fluorouracil kabs_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL5FU [L/h] | CL | 209 | L/h |
 | V5FU [L] | V | 46.1 | L |
 | absorption rate | kabs | 0.13 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Schmulenson2023_estimate/Fluorouracil_Schmulenson2023_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

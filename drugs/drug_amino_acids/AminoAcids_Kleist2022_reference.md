@@ -31,10 +31,14 @@ Kleist CJ, Choe CU, Atzler D, Schönhoff M, Böger R, Schwedhelm E et al. Popula
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_homoarginine v_homoarginine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θ2 | equation variable | 69.5 |  | 11.1 |
 | VD (ml g−1) | V | 0.092 | ml g−1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amino_acids/AminoAcids_Kleist2022_reference/AminoAcids_Kleist2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

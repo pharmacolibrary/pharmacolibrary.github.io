@@ -29,11 +29,15 @@ Sonne J, Loft S, Døssing M, Boesgaard S, Andreasen F. Single dose pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_oxazepam t1_2z_oxazepam clu_oxazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total oxazepam clearance | CL | 1.24 | ml min-1 kg-1 |
 | elimination half-lives | t1/2z | 8.1 | h |
 | Clearance of unbound oxazepam | CLu | 13.8 | ml min-1 kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxazepam/Oxazepam_Sonne1991_reference/Oxazepam_Sonne1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

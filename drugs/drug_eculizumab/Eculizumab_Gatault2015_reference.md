@@ -33,10 +33,14 @@ Gatault P, Brachet G, Ternant D, Degenne D, Récipon G, Barbet C et al. Therapeu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_eculizumab cl_eculizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution | V | 3.2 | L |
 | clearance | CL | 0.18 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eculizumab/Eculizumab_Gatault2015_reference/Eculizumab_Gatault2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

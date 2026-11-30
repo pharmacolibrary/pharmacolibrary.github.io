@@ -31,11 +31,15 @@ Magnas P, Bouazza N, Foissac F, Urien S, Froelicher-Bournaud L, Lui G et al. Pre
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_elexacaftor kabs_elexacaftor v_elexacaftor"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T lag (h) | tlag | 2.17 | h |
 | k a(h−1) | kabs | 0.59 | h−1 |
 | V (L/70 kg) | V | 81.11 | L/70 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tezacaftor/Tezacaftor_Magnas2026_reference/Tezacaftor_Magnas2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

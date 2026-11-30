@@ -31,10 +31,14 @@ Bertler A, Lindgren S, Magnusson JO, Malmgren H. Pharmacokinetics of chlorazepat
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_monopotassiumchlorazepate cl_desmethyldiazepam_nordazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability after IM administration | Fab | 100 | % |
 | drug clearance (chronic active hepatitis, subject 1) | CL | 13.0 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nordazepam/Nordazepam_Bertler1983_reference/Nordazepam_Bertler1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

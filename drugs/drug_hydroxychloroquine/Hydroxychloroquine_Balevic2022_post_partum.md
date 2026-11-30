@@ -31,12 +31,16 @@ Balevic SJ, Weiner D, Clowse MEB, Eudy AM, Maharaj AR, Hornik CP et al. Hydroxyc
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_hydroxychloroquine cl_f_hydroxychloroquine kabs_hydroxychloroquine tlag_hydroxychloroquine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Half-life (days) | t1/2z | 32.4 | days |
 | Apparent clearance (L/hour) | CL/F | 33.2 | L/hour |
 | KA (fixed) | kabs | 1.15 | 1/h |
 | Lag (fixed) | tlag | 0.389 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydroxychloroquine/Hydroxychloroquine_Balevic2022_post_partum/Hydroxychloroquine_Balevic2022_post_partum_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

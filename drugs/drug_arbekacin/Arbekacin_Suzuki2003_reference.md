@@ -27,10 +27,14 @@ Suzuki K, Tanikawa K, Matsuzaki T. Pharmacokinetics and dosing of arbekacin in p
 <figure class="pk-models-diagram"><img src="drugs/drug_arbekacin/Arbekacin_Suzuki2003_reference/Arbekacin_Suzuki2003_reference.svg" alt="Arbekacin_Suzuki2003_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v_arbekacin cl_arbekacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vd | V | 0.5 | L/kg |
 | CL | CL | 0.59 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_arbekacin/Arbekacin_Suzuki2003_reference/Arbekacin_Suzuki2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

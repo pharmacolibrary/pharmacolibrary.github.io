@@ -31,6 +31,8 @@ Darlow CA, Hope W. Flomoxef for neonates: extending options for treatment of neo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnorm_flomoxef vnorm_flomoxef k12_flomoxef k21_flomoxef v_flomoxef"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ClStd (L/h/70 kg) | CLnorm | 23.759 | L/h/70 kg |
@@ -38,6 +40,8 @@ Darlow CA, Hope W. Flomoxef for neonates: extending options for treatment of neo
 | KCP (h−1) | k12 | 5.890 | h−1 |
 | KPC (h−1) | k21 | 11.443 | h−1 |
 | Vd (L) | V | 3.27 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flomoxef/Flomoxef_Darlow2022v2_reference/Flomoxef_Darlow2022v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

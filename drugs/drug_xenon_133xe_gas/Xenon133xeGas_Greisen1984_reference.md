@@ -28,9 +28,13 @@ Greisen G, Frederiksen PS, Mali J, Friis-Hansen B. Analysis of cranial 133-Xenon
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kcomp_xenon_133xe_gas"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | compartmental clearance rate constants | kcomp | 1.49 | /min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_xenon_133xe_gas/Xenon133xeGas_Greisen1984_reference/Xenon133xeGas_Greisen1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

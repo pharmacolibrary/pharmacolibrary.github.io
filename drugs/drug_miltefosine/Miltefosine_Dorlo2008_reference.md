@@ -31,11 +31,15 @@ Dorlo TP, van Thiel PP, Huitema AD, Keizer RJ, de Vries HJ, Beijnen JH et al. Ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_miltefosine q_miltefosine v2_miltefosine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Volume of central | V1 | 39.6 | 15.4 |
 | Intercompartmental clearance | Q | 0.0375 | liters |
 | Volume of peripheral | V2 | 1.65 | liters/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_miltefosine/Miltefosine_Dorlo2008_reference/Miltefosine_Dorlo2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

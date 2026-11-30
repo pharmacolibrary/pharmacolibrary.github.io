@@ -32,6 +32,8 @@ Simons P, van der Schrier R, van Lemmen M, Jansen S, Kuijpers KWK, van Velzen M 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_oliceridine v2_oliceridine v3_oliceridine cl_oliceridine q_oliceridine q2_oliceridine d1_oliceridine theta_cl_pm_oliceridine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | V 1 , l/70 kg | V1 | 1.1 | L/70 kg |  |
@@ -42,6 +44,8 @@ Simons P, van der Schrier R, van Lemmen M, Jansen S, Kuijpers KWK, van Velzen M 
 | CL 3 , l/h at 70 kg | Q2 | 27.6 | L/h |  |
 | D 1 , min | D1 | 1 | min | 1.1 (0.5% RSE) |
 | theta_cl_pm | theta_cl_pm | 17.8 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_opium_alkaloids_with_morphine/OpiumAlkaloidsWithMorphine_Simons2023_reference/OpiumAlkaloidsWithMorphine_Simons2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

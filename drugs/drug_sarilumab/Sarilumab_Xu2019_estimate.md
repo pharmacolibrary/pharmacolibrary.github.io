@@ -30,6 +30,8 @@ Xu C, Su Y, Paccaly A, Kanamaluru V. Population Pharmacokinetics of Sarilumab in
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vmax_sarilumab km_sarilumab v1_f_sarilumab cl_f_sarilumab kabs_sarilumab q_f_sarilumab v2_f_sarilumab wt_effect_on_clo_f_sarilumab wt_effect_on_vm_sarilumab ada_effect_on_clo_f_sarilumab sex_effect_on_clo_f_sarilumab vnorm_sarilumab theta_q367_crcl_sarilumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vm (mg/day) | Vmax | 8.06 | mg/day |
@@ -45,6 +47,8 @@ Xu C, Su Y, Paccaly A, Kanamaluru V. Population Pharmacokinetics of Sarilumab in
 | sex_effect_on_clo_f | sex_effect_on_clo_f | 0.846 |  |
 | BLCRP effect on Vm | Vnorm | 0.0299 |  |
 | theta_q367_crcl | theta_q367_crcl | 0.212 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sarilumab/Sarilumab_Xu2019_estimate/Sarilumab_Xu2019_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

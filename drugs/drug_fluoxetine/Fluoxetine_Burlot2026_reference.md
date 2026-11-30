@@ -27,10 +27,14 @@ Burlot C, Riglet F, Romagnoli M, Leconte A, Delmas A, Schmitt A et al. PK and PK
 <figure class="pk-models-diagram"><img src="drugs/drug_fluoxetine/Fluoxetine_Burlot2026_reference/Fluoxetine_Burlot2026_reference.svg" alt="Fluoxetine_Burlot2026_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_fluoxetine v1_fluoxetine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (microdose) | CL | 63.2 | L/h |
 | Vcentral (microdose) | V1 | 855.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluoxetine/Fluoxetine_Burlot2026_reference/Fluoxetine_Burlot2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

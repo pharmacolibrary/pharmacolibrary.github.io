@@ -29,11 +29,15 @@ Bressolle F, Joulia JM, Pinguet F, Ychou M, Astre C, Duffour J et al. Circadian 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_fluorouracil cl_fluorouracil kabs_fluorouracil"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | V (l) | V | 18.4 | l | 114 (None% RSE) |
 | CL (l/h) | CL | 128 | l/h | 56 (None% RSE) |
 | absorption rate | kabs | 0.13 | 1/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Bressolle1999_reference/Fluorouracil_Bressolle1999_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

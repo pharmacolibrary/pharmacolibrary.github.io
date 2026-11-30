@@ -33,6 +33,8 @@ Wada R, Kleijn HJ, Zhang L, Chen SC. Population pharmacokinetic analysis of spar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_sparsentan v1_f_sparsentan q_f_sparsentan v2_f_sparsentan kabs_sparsentan tlag_sparsentan t1_2z_sparsentan cl_sparsentan moderate_cyp3a4_sparsentan strong_cyp3a4_sparsentan crcl_sparsentan"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CL/F | 3.88 | L/h | 4.6 | 39.5 (None% RSE) |
@@ -46,6 +48,8 @@ Wada R, Kleijn HJ, Zhang L, Chen SC. Population pharmacokinetic analysis of spar
 | moderate_cyp3a4 | moderate_cyp3a4 | -0.273 |  | 18.8 |  |
 | strong_cyp3a4 | strong_cyp3a4 | -1.069 |  | 10.0 |  |
 | crcl | crcl | 0.222 |  | 26.5 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sparsentan/Sparsentan_Wada2023_reference/Sparsentan_Wada2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

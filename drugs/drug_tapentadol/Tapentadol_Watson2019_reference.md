@@ -29,6 +29,8 @@ Watson E, Khandelwal A, Freijer J, van den Anker J, Lefeber C, Eerdekens M. Popu
 <figure class="pk-models-diagram"><img src="drugs/drug_tapentadol/Tapentadol_Watson2019_reference/Tapentadol_Watson2019_reference.svg" alt="Tapentadol_Watson2019_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_tapentadol v_f_tapentadol kabs_tapentadol tlag_tapentadol theta_q319_wt_power_tapentadol theta_q319_wt_power_tapentadol_2"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CL/F | 170 | L/h | 3.3 | 0.048 (32.1% RSE) |
@@ -37,6 +39,8 @@ Watson E, Khandelwal A, Freijer J, van den Anker J, Lefeber C, Eerdekens M. Popu
 | TLAG (h) | tlag | 0.247 | h | 0.7 |  |
 | theta_q319_wt_power | theta_q319_wt_power | 0.638 |  | 11.1 |  |
 | theta_q319_wt_power | theta_q319_wt_power | 0.847 |  | 10.2 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tapentadol/Tapentadol_Watson2019_reference/Tapentadol_Watson2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

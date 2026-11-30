@@ -30,6 +30,8 @@ Jang JH, Jeong SH, Cho HY, Lee YB. Population Pharmacokinetics of. Pharmaceutics
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_cefprozil cl_cefprozil tlag_cefprozil kabs_cefprozil equation_variable_cefprozil"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | tvV (mL) | V | 34617.50 | mL | 5.77 |
@@ -37,6 +39,8 @@ Jang JH, Jeong SH, Cho HY, Lee YB. Population Pharmacokinetics of. Pharmaceutics
 | tvTlag (h) | tlag | 0.352 | h | 5.09 |
 | tvKa (1/h) | kabs | 0.829 |  | 10.98 |
 | 01 | equation variable | 7 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefprozil/Cefprozil_Jang2019_reference/Cefprozil_Jang2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

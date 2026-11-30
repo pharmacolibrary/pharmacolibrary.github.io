@@ -31,11 +31,15 @@ Jaruratanasirikul S, Nitchot W, Wongpoowarak W, Samaeng M, Nawakitrangsan M. Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_sulbactam cl_sulbactam kabs_sulbactam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution | V | 22.17 | L |
 | total clearance | CL | 6.76 | L/h |
 | K a | kabs | 8.28 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulbactam/Sulbactam_Jaruratanasirikul2019_reference/Sulbactam_Jaruratanasirikul2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

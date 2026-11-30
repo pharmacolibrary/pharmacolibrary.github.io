@@ -31,6 +31,8 @@ Cusato M, Allegri M, Niebel T, Ingelmo P, Broglia M, Braschi A et al. Flip-flop 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_ropivacaine cl_ropivacaine v_ropivacaine t1_2z_ropivacaine kabs_ropivacaine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC ((0-60)) | AUCt | 67.48 | μg·h/mL |
@@ -38,6 +40,8 @@ Cusato M, Allegri M, Niebel T, Ingelmo P, Broglia M, Braschi A et al. Flip-flop 
 | Vd | V | 92.15 | L |
 | t(1/2,DP) | t1/2z | 10.8 | h |
 | ka | kabs | 32.0 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ropivacaine/Ropivacaine_Cusato2011_reference/Ropivacaine_Cusato2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

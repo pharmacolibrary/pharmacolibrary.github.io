@@ -30,12 +30,16 @@ Purohit V, Huh Y, Wojciechowski J, Plotka A, Salts S, Antinew J et al. Leveragin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_ritlecitinib auclast_ritlecitinib cl_f_ritlecitinib cmax_ritlecitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0-24, ng·h/mL | AUCt | 986.3 | ng·h/mL |
 | AUClast, ng·h/mL | AUClast | 983.2 | ng·h/mL |
 | CL/F, L/h | CL/F | 50.63 | L/h |
 | Cmax, ng/mL | Cmax | 445.6 | ng/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ritlecitinib/Ritlecitinib_Purohit2023_study_2_50_mg_qd/Ritlecitinib_Purohit2023_study_2_50_mg_qd_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,6 +32,8 @@ Papich MG, Davis LE, Davis CA, McKiernan BC, Brown SA. Pharmacokinetics of proca
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_procainamide v_f_procainamide cl_procainamide fab_procainamide t1_2ka_procainamide t1_2z_n_acetylprocainamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life | t1/2z | 2.43 | hours |
@@ -40,6 +42,8 @@ Papich MG, Davis LE, Davis CA, McKiernan BC, Brown SA. Pharmacokinetics of proca
 | bioavailability | Fab | 85 | % |
 | absorption half-life | t1/2ka | 0.5 | hours |
 | estimated elimination half-life of NAPA | t1/2z | 4.7 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_procainamide/Procainamide_Papich1986_reference/Procainamide_Papich1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

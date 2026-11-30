@@ -29,11 +29,15 @@ Mensing S, Polepally AR, König D, Khatri A, Liu W, Podsadecki TJ et al. Populat
 <figure class="pk-models-diagram"><img src="drugs/drug_dasabuvir/Dasabuvir_Mensing2016_dasabuvir/Dasabuvir_Mensing2016_dasabuvir.svg" alt="Dasabuvir_Mensing2016_dasabuvir diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_dasabuvir cl_f_dasabuvir v_f_dasabuvir"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | ka, day-1 | kabs | 14.0 | day-1 |  |
 | CL/F, L/day | CL/F | 1690 | L/day | 62 (None% RSE) |
 | Vc/F, L | V/F | 417 | L | 73 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dasabuvir/Dasabuvir_Mensing2016_dasabuvir/Dasabuvir_Mensing2016_dasabuvir_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

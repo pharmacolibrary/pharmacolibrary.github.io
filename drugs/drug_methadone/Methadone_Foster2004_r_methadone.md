@@ -29,6 +29,8 @@ Foster DJ, Somogyi AA, White JM, Bochner F. Population pharmacokinetics of (R)-,
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_r_methadone v1_f_r_methadone k12_r_methadone k21_r_methadone kabs_r_methadone tlag_r_methadone t1_2_r_methadone t1_2_r_methadone_2 vss_r_methadone v2_f_r_methadone auct_r_methadone mrt_r_methadone cmax_r_methadone ct_r_methadone tmax_r_methadone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (l h -1 ) | CL/F | 8.7 | l h -1 |
@@ -46,6 +48,8 @@ Foster DJ, Somogyi AA, White JM, Bochner F. Population pharmacokinetics of (R)-,
 | C max (ng.ml -1 ) † | Cmax | 225 | ng.ml -1 |
 | C last (ng.ml -1 ) † | Ct | 139 | ng.ml -1 |
 | T max (h) | tmax | 2.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methadone/Methadone_Foster2004_r_methadone/Methadone_Foster2004_r_methadone_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

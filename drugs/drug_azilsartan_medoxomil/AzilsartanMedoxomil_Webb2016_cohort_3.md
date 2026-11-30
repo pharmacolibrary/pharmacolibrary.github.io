@@ -32,6 +32,8 @@ Webb NJ, Wells T, Tsai M, Zhao Z, Juhasz A, Dudkowski C. Single-dose pharmacokin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_azilsartan cmax_azilsartan clm_norm_f_azilsartan v2_f_azilsartan cmax_m_ii"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0-∞, [ng⋅h/mL]/[mg/kg] | AUC∞ | 28180 | mg/kg |
@@ -39,6 +41,8 @@ Webb NJ, Wells T, Tsai M, Zhao Z, Juhasz A, Dudkowski C. Single-dose pharmacokin
 | CL/F, L/h/kg | CLm,norm/F | 0.03 | L/h/kg |
 | Vz/F, L/kg | V2/F | 0.19 | L/kg |
 | C max, [ng/mL]/[mg/kg | Cmax | 762 | ng/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azilsartan_medoxomil/AzilsartanMedoxomil_Webb2016_cohort_3/AzilsartanMedoxomil_Webb2016_cohort_3_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

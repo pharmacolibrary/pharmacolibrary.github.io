@@ -29,11 +29,15 @@ Léger F, Loos WJ, Fourcade J, Bugat R, Goffinet M, Mathijssen RH et al. Factors
 <figure class="pk-models-diagram"><img src="drugs/drug_topotecan/Topotecan_Lger2004_reference/Topotecan_Lger2004_reference.svg" alt="Topotecan_Lger2004_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_topotecan v_topotecan theta_cl_crcl_cl_1_2_topotecan"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL=θ1 | CL | +62 | L/h | 39 |
 | V1=θ4 | V | +27 | L | 33 |
 | theta_cl_crcl_cl_1_2 | theta_cl_crcl_cl_1_2 | +20 |  | 20 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_topotecan/Topotecan_Lger2004_reference/Topotecan_Lger2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -33,6 +33,8 @@ Wang P, Fu H, Wu J, Li R, Cao L, Xu RA et al. Inhibition of acalabrutinib metabo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_acalabrutinib t1_2z_acalabrutinib tmax_acalabrutinib clnorm_f_acalabrutinib cmax_acalabrutinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC(0-t) (μg/L*h) | AUC | 59.95 | μg/L*h |
@@ -40,6 +42,8 @@ Wang P, Fu H, Wu J, Li R, Cao L, Xu RA et al. Inhibition of acalabrutinib metabo
 | Tmax (h) | tmax | 0.65 | h |
 | CLz/F (L/h/kg) | CLnorm/F | 82.86 | L/h/kg |
 | Cmax (μg/L) | Cmax | 17.36 | μg/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_acalabrutinib/Acalabrutinib_Wang2026_acalabrutinib/Acalabrutinib_Wang2026_acalabrutinib_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

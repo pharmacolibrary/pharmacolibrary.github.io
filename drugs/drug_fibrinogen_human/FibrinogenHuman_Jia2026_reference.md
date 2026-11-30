@@ -31,11 +31,15 @@ Jia M, Chai Y, Gao Y, Jing C, Zhu K, Zhu T et al. Population pharmacokinetics of
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_fibrinogen_human v_f_fibrinogen_human kabs_fibrinogen_human"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 7.48 | L/h |
 | Vd/F (L) | V/F | 4.75 | L |
 | Ka (1/h) | kabs | 0.14 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fibrinogen_human/FibrinogenHuman_Jia2026_reference/FibrinogenHuman_Jia2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

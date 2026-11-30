@@ -28,9 +28,13 @@ Neant N, Klifa R, Bouazza N, Moshous D, Neven B, Leruez-Ville M et al. Model of 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_cidofovir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0-24 | AUCt | 48.6 | mg·h/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cidofovir/Cidofovir_Neant2018_reference/Cidofovir_Neant2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,11 +32,15 @@ Luu KT, Seal JR, Attar M. A Mechanistic and Translational Pharmacokinetic-Pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kout_peripheral_abicipar_pegol kint_abicipar_pegol v_abicipar_pegol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k_RC | kout_peripheral | 34300 | 1/h |
 | k_INT | kint | 404 | 1/h |
 | Vitreous volume | V | 4.4 | ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abicipar_pegol/AbiciparPegol_Luu2020_estimate_rabbit/AbiciparPegol_Luu2020_estimate_rabbit_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

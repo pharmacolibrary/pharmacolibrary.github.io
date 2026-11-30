@@ -33,12 +33,16 @@
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_midomafetamine v_f_midomafetamine tlag_midomafetamine kabs_midomafetamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (mL/h) | CL/F | 2457.4 | mL/h |
 | Vd/F (mL) | V/F | 1514.9 | mL |
 | Tlag (h) | tlag | 0.49 | h |
 | Ka (h−1) | kabs | 0.47 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midomafetamine/Midomafetamine_chov2025_reference/Midomafetamine_chov2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

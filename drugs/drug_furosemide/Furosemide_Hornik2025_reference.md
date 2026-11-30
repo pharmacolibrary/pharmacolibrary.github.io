@@ -33,6 +33,8 @@ Hornik CP, Foote HP, Kendig E, Mohr J. An Adult Population Pharmacokinetic Model
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_furosemide cl_furosemide v1_furosemide q_furosemide v2_furosemide egfr_on_cl_furosemide"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Ka, h–1 | kabs | 1.30 | h–1 | 6 | 21.7 (10% RSE) |
@@ -41,6 +43,8 @@ Hornik CP, Foote HP, Kendig E, Mohr J. An Adult Population Pharmacokinetic Model
 | Q, L/h | Q | 3.74 | L/h | 15 | 33.1 (6% RSE) |
 | Vp, L | V2 | 5.95 | L | 6 | 18.9 (3% RSE) |
 | egfr_on_cl | egfr_on_cl | 0.74 |  | 18 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_furosemide/Furosemide_Hornik2025_reference/Furosemide_Hornik2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

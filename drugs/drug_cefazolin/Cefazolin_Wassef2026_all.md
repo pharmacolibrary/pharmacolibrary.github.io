@@ -31,6 +31,8 @@ Wassef A, Kosicka-Noworzyń K, Back H, Siemiątkowska A, Yohn C, Sadek R et al. 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_cefazolin auc_dose_cefazolin auct_cefazolin cl_cefazolin t1_2z_cefazolin vss_cefazolin v_cefazolin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0-inf (h∙g∙L−1) | AUC∞ | 0.74 | h∙g∙L−1 |
@@ -40,6 +42,8 @@ Wassef A, Kosicka-Noworzyń K, Back H, Siemiątkowska A, Yohn C, Sadek R et al. 
 | T1/2 (h) | t1/2z | 2.58 | h |
 | Vss (L) | Vss | 11.12 | L |
 | Vd (L) | V | 11.92 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefazolin/Cefazolin_Wassef2026_all/Cefazolin_Wassef2026_all_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

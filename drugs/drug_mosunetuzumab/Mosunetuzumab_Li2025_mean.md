@@ -30,12 +30,16 @@ Li J, Liao MZ, Wilkins J, Penuel E, Wang B, Vadhavkar S et al. Ethnic Sensitivit
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_mosunetuzumab tmax_mosunetuzumab cmax_mosunetuzumab cl_mosunetuzumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Half‐life (day) | t1/2z | 22.1 | day |
 | Tmax (day) | tmax | 17.9 | day |
 | Cmax (μg/mL) | Cmax | 256 | μg/mL |
 | linear CL estimate | CL | 0.725 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mosunetuzumab/Mosunetuzumab_Li2025_mean/Mosunetuzumab_Li2025_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

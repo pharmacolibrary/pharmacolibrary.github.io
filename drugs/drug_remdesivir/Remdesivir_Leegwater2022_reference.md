@@ -31,6 +31,8 @@ Leegwater E, Moes DJAR, Bosma LBE, Ottens TH, van der Meer IM, van Nieuwkoop C e
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_remdesivir clr_remdesivir v_remdesivir cl_gs_441524 egfr_on_cl_gs_441524"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Metabolic CL (L/h) | CL | 207 | L/h | 13 | 38.9 (22% RSE) |
@@ -38,6 +40,8 @@ Leegwater E, Moes DJAR, Bosma LBE, Ottens TH, van der Meer IM, van Nieuwkoop C e
 | V (L) | V | 157 | L | 19 |  |
 | CL (L/h) | CL | 27.6 | L/h | 17 |  |
 | egfr_on_cl | egfr_on_cl | 1.76 |  | 22 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_remdesivir/Remdesivir_Leegwater2022_reference/Remdesivir_Leegwater2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

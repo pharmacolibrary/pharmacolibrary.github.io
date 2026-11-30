@@ -31,10 +31,14 @@ Kim BR, Oh J, Yu KS, Ryu HG. Pharmacokinetics of human antithrombin III concentr
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_antithrombin_iii cl_antithrombin_iii"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution | V | 3.86 | L |
 | clearance | CL | 0.129 | L h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_antithrombin_iii/AntithrombinIii_Kim2020_reference/AntithrombinIii_Kim2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

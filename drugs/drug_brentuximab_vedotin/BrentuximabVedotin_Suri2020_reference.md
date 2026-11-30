@@ -32,10 +32,14 @@ Suri A, Mould DR, Song G, Kinley J, Venkatakrishnan K. Population Pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fm_mmae_monomethyl_auristatin_e cl_brentuximab_vedotin_adc"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Fraction metabolized | fm | 1 | L |
 | creatinine clearance | CL | 70.72 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brentuximab_vedotin/BrentuximabVedotin_Suri2020_reference/BrentuximabVedotin_Suri2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

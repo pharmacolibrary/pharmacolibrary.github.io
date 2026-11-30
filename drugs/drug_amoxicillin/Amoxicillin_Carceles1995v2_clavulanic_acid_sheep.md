@@ -37,6 +37,8 @@ Carceles CM, Escudero E, Baggot JD. Comparative pharmacokinetics of amoxicillin/
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_clavulanic_acid 1_clavulanic_acid 2_clavulanic_acid t1_2_clavulanic_acid t1_2_clavulanic_acid_2 vss_clavulanic_acid auc_clavulanic_acid clnorm_clavulanic_acid mrt_clavulanic_acid cl_amoxicillin v_amoxicillin kabs_amoxicillin tlag_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C₁ (mg/L) | equation variable | 79.27 | mg/L |
@@ -52,6 +54,8 @@ Carceles CM, Escudero E, Baggot JD. Comparative pharmacokinetics of amoxicillin/
 | Vd | V | 29.4 | L/70kg |
 | ka (h−1) | kabs | 0.17 | h−1 |
 | tlag [h] | tlag | 0.125 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Carceles1995v2_clavulanic_acid_sheep/Amoxicillin_Carceles1995v2_clavulanic_acid_sheep_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

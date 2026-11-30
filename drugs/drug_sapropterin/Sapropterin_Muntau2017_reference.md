@@ -31,6 +31,8 @@ Muntau AC, Burlina A, Eyskens F, Freisinger P, De Laet C, Leuzzi V et al. Effica
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_sapropterin v_f_sapropterin kabs_sapropterin tlag_sapropterin c0_sapropterin theta_q319_weight_sapropterin theta_q319_weight_sapropterin_2"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 2789 | L/h | 2.0 |
@@ -40,6 +42,8 @@ Muntau AC, Burlina A, Eyskens F, Freisinger P, De Laet C, Leuzzi V et al. Effica
 | C0 (μg/L) | C0 | 12.6 | μg/L | 7.8 |
 | theta_q319_weight | theta_q319_weight | 0.839 |  | 1.8 |
 | theta_q319_weight | theta_q319_weight | 0.573 |  | 3.3 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sapropterin/Sapropterin_Muntau2017_reference/Sapropterin_Muntau2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

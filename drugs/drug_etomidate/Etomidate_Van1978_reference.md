@@ -31,6 +31,8 @@ Van Hamme MJ, Ghoneim MM, Ambre JJ. Pharmacokinetics of etomidate, a new intrave
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_etomidate t1_2_etomidate_2 t1_2z_etomidate v1_etomidate v_f_etomidate cl_etomidate clb_etomidate clh_etomidate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | initial t1/2 | t1/2α | 2.6 | min |
@@ -41,6 +43,8 @@ Van Hamme MJ, Ghoneim MM, Ambre JJ. Pharmacokinetics of etomidate, a new intrave
 | total plasma clearance | CL | 860 | ml/min |
 | Total blood clearance | CLb | 754 | ml/min |
 | hepatic clearance | CLH | 739 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etomidate/Etomidate_Van1978_reference/Etomidate_Van1978_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

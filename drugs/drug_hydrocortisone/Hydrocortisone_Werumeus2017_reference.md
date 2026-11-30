@@ -32,11 +32,15 @@ Werumeus Buning J, Touw DJ, Brummelman P, Dullaart RPF, van den Berg G, van der 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_plasma_free_cortisol v_plasma_free_cortisol kel_plasma_free_cortisol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 337.58 | L/h |
 | V d (L) | V | 486.25 | L |
 | t 1/2 (h) | kel | 1.00 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydrocortisone/Hydrocortisone_Werumeus2017_reference/Hydrocortisone_Werumeus2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

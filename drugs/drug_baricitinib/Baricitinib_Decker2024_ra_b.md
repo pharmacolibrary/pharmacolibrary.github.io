@@ -30,6 +30,8 @@ Decker RL, Steven Ernest C, Radtke DB, Wang R, Araújo J, Keller SY et al. A pop
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_baricitinib clr_baricitinib clnr_baricitinib v_f_baricitinib v1_f_baricitinib v2_f_baricitinib t1_2z_baricitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) c | CL/F | 9.42 | years |
@@ -39,6 +41,8 @@ Decker RL, Steven Ernest C, Radtke DB, Wang R, Araújo J, Keller SY et al. A pop
 | V1/F (L) | V1/F | 85.2 | L |
 | V2/F (L) | V2/F | 23.1 | L |
 | t1/2 (h) | t1/2z | 12.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_baricitinib/Baricitinib_Decker2024_ra_b/Baricitinib_Decker2024_ra_b_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

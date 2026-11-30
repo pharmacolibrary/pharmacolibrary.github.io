@@ -33,6 +33,8 @@ Serrano-Rodríguez JM, Miraz R, Saitua A, Díez de Castro E, Ledesma-Escobar C, 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_cannabigerol auc_cannabigerol cmax_cannabigerol tmax_cannabigerol t1_2z_cannabigerol vss_cannabigerol auc_ratio_cannabigerol fab_cannabigerol kabs_cannabigerol kel_cannabigerol cl_cannabigerol v1_cannabigerol q_cannabigerol v2_cannabigerol vmax_cannabigerol clm_f_cannabigerol"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | AUC24 (μmol/L·h) | AUCt | 855.75 | μmol/L·h |  |
@@ -51,6 +53,8 @@ Serrano-Rodríguez JM, Miraz R, Saitua A, Díez de Castro E, Ledesma-Escobar C, 
 | Vp (L/kg) | V2 | 41.29 | L/kg |  |
 | Vm (L/kg) | Vmax | 0.0041 | L/kg |  |
 | Clm (L/h/kg) | CLm/F | 0.016 | L/h/kg |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cannabinoids/Cannabinoids_SerranoRodrguez2025_iv_formulation_of_cbg_at_1/Cannabinoids_SerranoRodrguez2025_iv_formulation_of_cbg_at_1_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

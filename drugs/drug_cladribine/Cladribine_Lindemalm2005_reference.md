@@ -33,6 +33,8 @@ Lindemalm S, Savic RM, Karlsson MO, Juliusson G, Liliemark J, Albertioni F. Appl
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cladribine v1_cladribine q_cladribine v2_cladribine q3_cladribine v3_cladribine kabs_cladribine fe_cladribine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Clearance (L/h) | CL | 39.3 | L/h | 54 (None% RSE) |
@@ -43,6 +45,8 @@ Lindemalm S, Savic RM, Karlsson MO, Juliusson G, Liliemark J, Albertioni F. Appl
 | V3 (L) | V3 | 73.6 | L | 61 (None% RSE) |
 | Oral Ka (h-1) | kabs | 1.31 | h-1 | 75 (None% RSE) |
 | Oral F | fe | 0.353 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cladribine/Cladribine_Lindemalm2005_reference/Cladribine_Lindemalm2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

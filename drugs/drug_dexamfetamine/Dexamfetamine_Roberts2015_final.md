@@ -31,6 +31,8 @@ Roberts JK, Cook SF, Stockmann C, Rollins DE, Wilkins DG, Sherwin CM. A Populati
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k12_dextroamphetamine v1_f_dextroamphetamine allometric_exponent_dextroamphetamine cl_f_dextroamphetamine kcomp_dextroamphetamine v2_f_dextroamphetamine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | K12 (h−1) | k12 | 0.527 | h−1 | 0.0106 (None% RSE) |
@@ -39,6 +41,8 @@ Roberts JK, Cook SF, Stockmann C, Rollins DE, Wilkins DG, Sherwin CM. A Populati
 | CL/F (L/h) | CL/F | 28.7 | L/h | 0.0212 (None% RSE) |
 | K23 (h−1) | kcomp | 1.60E-06 | h−1 |  |
 | V2/F (mg) | V2/F | 17.7 | mg |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexamfetamine/Dexamfetamine_Roberts2015_final/Dexamfetamine_Roberts2015_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

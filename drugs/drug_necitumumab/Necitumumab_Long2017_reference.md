@@ -30,11 +30,15 @@ Long A, Chigutsa E, Wallin J. Population Pharmacokinetics of Necitumumab in Canc
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_necitumumab cl_necitumumab v2_necitumumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Central volume of distribution, V 1 (L)b | V1 | 3.6 | L |
 | Inter-compartmental CL, Q (L/h) | CL | 0.0198 | L/h |
 | Peripheral volume of distribution, V 2 (L)b | V2 | 3.31 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_necitumumab/Necitumumab_Long2017_reference/Necitumumab_Long2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

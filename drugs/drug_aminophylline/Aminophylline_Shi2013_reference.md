@@ -28,11 +28,15 @@ Shi J, Chen DP, Xiong Y, Tang J, Wu JL, Mu DZ. [Investigation on pharmacokinetic
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_aminophylline v_f_aminophylline t1_2z_aminophylline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | plasma clearance | CL | 17.88 | kg x h |
 | apparent volume of distribution | V/F | 0.93 | L/kg |
 | half life time | t1/2z | 28.6 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aminophylline/Aminophylline_Shi2013_reference/Aminophylline_Shi2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

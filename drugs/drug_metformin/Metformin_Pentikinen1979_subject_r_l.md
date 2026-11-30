@@ -31,6 +31,8 @@ Pentikäinen PJ, Neuvonen PJ, Penttilä A. Pharmacokinetics of metformin after i
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_metformin cmax_metformin auc_metformin t1_2ka_metformin t1_2z_metformin clr_metformin v_metformin kabs_metformin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tmax h b | tmax | 1.5 |  |
@@ -41,6 +43,8 @@ Pentikäinen PJ, Neuvonen PJ, Penttilä A. Pharmacokinetics of metformin after i
 | Renal clearance ml/min | CLR | 473 | ml/min |
 | V K | V | 0.15 | ml |
 | Ka (h -1 ) Absorption rate constant | kabs | 0.41 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Pentikinen1979_subject_r_l/Metformin_Pentikinen1979_subject_r_l_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

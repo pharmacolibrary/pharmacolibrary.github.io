@@ -31,6 +31,8 @@ Santamaría E, Estévez JA, Riba J, Izquierdo I, Valle M. Population pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_rupatadine tlag_rupatadine v1_f_rupatadine q_f_rupatadine v2_f_rupatadine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | ka (h–1) | kabs | 0.53 | h–1 |  |
@@ -38,6 +40,8 @@ Santamaría E, Estévez JA, Riba J, Izquierdo I, Valle M. Population pharmacokin
 | Vc/F (L) | V1/F | 108 | L | 93.8 (None% RSE) |
 | CLd/F (L/h) | Q/F | 209 | L/h |  |
 | Vp/F (L) | V2/F | 1430 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rupatadine/Rupatadine_Santamara2017_final/Rupatadine_Santamara2017_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

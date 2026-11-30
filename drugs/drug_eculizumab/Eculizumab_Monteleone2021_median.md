@@ -33,6 +33,8 @@ Monteleone JPR, Gao X, Kleijn HJ, Bellanti F, Pelto R. Eculizumab Pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_eculizumab v1_eculizumab v2_eculizumab q_eculizumab cmax_eculizumab ctrough_eculizumab t1_2z_eculizumab aucss_eculizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 0.00785 | L/h |
@@ -43,6 +45,8 @@ Monteleone JPR, Gao X, Kleijn HJ, Bellanti F, Pelto R. Eculizumab Pharmacokineti
 | Ctrough, ss (μg/ml) | Ctrough | 348 | μg/ml |
 | Terminal half-life (h) | t1/2z | 453 | h |
 | AUCss (μg·h/ml) | AUCSS | 153000 | μg·h/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eculizumab/Eculizumab_Monteleone2021_median/Eculizumab_Monteleone2021_median_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

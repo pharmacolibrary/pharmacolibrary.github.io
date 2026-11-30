@@ -30,12 +30,16 @@ Reuning RH, Batra VK, Ludden TM, Jao MY, Morrison BE, McCarthy DA et al. Plasma 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_naltrexone t1_2z_naltrexone v_naltrexone kabs_naltrexone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total body clearance | CL | 64 | ml/min/kg |
 | average terminal half-life | t1/2z | 7.8 | hr |
 | Volume of distribution V (mL/kg) | V | 1458.0 | mL/kg |
 | First-order absorption rate constant k a (1/ min) | kabs | 0.484 | 1/ min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_naltrexone/Naltrexone_Reuning1979_reference/Naltrexone_Reuning1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

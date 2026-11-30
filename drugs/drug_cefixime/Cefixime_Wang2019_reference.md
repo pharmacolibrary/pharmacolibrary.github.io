@@ -31,11 +31,15 @@ Wang D, Chen X, Xu H, Li Z. Population pharmacokinetics of tacrolimus in pediatr
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_cefixime v_f_cefixime kabs_cefixime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 29.7 | l/h |
 | V/F (l) | V/F | 1120.0 | l |
 | Ka | kabs | 4.48 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefixime/Cefixime_Wang2019_reference/Cefixime_Wang2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

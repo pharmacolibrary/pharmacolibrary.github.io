@@ -33,10 +33,14 @@ Zhu M, Fu T, You M, Cao J, Yang H, Chen X et al. Design, synthesis and biologica
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nirmatrelvir v_nirmatrelvir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 1a (i.v.) CL_obs | CL | 69.3 | (mL/min/kg) |
 | V (derived from CL·t½/ln2) | V | 552.1127 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nirmatrelvir/Nirmatrelvir_Zhu2023_reference/Nirmatrelvir_Zhu2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

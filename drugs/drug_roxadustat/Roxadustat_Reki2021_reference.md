@@ -29,11 +29,15 @@ Rekić D, Kerbusch-Herben V, Någård M, Chou J, Huang J, Bradley C et al. Pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_roxadustat v1_f_roxadustat v2_f_roxadustat"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance | CL/F | 1.1 | L/h |
 | apparent central volume of distribution | V1/F | 14.9 | L |
 | apparent peripheral volume of distribution | V2/F | 9.5 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_roxadustat/Roxadustat_Reki2021_reference/Roxadustat_Reki2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

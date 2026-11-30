@@ -30,10 +30,14 @@ Kates RE, Keefe DL, Winkle RA. Lorcainide disposition kinetics in arrhythmia pat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_lorcainide v_lorcainide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (mIlminIkg) | CL | 14.5 | mL/min/kg |
 | Vd (1/kg) | V | 5.51 | 1/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lorcainide/Lorcainide_Kates1983_reference/Lorcainide_Kates1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

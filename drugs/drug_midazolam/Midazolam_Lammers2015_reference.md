@@ -31,6 +31,8 @@ Lammers LA, Achterbergh R, de Vries EM, van Nierop FS, Klümpen HJ, Soeters MR e
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_midazolam cl_f_midazolam v_f_midazolam kabs_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | median caffeine clearance (CL/F posthoc ) | CL | 5.6 | L/h |
@@ -38,6 +40,8 @@ Lammers LA, Achterbergh R, de Vries EM, van Nierop FS, Klümpen HJ, Soeters MR e
 | apparent volume of distribution | V/F | 1.65 | L/kg |
 | ka (h-1) | kabs | 0.52 | h-1 |
 | median onset time | tlag | 1.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Lammers2015_reference/Midazolam_Lammers2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

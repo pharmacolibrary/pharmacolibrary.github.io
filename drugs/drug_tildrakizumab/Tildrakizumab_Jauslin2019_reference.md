@@ -31,6 +31,8 @@ Jauslin P, Kulkarni P, Li H, Vatakuti S, Hussain A, Wenning L et al. Population-
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tildrakizumab v_tildrakizumab t1_2ka_tildrakizumab t1_2z_tildrakizumab tlag_tildrakizumab kabs_tildrakizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | geometric mean clearance | CL | 0.32 | L/day |
@@ -39,6 +41,8 @@ Jauslin P, Kulkarni P, Li H, Vatakuti S, Hussain A, Wenning L et al. Population-
 | elimination half-life | t1/2z | 23.4 | days |
 | absorption lag time | tlag | 1.2 | h |
 | ka | kabs | 0.908 | day−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference/Tildrakizumab_Jauslin2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

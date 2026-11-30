@@ -31,12 +31,16 @@ Meenks SD, le Noble JLML, Foudraine NA, de Vries F, Neef K, Janssen PKC. Populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clh_unbound_ceftriaxone v_unbound_ceftriaxone kcomp_unbound_ceftriaxone kabs_unbound_ceftriaxone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | hepatic clearance | CLH | 5.2 | L/h |
 | lean body mass corrected volume of distribution of the central compartment | V | 0.82 | L/kg |
 | intercompartmental distribution rate constant from central to peripheral compartment | kcomp | 0.18 | h-1 |
 | Ka (h−1)   1 0.55 | kabs | 1.0 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ceftriaxone/Ceftriaxone_Meenks2022_reference/Ceftriaxone_Meenks2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

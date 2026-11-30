@@ -33,6 +33,8 @@ Li CS, Zhang L, Haske T, Dounay A, Gray D, Barta N et al. Mechanism-based pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_atomoxetine v1_f_atomoxetine v2_atomoxetine q_atomoxetine kabs_atomoxetine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl/F (L/kg/h) | CL/F | 6.49 | L/kg/h |
@@ -40,6 +42,8 @@ Li CS, Zhang L, Haske T, Dounay A, Gray D, Barta N et al. Mechanism-based pharma
 | V 2 (L/kg) | V2 | 5.74 | L/kg |
 | Q (L/kg/h) | Q | 7.96 | L/kg/h |
 | K a (h -1 ) | kabs | 24.2 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atomoxetine/Atomoxetine_Li2012_reference/Atomoxetine_Li2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

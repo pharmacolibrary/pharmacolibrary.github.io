@@ -33,10 +33,14 @@ Hartman SJF, Brüggemann RJ, Orriëns L, Dia N, Schreuder MF, de Wildt SN. Pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cefuroxime v_cefuroxime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl of amoxicillin | CL | 0.242 | l/kg/h |
 | Median estimated Vd | V | 0.368 | l/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefuroxime/Cefuroxime_Hartman2020_reference/Cefuroxime_Hartman2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

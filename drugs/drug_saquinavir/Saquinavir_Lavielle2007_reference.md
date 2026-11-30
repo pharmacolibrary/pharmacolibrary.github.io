@@ -29,9 +29,13 @@ Lavielle M, Mentré F. Estimation of population pharmacokinetic parameters of sa
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_saquinavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Saquinavir oral clearance (CL/F) | CL/F | 1.26 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_saquinavir/Saquinavir_Lavielle2007_reference/Saquinavir_Lavielle2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -146,3 +146,13 @@ html[data-theme="dark"] .markdown-section .pk-check-fail { color: #f85149; }
 .markdown-section svg.pk-forest { max-width: 100%; height: auto; }
 /* keyboard arrival on the tab bar (pk-tablist.js moves focus among the tabs) */
 .markdown-section .pk-tabbar button:focus-visible { outline: 2px solid var(--theme-color, #0074d9); outline-offset: -2px; }
+/* parameter provenance (pk-provenance-hook.js): Parameters table rows pick what the folded
+   <dbs-provenance> panel below the table shows */
+.markdown-section tr.pk-prov-row { cursor: pointer; }
+.markdown-section tr.pk-prov-row:hover td { background: rgba(255,138,61,.08); }
+.markdown-section tr.pk-prov-row:focus-visible { outline: 2px solid var(--theme-color, #0074d9); outline-offset: -2px; }
+.markdown-section tr.pk-prov-on td { background: rgba(255,138,61,.18); }
+.markdown-section details.pk-provenance {
+    border: 1px solid rgba(128,128,128,.3); border-radius: 6px; padding: 6px 12px; margin: 12px 0 18px; }
+.markdown-section details.pk-provenance > summary { font-weight: 600; cursor: pointer; padding: 4px 0; }
+.markdown-section details.pk-provenance[open] > summary { margin-bottom: 8px; }

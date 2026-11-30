@@ -31,12 +31,16 @@ Jurkiewicz E, Tsvetkova S, Grinberg A, Pasquiers B. Pharmacokinetics, Safety, an
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_gadopiclenol v1_gadopiclenol v2_gadopiclenol t1_2z_gadopiclenol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance, L/h/kg | CL | 0.12 | L/h/kg |
 | Central Volume of Distribution, L/kg | V1 | 0.12 | L/kg |
 | Peripheral Volume of Distribution, L/kg | V2 | 0.06 | L/kg |
 | Terminal Half-Life, h | t1/2z | 1.29 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gadopiclenol/Gadopiclenol_Jurkiewicz2022_2_6_y/Gadopiclenol_Jurkiewicz2022_2_6_y_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

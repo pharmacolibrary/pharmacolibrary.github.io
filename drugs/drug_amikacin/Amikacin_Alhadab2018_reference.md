@@ -31,12 +31,16 @@ Alhadab AA, Ahmed MA, Brundage RC. Amikacin Pharmacokinetic-Pharmacodynamic Anal
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_amikacin v_amikacin clnorm_amikacin vnorm_amikacin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL a (liter/h/70 kg) | CL | 11.1 | liter/h/70 kg | 10 |
 | V 1 a (liter/70 kg) | V | 30.2 | liter/70 kg | 21 |
 | Q a (liter/h/70 kg) | CLnorm | 4.26 | liter/h/70 kg | 42 |
 | V 2 a (liter/70 kg) | Vnorm | 14.9 | liter/70 kg | 13 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amikacin/Amikacin_Alhadab2018_reference/Amikacin_Alhadab2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Keunecke A, Hoefman S, Drenth HJ, Zisowsky J, Cleton A, Ploeger BA. Population p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_regorafenib fm_m_2 cl_regorafenib v1_regorafenib q_regorafenib v2_regorafenib kout_peripheral_regorafenib cl_m_2 cl_m_5 fm_m_5 v1_f_regorafenib v2_f_regorafenib theta_cl_bmi_regorafenib"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | k a, h−1 | kabs | 0.482 | h−1 |  |  |
@@ -45,6 +47,8 @@ Keunecke A, Hoefman S, Drenth HJ, Zisowsky J, Cleton A, Ploeger BA. Population p
 | VC/Foral, L | V1/F | 10.7 | L | 18.1 |  |
 | VP/Foral, L | V2/F | 162 | L | 16.1 |  |
 | theta_cl_bmi | theta_cl_bmi | -0.363 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_regorafenib/Regorafenib_Keunecke2020_reference/Regorafenib_Keunecke2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

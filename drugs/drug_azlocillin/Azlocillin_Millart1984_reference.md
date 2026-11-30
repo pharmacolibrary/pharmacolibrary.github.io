@@ -30,11 +30,15 @@ Millart H, Choisy H, Lamiable D, Choisy C. [Bone and blood levels of azlocillin 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_azlocillin t1_2z_azlocillin cl_azlocillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Distribution half-life | t1/2α | 5 | min |
 | biological half-life | t1/2z | 42 | min |
 | Cl | CL | 1.3 | mL/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azlocillin/Azlocillin_Millart1984_reference/Azlocillin_Millart1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

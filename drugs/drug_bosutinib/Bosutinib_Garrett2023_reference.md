@@ -33,12 +33,16 @@ Garrett M, Knight B, Cortes JE, Deininger MW. Population modeling of bosutinib e
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_bosutinib v_bosutinib kabs_bosutinib tlag_bosutinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Bosutinib systemic clearance (CL) | CL | 56.3 | L/h |
 | Central volume of distribution (V2) | V | 1325.7 | L |
 | First‐order absorption rate constant (ka) | kabs | 0.358 | per hour |
 | lag time from dose administration to the beginning of the first‐order absorption | tlag | 0.442 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bosutinib/Bosutinib_Garrett2023_reference/Bosutinib_Garrett2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

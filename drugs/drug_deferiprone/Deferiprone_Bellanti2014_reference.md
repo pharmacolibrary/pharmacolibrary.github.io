@@ -28,11 +28,15 @@ Bellanti F, Danhof M, Della Pasqua O. Population pharmacokinetics of deferiprone
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_deferiprone cmax_deferiprone v_f_deferiprone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean AUC | AUC | 45.8 | mg·h/L |
 | Cmax | Cmax | 17.6 | mg l(-1) |
 | Gender differences in the apparent volume of distribution | V/F | 20 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_deferiprone/Deferiprone_Bellanti2014_reference/Deferiprone_Bellanti2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

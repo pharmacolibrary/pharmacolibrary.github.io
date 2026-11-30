@@ -33,6 +33,8 @@ Dyer JR, Davis TM, Giele C, Annus T, Garcia-Webb P, Robson J. The pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_quinine tlag_quinine t1_2ka_quinine cmax_quinine t1_2z_quinine cl_f_quinine fu_quinine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Volume of distribution (V/F) 1 kg-1 | V/F | 1.70 | L/kg |
@@ -42,6 +44,8 @@ Dyer JR, Davis TM, Giele C, Annus T, Garcia-Webb P, Robson J. The pharmacokineti
 | Elimination half-time (t_1/2,l) h | t1/2z | 20.0 | h |
 | Systemic clearance (CL/F) ml kg-1 min-1 | CL/F | 1.14 | ml/kg/min |
 | Serum unbound drug (%) | fu | 16 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quinine/Quinine_Dyer1994v2_diabetics/Quinine_Dyer1994v2_diabetics_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

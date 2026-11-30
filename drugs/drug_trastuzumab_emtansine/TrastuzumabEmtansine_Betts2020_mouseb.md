@@ -33,12 +33,16 @@ Betts A, Clark T, Jasper P, Tolsma J, van der Graaf PH, Graziani EI et al. Use o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_trastuzumab_emtansine cl_trastuzumab_emtansine v2_trastuzumab_emtansine q_trastuzumab_emtansine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc (mL/kg) | V1 | 61.0 | mL/kg |
 | CL (mL/day/kg) | CL | 22.8 | mL/day/kg |
 | Vp (mL/kg) | V2 | 56.2 | mL/kg |
 | Q (mL/day/kg) | Q | 35.0 | mL/day/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trastuzumab_emtansine/TrastuzumabEmtansine_Betts2020_mouseb/TrastuzumabEmtansine_Betts2020_mouseb_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

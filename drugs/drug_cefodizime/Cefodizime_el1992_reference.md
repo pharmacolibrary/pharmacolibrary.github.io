@@ -31,11 +31,15 @@ el Touny M, el Guinaidy M, Abdel Bary M, Osman L, Sabbour MS. Pharmacokinetics o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_cefodizime v_cefodizime auc_cefodizime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life | t1/2z | 2.7 | h |
 | terminal volume of distribution (Vp) | V | 0.172 | l/kg |
 | area under the serum concentration-time curve (AUC0-infinity serum) | AUC∞ | 322 | (micrograms/ml).h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefodizime/Cefodizime_el1992_reference/Cefodizime_el1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

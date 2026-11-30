@@ -29,10 +29,14 @@ Ruan Y, Thabit H, Kumareswaran K, Hovorka R. Pharmacokinetics of insulin lispro 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_insulin_lispro clfm_insulin_lispro"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | time-to-peak of lispro absorption (t(max)) | tmax | 109.6 | min |
 | metabolic clearance rate (MCR(I)) | CLfm | 1.26 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_insulin_lispro/InsulinLispro_Ruan2014_reference/InsulinLispro_Ruan2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Tolbert D, Larsen F. A Comprehensive Overview of the Clinical Pharmacokinetics o
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_clobazam t1_2z_clobazam v_f_clobazam cl_f_clobazam auclast_clobazam theta_cl_f_cyp2c19_clobazam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax, Mean (% CV), ng/mL | Cmax | 87.2 | ng/mL |
@@ -41,6 +43,8 @@ Tolbert D, Larsen F. A Comprehensive Overview of the Clinical Pharmacokinetics o
 | CL/F, Mean (% CV), L/h | CL/F | 1.9 | L/h |
 | AUC0‐t, Mean (% CV), ng•h/mL | AUClast | 8871 | ng•h/mL |
 | theta_cl_f_cyp2c19 | theta_cl_f_cyp2c19 | 1.6 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clobazam/Clobazam_Tolbert2019_cl_f_mean_cv_l_hr/Clobazam_Tolbert2019_cl_f_mean_cv_l_hr_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

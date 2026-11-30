@@ -28,11 +28,15 @@ Haseeb A, Faidah HS, Alghamdi S, Alotaibi AF, Elrggal ME, Mahrous AJ et al. Dose
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cefpirome v1_cefpirome v2_cefpirome"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (0.11 L/kg/h) for term neonates | CL | 0.11 | L/kg/h |
 | V1 (9.07L/70 kg) | V1 | 9.07 | L/70 kg |
 | V2 (5.43 L/kg) | V2 | 5.43 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefpirome/Cefpirome_Haseeb2022_reference/Cefpirome_Haseeb2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

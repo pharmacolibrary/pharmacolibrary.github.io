@@ -31,10 +31,14 @@ Funguetto-Ribeiro AC, Maciel TR, Lunardi AG, Gomes DB, Ibarra M, Haas SE. Clozap
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_clozapine v_clozapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | n | equation variable | 7 | group |
 | V1NCpop | V | 0.21 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clozapine/Clozapine_FunguettoRibeiro2023_reference/Clozapine_FunguettoRibeiro2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Lassen NA, Andersen AR, Friberg L, Paulson OB. The retention of [99mTc]-d,l-HM-P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_technetium_99mtc_exametazime_lipophilic_hm_pao kfm_hydrophilic_hm_pao kel_technetium_99mtc_exametazime_lipophilic_hm_pao cl_technetium_99mtc_exametazime_lipophilic_hm_pao kp_technetium_99mtc_exametazime_lipophilic_hm_pao"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | average retained fraction of all tracer supplied to the brain, R | equation variable | 0.38 |  |
@@ -37,6 +39,8 @@ Lassen NA, Andersen AR, Friberg L, Paulson OB. The retention of [99mTc]-d,l-HM-P
 | efflux rate constant (brain to blood) k2 | kel | 0.69 | min-1 |
 | influx (blood clearance) constant K1 | CL | 0.45 | ml/g/min |
 | brain/blood partition ratio lambda | Kp | 0.67 | ml/g |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_technetium_99mtc_exametazime/Technetium99mtcExametazime_Lassen1988_reference/Technetium99mtcExametazime_Lassen1988_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

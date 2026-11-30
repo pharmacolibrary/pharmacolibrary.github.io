@@ -32,11 +32,15 @@ Kim S, Kim D, Pollack GM, Collins LB, Rusyn I. Pharmacokinetic analysis of trich
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_trichloroacetic_acid t1_2z_trichloroacetic_acid clm_f_trichloroacetic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability of oral TCE | Fab | 74 | % |
 | half-life | t1/2z | 0.6 | h |
 | clearance | CLm/F | 0.081 | ml/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trichloroethylene/Trichloroethylene_Kim2009_reference/Trichloroethylene_Kim2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

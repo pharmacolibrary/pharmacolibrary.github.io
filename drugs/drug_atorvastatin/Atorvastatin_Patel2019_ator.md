@@ -33,6 +33,8 @@ Patel O, Muller CJF, Joubert E, Rosenkranz B, Taylor MJC, Louw J et al. Pharmaco
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_atorvastatin_metformin cmax_atorvastatin_metformin t1_2z_atorvastatin_metformin auct_atorvastatin_metformin auc_atorvastatin_metformin mrt_atorvastatin_metformin v_f_atorvastatin_metformin cl_f_atorvastatin_metformin v1_atorvastatin_metformin v2_atorvastatin_metformin k12_atorvastatin_metformin k21_atorvastatin_metformin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T max (h) | tmax | 0.78 | h |
@@ -47,6 +49,8 @@ Patel O, Muller CJF, Joubert E, Rosenkranz B, Taylor MJC, Louw J et al. Pharmaco
 | V2 (mg/kg)/(μg/mL) | V2 | 22.61 | (mg/kg)/(μg/mL) |
 | K12 (1/h) | k12 | 33.70 | 1/h |
 | K21 (1/h) | k21 | 0.40 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atorvastatin/Atorvastatin_Patel2019_ator/Atorvastatin_Patel2019_ator_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,11 +33,15 @@ Simon N, Moirand R, Dematteis M, Bordet R, Deplanque D, Rolland B. Full-Profile 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_baclofen v_f_baclofen kabs_baclofen"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 11.6 | L/h | 3 |
 | Vd/F (L) | V/F | 72.8 | L | 5 |
 | Ka (1/h) | kabs | 1.64 | 1/h | 10 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_baclofen/Baclofen_Simon2018_reference/Baclofen_Simon2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

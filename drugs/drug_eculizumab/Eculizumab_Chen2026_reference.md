@@ -29,11 +29,15 @@ Chen J, Yang F, Li H, Pradhan R, Ortiz S. Population PK-PD Modeling of Danicopan
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_eculizumab v1_f_eculizumab v2_f_eculizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | danicopan CL/F was estimated at | CL/F | 79.5 | L/h |
 | Vc/F was | V1/F | 163.0 | L |
 | Vp/F was | V2/F | 232.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eculizumab/Eculizumab_Chen2026_reference/Eculizumab_Chen2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

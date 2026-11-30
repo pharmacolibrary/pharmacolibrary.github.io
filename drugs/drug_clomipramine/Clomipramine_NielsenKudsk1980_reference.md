@@ -30,11 +30,15 @@ Nielsen-Kudsk F, Quist S. Myocardial pharmacokinetics of amitriptyline and clomi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_clomipramine css_clomipramine aucss_clomipramine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | biological half-life of amitriptyline in the myocardium | t1/2z | 37.7 | min |
 | cardiac accumulation of the compound at steady state | Css | 340 | micrograms |
 | accumulated amount at steady state | AUCSS | 1055 | micrograms |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clomipramine/Clomipramine_NielsenKudsk1980_reference/Clomipramine_NielsenKudsk1980_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

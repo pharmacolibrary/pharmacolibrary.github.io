@@ -31,12 +31,16 @@ Ji X-w, Mak WY, Xue F, Yang W-y, Kuan IH-S, Xiang X-q et al. Population pharmaco
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_potassium v1_potassium v2_potassium q_potassium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL values ranged from | CL | 0.16 | L/h/kg |
 | Vc (L) | V1 | 3.88 | L |
 | VP1 (L) | V2 | 39.0 | L |
 | Q1 (L/h) | Q | 33.9 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_potassium/Potassium_Ji2025_reference/Potassium_Ji2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

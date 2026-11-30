@@ -31,11 +31,15 @@ Martín-Suárez A, Lanao JM, Calvo MV, Martín P, Domínguez-Gil A. Digoxin phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_digoxin cl_digoxin kabs_digoxin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vd | V | 542.92 | litre |
 | Cl | CL | 8.73 | litre/h |
 | apparent Ka | kabs | 2.29 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_digoxin/Digoxin_MartnSurez1993_reference/Digoxin_MartnSurez1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

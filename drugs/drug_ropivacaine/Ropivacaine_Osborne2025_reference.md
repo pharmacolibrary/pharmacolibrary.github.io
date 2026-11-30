@@ -29,10 +29,14 @@ Osborne KW, MacFater WS, Anderson BJ, Svirskis D, Hill AG, Hannam JA. Pharmacoki
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ropivacaine v_ropivacaine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 0.006 L/h/70 kg | CL | 0.006 | L/h/70 kg |
 | 0.1 L for a 70 kg adult | V | 0.1 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ropivacaine/Ropivacaine_Osborne2025_reference/Ropivacaine_Osborne2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

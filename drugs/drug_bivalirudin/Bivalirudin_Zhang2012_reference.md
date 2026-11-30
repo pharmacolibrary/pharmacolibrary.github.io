@@ -30,12 +30,16 @@ Zhang DM, Wang K, Zhao X, Li YF, Zheng QS, Wang ZN et al. Population pharmacokin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_bivalirudin v_bivalirudin q_bivalirudin v1_bivalirudin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L·h-1·kg-1) | CL | 0.323 | L·h-1·kg-1 |
 | V (L/kg) | V | 0.086 | L/kg |
 | Q (L·h-1·kg-1) | Q | 0.0957 | L·h-1·kg-1 |
 | V 1 (%) | V1 | 24.2 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bivalirudin/Bivalirudin_Zhang2012_reference/Bivalirudin_Zhang2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

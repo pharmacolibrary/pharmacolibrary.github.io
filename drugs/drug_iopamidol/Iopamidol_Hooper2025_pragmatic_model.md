@@ -29,6 +29,8 @@ Hooper L, Heung M, Wang L, Matvekas A, Alikhani R, Kenes MT et al. Pharmacokinet
 <figure class="pk-models-diagram"><img src="drugs/drug_iopamidol/Iopamidol_Hooper2025_pragmatic_model/Iopamidol_Hooper2025_pragmatic_model.svg" alt="Iopamidol_Hooper2025_pragmatic_model diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_iopamidol v1_iopamidol clnorm_iopamidol q_iopamidol v2_iopamidol equation_variable_iopamidol"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL_pop (mL/min) | CL | 59.76 | mL/min | 14.191 (16.0% RSE) |
@@ -37,6 +39,8 @@ Hooper L, Heung M, Wang L, Matvekas A, Alikhani R, Kenes MT et al. Pharmacokinet
 | Q_pop (mL/min) | Q | 125.5 | mL/min | 33.13 (36.9% RSE) |
 | V2_pop (mL) | V2 | 4274.2 | mL | 20.159 (23.2% RSE) |
 | beta_Cl_logtEGFR_comb | equation variable | 0.535 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_iopamidol/Iopamidol_Hooper2025_pragmatic_model/Iopamidol_Hooper2025_pragmatic_model_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

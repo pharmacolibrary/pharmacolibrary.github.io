@@ -29,11 +29,15 @@ Foster DJ, Somogyi AA, White JM, Bochner F. Population pharmacokinetics of (R)-,
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_racmethadone cl_f_racmethadone cl_racmethadone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V c /F | V/F | 2.1 | l kg -1 |
 | CL/F | CL/F | 16 | l h -1 |
 | 'full data analysis' clearance values | CL | -1 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methadone/Methadone_Foster2004_reference/Methadone_Foster2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

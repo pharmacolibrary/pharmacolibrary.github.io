@@ -29,12 +29,16 @@ Kisor DF, Schmith VD, Wargin WA, Lien CA, Ornstein E, Cook DR. Importance of the
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cisatracurium clh_cisatracurium clr_cisatracurium v_cisatracurium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Total body clearance | CL | 5.2 | mL.min-1.kg-1 |
 | Hofmann clearance | CLH | 4.0 | mL.min-1.kg-1 |
 | renal clearance | CLR | 0.85 | mL.min-1.kg-1 |
 | volume of distribution | V | 4.7 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atracurium/Atracurium_Kisor1996_reference/Atracurium_Kisor1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

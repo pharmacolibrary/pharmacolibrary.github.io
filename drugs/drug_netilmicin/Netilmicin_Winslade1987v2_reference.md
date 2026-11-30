@@ -33,10 +33,14 @@ Winslade NE, Adelman MH, Evans EJ, Schentag JJ. Single-dose accumulation pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tobramycin_and_netilmicin v_tobramycin_and_netilmicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total body clearance for netilmicin | CL | 48 | ml/min |
 | Vd | V | 28.0 | liters |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_netilmicin/Netilmicin_Winslade1987v2_reference/Netilmicin_Winslade1987v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

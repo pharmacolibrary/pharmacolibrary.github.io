@@ -31,6 +31,8 @@ Abd-Rahman AN, Marquart L, Gobeau N, Kümmel A, Simpson JA, Chalon S et al. Popu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_artefenomel v1_f_artefenomel v2_f_artefenomel q_artefenomel q_f_artefenomel kabs_artefenomel"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLCQ/F, L/h | CL/F | 54.6 | L/h |
@@ -39,6 +41,8 @@ Abd-Rahman AN, Marquart L, Gobeau N, Kümmel A, Simpson JA, Chalon S et al. Popu
 | Q1CQF, L/h | Q | 47.2 | L/h |
 | Q1DCQ/F, L/h | Q/F | 36.3 | L/h |
 | ka, hour−1 | kabs | 0.943 | hour−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_artefenomel/Artefenomel_AbdRahman2020_reference/Artefenomel_AbdRahman2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

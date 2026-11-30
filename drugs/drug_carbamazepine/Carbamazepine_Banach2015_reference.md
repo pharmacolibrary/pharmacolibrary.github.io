@@ -33,10 +33,14 @@ Banach M, Borowicz KK, Czuczwar SJ. Pharmacokinetic/pharmacodynamic evaluation o
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_carbamazepine v_carbamazepine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | no change in dose when clearance | CL | 60.0 | ml/min |
 | V (derived from CL·t½/ln2) | V | 67.5181 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carbamazepine/Carbamazepine_Banach2015_reference/Carbamazepine_Banach2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

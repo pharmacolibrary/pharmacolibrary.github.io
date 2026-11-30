@@ -33,6 +33,8 @@ Papich MG. Ciprofloxacin pharmacokinetics and oral absorption of generic ciprofl
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="a1_ciprofloxacin 1_ciprofloxacin t1_2_ciprofloxacin auc_ciprofloxacin a2_ciprofloxacin kel_ciprofloxacin t1_2_ciprofloxacin_2 cl_ciprofloxacin kabs_ciprofloxacin k12_ciprofloxacin mrt_ciprofloxacin vss_ciprofloxacin v_ciprofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A (μg/mL) | A1 | 4.61 | μg/mL |
@@ -48,6 +50,8 @@ Papich MG. Ciprofloxacin pharmacokinetics and oral absorption of generic ciprofl
 | Mean residence time (h) | MRT | 7.93 | h |
 | Vss (mL/kg) | Vss | 2389.76 | mL/kg |
 | total volume of distribution (V1 + V2) | V | 117.2 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Papich2012_geometric_mean/Ciprofloxacin_Papich2012_geometric_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

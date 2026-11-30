@@ -33,6 +33,8 @@ Miao X, Wu LS, Lin SXW, Xu Y, Chen Y, Iwaki Y et al. Population Pharmacokinetics
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_teclistamab clb_teclistamab v1_teclistamab q_teclistamab v2_teclistamab kabs_teclistamab fab_teclistamab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL1 (L/day)a | CL | 0.449 | L/day | 14.3 |  |
@@ -42,6 +44,8 @@ Miao X, Wu LS, Lin SXW, Xu Y, Chen Y, Iwaki Y et al. Population Pharmacokinetics
 | V2 (L)d | V2 | 1.34 | L | 26.1 |  |
 | Ka (day–1) | kabs | 0.133 | day–1 | 32.1 | 45.2 (None% RSE) |
 | Bioavailability | Fab | 0.718 |  | 7.38 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_teclistamab/Teclistamab_Miao2023_reference/Teclistamab_Miao2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

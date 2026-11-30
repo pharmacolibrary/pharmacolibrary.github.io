@@ -33,6 +33,8 @@ Bender G, Gosset J, Florian J, Tan K, Field M, Marshall S et al. Population phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pregabalin v1_pregabalin q_pregabalin v2_pregabalin sld_pregabalin kabs_pregabalin tlag_pregabalin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/hr) | CL | 0.034 | L/hr |
@@ -42,6 +44,8 @@ Bender G, Gosset J, Florian J, Tan K, Field M, Marshall S et al. Population phar
 | θSLD | θSLD | 0.302 |  |
 | Absorption rate constant (k a ) | kabs | 2.0 | h À1 |
 | Lag time (hour) | tlag | 0.495 | hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pregabalin/Pregabalin_Bender2009_reference/Pregabalin_Bender2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

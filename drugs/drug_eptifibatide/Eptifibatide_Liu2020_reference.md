@@ -28,11 +28,15 @@ Liu L, Ding Y, Jiao Z, Wu M, Li C, Liu J et al. Clinical Evaluation of the Toler
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_eptifibatide t1_2z_eptifibatide cl_eptifibatide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | median time to maximum concentration | tmax | 13 | minutes |
 | mean terminal elimination half-life | t1/2z | 148.19 | minutes |
 | typical value of clearance | CL | 0.11 | L/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eptifibatide/Eptifibatide_Liu2020_reference/Eptifibatide_Liu2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

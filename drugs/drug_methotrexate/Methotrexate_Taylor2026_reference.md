@@ -29,6 +29,8 @@ Taylor ZL, Barreto EF, Cole KC, Rule AD, Kashani KB, Leung N et al. Use of a Cys
 <figure class="pk-models-diagram"><img src="drugs/drug_methotrexate/Methotrexate_Taylor2026_reference/Methotrexate_Taylor2026_reference.svg" alt="Methotrexate_Taylor2026_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_methotrexate v1_methotrexate q_methotrexate v2_methotrexate egfr_methotrexate albumin_methotrexate tlag_methotrexate"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/h) | CL | 11.8 | L/h | 5.1 | 0.02 (24.3% RSE) |
@@ -38,6 +40,8 @@ Taylor ZL, Barreto EF, Cole KC, Rule AD, Kashani KB, Leung N et al. Use of a Cys
 | ΘeGFR | ΘeGFR | 0.8 |  |  |  |
 | ΘAlbumin | ΘAlbumin | 0.69 |  |  |  |
 | t lag,oral | tlag | 0.36 | hour |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Taylor2026_reference/Methotrexate_Taylor2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

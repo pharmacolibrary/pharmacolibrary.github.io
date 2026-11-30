@@ -33,6 +33,8 @@ Neff-Davis CA, Davis LE, Gillette EL. Warfarin in the dog: pharmacokinetics as r
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_warfarin vnorm_warfarin t1_2z_warfarin kel_warfarin kabs_warfarin tlag_warfarin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vd (litres) | V | 2.34 | litres |
@@ -41,6 +43,8 @@ Neff-Davis CA, Davis LE, Gillette EL. Warfarin in the dog: pharmacokinetics as r
 | β h-1 | kel | 0.050 | mg/kg |
 | ka (1/h) | kabs | 0.214 | 1/h |
 | Lag (h) | tlag | 1.29 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_warfarin/Warfarin_NeffDavis1981_reference/Warfarin_NeffDavis1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

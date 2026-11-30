@@ -33,6 +33,8 @@ Kadir A, Ali BH, al Hadrami G, Bashir AK, Landoni MF, Lees P. Phenylbutazone pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_phenylbutazone t1_2_phenylbutazone t1_2z_phenylbutazone fab_phenylbutazone kabs_phenylbutazone tlag_phenylbutazone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution | V | 0.174 | l.kg-1 |
@@ -41,6 +43,8 @@ Kadir A, Ali BH, al Hadrami G, Bashir AK, Landoni MF, Lees P. Phenylbutazone pha
 | bioavailability | Fab | 97 | % |
 | k a | kabs | 1.32 | 1/h |
 | t lag | tlag | 0.45 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference/Phenylbutazone_Kadir1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

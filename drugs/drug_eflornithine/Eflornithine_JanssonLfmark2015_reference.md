@@ -29,12 +29,16 @@ Jansson-Löfmark R, Na-Bangchang K, Björkman S, Doua F, Ashton M. Enantiospecif
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_eflornithine v_eflornithine kabs_eflornithine tlag_eflornithine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | typical oral clearances of L- and D-eflornithine | CL | 17.4 | liters/h |
 | V CSF (L) | V | 0.15 | L |
 | K a (h -1 ) | kabs | 1.16 | h -1 |
 | T lag (h) | tlag | 0.447 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eflornithine/Eflornithine_JanssonLfmark2015_reference/Eflornithine_JanssonLfmark2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

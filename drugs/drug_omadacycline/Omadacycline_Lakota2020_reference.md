@@ -31,6 +31,8 @@ Lakota EA, Van Wart SA, Trang M, Tzanis E, Bhavnani SM, Safir MC et al. Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_omadacycline v1_omadacycline v2_omadacycline q_omadacycline v3_omadacycline kabs_omadacycline proportional_increase_for_consuming_food_predose_omadacycline proportional_increase_for_consuming_food_with_dairy_products_predose_omadacycline theta_q31_category_omadacycline"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (liters/h) | CL | 10.3 | liters/h | 0.682 | None (7.72% RSE) |
@@ -42,6 +44,8 @@ Lakota EA, Van Wart SA, Trang M, Tzanis E, Bhavnani SM, Safir MC et al. Populati
 | proportional_increase_for_consuming_food_predose | proportional_increase_for_consuming_food_predose | 1.68 |  | 8.15 |  |
 | proportional_increase_for_consuming_food_with_dairy_products_predose | proportional_increase_for_consuming_food_with_dairy_products_predose | 3.59 |  | 4.48 |  |
 | theta_q31_category | theta_q31_category | -0.280 |  | 21.8 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omadacycline/Omadacycline_Lakota2020_reference/Omadacycline_Lakota2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -30,11 +30,15 @@ Goyal N, Beerahee M, Kalberg C, Church A, Kilbride S, Mehta R. Population pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_vilanterol v2_f_vilanterol equation_variable_vilanterol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (umeclidinium) | CL/F | 218 | L/h |
 | V 2/F (umeclidinium) | V2/F | 1160 | L |
 | 10 % decrease in CLCR effect on CL/F (umeclidinium) | equation variable | 3 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vilanterol/Vilanterol_Goyal2014_reference/Vilanterol_Goyal2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

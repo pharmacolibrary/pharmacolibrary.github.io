@@ -33,6 +33,8 @@ Diezi L, Dao K, Jullien V, Roussel-Maupetit C, Burton I, André P et al. An inno
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_ethosuximide auclast_ethosuximide auc_ethosuximide t1_2z_ethosuximide clnorm_f_ethosuximide vnorm_f_ethosuximide cl_ethosuximide q_ethosuximide v1_ethosuximide v2_ethosuximide kabs_ethosuximide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max [μg/ml] | Cmax | 15.8 | μg/ml |
@@ -46,6 +48,8 @@ Diezi L, Dao K, Jullien V, Roussel-Maupetit C, Burton I, André P et al. An inno
 | V C | V1 | 31.3 | L |
 | V P | V2 | 13.9 | L |
 | ka1 | kabs | 5.59 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ethosuximide/Ethosuximide_Diezi2023_granules_b/Ethosuximide_Diezi2023_granules_b_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

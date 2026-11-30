@@ -28,6 +28,8 @@ Polito A, Hamitouche N, Ribot M, Polito A, Laviolle B, Bellissant E et al. Pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_fludrocortisone cl_f_fludrocortisone v_f_fludrocortisone t1_2z_fludrocortisone auc_fludrocortisone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tlag | tlag | 0.65 | h |
@@ -35,6 +37,8 @@ Polito A, Hamitouche N, Ribot M, Polito A, Laviolle B, Bellissant E et al. Pharm
 | apparent volume of distribution | V/F | 78 | l |
 | Plasma half-life | t1/2z | 1.35 | h |
 | area under the curve of plasma concentrations | AUC | 1.25 | μg h l-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fludrocortisone/Fludrocortisone_Polito2016_reference/Fludrocortisone_Polito2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

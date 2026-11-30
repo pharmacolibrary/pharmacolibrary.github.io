@@ -33,11 +33,15 @@ Pacifici GM, Cuoci L, Placidi GF. Disposition, distribution, plasma protein bind
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_pinazepam cl_pinazepam fu_pinazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution | V | 1315 | ml |
 | clearance | CL | 7.23 | ml/min |
 | plasma protein binding of pinazepam | fu | 89.17 | percent |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pinazepam/Pinazepam_Pacifici1983v2_reference/Pinazepam_Pacifici1983v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Carpenter GW, Myers HG, Sherer EA, Evans KA, O'Neal DP. Closed-Loop Intravenous 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_indocyanine_green v_indocyanine_green"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance CL | CL | 1.1 | mL/min |
 | Volume of Distribution V | V | 3.01 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_indocyanine_green/IndocyanineGreen_Carpenter2018_reference/IndocyanineGreen_Carpenter2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

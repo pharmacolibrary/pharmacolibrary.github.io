@@ -29,6 +29,8 @@ Araneda A, De la Cuadra JC, Corvetto M, Balde D, Fuente R, Ibacache M et al. Pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_levobupivacaine cl_levobupivacaine fab_levobupivacaine t1_2ka_levobupivacaine kabs_levobupivacaine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | distribution volume | V | 41.9 | L |
@@ -36,6 +38,8 @@ Araneda A, De la Cuadra JC, Corvetto M, Balde D, Fuente R, Ibacache M et al. Pha
 | bioavailability | Fab | 54.3 | % |
 | absorption half-life | t1/2ka | 0.84 | min |
 | -k 0 /D [h À1 ] 0-order absorption rate constant/Dose = Fr/ τ 0 | kabs | -0.254 | h À1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bupivacaine/Bupivacaine_Araneda2025_reference/Bupivacaine_Araneda2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

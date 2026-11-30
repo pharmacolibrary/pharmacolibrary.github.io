@@ -31,6 +31,8 @@ Tikiso T, McIlleron H, Burger D, Gibb D, Rabie H, Lee J et al. Abacavir pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_abacavir cl_abacavir v_f_abacavir kabs_abacavir tlag_abacavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Apparent clearance (CL/F) for a typical 9.8 kg child co‐treated with standard LPV/r 4:1 at steady state | CL/F | 10.7 | L/h |
@@ -38,6 +40,8 @@ Tikiso T, McIlleron H, Burger D, Gibb D, Rabie H, Lee J et al. Abacavir pharmaco
 | V/F | V/F | 17.4 | l |
 | ka | kabs | 2.24 | h-1 |
 | absorption tlag | tlag | 0.263 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abacavir/Abacavir_Tikiso2022_abacavir_pooled_analysis_chapas_3_19/Abacavir_Tikiso2022_abacavir_pooled_analysis_chapas_3_19_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

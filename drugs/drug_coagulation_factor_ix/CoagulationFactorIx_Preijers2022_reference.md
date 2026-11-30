@@ -32,6 +32,8 @@ Preijers T, van Spengler MWF, Meijer K, Fijnvandraat K, Fischer K, Leebeek FWG e
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_factor_ix v1_factor_ix q2_factor_ix v2_factor_ix q3_factor_ix v3_factor_ix t1_2z_factor_ix theta_q319_body_weight_power_factor_ix theta_q319_body_weight_power_factor_ix_2 theta_q319_body_weight_power_factor_ix_3 theta_q319_weight_power_factor_ix"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Clearance (CL; mLh−1) | CL | 4.6 | mL/h | 16.1 (None% RSE) |
@@ -45,6 +47,8 @@ Preijers T, van Spengler MWF, Meijer K, Fijnvandraat K, Fischer K, Leebeek FWG e
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 0.396 |  |  |
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 0.79 |  |  |
 | theta_q319_weight_power | theta_q319_weight_power | 0.38 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_coagulation_factor_ix/CoagulationFactorIx_Preijers2022_reference/CoagulationFactorIx_Preijers2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

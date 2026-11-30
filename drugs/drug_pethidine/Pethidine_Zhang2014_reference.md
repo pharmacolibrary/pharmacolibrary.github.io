@@ -33,10 +33,14 @@ Zhang C, Yu Z, Li X, Xu Y, Liu D. Chronopharmacodynamics and chronopharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_pethidine v_f_pethidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F(L·h−1) | CL/F | 15.92 | L·h−1 |
 | V/F(L·kg−1) | V/F | 59.87 | L·kg−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pethidine/Pethidine_Zhang2014_reference/Pethidine_Zhang2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Zhong J, Le W, Li X, Su X. Evaluating the efficacy of different antibiotics agai
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cefixime v_cefixime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ceftriaxone CL(L/h) | CL | 14.7 | L/h |
 | Ceftriaxone Vd(L) | V | 0.05 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefixime/Cefixime_Zhong2024_reference/Cefixime_Zhong2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

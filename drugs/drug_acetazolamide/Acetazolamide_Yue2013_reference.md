@@ -30,6 +30,8 @@ Yue CS, Huynh HH, Raymond C, Charbonneau L, Roy L. Population pharmacokinetic an
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnr_acetazolamide v1_acetazolamide q_acetazolamide v2_acetazolamide cl_hd_acetazolamide v3_acetazolamide vmax_acetazolamide km_acetazolamide theta_q319_age_power_acetazolamide"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLnr (L/h) | CLNR | 1.53 | L/h | 152.5 |
@@ -41,6 +43,8 @@ Yue CS, Huynh HH, Raymond C, Charbonneau L, Roy L. Population pharmacokinetic an
 | Vmax (mg/h) | Vmax | 1510 | mg/h | 8.1 |
 | Km (mg/L) | Km | 12.4 | mg/L | 47.8 |
 | theta_q319_age_power | theta_q319_age_power | 1.08 |  | 42.5 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_acetazolamide/Acetazolamide_Yue2013_reference/Acetazolamide_Yue2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

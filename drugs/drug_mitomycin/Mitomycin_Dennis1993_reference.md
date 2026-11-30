@@ -29,11 +29,15 @@ Dennis IF, Ramsay JR, Workman P, Bleehen NM. Pharmacokinetics of BW12C and mitom
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_mitomycin_c t1_2_mitomycin_c auc_mitomycin_c"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | half-life | t1/2z | 2.1 | h |
 | mean beta half-life | t1/2β | 50 | min |
 | AUC | AUC | 1.1 | micrograms/ml h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mitomycin/Mitomycin_Dennis1993_reference/Mitomycin_Dennis1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ van Erp NP, Baker SD, Zandvliet AS, Ploeger BA, den Hollander M, Chen Z et al. M
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_triazolam v_f_triazolam kabs_triazolam tlag_triazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl/F | CL/F | 50.5 | L/h |
 | Vd/F | V/F | 3210.0 | L |
 | ka | kabs | 0.468 | h−1 |
 | Absorption lag time | tlag | 0.487 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_triazolam/Triazolam_van2011_reference/Triazolam_van2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

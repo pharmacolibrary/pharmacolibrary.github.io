@@ -28,11 +28,15 @@ Kirchheiner J, Thomas S, Bauer S, Tomalik-Scharte D, Hering U, Doroshyenko O et 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_rosiglitazone t1_2z_rosiglitazone cl_desmethylrosiglitazone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean total clearance values | CL | 0.033 | L/h |
 | Elimination half-lives | t1/2z | 4.3 | hours |
 | Clearance of desmethylrosiglitazone | CL | 1.96 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rosiglitazone/Rosiglitazone_Kirchheiner2006_reference/Rosiglitazone_Kirchheiner2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

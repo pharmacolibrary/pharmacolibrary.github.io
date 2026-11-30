@@ -32,10 +32,14 @@ Paine SW, Harding C, Waller CC, Zemenova J, Viljanto M, Habershon Butcher J et a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_norm_f_2_5_dihydroxybenzene_sulphonate fg_2_5_dihydroxybenzene_sulphonate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 2,5-HBSA clearance | CLm,norm/F | 2.0 | mL/min/kg |
 | 2,5-HBSA bioavailability | FG | 28 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etamsylate/Etamsylate_Paine2023_reference/Etamsylate_Paine2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

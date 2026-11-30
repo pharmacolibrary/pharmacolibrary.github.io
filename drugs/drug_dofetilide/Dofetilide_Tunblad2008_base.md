@@ -33,11 +33,15 @@ Tunblad K, Lindbom L, McFadyen L, Jonsson EN, Marshall S, Karlsson MO. The use o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_dofetilide v_f_dofetilide kabs_dofetilide"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 15.5 | L/h | 19 (8.4% RSE) |
 | V/F (L) | V/F | 235 | L | 28 (9.0% RSE) |
 | Ka (h -1 ) | kabs | 1.4 | h -1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dofetilide/Dofetilide_Tunblad2008_base/Dofetilide_Tunblad2008_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

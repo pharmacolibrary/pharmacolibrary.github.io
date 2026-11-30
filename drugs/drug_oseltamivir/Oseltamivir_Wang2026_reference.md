@@ -33,6 +33,8 @@ Wang K, Kimberlin DW, Whitley RJ, Acosta EP. Oseltamivir drug-disease modelling 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_oseltamivir_carboxylate v1_oseltamivir_carboxylate kabs_oseltamivir_carboxylate q_oseltamivir_carboxylate clm_f_oseltamivir_carboxylate clm_norm_f_oseltamivir_carboxylate v1_oseltamivir_carboxylate_2 v2_oseltamivir_carboxylate t1_2z_oseltamivir_carboxylate clm_f_oseltamivir_carboxylate_2 vmax_oseltamivir_carboxylate"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | K e (1/h) | kel | 0.653 | 1/h | 21.7 | 11.9 (95.9% RSE) |
@@ -46,6 +48,8 @@ Wang K, Kimberlin DW, Whitley RJ, Acosta EP. Oseltamivir drug-disease modelling 
 | T 1 (d) | t1/2z | 0.274 | d | 23.3 |  |
 | c (mL/d) | CLm/F | 3.11 | mL/d | 17.5 |  |
 | V max (copies/mL) | Vmax | 109 | copies/mL |  | 45.5 (22.2% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oseltamivir/Oseltamivir_Wang2026_reference/Oseltamivir_Wang2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

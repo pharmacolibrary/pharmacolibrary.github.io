@@ -32,6 +32,8 @@ Lin KJ, Turner KC, Rosario M, Harnisch LO, Davis JD, DiCioccio AT. Population Ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_casirivimab v1_casirivimab q_casirivimab v2_casirivimab kabs_casirivimab fab_casirivimab equation_variable_casirivimab theta_q314_weight_casirivimab theta_v1_weight_casirivimab theta_q314_race_casirivimab theta_q314_sex_casirivimab theta_v1_albumin_casirivimab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL: Clearance (L/day) | CL | 0.2359 | L/day | 1.533 |
@@ -46,6 +48,8 @@ Lin KJ, Turner KC, Rosario M, Harnisch LO, Davis JD, DiCioccio AT. Population Ph
 | theta_q314_race | theta_q314_race | -0.09478 |  | 12.72 |
 | theta_q314_sex | theta_q314_sex | -0.08783 |  | 16.13 |
 | theta_v1_albumin | theta_v1_albumin | -0.4167 |  | 9.225 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_casirivimab/Casirivimab_Lin2024_reference/Casirivimab_Lin2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,11 +33,15 @@ Matsota P, Karalis V, Saranteas T, Kiospe F, Markantonis SL. Ropivacaine pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_ropivacaine cl_ropivacaine kabs_ropivacaine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Vap (ml)a | V/F | 160983.32 | mL |  |
 | Cl (ml/min)a | CL | 190.48 | mL/min | 0.2 (None% RSE) |
 | ka | kabs | 32.0 | h-1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ropivacaine/Ropivacaine_Matsota2024_arterial/Ropivacaine_Matsota2024_arterial_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

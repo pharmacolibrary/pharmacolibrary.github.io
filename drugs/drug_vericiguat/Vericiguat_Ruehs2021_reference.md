@@ -33,6 +33,8 @@ Ruehs H, Klein D, Frei M, Grevel J, Austin R, Becker C et al. Population Pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_vericiguat v_f_vericiguat kabs_vericiguat v_sex_vericiguat theta_q22_creatinine_power_vericiguat theta_kabs_bodyweight_ka_vericiguat theta_kabs_albumin_power_vericiguat"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CL/F | 1.3 | L/h | 8.33 | 25.1 (None% RSE) |
@@ -42,6 +44,8 @@ Ruehs H, Klein D, Frei M, Grevel J, Austin R, Becker C et al. Population Pharmac
 | theta_q22_creatinine_power | theta_q22_creatinine_power | 0.164 |  | 26.1 |  |
 | theta_kabs_bodyweight_ka | theta_kabs_bodyweight_ka | 1.28 |  | 25.2 |  |
 | theta_kabs_albumin_power | theta_kabs_albumin_power | 2.37 |  | 26.1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vericiguat/Vericiguat_Ruehs2021_reference/Vericiguat_Ruehs2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -31,10 +31,14 @@ Sehrt D, Meineke I, Tzvetkov M, Gültepe S, Brockmöller J. Carvedilol pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_carvedilol cl_f_carvedilol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Allele-specific clearances† | CL | 0.0 | L/h |
 | Genotype-specific oral clearances, CL/F (SE) [l/h] *3–*7 | CL/F | 29.4 | l/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carvedilol/Carvedilol_Sehrt2011_3_7/Carvedilol_Sehrt2011_3_7_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

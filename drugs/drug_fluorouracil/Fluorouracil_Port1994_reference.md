@@ -31,6 +31,8 @@ Port RE, Schlemmer HP, Bachert P. Pharmacokinetic analysis of sparse in vivo NMR
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_5_fluorouracil cl_5_fluoro_2_ureido_propanoic_acid km_5_fluoro_2_ureido_propanoic_acid v2_5_fluoro_2_ureido_propanoic_acid v_5_fluorouracil kabs_5_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | γ* | equation variable | 2620 | γ |
@@ -39,6 +41,8 @@ Port RE, Schlemmer HP, Bachert P. Pharmacokinetic analysis of sparse in vivo NMR
 | Vcat/VFU | V2 | 0.0648 | γ |
 | total volume of distribution (V1 + V2) minimum | V | 160.9 | L |
 | absorption rate | kabs | 0.13 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Port1994_reference/Fluorouracil_Port1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

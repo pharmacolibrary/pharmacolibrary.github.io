@@ -31,6 +31,8 @@ Sun K, Jomphe C, Gosselin NH, Pheng L, Durairaj C, Hang Y et al. Population Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="aucss_maribavir cmax_maribavir cmin_maribavir t1_2z_maribavir cl_maribavir kabs_maribavir tlag_maribavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUCss (μg·h/mL) | AUCSS | 238 | μg·h/mL |
@@ -40,6 +42,8 @@ Sun K, Jomphe C, Gosselin NH, Pheng L, Durairaj C, Hang Y et al. Population Phar
 | confirmed CMV viremia clearance at week 8 (primary endpoint) | CL | 178 | L/h |
 | Letermovir Ka (h − 1) | kabs | 0.15 | h − 1 |
 | Letermovir Alag (h) | tlag | 0.674 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_maribavir/Maribavir_Sun2025_transplant_recipients_with_cmv_aurora_stud/Maribavir_Sun2025_transplant_recipients_with_cmv_aurora_stud_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

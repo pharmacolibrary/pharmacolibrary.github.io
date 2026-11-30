@@ -31,6 +31,8 @@ Marçon F, Guittet C, Manso MA, Burton I, Granier LA, Jacqmin P et al. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_midazolam cl_midazolam v1_midazolam v2_midazolam q_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | K12 (h-1) | kabs | 0.552 | h-1 |  |
@@ -39,6 +41,8 @@ Marçon F, Guittet C, Manso MA, Burton I, Granier LA, Jacqmin P et al. Populatio
 | beta_V2 | V2 | 1.48 |  | 0.17 (None% RSE) |
 | Q (l•h-1) | Q | 27.7 | L/h |  |
 | Tlag4 (h) | tlag | 0.246 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Maron2018_midazolam_alone_model/Midazolam_Maron2018_midazolam_alone_model_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

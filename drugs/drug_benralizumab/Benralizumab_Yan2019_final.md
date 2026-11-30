@@ -33,6 +33,8 @@ Yan L, Wang B, Chia YL, Roskos LK. Population Pharmacokinetic Modeling of Benral
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_benralizumab v1_benralizumab q_benralizumab v2_benralizumab t1_2ka_benralizumab fab_benralizumab frel_benralizumab theta_q319_body_weight_power_benralizumab theta_q319_body_weight_power_benralizumab_2 theta_v2_body_weight_power_benralizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL, L/day | CL | 0.291 | L/day |
@@ -45,6 +47,8 @@ Yan L, Wang B, Chia YL, Roskos LK. Population Pharmacokinetic Modeling of Benral
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 0.807 |  |
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 0.803 |  |
 | theta_v2_body_weight_power | theta_v2_body_weight_power | 0.528 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_benralizumab/Benralizumab_Yan2019_final/Benralizumab_Yan2019_final_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

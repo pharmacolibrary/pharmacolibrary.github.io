@@ -29,6 +29,8 @@ Kestell P, Paxton JW, Evans PC, Young D, Jurlina JL, Robertson IG et al. Disposi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="km_amsacrine vmax_amsacrine vss_amsacrine auc_amsacrine fu_amsacrine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Km | Km | 3.7 | mumol/liter |
@@ -36,6 +38,8 @@ Kestell P, Paxton JW, Evans PC, Young D, Jurlina JL, Robertson IG et al. Disposi
 | V ss | Vss | 3.3 | liter/kg |
 | AUC | AUC | 31 | mumol.h/liter |
 | free drug fractions | fu | 0.63 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amsacrine/Amsacrine_Kestell1990_reference/Amsacrine_Kestell1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

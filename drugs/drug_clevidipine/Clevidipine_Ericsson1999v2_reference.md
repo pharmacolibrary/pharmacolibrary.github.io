@@ -29,6 +29,8 @@ Ericsson H, Fakt C, Höglund L, Jolin-Mellgård A, Nordlander M, Sunzel M et al.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clb_clevidipine vss_clevidipine t1_2_clevidipine t1_2z_clevidipine t1_2z_h_152_81"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean blood clearance | CLb | 0.14 | L/h |
@@ -36,6 +38,8 @@ Ericsson H, Fakt C, Höglund L, Jolin-Mellgård A, Nordlander M, Sunzel M et al.
 | initial half-life | t1/2α | 1.6 | min |
 | terminal half-life | t1/2z | 15 | min |
 | mean terminal half-life of the inactive primary metabolite | t1/2z | 9.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clevidipine/Clevidipine_Ericsson1999v2_reference/Clevidipine_Ericsson1999v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

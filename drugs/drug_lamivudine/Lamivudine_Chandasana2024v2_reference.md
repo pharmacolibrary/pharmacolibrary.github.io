@@ -35,6 +35,8 @@ Chandasana H, Singh R, Adkison K, Ait-Khaled M, Pene Dumitrescu T. Population ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_lamivudine v_f_lamivudine kabs_lamivudine v2_f_lamivudine q_f_lamivudine theta_cl_f_wt_power_lamivudine theta_v_f_wt_power_lamivudine theta_cl_f_bilirubin_power_lamivudine theta_cl_f_ethnicity_power_lamivudine theta_cl_f_egfr_power_lamivudine theta_cl_f_race_power_lamivudine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 0.858 | L/h |  |
@@ -48,6 +50,8 @@ Chandasana H, Singh R, Adkison K, Ait-Khaled M, Pene Dumitrescu T. Population ph
 | theta_cl_f_ethnicity_power | theta_cl_f_ethnicity_power | 0.844 |  |  |
 | theta_cl_f_egfr_power | theta_cl_f_egfr_power | 0.533 |  |  |
 | theta_cl_f_race_power | theta_cl_f_race_power | 0.789 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lamivudine/Lamivudine_Chandasana2024v2_reference/Lamivudine_Chandasana2024v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -33,11 +33,15 @@ Faisal M, Cawello W, Burckhardt BB, de Hoon J, Laer S. Simultaneous Semi-Mechani
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_enalapril cl_enalapril kabs_enalapril"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution | V | 1 | L |
 | clearance | CL | 0.75 | L/h |
 | KA (1/h) | kabs | 5.0 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_enalapril/Enalapril_Faisal2019v2_reference/Enalapril_Faisal2019v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

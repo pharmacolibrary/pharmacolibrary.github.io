@@ -31,11 +31,15 @@ Khwarg J, Lee H, Yu KS, Seol E, Chung JY. Population Pharmacokinetic Modeling an
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_donepezil v_donepezil kabs_donepezil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Absorption lag time (depot 1) | tlag | 0.931 | h |
 | Propofol Vd | V | 300.0 | L |
 | Absorption rate constant, /hour | kabs | 2.73 | /hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_donepezil/Donepezil_Khwarg2024_bootstrapa/Donepezil_Khwarg2024_bootstrapa_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

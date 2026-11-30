@@ -29,12 +29,16 @@ Zeng L, Chen R, Jiang X, Li F, Zhu Z, Jiao Z et al. Population pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_nirmatrelvir cl_f_nirmatrelvir cmax_nirmatrelvir ctrough_nirmatrelvir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption rate constant | kabs | 0.253 | h-1 |
 | apparent clearance | CL/F | 6.83 | L/h |
 | Predicted peak (Cmax) | Cmax | 4004 | ng/mL |
 | trough concentration (Cmin) | Ctrough | 1498 | ng/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nirmatrelvir/Nirmatrelvir_Zeng2024_reference/Nirmatrelvir_Zeng2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

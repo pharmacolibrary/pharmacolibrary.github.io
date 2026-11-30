@@ -31,12 +31,16 @@ Djerada Z, Fournet-Fayard A, Gozalo C, Lelarge C, Lamiable D, Millart H et al. P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nefopam v_nefopam q_nefopam v2_nefopam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 17.3 | l h(-1) |
 | volume of distribution | V | 114 | l |
 | intercompartmental clearance | Q | 80.7 | l h(-1) |
 | peripheral volume | V2 | 208 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nefopam/Nefopam_Djerada2014_reference/Nefopam_Djerada2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

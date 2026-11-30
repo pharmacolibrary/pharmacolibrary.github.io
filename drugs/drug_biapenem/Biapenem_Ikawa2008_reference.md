@@ -29,6 +29,8 @@ Ikawa K, Morikawa N, Ikeda K, Ohge H, Sueda T. Pharmacodynamic evaluation of bia
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_biapenem q_biapenem v2_biapenem q3_biapenem v3_biapenem kabs_biapenem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1 (L) | V1 | 6.95 | L |
@@ -37,6 +39,8 @@ Ikawa K, Morikawa N, Ikeda K, Ohge H, Sueda T. Pharmacodynamic evaluation of bia
 | Q3 (L/h) | Q3 | 13.7 | L/h |
 | V3 (L) | V3 | 5.91 | L |
 | Ka (final) | kabs | 0.5 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_biapenem/Biapenem_Ikawa2008_reference/Biapenem_Ikawa2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ White NJ, Chanthavanich P, Krishna S, Bunch C, Silamut K. Quinine disposition ki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_quinine v1_f_quinine v_f_quinine cl_quinine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | distribution half-time (t 1/2, lambda 1) | t1/2z | 1.89 | min |
 | apparent volume of the central compartment (V1) | V1/F | 0.57 | l kg-1 |
 | total apparent volume of distribution | V/F | 1.8 | l kg-1 |
 | total clearance | CL | 1.92 | ml min-1 kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quinine/Quinine_White1983_reference/Quinine_White1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

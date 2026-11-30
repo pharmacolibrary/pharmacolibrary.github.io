@@ -31,6 +31,8 @@ Dickinson L, Else L, Venter WDF, Boffito M, Brand R, Waitt C et al. A model-base
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_lithium v1_f_lithium v2_f_lithium q_f_lithium kabs_lithium tlag_lithium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 0.787 | L/h |
@@ -39,6 +41,8 @@ Dickinson L, Else L, Venter WDF, Boffito M, Brand R, Waitt C et al. A model-base
 | Q/F (L/h) | Q/F | 0.0093 | L/h |
 | ka (h−1) | kabs | 2.58 | h−1 |
 | Lag time (h) | tlag | 0.836 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lithium/Lithium_Dickinson2026_reference/Lithium_Dickinson2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

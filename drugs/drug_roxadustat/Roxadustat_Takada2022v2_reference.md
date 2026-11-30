@@ -33,6 +33,8 @@ Takada A, Shibata T, Shiga T, Groenendaal-van de Meent D, Komatsu K. Population 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_roxadustat v1_f_roxadustat kabs_roxadustat q_f_roxadustat v2_f_roxadustat t1_2_roxadustat age_ge_65_y_for_cl_roxadustat"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 0.914 | L/h |
@@ -42,6 +44,8 @@ Takada A, Shibata T, Shiga T, Groenendaal-van de Meent D, Komatsu K. Population 
 | Vp/F (L) | V2/F | 2.89 | L |
 | ALAG1 (h) | t1/2γ | 0.287 | h |
 | age_ge_65_y_for_cl | age_ge_65_y_for_cl | 0.791 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_roxadustat/Roxadustat_Takada2022v2_reference/Roxadustat_Takada2022v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

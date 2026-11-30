@@ -33,6 +33,8 @@ Amantea MA, Forrest A, Northfelt DW, Mamelok R. Population pharmacokinetics and 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_doxorubicin vss_doxorubicin q_doxorubicin clm_f_doxorubicin t1_2_doxorubicin kel_doxorubicin cmax_doxorubicin auc_doxorubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc (L/m²) | V1 | 2.29 | L/m² |
@@ -43,6 +45,8 @@ Amantea MA, Forrest A, Northfelt DW, Mamelok R. Population pharmacokinetics and 
 | t1/2λ2 (hr) | kel | 53.3 | hr |
 | Cmax (µg/ml) | Cmax | 8.57 | µg/ml |
 | AUC (µg/ml · hr)* | AUC | 28.2 | µg/ml · hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Amantea1997_reference/Doxorubicin_Amantea1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

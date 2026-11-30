@@ -33,12 +33,16 @@ Pedersen LE, Hermansen K, Olesen HP, Rasmussen SN. The pharmacokinetics and prot
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_disopyramide cl_disopyramide clnorm_disopyramide v_disopyramide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | R, (mgimin.) | equation variable | 0.50 | R, |
 | Clt (ml/min./kg) | CL | 14.4 | ml/min./kg |
 | Clmt (ml/min./kg) | CLnorm | 4.9 | ml/min./kg |
 | 2 | V | 32.7 | (liters) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_disopyramide/Disopyramide_Pedersen1986_reference/Disopyramide_Pedersen1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

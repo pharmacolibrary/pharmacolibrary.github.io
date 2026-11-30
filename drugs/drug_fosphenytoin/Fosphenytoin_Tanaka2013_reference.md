@@ -32,6 +32,8 @@ Tanaka J, Kasai H, Shimizu K, Shimasaki S, Kumagai Y. Population pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_phenytoin v1_phenytoin q_phenytoin v2_phenytoin v3_phenytoin kfm_phenytoin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/h)a | CLm/F | 1.61 | L/h | 0.0878 | 0.190 (0.0348% RSE) |
@@ -40,6 +42,8 @@ Tanaka J, Kasai H, Shimizu K, Shimasaki S, Kumagai Y. Population pharmacokinetic
 | V3 (L)a | V2 | 26.5 | L | 2.43 | 0.133 (0.0684% RSE) |
 | ΘWT (V3) | V3 | 0.591 | V3 | 0.0520 | 0.0470 (0.0214% RSE) |
 | K12 (1/h) | kfm | 4.96 | 1/h | 0.518 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fosphenytoin/Fosphenytoin_Tanaka2013_reference/Fosphenytoin_Tanaka2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

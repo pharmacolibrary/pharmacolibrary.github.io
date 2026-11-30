@@ -31,11 +31,15 @@ Lu D, Girish S, Gao Y, Wang B, Yi JH, Guardino E et al. Population pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_trastuzumab_emtansine v2_trastuzumab_emtansine cl_trastuzumab_emtansine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | distribution clearance (Q) | Q | 49.7 | % |
 | volume of distribution in the peripheral compartment (V p) | V2 | 36.1 | % |
 | CL (mL/day/kg) | CL | 22.8 | mL/day/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trastuzumab_emtansine/TrastuzumabEmtansine_Lu2014_reference/TrastuzumabEmtansine_Lu2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

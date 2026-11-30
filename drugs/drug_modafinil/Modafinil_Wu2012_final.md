@@ -33,6 +33,8 @@ Wu KH, Guo T, Deng CH, Guan Z, Li L, Zhou TY et al. Population pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_modafinil_acid v1_modafinil_acid q_modafinil_acid v2_modafinil_acid clm_f_modafinil_acid_2 v_modafinil_acid kabs_modafinil_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL1/F1 (l/h) Male | CLm/F | 3.51 | l/h |
@@ -42,6 +44,8 @@ Wu KH, Guo T, Deng CH, Guan Z, Li L, Zhou TY et al. Population pharmacokinetics 
 | CL3/F1F2=θ5×θCOV-CL3 (l/h) θ5 | CLm/F | 4.94 | l/h |
 | (l) | V | 2.73 | l |
 | ka (1/h) | kabs | 0.755 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_modafinil/Modafinil_Wu2012_final/Modafinil_Wu2012_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

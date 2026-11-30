@@ -31,10 +31,14 @@ Crass RL, Smith B, Adriaens S, Chapel S, Langdon G. Population Pharmacokinetic a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pegcetacoplan v_pegcetacoplan"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Clearance, L/day | CL | 0.286 | L/day | 3.98 |
 | Central volume of distribution, L Effective half-life, days | V | 4.04 | days | 9.00 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pegcetacoplan/Pegcetacoplan_Crass2024_reference/Pegcetacoplan_Crass2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

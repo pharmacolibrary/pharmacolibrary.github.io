@@ -30,6 +30,8 @@ Eide PK, Lashkarivand A, Pripp AH, Valnes LM, Hovd M, Ringstad G et al. Mechanis
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_gadobutrol tlag_gadobutrol auc_gadobutrol cmax_gadobutrol tmax_gadobutrol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Absorption half-life (T1/2, abs) | t1/2ka | 3.8 | h |
@@ -37,6 +39,8 @@ Eide PK, Lashkarivand A, Pripp AH, Valnes LM, Hovd M, Ringstad G et al. Mechanis
 | Area under the curve | AUC | 66.5 |  |
 | Maximum concentration (Cmax) | Cmax | 3.4 | Cmax |
 | Time to maximum concentration (Tmax) | tmax | 7.1 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gadobutrol/Gadobutrol_Eide2023_sleep_deprivation_group/Gadobutrol_Eide2023_sleep_deprivation_group_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

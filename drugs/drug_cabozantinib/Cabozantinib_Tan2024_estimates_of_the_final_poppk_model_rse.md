@@ -31,6 +31,8 @@ Tan Z, Völler S, Yin A, Rieborn A, Gelderblom AJ, van der Hulle T et al. Popula
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_cabozantinib v1_f_cabozantinib v2_f_cabozantinib q_f_cabozantinib kabs_cabozantinib tlag_cabozantinib dose_exponent_on_ka1_cabozantinib equation_variable_cabozantinib cl_f_cabozantinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F1 (/)* | Fab | 0.675 |  |
@@ -42,6 +44,8 @@ Tan Z, Völler S, Yin A, Rieborn A, Gelderblom AJ, van der Hulle T et al. Popula
 | dose_exponent_on_ka1 | dose_exponent_on_ka1 | -0.5 |  |
 | Female on CL/F*,# | equation variable | 0.79 |  |
 | Asian on CL/F*,# | CL/F | 0.73 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cabozantinib/Cabozantinib_Tan2024_estimates_of_the_final_poppk_model_rse/Cabozantinib_Tan2024_estimates_of_the_final_poppk_model_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

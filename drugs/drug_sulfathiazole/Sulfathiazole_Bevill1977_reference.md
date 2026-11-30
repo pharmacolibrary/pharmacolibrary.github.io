@@ -33,10 +33,14 @@ Bevill RF, Koritz GD, Dittert LW, Bourne DW. Disposition of sulfonamides in food
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_sulfathiazole v_sulfathiazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life | t1/2z | 1.1 | hr |
 | volume of distribution | V | 0.39 | liter/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulfathiazole/Sulfathiazole_Bevill1977_reference/Sulfathiazole_Bevill1977_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

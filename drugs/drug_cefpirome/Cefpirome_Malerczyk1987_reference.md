@@ -28,10 +28,14 @@ Malerczyk V, Maass L, Verho M, Hajdú P, Klesel N, Rangoonwala R. Single and mul
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_cefpirome v_cefpirome"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2,beta | t1/2β | 2 | h |
 | V (11.60 L/70 kg) | V | 11.6 | L/70 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefpirome/Cefpirome_Malerczyk1987_reference/Cefpirome_Malerczyk1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

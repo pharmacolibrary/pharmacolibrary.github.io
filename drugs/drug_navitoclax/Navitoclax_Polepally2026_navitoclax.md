@@ -30,6 +30,8 @@ Polepally AR, Goebel A, Patel M, Biesdorf C, Potluri J, Menon RM et al. Semi-Mec
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_navitoclax v1_f_navitoclax kabs_navitoclax q_f_navitoclax v2_f_navitoclax tlag_navitoclax cl_ratio_navitoclax"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/day) | CL/F | 137 | L/day |
@@ -39,6 +41,8 @@ Polepally AR, Goebel A, Patel M, Biesdorf C, Potluri J, Menon RM et al. Semi-Mec
 | Vp/F (L) | V2/F | 78.3 | L |
 | t lag (day) | tlag | 0.0479 | day |
 | CL/F ratio of female compared to male | CL_ratio | 0.828 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_navitoclax/Navitoclax_Polepally2026_navitoclax/Navitoclax_Polepally2026_navitoclax_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

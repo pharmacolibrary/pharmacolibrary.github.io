@@ -29,12 +29,16 @@ Kunarajah K, Hennig S, Norris RLG, Lobb M, Charles BG, Pinkerton R et al. Erratu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_doxorubicin v1_doxorubicin q_doxorubicin v2_doxorubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 58.7 |  |
 | V1 | V1 | 32.2 | L |
 | Q2 | Q | 35.8 | L/h |
 | V2 | V2 | 3810 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Kunarajah2017_reference/Doxorubicin_Kunarajah2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

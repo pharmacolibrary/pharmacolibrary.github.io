@@ -31,10 +31,14 @@ Min JS, Jo SJ, Lee S, Kim DY, Kim DH, Lee CB et al. A Comprehensive Review on th
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_dulaglutide v_f_dulaglutide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | dose-independent mean apparent clearance | CL/F | 9.1 | L/h |
 | mean apparent volume of distribution | V/F | 28.3 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dulaglutide/Dulaglutide_Min2025_reference/Dulaglutide_Min2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

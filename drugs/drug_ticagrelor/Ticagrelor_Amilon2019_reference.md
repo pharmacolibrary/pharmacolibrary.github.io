@@ -29,12 +29,16 @@ Amilon C, Niazi M, Berggren A, Åstrand M, Hamrén B. Population Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ticagrelor v_ticagrelor kabs_ticagrelor tlag_ticagrelor"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Estimated oral clearances (35 kg patient; median bodyweight) | CL | 22.8 | L/h |
 | Vcent (L) | V | 17.0 | L |
 | ka (1/h) | kabs | 5.95 | 1/h |
 | Absorption lag time prior MI (h) | tlag | 0.48 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ticagrelor/Ticagrelor_Amilon2019_reference/Ticagrelor_Amilon2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Wood ND, Smith D, Kinrade SA, Sullivan MT, Rayner CR, Wesche D et al. The use of
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_moxidectin fu_moxidectin vss_moxidectin kp_moxidectin cl_f_moxidectin clint_moxidectin clnr_moxidectin v_f_moxidectin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Physicochemical/binding propertiesMolecular Weight (g/mol) | MW | 639.8 | g/mol |
@@ -41,6 +43,8 @@ Wood ND, Smith D, Kinrade SA, Sullivan MT, Rayner CR, Wesche D et al. The use of
 | CLint (μL/min/mg protein) | CLint | 517 | μL/min/mg protein |
 | Biliary (μl/min/mg protein) | CLNR | 481 | μl/min/mg protein |
 | V/F (MOX, mean) | V/F | 410.8 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_moxidectin/Moxidectin_Wood2024_reference/Moxidectin_Wood2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

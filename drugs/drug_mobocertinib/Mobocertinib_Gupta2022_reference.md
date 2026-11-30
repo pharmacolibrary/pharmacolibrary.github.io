@@ -30,12 +30,16 @@ Gupta N, Pierrillas PB, Hanley MJ, Zhang S, Diderichsen PM. Population pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v2_f_mobocertinib v2_f_ap32960 v1_f_mobocertinib cl_f_mobocertinib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Vp_mobo/F | V2/F | 7.01 | L | 1.68 |
 | Vp_AP32960/F | V2/F | 6.99 | L | 1.12 |
 | HV on Vc_mobo/F | V1/F | 0.787 |  | 12.7 |
 | HV on CL_mobo/F | CL/F | 0.900 |  | 15.0 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mobocertinib/Mobocertinib_Gupta2022_reference/Mobocertinib_Gupta2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

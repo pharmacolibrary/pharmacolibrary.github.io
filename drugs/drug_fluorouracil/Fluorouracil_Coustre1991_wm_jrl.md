@@ -31,6 +31,8 @@ Coustère C, Mentré F, Sommadossi JP, Diasio RB, Steimer JL. A mathematical mod
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_fluorouracil v2_fluorouracil v1_fuh2 v2_fuh2 q_fluorouracil kel_fluorouracil k21_fluorouracil k41_fupa kel_fbal kabs_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1 (1) | V1 | 6.3 | L |
@@ -43,6 +45,8 @@ Coustère C, Mentré F, Sommadossi JP, Diasio RB, Steimer JL. A mathematical mod
 | k4-5 (min -t) | k41 | 0.058 | 1/min |
 | k5-9 (min-*) | kel | 0.041 | 1/min |
 | absorption rate | kabs | 0.13 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Coustre1991_wm_jrl/Fluorouracil_Coustre1991_wm_jrl_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

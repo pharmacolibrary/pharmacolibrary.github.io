@@ -27,12 +27,16 @@ Zuo XC, Zhang WL, Yuan H, Barrett JS, Hua Y, Huang ZJ et al. ABCB1 polymorphism 
 <figure class="pk-models-diagram"><img src="drugs/drug_amlodipine/Amlodipine_Zuo2014_reference/Amlodipine_Zuo2014_reference.svg" alt="Amlodipine_Zuo2014_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_amlodipine v_f_amlodipine kabs_amlodipine theta_cl_f_abcb1_amlodipine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 28.8 | L/h | 36.1 (None% RSE) |
 | V/F (L) | V/F | 858 | L |  |
 | Ka (h ¹1 ) | kabs | 0.229 | 1/h |  |
 | theta_cl_f_abcb1 | theta_cl_f_abcb1 | 1.503 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amlodipine/Amlodipine_Zuo2014_reference/Amlodipine_Zuo2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

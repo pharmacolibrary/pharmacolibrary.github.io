@@ -32,11 +32,15 @@ Kim JH, Kang DW, Choi GW, Lee SB, Lee S, Cho HY. Evaluation of Lidocaine and Met
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_lidocaine cmax_lidocaine auc_lidocaine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Half-life (h) | t1/2z | 1.34 | h |
 | Cmax or Co (ng/mL) | Cmax | 6710.62 | ng/mL |
 | AUCinf (h × ng/mL) | AUC∞ | 1228.75 | h × ng/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lidocaine/Lidocaine_Kim2021_group_1/Lidocaine_Kim2021_group_1_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

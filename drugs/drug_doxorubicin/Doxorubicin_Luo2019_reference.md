@@ -31,6 +31,8 @@ Luo D, Carter KA, Molins EAG, Straubinger NL, Geng J, Shao S et al. Pharmacokine
 <figure class="pk-models-diagram"><img src="drugs/drug_doxorubicin/Doxorubicin_Luo2019_reference/Doxorubicin_Luo2019_reference.svg" alt="Doxorubicin_Luo2019_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_doxorubicin v2_doxorubicin vnorm_doxorubicin q_doxorubicin v1_doxorubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (mL/h/kg) | CL | 1.58 | mL/h/kg |
@@ -38,6 +40,8 @@ Luo D, Carter KA, Molins EAG, Straubinger NL, Geng J, Shao S et al. Pharmacokine
 | Vt(mL/kg) | Vnorm | 11.3 | mL/kg |
 | Q (mL/h/kg) | Q | 2.15 | mL/h/kg |
 | v1 | V1 | 12.4 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Luo2019_reference/Doxorubicin_Luo2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

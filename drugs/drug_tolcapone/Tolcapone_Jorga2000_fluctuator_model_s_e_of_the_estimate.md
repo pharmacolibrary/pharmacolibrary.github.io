@@ -31,6 +31,8 @@ Jorga K, Fotteler B, Banken L, Snell P, Steimer JL. Population pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tolcapone v1_tolcapone v2_tolcapone q_tolcapone kabs_tolcapone equation_variable_tolcapone v_tolcapone clint_tolcapone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (l h⁻¹) | CL | 0.2 | l h⁻¹ |
@@ -41,6 +43,8 @@ Jorga K, Fotteler B, Banken L, Snell P, Steimer JL. Population pharmacokinetics 
 | θFood(F) | equation variable | 0.04 |  |
 | θDose400mg (V) | V | 0.30 |  |
 | θAlbumin (Vp) | CLint | 1.09 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolcapone/Tolcapone_Jorga2000_fluctuator_model_s_e_of_the_estimate/Tolcapone_Jorga2000_fluctuator_model_s_e_of_the_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

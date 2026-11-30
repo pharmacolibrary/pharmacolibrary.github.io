@@ -29,11 +29,15 @@ Pouzin C, Tod M, Chadjaa M, Fagniez N, Nguyen L. Covariate analysis of tusamitam
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_trastuzumab_emtansine v1_trastuzumab_emtansine v2_trastuzumab_emtansine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | DM4 apparent clearance | CL/F | 253.0 | L/day |
 | Vc | V1 | 3.31 | L |
 | Vp | V2 | 2.66 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trastuzumab_emtansine/TrastuzumabEmtansine_Pouzin2022v2_reference/TrastuzumabEmtansine_Pouzin2022v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

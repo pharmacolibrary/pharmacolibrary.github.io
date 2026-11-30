@@ -33,6 +33,8 @@ Andersen HB, Christensen B, Findlay JW, Jansen JA. Pharmacokinetics of intraveno
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_morphine v2_morphine v3_morphine t1_2_morphine t1_2_morphine_2 t1_2_morphine_3 cl_morphine q_morphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V₁ (l/kg) | V1 | 0.77 | l/kg |
@@ -43,6 +45,8 @@ Andersen HB, Christensen B, Findlay JW, Jansen JA. Pharmacokinetics of intraveno
 | t₁/₂γ (min) | t1/2γ | 127 | min |
 | Cl total (ml/min/kg) | CL | 83.7 | ml/min/kg |
 | θ CLD 0.88 (15) 0.91 [0.60, 1.4] | Q | 0.91 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_morphine/Morphine_Andersen1986_reference/Morphine_Andersen1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

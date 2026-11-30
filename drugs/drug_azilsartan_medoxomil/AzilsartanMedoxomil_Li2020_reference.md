@@ -28,9 +28,13 @@ Li X, Liu J, Sheng C, Chen H, Cui D, Chen G et al. Clinical Evaluation of the To
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_azilsartan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CLm/F | 1.63 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azilsartan_medoxomil/AzilsartanMedoxomil_Li2020_reference/AzilsartanMedoxomil_Li2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

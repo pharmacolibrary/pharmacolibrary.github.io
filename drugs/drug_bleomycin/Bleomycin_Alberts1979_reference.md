@@ -35,6 +35,8 @@ Alberts DS, Chen HS, Woolfenden JM, Moon TE, Chang SY, Hall JN et al. Pharmacoki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_bleomycin_57co t1_2z_bleomycin_57co vnorm_bleomycin_57co qb_bleomycin_57co fe_bleomycin_57co t1_2_bleomycin_57co_2 v_bleomycin_57co clr_bleomycin_57co"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | tβ½ (h) | t1/2β | 3.3 | h |
@@ -45,6 +47,8 @@ Alberts DS, Chen HS, Woolfenden JM, Moon TE, Chang SY, Hall JN et al. Pharmacoki
 | t1/2γ (h) | t1/2γ | 331.5 | h |
 | Vd a (l/m2) | V | 17.5 | l/m2 |
 | Qr c (ml/min/m2) | CLR | 21.4 | ml/min/m2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bleomycin/Bleomycin_Alberts1979_reference/Bleomycin_Alberts1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

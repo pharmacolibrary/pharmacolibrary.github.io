@@ -27,10 +27,14 @@ Rosser SPA, Lee S, Kohli S, Keogh SJ, Chung J, O'Brien T et al. Evaluation of tr
 <figure class="pk-models-diagram"><img src="drugs/drug_treosulfan/Treosulfan_Rosser2023_reference/Treosulfan_Rosser2023_reference.svg" alt="Treosulfan_Rosser2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_treosulfan v_treosulfan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance (CL) | CL | 16.3 | L/h |
 | volume of distribution (V) | V | 41.9 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_treosulfan/Treosulfan_Rosser2023_reference/Treosulfan_Rosser2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

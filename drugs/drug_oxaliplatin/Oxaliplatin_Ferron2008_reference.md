@@ -29,11 +29,15 @@ Ferron G, Dattez S, Gladieff L, Delord JP, Pierre S, Lafont T et al. Pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pd_oxaliplatin cl_oxaliplatin v_oxaliplatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean peritoneal clearance | CL_PD | 5.47 | L/h |
 | mean plasma clearance | CL | 3.71 | L/h |
 | V | V | 18.4 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxaliplatin/Oxaliplatin_Ferron2008_reference/Oxaliplatin_Ferron2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

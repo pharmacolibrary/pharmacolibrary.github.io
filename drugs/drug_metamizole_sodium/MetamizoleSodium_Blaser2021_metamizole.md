@@ -33,6 +33,8 @@ Blaser LS, Duthaler U, Bouitbir J, Leuppi-Taegtmeyer AB, Liakoni E, Dolf R et al
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_4_methylaminoantipyrine v1_f_4_methylaminoantipyrine q_4_methylaminoantipyrine kel_4_methylaminoantipyrine v1_f_4_aminoantipyrine q_4_aminoantipyrine kel_4_aminoantipyrine v1_f_4_acetylaminoantipyrine kel_4_acetylaminoantipyrine v1_f_4_formylaminoantipyrine kel_4_formylaminoantipyrine t1_2z_4_methylaminoantipyrine t1_2z_4_aminoantipyrine t1_2z_4_acetylaminoantipyrine t1_2z_4_formylaminoantipyrine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (1/h) | kabs | 2.528 | 1/h |
@@ -50,6 +52,8 @@ Blaser LS, Duthaler U, Bouitbir J, Leuppi-Taegtmeyer AB, Liakoni E, Dolf R et al
 | T1/2 4-AA (h) | t1/2z | 2.39 | h |
 | T1/2 4-AAA (h) | t1/2z | 10.33 | h |
 | T1/2 4-FAA (h) | t1/2z | 6.95 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metamizole_sodium/MetamizoleSodium_Blaser2021_metamizole/MetamizoleSodium_Blaser2021_metamizole_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

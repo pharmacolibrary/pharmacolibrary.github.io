@@ -33,6 +33,8 @@ Knych HK, Vale A, Wilson WD, Kass PH, Arthur RM, Jones JH. Pharmacokinetics of f
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_furosemide cl_furosemide t1_2z_furosemide v_furosemide kabs_furosemide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution at steady-state | Vss | 0.594 | L/kg |
@@ -40,6 +42,8 @@ Knych HK, Vale A, Wilson WD, Kass PH, Arthur RM, Jones JH. Pharmacokinetics of f
 | elimination half-life | t1/2z | 3.12 | hrs |
 | Vd threshold | V | 5.0 | L/kg |
 | Ka (h−1) | kabs | 4.51 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_furosemide/Furosemide_Knych2018_reference/Furosemide_Knych2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

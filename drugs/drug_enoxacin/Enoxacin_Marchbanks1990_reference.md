@@ -30,10 +30,14 @@ Marchbanks CR, Mikolich DJ, Mayer KH, Zinner SH, Dudley MN. Pharmacokinetics and
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_enoxacin cl_f_enoxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | enoxacin CL (or CL/F following oral dosing) | CL | 2.58 | ml/min per kg |
 | enoxacin CL (or CL/F following oral dosing) following i.v. | CL/F | 3.01 | ml/min per kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_enoxacin/Enoxacin_Marchbanks1990_reference/Enoxacin_Marchbanks1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

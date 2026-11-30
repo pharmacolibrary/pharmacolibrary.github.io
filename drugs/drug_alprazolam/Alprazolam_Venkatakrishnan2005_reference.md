@@ -31,11 +31,15 @@ Venkatakrishnan K, Culm KE, Ehrenberg BL, Harmatz JS, Corbett KE, Fleishaker JC 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_alprazolam_ndmad_adinazolam t1_2z_alprazolam_ndmad_adinazolam cl_alprazolam_ndmad_adinazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution (L) | V | 106 | L |
 | elimination half-life (hours) | t1/2z | 2.9 | hours |
 | clearance (mL/min) | CL | 444 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alprazolam/Alprazolam_Venkatakrishnan2005_reference/Alprazolam_Venkatakrishnan2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

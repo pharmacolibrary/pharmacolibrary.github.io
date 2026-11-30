@@ -31,6 +31,8 @@ Franken LG, Francke MI, Andrews LM, van Schaik RHN, Li Y, de Wit LEA et al. A Po
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_tacrolimus kabs_tacrolimus cl_f_tacrolimus v1_f_tacrolimus q_f_tacrolimus v2_f_tacrolimus theta_q318_cyp3a5_tacrolimus"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tlaga (h) | tlag | 0.38 | h |
@@ -40,6 +42,8 @@ Franken LG, Francke MI, Andrews LM, van Schaik RHN, Li Y, de Wit LEA et al. A Po
 | Q1/Fa (l h–1) | Q/F | 11.6 | l h–1 |
 | V2/Fa (l) | V2/F | 5340 | l |
 | theta_q318_cyp3a5 | theta_q318_cyp3a5 | 1.63 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tacrolimus/Tacrolimus_Franken2022_reference/Tacrolimus_Franken2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -35,6 +35,8 @@ Harashima H, Tsuchihashi M, Iida S, Doi H, Kiwada H. Pharmacokinetic/pharmacodyn
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_doxorubicin k12_doxorubicin k21_doxorubicin kel_doxorubicin q_doxorubicin cl_doxorubicin clu_doxorubicin kp_doxorubicin vnorm_doxorubicin fab_doxorubicin k13_doxorubicin k31_doxorubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc | V | 0.685 | ml/25 g |
@@ -49,6 +51,8 @@ Harashima H, Tsuchihashi M, Iida S, Doi H, Kiwada H. Pharmacokinetic/pharmacodyn
 | f_b | Fab | 0.20 |  |
 | k13 (h-1) | k13 | 0.961 | h-1 |
 | k31 (h-1) | k31 | 0.720 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Harashima1999_value/Doxorubicin_Harashima1999_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

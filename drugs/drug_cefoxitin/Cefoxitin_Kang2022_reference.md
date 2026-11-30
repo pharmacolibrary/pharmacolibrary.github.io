@@ -31,12 +31,16 @@ Kang HU, Kim KM, Choi JM, Lee EK, Choi BM, Noh GJ et al. Predictive performance 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="theta_q63_wt_power_cefoxitin theta_q64_wt_power_cefoxitin theta_q22_wt_power_cefoxitin theta_q30_wt_power_cefoxitin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | theta_q63_wt_power | theta_q63_wt_power | 1.74 |  | 4.2 |
 | theta_q64_wt_power | theta_q64_wt_power | 4.2 |  | 9.1 |
 | theta_q22_wt_power | theta_q22_wt_power | 0.11 |  | 4.0 |
 | theta_q30_wt_power | theta_q30_wt_power | 0.185 |  | 4.0 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefoxitin/Cefoxitin_Kang2022_reference/Cefoxitin_Kang2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

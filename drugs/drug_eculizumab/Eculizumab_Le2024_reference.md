@@ -31,12 +31,16 @@ Le Tilly O, Gatault P, Semlali S, Sberro-Soussan R, Passot C, Bertrand D et al. 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_eculizumab cl_eculizumab vmax_eculizumab km_eculizumab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | V (mL/kg) | V | 72.39 | mL/kg | 8.97 | 0.414 (20.21% RSE) |
 | CL (mL/day/kg) | CL | 1.318 | mL/day/kg | 6.78 | 0.293 (16.35% RSE) |
 | Vmax (mg/day) | Vmax | 26.07 | mg/day | 12.51 | 0.433 (22.19% RSE) |
 | Km (mg/L) | Km | 24.06 | mg/L | 4.11 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eculizumab/Eculizumab_Le2024_reference/Eculizumab_Le2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

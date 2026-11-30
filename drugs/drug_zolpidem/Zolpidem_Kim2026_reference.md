@@ -31,6 +31,8 @@ Kim HC, Sunwoo J, Yoon S, Jang IJ, Chung JY. Population Pharmacokinetic-Pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_zolpidem mtt_zolpidem n_transit_zolpidem cl_f_zolpidem v_f_zolpidem fab_zolpidem"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Ka (h−1) | kabs | 11.7 | h−1 |  |  |
@@ -39,6 +41,8 @@ Kim HC, Sunwoo J, Yoon S, Jang IJ, Chung JY. Population Pharmacokinetic-Pharmaco
 | CL/F (L/h) | CL/F | 18.0 | L/h |  |  |
 | Vc/F (L) | V/F | 64.0 | L |  |  |
 | BIO | Fab | 1 |  | 1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zolpidem/Zolpidem_Kim2026_reference/Zolpidem_Kim2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

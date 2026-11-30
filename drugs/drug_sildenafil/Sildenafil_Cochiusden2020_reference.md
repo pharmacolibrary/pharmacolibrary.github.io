@@ -31,12 +31,16 @@ Cochius-den Otter SCM, Kipfmueller F, de Winter BCM, Allegaert K, Tibboel D, Mue
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sildenafil v1_sildenafil v2_sildenafil q_sildenafil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL sildenafil (L/h) | CL | 6.7 | L/h |
 | V1 sildenafil (L) | V1 | 75.1 | L |
 | V2 sildenafil (L) | V2 | 10.0 | L |
 | Q sildenafil (L/h) | Q | 44.3 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sildenafil/Sildenafil_Cochiusden2020_reference/Sildenafil_Cochiusden2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -34,11 +34,15 @@ Boulanger M, Taillandier JF, Henri J, Devreese M, De Baere S, Lacroix M et al. P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_sulfadimethoxine auc_sulfadimethoxine cl_sulfadimethoxine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T1/2β SDZ (h) | t1/2β | 3.7 | h |
 | AUC∞ SDZ (h x µg/mL) | AUC∞ | 99.2 | h x µg/mL |
 | clearance | CL | 0.015 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulfadimethoxine/Sulfadimethoxine_Boulanger2025_reference/Sulfadimethoxine_Boulanger2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

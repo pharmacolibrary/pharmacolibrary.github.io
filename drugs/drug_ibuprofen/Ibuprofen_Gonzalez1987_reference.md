@@ -33,10 +33,14 @@ Gonzalez JP, Todd PA. Tenoxicam. A preliminary review of its pharmacodynamic and
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ibuprofen v_f_ibuprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | plasma Clearance | CL | 0.1 | L/h |
 | apparent volume of distribution of tenoxicam | V/F | 0.15 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibuprofen/Ibuprofen_Gonzalez1987_reference/Ibuprofen_Gonzalez1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,12 +29,16 @@ Dong J, Xiong W, Chen Y, Zhao Y, Lu Y, Zhao D et al. Optimal dosing regimen of b
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_biapenem q_biapenem v2_biapenem kabs_biapenem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc | V1 | 13 | L |
 | Q | Q | 8.74 | L/h |
 | Vp | V2 | 4.09 | L |
 | Ka (final) | kabs | 0.5 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_biapenem/Biapenem_Dong2016_reference/Biapenem_Dong2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

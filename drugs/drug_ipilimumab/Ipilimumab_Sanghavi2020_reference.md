@@ -31,6 +31,8 @@ Sanghavi K, Zhang J, Zhao X, Feng Y, Statkevich P, Sheng J et al. Population Pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ipilimumab v_ipilimumab q_ipilimumab equation_variable_ipilimumab v1_ipilimumab clnorm_ipilimumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL0REF (mL/hour) | CL | 14.1 | mL/hour |
@@ -39,6 +41,8 @@ Sanghavi K, Zhang J, Zhao X, Feng Y, Statkevich P, Sheng J et al. Population Pha
 | CLBBWT | equation variable | 0.694 |  |
 | V BBWT | V1 | 0.600 |  |
 | CLN1Q3W | CLnorm | 0.0950 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ipilimumab/Ipilimumab_Sanghavi2020_reference/Ipilimumab_Sanghavi2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

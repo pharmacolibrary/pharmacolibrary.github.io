@@ -30,11 +30,15 @@ Anadón A, Martínez MA, Martínez M, De La Cruz C, Díaz MJ, Martínez-Larraña
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_flumequine mrt_flumequine fab_flumequine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Elimination half-life ... of flumequine in plasma ... after IV administration | t1/2z | 6.91 | h |
 | mean residence time of flumequine in plasma ... after IV administration | MRT | 5.9 | h |
 | Oral bioavailability | Fab | 57 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flumequine/Flumequine_Anadn2008_reference/Flumequine_Anadn2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

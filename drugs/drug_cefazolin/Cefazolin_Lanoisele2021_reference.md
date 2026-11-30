@@ -31,11 +31,15 @@ Lanoiselée J, Chaux R, Hodin S, Bourayou S, Gibert A, Philippot R et al. Popula
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_cefazolin q_cefazolin v2_cefazolin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Vc (L) | V1 | 5.2 | L | 7.93 | 57 (9.92% RSE) |
 | Q (L/h) | Q | 10.9 | L/h | 11.2 | 66 (15.6% RSE) |
 | Vp (L) | V2 | 4.56 | L | 3.99 | 10 (31.8% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefazolin/Cefazolin_Lanoisele2021_reference/Cefazolin_Lanoisele2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

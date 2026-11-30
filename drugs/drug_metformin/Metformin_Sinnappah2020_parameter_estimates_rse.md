@@ -31,6 +31,8 @@ Sinnappah KA, Kuan IHS, Thynne TRJ, Doogue MP, Wright DFB. The pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnr_metformin cl_hd_metformin q_f_metformin v1_f_metformin v2_f_metformin kabs_metformin fab_metformin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θCLNR/F (L h-1) | CLNR | 0.49 | L h-1 | 37.4 |
@@ -40,6 +42,8 @@ Sinnappah KA, Kuan IHS, Thynne TRJ, Doogue MP, Wright DFB. The pharmacokinetics 
 | θV3/F (L) | V2/F | 48.6 | L | 27.9 |
 | θka (h-1) | kabs | 0.07 | h-1 | 15.4 |
 | θF1 | Fab | 0.55 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Sinnappah2020_parameter_estimates_rse/Metformin_Sinnappah2020_parameter_estimates_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

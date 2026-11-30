@@ -30,6 +30,8 @@ Garrett M, Ruiz-Garcia A, Parivar K, Hee B, Boni J. Population pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_inotuzumab_ozogamicin equation_variable_inotuzumab_ozogamicin q_inotuzumab_ozogamicin v1_inotuzumab_ozogamicin v2_inotuzumab_ozogamicin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL1, L/h | CL | 0.113 | L/h |  |
@@ -37,6 +39,8 @@ Garrett M, Ruiz-Garcia A, Parivar K, Hee B, Boni J. Population pharmacokinetics 
 | CL2, L/h | Q | 0.369 | L/h |  |
 | V1, L | V1 | 6.70 | L | 41.2 (None% RSE) |
 | V2, L | V2 | 5.10 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_inotuzumab_ozogamicin/InotuzumabOzogamicin_Garrett2019_reference/InotuzumabOzogamicin_Garrett2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

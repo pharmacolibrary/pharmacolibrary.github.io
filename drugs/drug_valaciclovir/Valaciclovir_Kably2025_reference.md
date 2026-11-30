@@ -30,11 +30,15 @@ Kably B, Briard M, Francoz C, Roux O, Houhou N, Mackiewicz V et al. Population p
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_aciclovir auct_9_carboxymethoxymethylguanine auc_ratio_aciclovir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0-24 (aciclovir) | AUCt | 44.8 | mg·h/L |
 | AUC0-24 (9-CMMG) | AUCt | 13.3 | mg·h/L |
 | median estimated metabolic ratio of AUC0-24 (9-CMMG/aciclovir) (&gt;90 mL/min/1.73 m2 eGFR) | AUC ratio | 30.4 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_valaciclovir/Valaciclovir_Kably2025_reference/Valaciclovir_Kably2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

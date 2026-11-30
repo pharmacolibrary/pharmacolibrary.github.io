@@ -33,6 +33,8 @@ Zolkowska D, Wu CY, Rogawski MA. Intramuscular allopregnanolone and ganaxolone i
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_ganaxolone_and_allopregnanolone v_ganaxolone_and_allopregnanolone cl_ganaxolone_and_allopregnanolone t1_2z_ganaxolone_and_allopregnanolone fab_ganaxolone_and_allopregnanolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 645 | ng/mL |
@@ -40,6 +42,8 @@ Zolkowska D, Wu CY, Rogawski MA. Intramuscular allopregnanolone and ganaxolone i
 | CL | CL | 12.88 | L/kg/h |
 | t½ | t1/2z | 16 | minutes |
 | F | Fab | 97 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ganaxolone/Ganaxolone_Zolkowska2018_reference/Ganaxolone_Zolkowska2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

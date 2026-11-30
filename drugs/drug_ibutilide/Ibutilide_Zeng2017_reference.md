@@ -30,12 +30,16 @@ Zeng Z, Wang L, Hua L, Jiang J, Pang H, Huang Y et al. Population Pharmacokineti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ibutilide v1_ibutilide v2_ibutilide v3_ibutilide"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL, L/h | CL | 246 | L/h | 4.7 | 21 (12.1% RSE) |
 | VC, L | V1 | 66.1 | L | 10.1 | 7.5 (22.8% RSE) |
 | VP1, L | V2 | 548 | L | 20.6 | 11.7 (12.3% RSE) |
 | VP2, L | V3 | 1380 | L | 6.9 | 30.2 (15.9% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibutilide/Ibutilide_Zeng2017_reference/Ibutilide_Zeng2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

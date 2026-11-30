@@ -30,6 +30,8 @@ Guo C, Yu Y, Chakrabarti J, Piha-Paul SA, Moroose R, Plotka A et al. Evaluation 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_talazoparib v2_f_talazoparib kabs_talazoparib q_f_talazoparib v3_f_talazoparib tlag_talazoparib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θCL/F (L/h) | CL/F | 4.853 | L/h |
@@ -38,6 +40,8 @@ Guo C, Yu Y, Chakrabarti J, Piha-Paul SA, Moroose R, Plotka A et al. Evaluation 
 | θQ/F (L/h) | Q/F | 40.881 | L/h |
 | θV3 /F (L) | V3/F | 315.833 | L |
 | θTLAG (h) | tlag | 0.421 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_talazoparib/Talazoparib_Guo2022_estimate/Talazoparib_Guo2022_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

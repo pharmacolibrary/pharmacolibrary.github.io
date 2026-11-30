@@ -31,11 +31,15 @@ Viberg A, Lannergård A, Larsson A, Cars O, Karlsson MO, Sandström M. A populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cefuroxime v_cefuroxime kabs_cefuroxime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 6.0 | l h(-1) |
 | V(1) | V | 11.4 | l |
 | Ka (h−1) | kabs | 9.78 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefuroxime/Cefuroxime_Viberg2006_reference/Cefuroxime_Viberg2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

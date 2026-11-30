@@ -31,11 +31,15 @@ Aarons L. The kinetics of flurbiprofen in synovial fluid. Journal of pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_flurbiprofen v_flurbiprofen t1_2z_flurbiprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | plasma parameters, clearance | CL | 1.75 | L hr-1 |
 | plasma parameters, volume of distribution | V | 11.9 | L |
 | plasma parameters, elimination half-life | t1/2z | 4.8 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flurbiprofen/Flurbiprofen_Aarons1991_reference/Flurbiprofen_Aarons1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

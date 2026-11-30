@@ -29,6 +29,8 @@ Straehl P, Galeazzi RL. Isosorbide dinitrate bioavailability, kinetics, and meta
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_isosorbide_dinitrate vss_isosorbide_dinitrate cl_isosorbide_dinitrate fab_isosorbide_dinitrate v_isosorbide_dinitrate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 | t1/2z | 4.7 | minutes |
@@ -36,6 +38,8 @@ Straehl P, Galeazzi RL. Isosorbide dinitrate bioavailability, kinetics, and meta
 | Total plasma clearance | CL | 136 | L/hr |
 | ISDN bioavailability | Fab | 29 | % |
 | V | V | 30.3 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_isosorbide_dinitrate/IsosorbideDinitrate_Straehl1985_reference/IsosorbideDinitrate_Straehl1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

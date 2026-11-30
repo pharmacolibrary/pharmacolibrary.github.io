@@ -31,12 +31,16 @@ Good M, Joel Z, Benway T, Routledge C, Timmermann C, Erritzoe D et al. Pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dimethyltryptamine clb_dimethyltryptamine v_dimethyltryptamine kabs_dimethyltryptamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | intrinsic hepatocyte clearance of DMT [0.62 (1) µM] | CL | 19.4 | µl/min/million cells |
 | estimated blood clearance rate | CLb | 18.2 | l/min |
 | V(m), L | V | 9.55 | L |
 | k a-M | kabs | 0.0748 | min − 1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dimethyltryptamine/Dimethyltryptamine_Good2023_cohort_4/Dimethyltryptamine_Good2023_cohort_4_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

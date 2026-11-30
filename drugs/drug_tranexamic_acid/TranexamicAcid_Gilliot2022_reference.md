@@ -33,6 +33,8 @@ Gilliot S, Ducloy-Bouthors AS, Loingeville F, Hennart B, Allorge D, Lebuffe G et
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tranexamic_acid v1_tranexamic_acid q_tranexamic_acid v2_tranexamic_acid purine_tranexamic_acid"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | θCL (L/min) | CL | 0.077 | L/min | 20 (None% RSE) |
@@ -40,6 +42,8 @@ Gilliot S, Ducloy-Bouthors AS, Loingeville F, Hennart B, Allorge D, Lebuffe G et
 | θQ (L/min) | Q | 0.32 | L/min | 67 (None% RSE) |
 | θV2 (L) | V2 | 9.49 | L | 13 (None% RSE) |
 | θpurine | θpurine | 0.54 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tranexamic_acid/TranexamicAcid_Gilliot2022_reference/TranexamicAcid_Gilliot2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

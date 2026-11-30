@@ -30,11 +30,15 @@ Geodakian SV, Firsov AA, Fomina IP. [Pharmacokinetic study of aclarubicin. The p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_aclarubicin cl_aclarubicin kabs_aclarubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability | Fab | 35 | per cent |
 | s ε | CL | 0.037 | L min À1 |
 | K a | kabs | 6.0 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aclarubicin/Aclarubicin_Geodakian1987_reference/Aclarubicin_Geodakian1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

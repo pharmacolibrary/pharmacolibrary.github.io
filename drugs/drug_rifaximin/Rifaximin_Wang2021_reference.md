@@ -33,6 +33,8 @@ Wang H, Chen C, Chen X, Zhang J, Liu Y, Li X. PK/PD Modeling to Assess Rifaximin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_rifaximin v2_rifaximin cl_rifaximin q_rifaximin 1_rifaximin t1_2_rifaximin t1_2z_rifaximin mrt_rifaximin auct_rifaximin cmax_rifaximin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | V1 | V1 | 2.15 | L | 3.22 |
@@ -45,6 +47,8 @@ Wang H, Chen C, Chen X, Zhang J, Liu Y, Li X. PK/PD Modeling to Assess Rifaximin
 | MRT (h) | MRT | 6.66 | h |  |
 | AUC24 (h·μg/g) | AUCt | 176.83 | h·μg/g |  |
 | Cmax (μg/g) | Cmax | 25.82 | μg/g |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rifaximin/Rifaximin_Wang2021_reference/Rifaximin_Wang2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -27,10 +27,14 @@ Deb S, Reeves AA, Lafortune S. Simulation of Physicochemical and Pharmacokinetic
 <figure class="pk-models-diagram"><img src="drugs/drug_colecalciferol/Colecalciferol_Deb2020_reference/Colecalciferol_Deb2020_reference.svg" alt="Colecalciferol_Deb2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_colecalciferol v_colecalciferol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total body clearance | CL | 2.61 | L/h |
 | V (derived from CL·t½/ln2) | V | 4.5562 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_colecalciferol/Colecalciferol_Deb2020_reference/Colecalciferol_Deb2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

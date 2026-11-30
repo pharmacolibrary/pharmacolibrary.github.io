@@ -29,11 +29,15 @@ Chen D, Wu X, Zhang H, Yao H, Jin L, Luo X et al. Population pharmacokinetics, d
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ertapenem v_ertapenem q_ertapenem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL of BPM | CL | 8.13 | L/h |
 | V (V1+V2) | V | 14.3 | L |
 | θ1 | Q | 8.33 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ertapenem/Ertapenem_Chen2024_reference/Ertapenem_Chen2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

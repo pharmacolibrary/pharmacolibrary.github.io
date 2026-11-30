@@ -30,6 +30,8 @@ Morschhauser F, Dekyndt B, Baillet C, Barthélémy C, Malek E, Fulcrand J et al.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_ibritumomab_tiuxetan t1_2z_ibritumomab_tiuxetan mrt_ibritumomab_tiuxetan cl_ibritumomab_tiuxetan auc_ibritumomab_tiuxetan auct_ibritumomab_tiuxetan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax* (µg.mL−1) | Cmax | 0.308 | µg.mL−1 |
@@ -38,6 +40,8 @@ Morschhauser F, Dekyndt B, Baillet C, Barthélémy C, Malek E, Fulcrand J et al.
 | Clearance* (ml.min) | CL | 1.03 | ml.min |
 | AUC Total* (µg.min.mL−1) | AUC | 1708.1 | µg.min.mL−1 |
 | AUCcum 4d* (µg.min.mL−1) | AUCt | 261.98 | µg.min.mL−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibritumomab_tiuxetan/IbritumomabTiuxetan_Morschhauser2018_liver/IbritumomabTiuxetan_Morschhauser2018_liver_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

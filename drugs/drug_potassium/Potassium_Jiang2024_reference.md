@@ -31,12 +31,16 @@ Jiang J, Xu L, Chai L, Zhang L, Liu H, Yan Y et al. Population pharmacokinetic/p
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_potassium v1_potassium v2_potassium q_potassium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL, L/h | CL | 53.8 | L/h |
 | V C , L | V1 | 8.27 | L |
 | V p , L | V2 | 45.6 | L |
 | Q, L/h | Q | 48.2 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_potassium/Potassium_Jiang2024_reference/Potassium_Jiang2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

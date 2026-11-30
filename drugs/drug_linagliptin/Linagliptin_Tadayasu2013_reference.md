@@ -30,6 +30,8 @@ Tadayasu Y, Sarashina A, Tsuda Y, Tatami S, Friedrich C, Retlich S et al. Popula
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_linagliptin kabs_linagliptin cl_f_linagliptin v2_f_linagliptin q3_f_linagliptin v3_f_linagliptin bmax_linagliptin kd_linagliptin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | F1 | Fab | 1 |  |  |  |
@@ -40,6 +42,8 @@ Tadayasu Y, Sarashina A, Tsuda Y, Tatami S, Friedrich C, Retlich S et al. Popula
 | V3/F1 [L] | V3/F | 683 | L | 14.0 |  |
 | BMAX [nmol/L] | Bmax | 6.07 | nmol/L | 5.17 | 14.2 (None% RSE) |
 | KD [nmol/L] | KD | 0.108 | nmol/L | 28.5 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_linagliptin/Linagliptin_Tadayasu2013_reference/Linagliptin_Tadayasu2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

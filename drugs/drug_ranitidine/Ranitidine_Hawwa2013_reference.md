@@ -31,12 +31,16 @@ Hawwa AF, Westwood PM, Collier PS, Millership JS, Yakkundi S, Thurley G et al. P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ranitidine v_ranitidine kabs_ranitidine fab_ranitidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total clearance | CL | 32.1 | l h(-1) |
 | volume of distribution | V | 285 | l |
 | absorption rate constant | kabs | 1.31 | h(-1) |
 | bioavailability | Fab | 27.5 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ranitidine/Ranitidine_Hawwa2013_reference/Ranitidine_Hawwa2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

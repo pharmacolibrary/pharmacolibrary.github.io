@@ -31,6 +31,8 @@ Xu J, Nave R, Lahu G, Derom E, Derendorf H. Population pharmacokinetics and phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_desisobutyryl_ciclesonide cl_ratio_desisobutyryl_ciclesonide v_desisobutyryl_ciclesonide kabs_desisobutyryl_ciclesonide cl_desisobutyryl_ciclesonide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | first-order rate constant | kel | 4.07 | 1/h |
@@ -38,6 +40,8 @@ Xu J, Nave R, Lahu G, Derom E, Derendorf H. Population pharmacokinetics and phar
 | volume of distribution | V | 9800 | L |
 | first-order absorption rate constant | kabs | 2.63 | 1/h |
 | clearance | CL | 202 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciclesonide/Ciclesonide_Xu2010_reference/Ciclesonide_Xu2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -28,9 +28,13 @@ Nulman I, Berkovitch M, Klein J, Pastuszak A, Lester RS, Shear N et al. Steady-s
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_isotretinoin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life (t1/2) of isotretinoin | t1/2z | 29 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_isotretinoin/Isotretinoin_Nulman1998_reference/Isotretinoin_Nulman1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

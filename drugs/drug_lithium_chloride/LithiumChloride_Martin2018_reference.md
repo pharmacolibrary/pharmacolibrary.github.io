@@ -33,6 +33,8 @@ Martin LM, Bukoski AD, Whelchel DD, Evans TJ, Wiedmeyer CE, Black SJ et al. Phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ct_lithium t1_2z_lithium auclast_lithium cl_lithium mrt_lithium vss_lithium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | plasma Li+ concentration at time zero | Ct | 2.19 | mmol/L |
@@ -41,6 +43,8 @@ Martin LM, Bukoski AD, Whelchel DD, Evans TJ, Wiedmeyer CE, Black SJ et al. Phar
 | clearance | CL | 0.273 | mL/min/kg |
 | mean residence time | MRT | 31.22 | h |
 | volume of distribution at steady state | Vss | 511 | mL/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lithium_chloride/LithiumChloride_Martin2018_reference/LithiumChloride_Martin2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

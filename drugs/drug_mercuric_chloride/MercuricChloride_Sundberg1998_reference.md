@@ -32,9 +32,13 @@ Sundberg J, Jönsson S, Karlsson MO, Hallén IP, Oskarsson A. Kinetics of methyl
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_mercury_methylmercury_and_inorganic_mercury"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mercury concentrations in milk following an iv dose of inorganic mercury decreased with a terminal half-life | t1/2z | 107 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mercuric_chloride/MercuricChloride_Sundberg1998_reference/MercuricChloride_Sundberg1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

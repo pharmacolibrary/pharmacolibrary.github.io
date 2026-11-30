@@ -28,10 +28,14 @@ Reddick SJ, Campagne O, Huang J, Onar-Thomas A, Broniscer A, Gajjar A et al. Pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_erlotinib cl_f_osi_420"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean CL/F | CL/F | 6.8 | L/h/m2 |
 | mean CLm/Fm | CL/F | 79 | L/h/m2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_erlotinib/Erlotinib_Reddick2019_reference/Erlotinib_Reddick2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

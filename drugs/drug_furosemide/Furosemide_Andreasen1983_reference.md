@@ -29,6 +29,8 @@ Andreasen F, Hansen U, Husted SE, Jansen JA. The pharmacokinetics of frusemide a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_frusemide clr_frusemide vss_frusemide t1_2z_frusemide v_frusemide kabs_frusemide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | serum clearance (CLs) | CL | 170 | ml min-1 |
@@ -37,6 +39,8 @@ Andreasen F, Hansen U, Husted SE, Jansen JA. The pharmacokinetics of frusemide a
 | elimination half-life | t1/2z | 70 | min |
 | Vd threshold | V | 5.0 | L/kg |
 | Ka (h−1) | kabs | 4.51 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_furosemide/Furosemide_Andreasen1983_reference/Furosemide_Andreasen1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

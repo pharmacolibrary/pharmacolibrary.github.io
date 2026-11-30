@@ -31,6 +31,8 @@ Madu SJ, Wang K, Chirumamilla SK, Turner DB, Steel PG, Li M. Assessing Dose-Expo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_miltefosine kp_miltefosine fu_miltefosine equation_variable_miltefosine kabs_miltefosine vss_miltefosine clint_miltefosine clr_miltefosine 1_miltefosine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Molecular weight (g/mol) | MW | 407.57 | g/mol |
@@ -42,6 +44,8 @@ Madu SJ, Wang K, Chirumamilla SK, Turner DB, Steel PG, Li M. Assessing Dose-Expo
 | CLint (uL/min/mg) | CLint | 1.87 | uL/min/mg |
 | CLR (L/h) | CLR | 0 | L/h |
 | α | λ1 | 0.8 | children |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_miltefosine/Miltefosine_Madu2023_optimised_final_value_for_adults_childr/Miltefosine_Madu2023_optimised_final_value_for_adults_childr_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

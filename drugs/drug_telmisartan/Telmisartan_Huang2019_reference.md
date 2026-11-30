@@ -33,6 +33,8 @@ Huang L, Yang L, Huang J, Tan HY, Liu SK, Guo CX et al. Effects of UGT1A1 Polymo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_telmisartan v2_telmisartan v3_telmisartan q_telmisartan kabs_telmisartan ugt1a1_aa_on_f1_telmisartan v_telmisartan"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 25.1 | L/h | 14.9 (None% RSE) |
@@ -42,6 +44,8 @@ Huang L, Yang L, Huang J, Tan HY, Liu SK, Guo CX et al. Effects of UGT1A1 Polymo
 | Ka (h-1) | kabs | 0.571 | h-1 |  |
 | ugt1a1_aa_on_f1 | ugt1a1_aa_on_f1 | 0.481 |  |  |
 | volume of distribution | V | 500.0 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_telmisartan/Telmisartan_Huang2019_reference/Telmisartan_Huang2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

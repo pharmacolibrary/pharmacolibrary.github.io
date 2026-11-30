@@ -29,10 +29,14 @@ Alqahtani S, Abouelkheir M, Alsultan A, Elsharawy Y, Alkoraishi A, Osman R et al
 <figure class="pk-models-diagram"><img src="drugs/drug_amikacin/Amikacin_Alqahtani2018_base/Amikacin_Alqahtani2018_base.svg" alt="Amikacin_Alqahtani2018_base diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_amikacin v_amikacin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/h) | CL | 0.86 | L/h | 9 | 56.9 (11% RSE) |
 | V (L) | V | 4.99 | L | 8 | 73.6 (18% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amikacin/Amikacin_Alqahtani2018_base/Amikacin_Alqahtani2018_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

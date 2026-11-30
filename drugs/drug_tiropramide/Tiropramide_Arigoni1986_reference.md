@@ -27,6 +27,8 @@ Arigoni R, Chisté R, Drovanti A, Makovec F, Senin P, Setnikar I. Pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_tiropramide kel_tiropramide t1_2z_tiropramide tlag_tiropramide fe_tiropramide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The steady-state volume of distribution | Vss | 221 | l |
@@ -34,6 +36,8 @@ Arigoni R, Chisté R, Drovanti A, Makovec F, Senin P, Setnikar I. Pharmacokineti
 | t1/2 | t1/2z | 2.5 | h |
 | lag time | tlag | 11 | min |
 | percentages of the administered dose of tiropramide and tiropramide-related substances can be found in the 24-h urines. bolus | fe | 16.2 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tiropramide/Tiropramide_Arigoni1986_reference/Tiropramide_Arigoni1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

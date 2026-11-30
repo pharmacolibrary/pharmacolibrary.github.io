@@ -31,11 +31,15 @@ Li X, Sale M, Craig J, Nieforth K, Mazur A, Bies RR. Multi-objective optimizatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_quetiapine v_quetiapine kabs_quetiapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance (range across chosen models, quetiapine SOHGA) | CL | 8.41 | L/hr |
 | volume of distribution (fixed, clozapine published model) | V | 950.0 | L |
 | first-order absorption rate (fixed, ziprasidone published model) | kabs | 0.5 | h⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quetiapine/Quetiapine_Li2026_reference/Quetiapine_Li2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

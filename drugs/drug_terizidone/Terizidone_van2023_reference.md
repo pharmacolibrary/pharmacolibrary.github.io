@@ -31,10 +31,14 @@ van der Laan LE, Garcia-Prats AJ, McIlleron H, Abdelwahab MT, Winckler JL, Drape
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_cycloserine fab_cycloserine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The clearance in a typical 13 kg child was estimated at | CLm/F | 0.474 | L/h |
 | The mean absorption transit time when capsules were opened and administered as powder was significantly faster compared to when capsules were swallowed whole | Fab | 10.1 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_terizidone/Terizidone_van2023_reference/Terizidone_van2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

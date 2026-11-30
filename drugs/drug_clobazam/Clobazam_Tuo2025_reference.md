@@ -31,6 +31,8 @@ Tuo Y, Yu X, Li S, Wang J, Liu M, Song X et al. Population Pharmacokinetics and 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_clobazam v_f_clobazam cl_f_clobazam v1_f_n_desmethylclobazam cl_f_n_desmethylclobazam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (h−1) | kabs | 1.99 | h−1 |
@@ -38,6 +40,8 @@ Tuo Y, Yu X, Li S, Wang J, Liu M, Song X et al. Population Pharmacokinetics and 
 | CLCLB/F (L−1) | CL/F | 10.53 | L−1 |
 | VN-CLB/Fm (L) | V1/F | 29.66 | L |
 | CLN-CLB/Fm (L−1) | CL/F | 11.83 | L−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clobazam/Clobazam_Tuo2025_reference/Clobazam_Tuo2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

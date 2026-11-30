@@ -31,12 +31,16 @@ Bienert A, Sobczyński P, Młodawska K, Hartmann-Sobczyńska R, Grześkowiak E, 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_pancuronium v1_f_pancuronium v2_f_pancuronium q_pancuronium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLF | CL/F | 0.569 | L/min |
 | VC,F | V1/F | 25.8 | L |
 | VT2,F | V2/F | 478.0 | L |
 | Q1,P | Q | 1.89 | L/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pancuronium/Pancuronium_Bienert2020_reference/Pancuronium_Bienert2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

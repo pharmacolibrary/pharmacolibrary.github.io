@@ -29,10 +29,14 @@ Moran SM, Myers BD. Pathophysiology of protracted acute renal failure in man. Th
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clu_angiotensin_ii v_angiotensin_ii"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Patient 1 V | CLu | 1.4 | ml/min |
 | Patient 2 V | V | 0.5 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_angiotensin_ii/AngiotensinIi_Moran1985_reference/AngiotensinIi_Moran1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

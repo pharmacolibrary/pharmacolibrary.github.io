@@ -35,6 +35,8 @@ Boulanger M, Taillandier JF, Henri J, Devreese M, De Baere S, Ferran AA et al. P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_trimethoprim kabs_trimethoprim v_trimethoprim cl_trimethoprim clmp_trimethoprim theta_v_sdz_bw_trimethoprim theta_v_smx_bw_trimethoprim theta_cl_sdz_bw_trimethoprim theta_cl_mp_bw_trimethoprim t1_2_trimethoprim auc_trimethoprim"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F_TMP | equation variable | 99 |  |
@@ -48,6 +50,8 @@ Boulanger M, Taillandier JF, Henri J, Devreese M, De Baere S, Ferran AA et al. P
 | theta_cl_mp_bw | theta_cl_mp_bw | 23.10 |  |
 | T1/2β SDZ (h) | t1/2β | 2.00 | h |
 | AUC∞ SDZ (h × µg/mL) | AUC∞ | 187.00 | h × µg/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference/Trimethoprim_Boulanger2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

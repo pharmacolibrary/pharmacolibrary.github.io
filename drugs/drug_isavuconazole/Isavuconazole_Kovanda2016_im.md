@@ -35,11 +35,15 @@ Kovanda LL, Desai AV, Lu Q, Townsend RW, Akhtar S, Bonate P et al. Isavuconazole
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_isavuconazole v_isavuconazole fab_isavuconazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (liters/h) (mean ± SD) | CLm/F | 3.0 | L/h |
 | V (liters) (mean ± SD) | V | 364.1 | L |
 | F (%) | Fab | 95.0 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_im/Isavuconazole_Kovanda2016_im_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

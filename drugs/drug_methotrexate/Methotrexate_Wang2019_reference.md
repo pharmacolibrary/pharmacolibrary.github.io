@@ -29,6 +29,8 @@ Wang Z, Zhang N, Chen C, Chen S, Xu J, Zhou Y et al. Influence of the OATP Polym
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_methotrexate v2_f_methotrexate kabs_methotrexate cl_methotrexate v_f_methotrexate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ1 CL/F (L/h) | CL/F | 8.04 | L/h |
@@ -36,6 +38,8 @@ Wang Z, Zhang N, Chen C, Chen S, Xu J, Zhou Y et al. Influence of the OATP Polym
 | θ3 Ka (h/L) | kabs | 1.69 | h/L |
 | θ5 RS2306283 on CL | CL | 0.760 |  |
 | adalimumab V/F | V/F | 14.7 | l/82 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Wang2019_reference/Methotrexate_Wang2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

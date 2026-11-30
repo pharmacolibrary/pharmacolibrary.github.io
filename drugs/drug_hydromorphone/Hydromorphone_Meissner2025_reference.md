@@ -31,12 +31,16 @@ Meissner K, Olofsen E, Dahan A, Kharasch ED. Morphine and hydromorphone pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mtt_morphine_glucuronides equation_variable_morphine_glucuronides v1_hydromorphone cl_hydromorphone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MTT | MTT | 0.315 |  |
 | s R | equation variable | 0.286 | h À1 |
 | V 1 (L) | V1 | 13.6 | L |
 | CL 1 (L h À1 )* | CL | 83.8 | L h À1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydromorphone/Hydromorphone_Meissner2025_reference/Hydromorphone_Meissner2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

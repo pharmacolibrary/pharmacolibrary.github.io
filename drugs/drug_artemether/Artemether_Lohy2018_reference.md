@@ -33,6 +33,8 @@ Lohy Das J, Rulisa S, de Vries PJ, Mens PF, Kaligirwa N, Agaba S et al. Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_lumefantrine mtt_lumefantrine cl_f_lumefantrine v1_f_lumefantrine q_f_lumefantrine v2_f_lumefantrine cl_f_artemether v_f_artemether cl_f_dihydroartemisinin v1_f_dihydroartemisinin kabs_artemether tlag_artemether"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | F | Fab | 1 |  |  | 57.6 (36.8% RSE) |
@@ -47,6 +49,8 @@ Lohy Das J, Rulisa S, de Vries PJ, Mens PF, Kaligirwa N, Agaba S et al. Populati
 | VDHA/F (liters) | V1/F | 137 | liters | 38.9 |  |
 | ka (h−1) | kabs | 0.0577 | h−1 |  |  |
 | Lag time (h) | tlag | 1.31 | h |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_artemether/Artemether_Lohy2018_reference/Artemether_Lohy2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

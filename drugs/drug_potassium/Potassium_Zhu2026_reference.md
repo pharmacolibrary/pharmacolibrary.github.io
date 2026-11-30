@@ -31,12 +31,16 @@ Zhu J, He J, Zhong B, Cao Y, Zhang X, Xu B. From pharmacokinetics to precision d
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_potassium v1_potassium v2_potassium q_potassium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 1.01 | L min-1 |
 | V1 | V1 | 2.95 | L |
 | V2 | V2 | 45.15 | L |
 | Q2 | Q | 0.76 | L min-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_potassium/Potassium_Zhu2026_reference/Potassium_Zhu2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

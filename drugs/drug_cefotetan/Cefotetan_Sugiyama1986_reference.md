@@ -27,6 +27,8 @@ Sugiyama H, Hatano T, Takayanagi K, Aoyama H, Kikuchi Y. [Transfer of cefotetan 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_cefotetan auc_cefotetan v_cefotetan tmax_cefotetan cmax_cefotetan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T1/2(beta) of CTT levels in serum | t1/2β | 2.38 | hours |
@@ -34,6 +36,8 @@ Sugiyama H, Hatano T, Takayanagi K, Aoyama H, Kikuchi Y. [Transfer of cefotetan 
 | Vd | V | 164.5 | ml/kg |
 | Tmax of CTT levels in exudates | tmax | 1.05 | hours |
 | Cmax of CTT levels in exudates | Cmax | 131.2 | micrograms/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefotetan/Cefotetan_Sugiyama1986_reference/Cefotetan_Sugiyama1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

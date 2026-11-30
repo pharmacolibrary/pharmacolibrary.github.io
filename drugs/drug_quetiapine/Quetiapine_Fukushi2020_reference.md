@@ -31,10 +31,14 @@ Fukushi R, Nomura Y, Katashima M, Komatsu K, Sato Y, Takada A. Population Pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_quetiapine v_f_quetiapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent oral clearance | CL/F | 87.7 | L/h |
 | apparent volume of distribution | V/F | 277 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quetiapine/Quetiapine_Fukushi2020_reference/Quetiapine_Fukushi2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

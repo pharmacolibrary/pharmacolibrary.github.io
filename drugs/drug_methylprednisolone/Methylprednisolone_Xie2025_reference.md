@@ -31,10 +31,14 @@ Xie H, Zheng Y, Zhang H, Guo Y, Liu M, Weng Q et al. Association of NR1I2 Polymo
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_methylprednisolone v_methylprednisolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MDZ CL | CL | 27.8 | L/h |
 | V (derived from CL·t½/ln2) | V | 88.2352 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methylprednisolone/Methylprednisolone_Xie2025_reference/Methylprednisolone_Xie2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

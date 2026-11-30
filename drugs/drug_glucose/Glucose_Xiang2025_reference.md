@@ -27,11 +27,15 @@ Xiang Q, Yang Y, Li G, Chen S, Yang Y, Liu L et al. Population Pharmacokinetic/P
 <figure class="pk-models-diagram"><img src="drugs/drug_glucose/Glucose_Xiang2025_reference/Glucose_Xiang2025_reference.svg" alt="Glucose_Xiang2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_glucose v_f_glucose kabs_glucose"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance (CL/F) of tacrolimus | CL/F | 33.7 | L/h |
 | tacrolimus apparent volume of distribution (V/F) | V/F | 2248.0 | L |
 | absorption rate constant (Ka) | kabs | 3.09 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glucose/Glucose_Xiang2025_reference/Glucose_Xiang2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

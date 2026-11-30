@@ -31,6 +31,8 @@ Burtin P, Jacqz-Aigrain E, Girard P, Lenclen R, Magny JF, Betremieux P et al. Po
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_midazolam v1_midazolam v2_midazolam q_midazolam kabs_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/hr/kg) | CL | 0.132 | L/hr/kg |
@@ -39,6 +41,8 @@ Burtin P, Jacqz-Aigrain E, Girard P, Lenclen R, Magny JF, Betremieux P et al. Po
 | Q (L/hr) | Q | 1.11 | L/hr |
 | ka (h-1) | kabs | 0.52 | h-1 |
 | median onset time | tlag | 1.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Burtin1994_mean_estimate_se_index_data_set/Midazolam_Burtin1994_mean_estimate_se_index_data_set_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

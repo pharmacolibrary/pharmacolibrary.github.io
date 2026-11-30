@@ -35,6 +35,8 @@ Ambros LA, Kreil V, de Lucas Burneo JJ, Tinti MG, San Andrés Larrea MI, Lorenzu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_ciprofloxacin kabs_ciprofloxacin fu_ciprofloxacin cl_ciprofloxacin v1_ciprofloxacin q_ciprofloxacin v2_ciprofloxacin cl_ciprofloxacin_2 clfm_ciprofloxacin auc_ciprofloxacin vss_ciprofloxacin t1_2_ciprofloxacin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | F | Fab | 0.80 |  | 9.97 (None% RSE) |
@@ -49,6 +51,8 @@ Ambros LA, Kreil V, de Lucas Burneo JJ, Tinti MG, San Andrés Larrea MI, Lorenzu
 | AUC (mg/L/h) | AUC | 3.95 | mg/L/h | 37.12 (None% RSE) |
 | Vss (L/kg) | Vss | 3.65 | L/kg | 21.90 (None% RSE) |
 | t1/2e (h) | t1/2α | 3.15 | h | 26.89 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Ambros2025_reference/Ciprofloxacin_Ambros2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

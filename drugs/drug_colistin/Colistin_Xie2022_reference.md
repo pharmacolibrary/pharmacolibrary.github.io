@@ -31,11 +31,15 @@ Xie YL, Jin X, Yan SS, Wu CF, Xiang BX, Wang H et al. Population pharmacokinetic
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_colistin_sulfate v2_colistin_sulfate cl_colistin_sulfate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | tvV(L) | V | 16.1 | L |
 | tvV2(L) | V2 | 50.5 | L |
 | tvCL (L/h) | CL | 1.50 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_colistin/Colistin_Xie2022_reference/Colistin_Xie2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

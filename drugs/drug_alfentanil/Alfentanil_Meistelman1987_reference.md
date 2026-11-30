@@ -31,12 +31,16 @@ Meistelman C, Saint-Maurice C, Lepaul M, Levron JC, Loose JP, Mac Gee K. A compa
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_alfentanil v_f_alfentanil t1_2z_alfentanil tlag_alfentanil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Total apparent volume of distribution (Vdss) in adults | Vss | 457 | ml/kg |
 | Total apparent volume of distribution (Vdss) in children | V/F | 163 | ml/kg |
 | Terminal elimination half-life in children | t1/2z | 40 | min |
 | t lag , min | tlag | 0.96 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alfentanil/Alfentanil_Meistelman1987_reference/Alfentanil_Meistelman1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

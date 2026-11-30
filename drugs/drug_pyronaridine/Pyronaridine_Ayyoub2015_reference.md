@@ -35,6 +35,8 @@ Ayyoub A, Methaneethorn J, Ramharter M, Djimde AA, Tekete M, Duparc S et al. Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_pyronaridine v2_f_pyronaridine v3_f_pyronaridine q_f_pyronaridine kabs_pyronaridine 6_age_on_v3_f_pyronaridine theta_kabs_formulation_pyronaridine v_f_pyronaridine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (liters/day) | CL/F | 377 | liters/day | 0.166 (None% RSE) |
@@ -45,6 +47,8 @@ Ayyoub A, Methaneethorn J, Ramharter M, Djimde AA, Tekete M, Duparc S et al. Pop
 | 6_age_on_v3_f | 6_age_on_v3_f | 0.624 |  |  |
 | theta_kabs_formulation | theta_kabs_formulation | 1.63 |  |  |
 | V/FPRQ (L) | V/F | 156.0 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pyronaridine/Pyronaridine_Ayyoub2015_reference/Pyronaridine_Ayyoub2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

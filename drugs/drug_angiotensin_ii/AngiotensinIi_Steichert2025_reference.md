@@ -33,6 +33,8 @@ Steichert M, Cawello W, Burckhardt BB, Suessenbach FK, Laeer S. Angiotensin II/A
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_angiotensin_ii v1_f_angiotensin_ii v2_f_angiotensin_ii q_f_angiotensin_ii kabs_angiotensin_ii"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 36.39 | L/h |
@@ -40,6 +42,8 @@ Steichert M, Cawello W, Burckhardt BB, Suessenbach FK, Laeer S. Angiotensin II/A
 | V2/F | V2/F | 108.26 | L |
 | Q/F | Q/F | 6.38 | L/h |
 | ka | kabs | 1.19 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_angiotensin_ii/AngiotensinIi_Steichert2025_reference/AngiotensinIi_Steichert2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

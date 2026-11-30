@@ -31,6 +31,8 @@ Ding J, Hoglund RM, Tagbor H, Tinto H, Valéa I, Mwapasa V et al. Population pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_amodiaquine kabs_amodiaquine mtt_piperaquine n_transit_amodiaquine cl_f_amodiaquine v_f_amodiaquine cl_desethylamodiaquine v1_desethylamodiaquine q_desethylamodiaquine v2_desethylamodiaquine gestational_age_on_faq_amodiaquine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | FAQ (%) | Fab | 100 |  |  |
@@ -44,6 +46,8 @@ Ding J, Hoglund RM, Tagbor H, Tinto H, Valéa I, Mwapasa V et al. Population pha
 | Q/FDEAQ (L/h) | Q | 81.7 | L/h | 7.0 |
 | Vp/FDEAQ (L) | V2 | 13200 | L | 13.4 |
 | gestational_age_on_faq | gestational_age_on_faq | 1.28 |  | 25.0 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_piperaquine/Piperaquine_Ding2024_nonmem_estimates_rse_a/Piperaquine_Ding2024_nonmem_estimates_rse_a_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

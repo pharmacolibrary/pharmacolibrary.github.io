@@ -33,6 +33,8 @@ Yu R, Jusko WJ. Meta-Analysis and Mechanism-Based Modeling of Synovial and Plasm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_norm_f_methylprednisolone fg_methylprednisolone cl_f_methylprednisolone v_f_methylprednisolone kabs_methylprednisolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance of MPL | CLm,norm/F | 797 | mL/h/kg |
@@ -40,6 +42,8 @@ Yu R, Jusko WJ. Meta-Analysis and Mechanism-Based Modeling of Synovial and Plasm
 | CL/F | CL/F | 38.9 | L.h-1 |
 | V pl /F | V/F | 10.0 | L h−1 |
 | fixed absorption rate constant (Ka) | kabs | 0.35 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methylprednisolone/Methylprednisolone_Yu2025_reference/Methylprednisolone_Yu2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

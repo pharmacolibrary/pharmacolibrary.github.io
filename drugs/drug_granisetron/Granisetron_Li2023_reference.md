@@ -30,11 +30,15 @@ Li J, Hu P, Zhou L, Nagahama F, Chen R. Population pharmacokinetic analysis of t
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_granisetron v_granisetron cl_granisetron"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Ka (1/h) | kabs | 0.0179879 | 1/h | 3.6330732 |
 | V (mL) | V | 1.5462161 | mL | 13.121334 |
 | CL (mL/h) | CL | 0.25423392 | mL/h | 5.5226182 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_granisetron/Granisetron_Li2023_reference/Granisetron_Li2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

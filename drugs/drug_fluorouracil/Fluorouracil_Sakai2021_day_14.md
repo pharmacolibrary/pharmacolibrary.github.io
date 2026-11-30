@@ -35,12 +35,16 @@ Sakai S, Kobuchi S, Ito Y, Sakaeda T. A Physiologically Based Pharmacokinetic-Ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_5_fluorouracil 1_5_dfcr kel_5_dfur v_5_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k a (h -1 ) | kabs | 0.37 | h -1 |
 | α | λ1 | 1998.0 |  |
 | β | kel | 96.4 |  |
 | total volume of distribution (V1 + V2) minimum | V | 160.9 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Sakai2021_day_14/Fluorouracil_Sakai2021_day_14_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Tatami S, Sarashina A, Yamamura N, Igarashi T, Tanigawara Y. Population pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_telmisartan tlag_telmisartan cl_telmisartan v_telmisartan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka | kabs | 0.964 | 1/h |
 | Absorption lag time | tlag | 0.873 | h |
 | CL | CL | 22.04 | L/h |
 | volume of distribution | V | 500.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_telmisartan/Telmisartan_Tatami2003_estimated_value/Telmisartan_Tatami2003_estimated_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

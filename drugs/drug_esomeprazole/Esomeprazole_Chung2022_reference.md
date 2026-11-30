@@ -27,11 +27,15 @@ Chung TK, Lee HA, Lee KR, Jang SB, Yu KS, Lee H. A population PK-PD model of YH4
 <figure class="pk-models-diagram"><img src="drugs/drug_esomeprazole/Esomeprazole_Chung2022_reference/Esomeprazole_Chung2022_reference.svg" alt="Esomeprazole_Chung2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_esomeprazole v1_f_esomeprazole kabs_esomeprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 221.0 | L/h |
 | V C /F | V1/F | 121.0 | L |
 | K A | kabs | 0.95 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_esomeprazole/Esomeprazole_Chung2022_reference/Esomeprazole_Chung2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

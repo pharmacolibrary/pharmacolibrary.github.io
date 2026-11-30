@@ -33,6 +33,8 @@ Sasabe H, Koga T, Furukawa M, Matsunaga M, Kaneko Y, Koyama N et al. Pharmacokin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_brexpiprazole tmax_brexpiprazole auc_brexpiprazole t1_2z_brexpiprazole cl_brexpiprazole v_brexpiprazole cmax_ratio_brexpiprazole auc_ratio_brexpiprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (ng/mL) | Cmax | 10.2 | ng/mL |
@@ -43,6 +45,8 @@ Sasabe H, Koga T, Furukawa M, Matsunaga M, Kaneko Y, Koyama N et al. Pharmacokin
 | Vd,z (L/kg) | V | 2.81 | L/kg |
 | Ratio Cmax | Cmax_ratio | 0.325 |  |
 | Ratio AUC0-∞ | AUC ratio | 0.270 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brexpiprazole/Brexpiprazole_Sasabe2021v2_rat/Brexpiprazole_Sasabe2021v2_rat_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

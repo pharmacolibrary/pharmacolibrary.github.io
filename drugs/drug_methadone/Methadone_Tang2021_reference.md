@@ -33,10 +33,14 @@ Tang F, Ng CM, Bada HS, Leggas M. Clinical pharmacology and dosing regimen optim
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_methadone v_methadone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Estimated total clearance | CL | 75.0 | L/h |
 | mean volume of distribution in neonates and children | V | 2.8 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methadone/Methadone_Tang2021_reference/Methadone_Tang2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

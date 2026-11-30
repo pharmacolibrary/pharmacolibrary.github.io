@@ -33,6 +33,8 @@ Abbara C, Rousseau JM, Lelièvre B, Turcant A, Lallement G, Ferec S et al. Pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_pralidoxime kabs_pralidoxime kel_pralidoxime k12_pralidoxime k21_pralidoxime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc (L) | V | 311.7 | L |
@@ -40,6 +42,8 @@ Abbara C, Rousseau JM, Lelièvre B, Turcant A, Lallement G, Ferec S et al. Pharm
 | Ke (h -1 ) | kel | 0.45 | h -1 |
 | K12 (h -1 ) | k12 | 0.079 | h -1 |
 | K21 (h -1 ) | k21 | 0.25 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pralidoxime/Pralidoxime_Abbara2010_reference/Pralidoxime_Abbara2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

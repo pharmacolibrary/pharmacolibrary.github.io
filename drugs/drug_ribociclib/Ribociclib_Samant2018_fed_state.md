@@ -28,12 +28,16 @@ Samant TS, Dhuria S, Lu Y, Laisney M, Yang S, Grandeury A et al. Ribociclib Bioa
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_ribociclib tmax_ribociclib auc_ribociclib t1_2z_ribociclib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax, ng/mL | Cmax | 792 | ng/mL |
 | Tmax, h | tmax | 3 | h |
 | AUCinf, h·ng/mL | AUC∞ | 14300 | h·ng/mL |
 | T1/2, h | t1/2z | 32.0 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ribociclib/Ribociclib_Samant2018_fed_state/Ribociclib_Samant2018_fed_state_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

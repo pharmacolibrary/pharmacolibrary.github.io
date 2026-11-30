@@ -29,10 +29,14 @@ Foucher A, Gregoire M, Dauvergne JE, Boissier E, Rozec B, Deslandes G et al. Imp
 <figure class="pk-models-diagram"><img src="drugs/drug_nimodipine/Nimodipine_Foucher2025_reference/Nimodipine_Foucher2025_reference.svg" alt="Nimodipine_Foucher2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v_nimodipine cl_nimodipine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Volume of distribution (L) | V | 314.0 | L |  |
 | Nimodipine clearance (L/h) | CL | 54.8 | L/h | 3.2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nimodipine/Nimodipine_Foucher2025_reference/Nimodipine_Foucher2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,12 +29,16 @@ Moein A, Ribbing J, Ibrahim MMA, Zhang W, Kassir N. Population Pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_natalizumab v1_natalizumab v2_natalizumab kabs_natalizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL during the first dosing interval | CL | 0.282 | L/day |
 | Vc | V1 | 2.78 | L |
 | Vp | V2 | 1.73 | L |
 | absorption rate constant of the SC formulation | kabs | 0.213 | /day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_natalizumab/Natalizumab_Moein2025_reference/Natalizumab_Moein2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

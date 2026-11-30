@@ -33,6 +33,8 @@ Johansson CC, Gennemark P, Artursson P, Äbelö A, Ashton M, Jansson-Löfmark R.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_l_eflornithine fab_l_eflornithine v_l_eflornithine kabs_l_eflornithine tlag_l_eflornithine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 3.36 | mL/min |
@@ -40,6 +42,8 @@ Johansson CC, Gennemark P, Artursson P, Äbelö A, Ashton M, Jansson-Löfmark R.
 | V CSF (L) | V | 0.15 | L |
 | K a (h -1 ) | kabs | 1.16 | h -1 |
 | T lag (h) | tlag | 0.447 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eflornithine/Eflornithine_Johansson2013_reference/Eflornithine_Johansson2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Erameh C, Okwaraeke K, Kleist C, Edeawe O, Adedosu N, Ekata E et al. Favipiravir
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_ribavirin cl_ribavirin v_ribavirin v2_ribavirin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC240 h (mg l−1 h−1) | AUCt | 1397.4 | mg l−1 h−1 |
 | Clearance | CL | 2.7 | l h−1 |
 | Volume of distribution | V | 41.5 | l |
 | Vp1 | V2 | 934.2 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ribavirin/Ribavirin_Erameh2026_reference/Ribavirin_Erameh2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

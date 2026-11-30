@@ -30,6 +30,8 @@ van Schaick E, Benninga MA, Levine A, Magnusson M, Troy S. Development of a popu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v2_prucalopride q_prucalopride v3_prucalopride kabs_prucalopride k21_prucalopride mtt_prucalopride fab_prucalopride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V2 (l)a | V2 | 446 | L |
@@ -39,6 +41,8 @@ van Schaick E, Benninga MA, Levine A, Magnusson M, Troy S. Development of a popu
 | K a2 (h−1) | k21 | 3.87 | h−1 |
 | MTIME (h) | MTT | 0.734 | h |
 | F1 | Fab | 0.858 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_prucalopride/Prucalopride_van2016_estimate/Prucalopride_van2016_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

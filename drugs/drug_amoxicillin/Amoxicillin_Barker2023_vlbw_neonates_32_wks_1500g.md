@@ -29,9 +29,13 @@ Barker CIS, Kipper K, Lonsdale DO, Wright K, Thompson G, Kim M et al. The Neonat
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="sample_no_for_pk_model_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | sample_no._for_pk_model | sample_no._for_pk_model | 214 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Barker2023_vlbw_neonates_32_wks_1500g/Amoxicillin_Barker2023_vlbw_neonates_32_wks_1500g_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

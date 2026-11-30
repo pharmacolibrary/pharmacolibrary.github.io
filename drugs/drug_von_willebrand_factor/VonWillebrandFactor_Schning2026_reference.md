@@ -31,11 +31,15 @@ Schöning V, Hammann F. Improving Population Pharmacokinetic Modelling with Arti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_von_willebrand_factor v_von_willebrand_factor kabs_von_willebrand_factor"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance Clpop [L/h] | CL | 5.0 | L/h |
 | Volume of distribution Vpop [L] | V | 14.0 | L |
 | Absorption rate constant (kapop) [h−1] | kabs | 0.5 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_von_willebrand_factor/VonWillebrandFactor_Schning2026_reference/VonWillebrandFactor_Schning2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

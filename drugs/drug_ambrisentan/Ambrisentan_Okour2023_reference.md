@@ -33,6 +33,8 @@ Okour M, Thapar MM, Farrell C, Lukas MA, Beghetti M, Beerahee M. Pediatric Popul
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ambrisentan v1_f_ambrisentan q_f_ambrisentan v2_f_ambrisentan kabs_ambrisentan tlag_ambrisentan theta_q319_body_weight_ambrisentan"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F [L/hr] | CL/F | 1.17 | L/hr | 6.33 |  |
@@ -42,6 +44,8 @@ Okour M, Thapar MM, Farrell C, Lukas MA, Beghetti M, Beerahee M. Pediatric Popul
 | Ka [hr -1 ] | kabs | 2.46 | 1/h | 25.7 | 0.653 (None% RSE) |
 | tlag [hr] | tlag | 0.525 | hr | 14.7 | 0.0156 (None% RSE) |
 | theta_q319_body_weight | theta_q319_body_weight | 1 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ambrisentan/Ambrisentan_Okour2023_reference/Ambrisentan_Okour2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

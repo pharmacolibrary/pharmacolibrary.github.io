@@ -37,12 +37,16 @@ Kotschwar JL, Coetzee JF, Anderson DE, Gehring R, KuKanich B, Apley MD. Analgesi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_salicylate clb_salicylate kabs_salicylate tlag_salicylate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V d | V | 0.2 | L/kg |
 | CL B | CLb | 4.3 | mL/min/kg |
 | ka capsule (h−1) | kabs | 0.22 | h−1 |
 | Lag0 (h) | tlag | 2.81 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_potassium_salicylate/PotassiumSalicylate_Kotschwar2009_period_2/PotassiumSalicylate_Kotschwar2009_period_2_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

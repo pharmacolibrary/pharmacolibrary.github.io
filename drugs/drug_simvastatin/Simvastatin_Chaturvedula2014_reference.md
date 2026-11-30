@@ -33,6 +33,8 @@ Chaturvedula A, Sale ME, Lee H. Genetic algorithm guided population pharmacokine
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_simvastatin_acid q_simvastatin_acid kel_simvastatin_acid kel_simvastatin_acid_2 v1_simvastatin_acid"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | K12 (Q 1 ) | kabs | 1.41 | 1/h | 79 |
@@ -40,6 +42,8 @@ Chaturvedula A, Sale ME, Lee H. Genetic algorithm guided population pharmacokine
 | K20 (Q 3 ) | kel | 0.09 | 1/h | 30 |
 | K30 (Q 4 ) | kel | 0.33 | 1/h | 34 |
 | V (Q 5 ) | V1 | 4470 | L | 12 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_simvastatin/Simvastatin_Chaturvedula2014_reference/Simvastatin_Chaturvedula2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

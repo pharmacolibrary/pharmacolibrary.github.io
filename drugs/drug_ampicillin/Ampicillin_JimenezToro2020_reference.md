@@ -31,12 +31,16 @@ Jimenez-Toro I, Rodriguez CA, Zuluaga AF, Otalvaro JD, Vesga O. A new pharmacody
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ampicillin v1_ampicillin v2_ampicillin kabs_ampicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total clearance (CLt) | CL | 10.7 | L/h |
 | Vc (volume of the central compartment) | V1 | 0.007 | L |
 | volume of the peripheral compartment (Vp) | V2 | 6.14 | L |
 | Ka (absorption rate constant) | kabs | 6.45 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ampicillin/Ampicillin_JimenezToro2020_reference/Ampicillin_JimenezToro2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

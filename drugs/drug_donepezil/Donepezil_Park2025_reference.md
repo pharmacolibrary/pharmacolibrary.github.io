@@ -35,6 +35,8 @@ Park YC, Seol E, Lee J, Hong JH, Jung JG, Sunwoo J. Pharmacokinetic Evaluation o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_donepezil v1_donepezil v2_donepezil kabs_donepezil q_donepezil d1_donepezil tlag_donepezil"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL, L/h | CL | 9.57 | L/h | 0.57 | 0.0945 (0.0334% RSE) |
@@ -44,6 +46,8 @@ Park YC, Seol E, Lee J, Hong JH, Jung JG, Sunwoo J. Pharmacokinetic Evaluation o
 | Q | Q | 100 | L/h |  |  |
 | D1 | D1 | 497 | h | 5.9 |  |
 | ALAG3 | tlag | 299 | h | 6.97 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_donepezil/Donepezil_Park2025_reference/Donepezil_Park2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

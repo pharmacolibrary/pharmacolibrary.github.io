@@ -31,12 +31,16 @@ Li L, Guan Z, Li R, Zhao W, Hao G, Yan Y et al. Population pharmacokinetics and 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_metformin kabs_metformin tlag_metformin equation_variable_metformin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V/F(L) | V/F | 15.0 | L |
 | ka (h−1) | kabs | 51.5 | h−1 |
 | t lag (h) | tlag | 30.3 | h |
 | θ1 | equation variable | 4.6 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Li2020_reference/Metformin_Li2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

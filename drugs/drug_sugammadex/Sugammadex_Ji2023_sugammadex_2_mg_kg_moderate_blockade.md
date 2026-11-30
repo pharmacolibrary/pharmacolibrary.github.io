@@ -29,6 +29,8 @@ Ji SH, Huh KY, Oh J, Jeong HJ, Jang YE, Kim EH et al. Reversal of rocuronium-ind
 <figure class="pk-models-diagram"><img src="drugs/drug_sugammadex/Sugammadex_Ji2023_sugammadex_2_mg_kg_moderate_blockade/Sugammadex_Ji2023_sugammadex_2_mg_kg_moderate_blockade.svg" alt="Sugammadex_Ji2023_sugammadex_2_mg_kg_moderate_blockade diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cmax_sugammadex auclast_sugammadex auc_sugammadex tmax_sugammadex t1_2z_sugammadex v_sugammadex cl_sugammadex"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (µg/mL) | Cmax | 33.2 | µg/mL |
@@ -38,6 +40,8 @@ Ji SH, Huh KY, Oh J, Jeong HJ, Jang YE, Kim EH et al. Reversal of rocuronium-ind
 | t1/2 (h) | t1/2z | 1.8 | h |
 | Vz (L) | V | 11.9 | L |
 | CL (L/min) | CL | 0.07 | L/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sugammadex/Sugammadex_Ji2023_sugammadex_2_mg_kg_moderate_blockade/Sugammadex_Ji2023_sugammadex_2_mg_kg_moderate_blockade_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,12 +30,16 @@ Bravo Padros M, Conrado DJ, Srinivasan K, Harnisch LO, Davis JD, Zhu M. Pharmaco
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_odronextamab v2_odronextamab v_odronextamab cl_odronextamab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V c | V1 | 4.99 | L |
 | V p | V2 | 4.42 | L |
 | volume of distribution at steady state | V | 9.41 | L |
 | linear clearance | CL | 0.189 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_odronextamab/Odronextamab_Bravo2026_reference/Odronextamab_Bravo2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -27,12 +27,16 @@ Chen Y, Zhang ZJ, Zhang XF, Peng Y, Jiao Z, Wu JX. Model-Informed Precision Dosi
 <figure class="pk-models-diagram"><img src="drugs/drug_remimazolam/Remimazolam_Chen2025v2_reference/Remimazolam_Chen2025v2_reference.svg" alt="Remimazolam_Chen2025v2_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_remimazolam v1_remimazolam v2_remimazolam q_remimazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 1.33 | L/min |
 | V1 | V1 | 6.35 | L |
 | V2 | V2 | 28.2 | L |
 | Q2 | Q | 0.293 | L/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_remimazolam/Remimazolam_Chen2025v2_reference/Remimazolam_Chen2025v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

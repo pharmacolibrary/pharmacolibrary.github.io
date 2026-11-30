@@ -30,6 +30,8 @@ Tang F, Langenhorst J, Dang S, Kassir N, Owen R, Purdon B et al. Population Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tenecteplase v1_tenecteplase q_tenecteplase v2_tenecteplase crcl_nm_effect_on_cl_tenecteplase theta_q319_wt_power_tenecteplase theta_q1_wt_power_tenecteplase"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL, mL/min | CL | 91.3 | mL/min | 0.913 (None% RSE) |
@@ -39,6 +41,8 @@ Tang F, Langenhorst J, Dang S, Kassir N, Owen R, Purdon B et al. Population Phar
 | crcl_nm_effect_on_cl | crcl_nm_effect_on_cl | 0.322 |  |  |
 | theta_q319_wt_power | theta_q319_wt_power | 0.750 |  |  |
 | theta_q1_wt_power | theta_q1_wt_power | 1.00 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tenecteplase/Tenecteplase_Tang2023_final_model_value/Tenecteplase_Tang2023_final_model_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

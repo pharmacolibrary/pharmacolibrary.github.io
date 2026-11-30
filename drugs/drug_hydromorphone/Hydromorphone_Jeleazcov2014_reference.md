@@ -29,9 +29,13 @@ Jeleazcov C, Saari TI, Ihmsen H, Mell J, Fröhlich K, Krajinovic L et al. Popula
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_hydromorphone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination clearance | CL | 43 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydromorphone/Hydromorphone_Jeleazcov2014_reference/Hydromorphone_Jeleazcov2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

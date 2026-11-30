@@ -31,12 +31,16 @@ Linares OA, Fudin J, Schiesser WE, Daly Linares AL, Boston RC. CYP2D6 phenotype-
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_codeine v_morphine cl_codeine tlag_codeine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V L × kg⁻¹ | V | 7.7 | L/kg |
 | V L × kg⁻¹ | V | 4.4 | L/kg |
 | CL (mL/min/kg) | CL | 15.3 | mL/min/kg |
 | tlapo | tlag | 2.35 | (h) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_codeine/Codeine_Linares2015_reference/Codeine_Linares2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

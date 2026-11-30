@@ -27,6 +27,8 @@ Bonate PL, Cunningham CC, Gaynon P, Jeha S, Kadota R, Lam GN et al. Population p
 <figure class="pk-models-diagram"><img src="drugs/drug_clofarabine/Clofarabine_Bonate2011_reference/Clofarabine_Bonate2011_reference.svg" alt="Clofarabine_Bonate2011_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="fab_clofarabine cl_clofarabine vss_clofarabine t1_2_clofarabine t1_2_clofarabine_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability | Fab | 57.5 | % |
@@ -34,6 +36,8 @@ Bonate PL, Cunningham CC, Gaynon P, Jeha S, Kadota R, Lam GN et al. Population p
 | volume of distribution at steady-state | Vss | 92.9 | L |
 | α-half-life | t1/2α | 0.9 | h |
 | β-half-life | t1/2β | 4.4 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clofarabine/Clofarabine_Bonate2011_reference/Clofarabine_Bonate2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

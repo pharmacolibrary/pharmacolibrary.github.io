@@ -27,6 +27,8 @@ Yoon S, Guk J, Lee SG, Chae D, Kim JH, Park K. Model-informed precision dosing i
 <figure class="pk-models-diagram"><img src="drugs/drug_vancomycin/Vancomycin_Yoon2023_reference/Vancomycin_Yoon2023_reference.svg" alt="Vancomycin_Yoon2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_vancomycin v_vancomycin q_vancomycin v2_vancomycin kel_vancomycin ren_vancomycin fem_vancomycin dm_vancomycin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | θ CL (L/h) | CL | 4.32 | L/h | 4.33 | 29.1 (4.18% RSE) |
@@ -37,6 +39,8 @@ Yoon S, Guk J, Lee SG, Chae D, Kim JH, Park K. Model-informed precision dosing i
 | θREN | θREN | -0.237 |  |  |  |
 | θFEM | θFEM | -0.199 |  |  |  |
 | θDM | θDM | -0.151 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vancomycin/Vancomycin_Yoon2023_reference/Vancomycin_Yoon2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

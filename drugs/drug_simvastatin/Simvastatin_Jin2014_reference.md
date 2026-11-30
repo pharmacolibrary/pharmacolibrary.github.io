@@ -31,12 +31,16 @@ Jin SJ, Bae KS, Cho SH, Jung JA, Kim U, Choe S et al. Population pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_simvastatin_acid v_simvastatin kabs_simvastatin tlag_simvastatin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLm | CL | 0.035 | L/h | 41.4 |
 | VD(CLA) (L) | V | 100.0 | L |  |
 | Rate of absorption (Ka) (hour -1 ) | kabs | 0.3 | hour -1 |  |
 | LAG (hr) | tlag | 0.212 | hr |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_simvastatin/Simvastatin_Jin2014_reference/Simvastatin_Jin2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

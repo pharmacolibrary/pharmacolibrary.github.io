@@ -30,11 +30,15 @@ Byon W, Garonzik S, Boyd RA, Frost CE. Apixaban: A Clinical Pharmacokinetic and 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_apixaban cl_apixaban v1_apixaban"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution | V | 21 | L |
 | Total plasma clearance of apixaban | CL | 3.3 | L/h |
 | central volume of distribution | V1 | 25 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_apixaban/Apixaban_Byon2019_reference/Apixaban_Byon2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

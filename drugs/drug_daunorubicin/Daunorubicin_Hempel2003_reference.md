@@ -33,11 +33,15 @@ Hempel G, Reinhardt D, Creutzig U, Boos J. Population pharmacokinetics of liposo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_daunorubicin km_daunorubicin v_daunorubicin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (l h⁻¹)† | CL | 0.222 | l h⁻¹ | 72 (None% RSE) |
 | SECL | Km | 15 |  |  |
 | V (l)† | V | 2.66 | l | 46 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_daunorubicin/Daunorubicin_Hempel2003_reference/Daunorubicin_Hempel2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -28,11 +28,15 @@ Hahn G, Sorge I, Gruhn B, Glutig K, Hirsch W, Bhargava R et al. Pharmacokinetics
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnorm_gadobutrol vnorm_gadobutrol ct_gadobutrol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | body weight-normalized total body clearance (L/h/kg) per age group were 0.13 (0.09, 0.17) in the 2 to 6 year age group | CLnorm | 0.13 | L/h/kg |
 | body weight-normalized median estimates of total volume of distribution (L/kg) were 0.24 (0.20, 0.28) in the 2 to 6 year age group | Vnorm | 0.24 | L/kg |
 | Median gadolinium plasma concentrations at 20 minutes postinjection were simulated using the population pharmacokinetic model and ranged from ... to 518 micromol/L (65 kg subject) | Ct | 518 | micromol/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gadobutrol/Gadobutrol_Hahn2009_reference/Gadobutrol_Hahn2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

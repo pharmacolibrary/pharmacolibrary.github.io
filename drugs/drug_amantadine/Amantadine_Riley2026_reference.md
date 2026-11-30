@@ -35,6 +35,8 @@ Riley HL, Mama KR, Jacobs ME, McKemie DS, Kass PH, Knych HK. Assessment of pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_amantadine v_amantadine v2_amantadine cl_amantadine q2_amantadine fab_amantadine t1_2z_amantadine vss_amantadine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | tvKa (1/h) | kabs | 3.16 | 1/h | 20.3 |  |
@@ -45,6 +47,8 @@ Riley HL, Mama KR, Jacobs ME, McKemie DS, Kass PH, Knych HK. Assessment of pharm
 | tvFbio (%) | Fab | 23.2 |  | 13.6 |  |
 | K10 HL (h) | t1/2z | 1.64 | h | 13.6 |  |
 | Vdss (L/kg) | Vss | 5.36 | L/kg | 8.16 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amantadine/Amantadine_Riley2026_reference/Amantadine_Riley2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

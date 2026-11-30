@@ -33,6 +33,8 @@ Ait-Oudhia S, Jaworowicz D, Hu Z, Bihorel S, Hu S, Balasubrahmanyam B et al. Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sotatercept exponent_of_baseline_albumin_effect_a_sotatercept v1_sotatercept q_sotatercept v2_sotatercept kabs_sotatercept fab_sotatercept theta_q319_body_weight_power_sotatercept theta_q319_body_weight_power_sotatercept_2"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL | CL | 6.22 | L/day | 16.9 |
@@ -44,6 +46,8 @@ Ait-Oudhia S, Jaworowicz D, Hu Z, Bihorel S, Hu S, Balasubrahmanyam B et al. Pop
 | F1 | Fab | 6.29 |  | 26.3 |
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 11.9 |  |  |
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 11.8 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference/Sotatercept_AitOudhia2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

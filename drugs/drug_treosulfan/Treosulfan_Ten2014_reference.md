@@ -31,10 +31,14 @@ Ten Brink MH, Ackaert O, Zwaveling J, Bredius RG, Smiers FJ, den Hartigh J et al
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_treosulfan v_treosulfan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance (CL) | CL | 6.85 | L/h |
 | volume of distribution | V | 13.2 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_treosulfan/Treosulfan_Ten2014_reference/Treosulfan_Ten2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

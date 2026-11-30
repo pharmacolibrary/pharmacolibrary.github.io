@@ -28,11 +28,15 @@ Jurkiewicz E, Tsvetkova S, Grinberg A, Pasquiers B. Pharmacokinetics, Safety, an
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_gadopentetic_acid v1_gadopentetic_acid v2_gadopentetic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 0.12 | L/h/kg |
 | Central Volume of Distribution | V1 | 0.12 | L/kg |
 | Peripheral Volume of Distribution | V2 | 0.06 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gadopentetic_acid/GadopenteticAcid_Jurkiewicz2022_reference/GadopenteticAcid_Jurkiewicz2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

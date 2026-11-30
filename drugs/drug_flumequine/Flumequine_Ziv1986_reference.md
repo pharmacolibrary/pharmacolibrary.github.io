@@ -30,6 +30,8 @@ Ziv G, Soback S, Bor A, Kurtz B. Clinical pharmacokinetics of flumequine in calv
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_flumequine t1_2_flumequine_2 v_flumequine vss_flumequine cmax_flumequine fab_flumequine fu_flumequine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | distribution half-life (t1/2 alpha) | t1/2α | 13 | min |
@@ -39,6 +41,8 @@ Ziv G, Soback S, Bor A, Kurtz B. Clinical pharmacokinetics of flumequine in calv
 | mean peak serum drug concentration (Cmax) | Cmax | 6.2 | micrograms/ml |
 | bioavailability | Fab | 44 | % |
 | bound in serum | fu | 74.5 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flumequine/Flumequine_Ziv1986_reference/Flumequine_Ziv1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

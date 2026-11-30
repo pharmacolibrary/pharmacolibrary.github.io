@@ -33,6 +33,8 @@ Pawaskar D, Tortorici MA, Zuraw B, Craig T, Cicardi M, Longhurst H et al. Popula
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_c1_inh_functional_activity cl_c1_inh_functional_activity v_c1_inh_functional_activity kabs_c1_inh_functional_activity tmax_c1_inh_functional_activity t1_2z_c1_inh_functional_activity"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean population bioavailability of C1-INH (SC) | Fab | 43 | % |
@@ -41,6 +43,8 @@ Pawaskar D, Tortorici MA, Zuraw B, Craig T, Cicardi M, Longhurst H et al. Popula
 | absorption rate | kabs | 0.0146 | hour-1 |
 | median time to peak concentration | tmax | 59 | hours |
 | median apparent plasma half-life | t1/2z | 69 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_c1_inhibitor_plasma_derived/C1InhibitorPlasmaDerived_Pawaskar2018_reference/C1InhibitorPlasmaDerived_Pawaskar2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

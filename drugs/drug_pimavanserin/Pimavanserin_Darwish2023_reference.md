@@ -28,10 +28,14 @@ Darwish M, Bugarski-Kirola D, Jaworowicz D, Owen J, Al Qaraghuli F, Barry A et a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_pimavanserin cmax_pimavanserin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC | AUC | 47.41 | h*mg/L |
 | Cmax | Cmax | 41.13 | ng/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pimavanserin/Pimavanserin_Darwish2023_reference/Pimavanserin_Darwish2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

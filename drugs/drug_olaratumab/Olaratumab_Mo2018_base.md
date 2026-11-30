@@ -29,12 +29,16 @@ Mo G, Baldwin JR, Luffer-Atlas D, Ilaria RL, Conti I, Heathman M et al. Populati
 <figure class="pk-models-diagram"><img src="drugs/drug_olaratumab/Olaratumab_Mo2018_base/Olaratumab_Mo2018_base.svg" alt="Olaratumab_Mo2018_base diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_olaratumab v1_olaratumab v2_olaratumab q_olaratumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance, CL (L/h) | CL | 0.0241 | L/h |
 | Central volume of distribution, V 1 (L) | V1 | 4.19 | L |
 | Peripheral volume of distribution, V 2 (L) | V2 | 3.58 | L |
 | Intercompartmental clearance, Q (L/h) | Q | 0.0316 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_olaratumab/Olaratumab_Mo2018_base/Olaratumab_Mo2018_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

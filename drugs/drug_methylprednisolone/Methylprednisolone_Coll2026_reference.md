@@ -33,6 +33,8 @@ Coll S, Bressan C, Monfort N, Aldea-Perona A, Carbó ML, Ventura R. Revisited Ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auclast_methylprednisolone auc_methylprednisolone cmax_methylprednisolone tmax_methylprednisolone kabs_methylprednisolone kel_methylprednisolone t1_2z_methylprednisolone cl_methylprednisolone clr_methylprednisolone clm_f_methylprednisolone v_methylprednisolone fab_methylprednisolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0–last | AUClast | 244.7 | ng·h/mL |
@@ -47,6 +49,8 @@ Coll S, Bressan C, Monfort N, Aldea-Perona A, Carbó ML, Ventura R. Revisited Ph
 | Clm | CLm/F | 8.8 | L/h |
 | V | V | 9.6 | L |
 | Fel | Fab | 5.4 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methylprednisolone/Methylprednisolone_Coll2026_reference/Methylprednisolone_Coll2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

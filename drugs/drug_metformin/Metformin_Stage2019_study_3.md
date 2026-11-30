@@ -31,6 +31,8 @@ Stage TB, Wellhagen G, Christensen MMH, Guiastrennec B, Brøsen K, Kjellsson MC.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_metformin theta_q22_egfr_ml_min_1_73m_2_metformin v2_metformin cl_metformin q_metformin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Absolute bioavailability | Fab | 53 |  |
@@ -38,6 +40,8 @@ Stage TB, Wellhagen G, Christensen MMH, Guiastrennec B, Brøsen K, Kjellsson MC.
 | peripheral volume of distribution | V2 | 95 | L |
 | Clearance | CL | 16 | L/h |
 | inter-compartmental clearance | Q | 26 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Stage2019_study_3/Metformin_Stage2019_study_3_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

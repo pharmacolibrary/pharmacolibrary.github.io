@@ -28,6 +28,8 @@ Othman AA, Tran JQ, Tang MT, Dutta S. Population pharmacokinetics of daclizumab 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_daclizumab_high_yield_process q_daclizumab_high_yield_process tlag_daclizumab_high_yield_process mat_daclizumab_high_yield_process fab_daclizumab_high_yield_process"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Daclizumab HYP clearance | CL | 10 | mL/h |
@@ -35,6 +37,8 @@ Othman AA, Tran JQ, Tang MT, Dutta S. Population pharmacokinetics of daclizumab 
 | Lag-time | tlag | 2 | h |
 | mean absorption time | MAT | 4.6 | days |
 | absolute bioavailability | Fab | 84 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_daclizumab/Daclizumab_Othman2014_reference/Daclizumab_Othman2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Rambiritch V, Naidoo P, Maharaj B, Pillai G. Population pharmacokinetic modeling
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_glibenclamide v2_glibenclamide cl_glibenclamide q_glibenclamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vd | V | 51 | L/h |
 | volume of distribution ± SE of glibenclamide for the two-compartment model ... for the central and peripheral compartments, respectively | V2 | 11.7 | L |
 | average clearance for glibenclamide ... for the one-compartment model | CL | 1.52 | L/h |
 | intercompartmental clearance (Q/f) | Q | 3.84 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glibenclamide/Glibenclamide_Rambiritch2016v2_final/Glibenclamide_Rambiritch2016v2_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

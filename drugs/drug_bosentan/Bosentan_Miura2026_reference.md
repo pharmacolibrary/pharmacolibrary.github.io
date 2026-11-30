@@ -33,12 +33,16 @@ Miura M, Tanaka S, Aihara R, Yamamoto S, Nakashima Y, Kashiwagura Y et al. Devel
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_bosentan v_f_bosentan cl_f_bosentan tlag_bosentan"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Ka (h−1) | kabs | 2.47 | h−1 | 0 (None% RSE) |
 | Vd/F (L) | V/F | 41.0 | L | 29.7 (None% RSE) |
 | CL/F (L/h) | CL/F | 8.85 | L/h | 32.9 (None% RSE) |
 | Absorption lag time (h) | tlag | 0.379 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bosentan/Bosentan_Miura2026_reference/Bosentan_Miura2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

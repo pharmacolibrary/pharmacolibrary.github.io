@@ -33,6 +33,8 @@ Ngara B, Flori L, van Wijk RC, Ernest JP, Tyagi S, Soni H et al. Translational M
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_linezolid km_linezolid v1_f_linezolid vmax_linezolid v2_f_linezolid q_f_linezolid kd_linezolid kabs_linezolid mtt_linezolid"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F, Lh−1 | CL/F | 404 |  | 9 |
@@ -44,6 +46,8 @@ Ngara B, Flori L, van Wijk RC, Ernest JP, Tyagi S, Soni H et al. Translational M
 | Kd, d−1 | KD | 0.41 | d−1 |  |
 | Ka, h−1 | kabs | 1.69 | h−1 |  |
 | MTT | MTT | 0.34 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_linezolid/Linezolid_Ngara2025_estimates_rse/Linezolid_Ngara2025_estimates_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

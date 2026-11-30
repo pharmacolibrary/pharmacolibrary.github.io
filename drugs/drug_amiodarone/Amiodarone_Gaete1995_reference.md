@@ -26,6 +26,8 @@ Gaete LE, Ortiz M, Soto J, Saavedra I. [Amiodarone absorption and elimination af
 <figure class="pk-models-diagram"><img src="drugs/drug_amiodarone/Amiodarone_Gaete1995_reference/Amiodarone_Gaete1995_reference.svg" alt="Amiodarone_Gaete1995_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cmax_amiodarone tmax_amiodarone fab_amiodarone t1_2z_amiodarone cl_amiodarone v_amiodarone kabs_amiodarone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 1.17 | mg/ml |
@@ -35,6 +37,8 @@ Gaete LE, Ortiz M, Soto J, Saavedra I. [Amiodarone absorption and elimination af
 | total body clearance | CL | 4.25 | ml/kg/min |
 | distribution volume | V | 2.99 | l/kg |
 | K a (h−1) | kabs | 0.82 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amiodarone/Amiodarone_Gaete1995_reference/Amiodarone_Gaete1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

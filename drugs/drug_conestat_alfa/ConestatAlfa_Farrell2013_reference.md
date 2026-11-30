@@ -30,6 +30,8 @@ Farrell C, Hayes S, Relan A, van Amersfoort ES, Pijpstra R, Hack CE. Population 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_recombinant_human_c1_inhibitor theta_v_category_recombinant_human_c1_inhibitor vmax_recombinant_human_c1_inhibitor km_recombinant_human_c1_inhibitor theta_v_bodyweight_recombinant_human_c1_inhibitor theta_vmax_category_recombinant_human_c1_inhibitor"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Volume of distribution (l) | V | 2.86 | l |
@@ -38,6 +40,8 @@ Farrell C, Hayes S, Relan A, van Amersfoort ES, Pijpstra R, Hack CE. Population 
 | Km (U ml-1) | Km | 1.60 | U ml-1 |
 | theta_v_bodyweight | theta_v_bodyweight | 0.612 |  |
 | theta_vmax_category | theta_vmax_category | 0.644 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_conestat_alfa/ConestatAlfa_Farrell2013_reference/ConestatAlfa_Farrell2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

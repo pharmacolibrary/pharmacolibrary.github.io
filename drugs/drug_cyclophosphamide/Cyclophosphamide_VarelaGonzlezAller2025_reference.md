@@ -29,11 +29,15 @@ Varela-González-Aller J, Sánchez-Salinas MA, Troconiz I, Iacoboni G, Alonso-Ma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_cyclophosphamide v1_cyclophosphamide v2_cyclophosphamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLD3 (L/h) θCLD3×f(WGT) | CL/F | 3.6 | L/h |
 | θV1 | V1 | 41.2 | L |
 | θV2 | V2 | 14.5 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cyclophosphamide/Cyclophosphamide_VarelaGonzlezAller2025_reference/Cyclophosphamide_VarelaGonzlezAller2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

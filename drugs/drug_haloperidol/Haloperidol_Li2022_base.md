@@ -29,10 +29,14 @@ Li L, Sassen SDT, van der Jagt M, Endeman H, Koch BCP, Hunfeld NGM. Pharmacokine
 <figure class="pk-models-diagram"><img src="drugs/drug_haloperidol/Haloperidol_Li2022_base/Haloperidol_Li2022_base.svg" alt="Haloperidol_Li2022_base diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_haloperidol v_haloperidol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 54.6 | L/h |
 | Vd (L) | V | 1450 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_haloperidol/Haloperidol_Li2022_base/Haloperidol_Li2022_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

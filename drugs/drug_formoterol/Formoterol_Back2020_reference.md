@@ -33,6 +33,8 @@ Back HM, Lee JB, Kim A, Park SJ, Kim J, Chae JW et al. Exposure-Response and Cli
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_formoterol v1_formoterol v2_formoterol q_formoterol kabs_formoterol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L·hr−1) [Budesonide] | CL | 18.4 | L·hr−1 |
@@ -40,6 +42,8 @@ Back HM, Lee JB, Kim A, Park SJ, Kim J, Chae JW et al. Exposure-Response and Cli
 | Vp,BUD (L) | V2 | 106.0 | L |
 | Q (L·hr−1) [Budesonide] | Q | 88.3 | L·hr−1 |
 | ka,Lung (hr−1) [Budesonide] | kabs | 19.7 | hr−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_formoterol/Formoterol_Back2020_reference/Formoterol_Back2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

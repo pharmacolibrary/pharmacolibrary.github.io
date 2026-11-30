@@ -30,6 +30,8 @@ Solana-Altabella A, Iniesta-Navalón C, Chovi-Trull M, Rodriguez-Veiga R, Lopez-
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_quizartinib kel_quizartinib kabs_quizartinib fab_quizartinib t1_2z_quizartinib v2_quizartinib v3_quizartinib q3_quizartinib equation_variable_quizartinib v_quizartinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 1.76 | L/h |
@@ -42,6 +44,8 @@ Solana-Altabella A, Iniesta-Navalón C, Chovi-Trull M, Rodriguez-Veiga R, Lopez-
 | Q3 | Q3 | 26.56 | L/h |
 | Q4 | equation variable | 0.56 |  |
 | V4 | V | 39.30 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quizartinib/Quizartinib_SolanaAltabella2025_median/Quizartinib_SolanaAltabella2025_median_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

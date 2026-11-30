@@ -33,11 +33,15 @@ Randell RL, Maharaj A, Laughon M, Hornik CD, Greenberg RG, Lang JE et al. Popula
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_furosemide cl_furosemide v_furosemide"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Ka (h−1) | kabs | 0.679 | h−1 | 18 |
 | CL (L/h, 0.97 kg) | CL | 0.0125 | L/h/kg | 11 |
 | V (L, 0.97 kg) | V | 0.239 | L/kg | 12 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_furosemide/Furosemide_Randell2026_reference/Furosemide_Randell2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,9 +32,13 @@ Soma LR, Robinson MA, You Y, Boston RC, Rudy J. Pharmacokinetics, disposition, a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dimethyl_sulfoxide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 231 | ml/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dimethyl_sulfoxide/DimethylSulfoxide_Soma2018_reference/DimethylSulfoxide_Soma2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

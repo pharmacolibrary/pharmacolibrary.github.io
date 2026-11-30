@@ -31,6 +31,8 @@ Wu W, Yang WS, Xu XY, Ge XL, Lu J, Wang GF et al. Population pharmacokinetics of
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_mhd v_mhd kabs_mhd kel_mhd k21_mhd"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL≤2y (L/h) | CLm/F | -5.6 | L/h | 45.6 | 0.278 (None% RSE) |
@@ -38,6 +40,8 @@ Wu W, Yang WS, Xu XY, Ge XL, Lu J, Wang GF et al. Population pharmacokinetics of
 | Ka (h⁻¹) | kabs | 0.83 | h⁻¹ |  |  |
 | k1ᵇ | kel | -4.8 | 1/h | 25 |  |
 | k2ᶜ | k21 | -4.1 | 1/h | 9.2 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxcarbazepine/Oxcarbazepine_Wu2024_reference/Oxcarbazepine_Wu2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

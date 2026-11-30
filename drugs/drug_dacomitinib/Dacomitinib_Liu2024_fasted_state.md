@@ -30,12 +30,16 @@ Liu J, Lin S, Huynh A, Tan W. Effects of H2-Receptor Antagonists on the Exposure
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_dacomitinib auc_dacomitinib cmax_ratio_dacomitinib auc_ratio_dacomitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (ng/mL) | Cmax | 18.526 | ng/mL |
 | AUCinf (ng·h/mL) | AUC∞ | 1175.2 | ng·h/mL |
 | Ratio of Cmax | Cmax_ratio | 1.01 |  |
 | Ratio of AUCinf | AUC ratio | 1.00 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dacomitinib/Dacomitinib_Liu2024_fasted_state/Dacomitinib_Liu2024_fasted_state_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

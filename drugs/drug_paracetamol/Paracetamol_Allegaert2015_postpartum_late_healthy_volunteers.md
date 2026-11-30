@@ -31,6 +31,8 @@ Allegaert K, Peeters MY, Beleyn B, Smits A, Kulo A, van Calsteren K et al. Parac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clfm_paracetamol_glucuronide q2_paracetamol cl_paracetamol v_paracetamol kabs_paracetamol tlag_paracetamol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLPG (L/h) | CLfm | 7.33 | L/h |
@@ -39,6 +41,8 @@ Allegaert K, Peeters MY, Beleyn B, Smits A, Kulo A, van Calsteren K et al. Parac
 | V | V | 6.35 | liters |
 | ka | kabs | 9.76 | h -1 |
 | Tlag | tlag | 4.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paracetamol/Paracetamol_Allegaert2015_postpartum_late_healthy_volunteers/Paracetamol_Allegaert2015_postpartum_late_healthy_volunteers_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

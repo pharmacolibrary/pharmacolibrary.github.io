@@ -29,6 +29,8 @@ Abdennebi EH, Bousfiha A, Ben Goumi M, Oukessou M. [Pharmacokinetics and plasma 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_sulfamethoxypyridazine 1_sulfamethoxypyridazine t1_2z_sulfamethoxypyridazine kel_sulfamethoxypyridazine k12_sulfamethoxypyridazine k21_sulfamethoxypyridazine v_sulfamethoxypyridazine vss_sulfamethoxypyridazine ct_sulfamethoxypyridazine kabs_sulfamethoxypyridazine cmax_sulfamethoxypyridazine tmax_sulfamethoxypyridazine fab_sulfamethoxypyridazine t1_2_sulfamethoxypyridazine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A (µg/ml) | equation variable | 216.59 | µg/ml |
@@ -45,6 +47,8 @@ Abdennebi EH, Bousfiha A, Ben Goumi M, Oukessou M. [Pharmacokinetics and plasma 
 | Tmax (h) | tmax | 20.75 | h |
 | F (p.100) | Fab | 53.9 | p.100 |
 | TMA (h) | t1/2α | 8.9 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulfamethoxypyridazine/Sulfamethoxypyridazine_Abdennebi1994_reference/Sulfamethoxypyridazine_Abdennebi1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

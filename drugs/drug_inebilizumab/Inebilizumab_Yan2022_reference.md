@@ -30,6 +30,8 @@ Yan L, Kimko H, Wang B, Cimbora D, Katz E, Rees WA. Population Pharmacokinetic M
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_inebilizumab v1_inebilizumab weight_on_vca_inebilizumab q_inebilizumab v2_inebilizumab vmax_inebilizumab kel_inebilizumab km_inebilizumab theta_km_weight_inebilizumab theta_q900_weight_inebilizumab theta_q321_weight_inebilizumab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (mL/day) | CL | 188 | mL/day | 25 | 27 (None% RSE) |
@@ -43,6 +45,8 @@ Yan L, Kimko H, Wang B, Cimbora D, Katz E, Rees WA. Population Pharmacokinetic M
 | theta_km_weight | theta_km_weight | 0.57 |  | 15.8 |  |
 | theta_q900_weight | theta_q900_weight | 0.84 |  | 21.1 |  |
 | theta_q321_weight | theta_q321_weight | 0.40 |  | 27.9 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_inebilizumab/Inebilizumab_Yan2022_reference/Inebilizumab_Yan2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

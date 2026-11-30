@@ -29,6 +29,8 @@ Vuong ML, Elkayal O, Van Daele R, Alffenaar JC, Stocker SL, Roberts JA et al. A 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_crrt_fluconazole v1_fluconazole q_fluconazole v2_fluconazole cl_fluconazole kabs_fluconazole"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLon-CRRT (L/h) | CL_CRRT | 1.56 | L/h | 10.2 |
@@ -37,6 +39,8 @@ Vuong ML, Elkayal O, Van Daele R, Alffenaar JC, Stocker SL, Roberts JA et al. A 
 | Vp (L) | V2 | 8.66 | L | 32.9 |
 | total body Clearance (CLT) | CL | 1.18 | L/h |  |
 | ka | kabs | 3.86 | h−1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluconazole/Fluconazole_Vuong2026_reference/Fluconazole_Vuong2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Chhonker YS, Bjerum C, Bala V, Ouattara AF, Koudou BG, Gabo TP et al. Pharmacoki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_moxidectin v_f_moxidectin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (MOX, mean) | CL/F | 3.6 | L/h |
 | V/F (MOX, mean) | V/F | 410.8 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_moxidectin/Moxidectin_Chhonker2023_reference/Moxidectin_Chhonker2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

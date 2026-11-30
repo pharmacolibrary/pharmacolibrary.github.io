@@ -28,6 +28,8 @@ Smith PF, Dicenzo R, Forrest A, Shelton M, Friedland G, Para M et al. Population
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_delavirdine cl_f_delavirdine km_delavirdine v_f_delavirdine v_delavirdine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution at steady state | Vss | 67.6 | L |
@@ -35,6 +37,8 @@ Smith PF, Dicenzo R, Forrest A, Shelton M, Friedland G, Para M et al. Population
 | concentration at half the maximum velocity of metabolism (V(max)) | Km | 6.3 | micromol/L |
 | apparent volume of distribution | V/F | 24.7 | L |
 | V(max) | V | 1376 | mg/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_delavirdine/Delavirdine_Smith2005_reference/Delavirdine_Smith2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

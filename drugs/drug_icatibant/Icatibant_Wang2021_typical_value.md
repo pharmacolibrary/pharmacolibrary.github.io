@@ -30,11 +30,15 @@ Wang Y, Jomphe C, Marier JF, Martin P. Population Pharmacokinetics and Exposure-
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_icatibant tlag_icatibant v2_f_icatibant"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka, h–1 | kabs | 3.27 | h–1 |
 | tlag, h | tlag | 0.0426 | h |
 | Vp/F, L | V2/F | 1.75 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_icatibant/Icatibant_Wang2021_typical_value/Icatibant_Wang2021_typical_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

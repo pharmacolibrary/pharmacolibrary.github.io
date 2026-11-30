@@ -33,10 +33,14 @@ Shaik N, LaBadie RR, Hee B, Chan G. Evaluation of the impact of renal impairment
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_glasdegib v_f_glasdegib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 10.43 | L/h |
 | Vz/F | V/F | 249.3 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glasdegib/Glasdegib_Shaik2021_reference/Glasdegib_Shaik2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

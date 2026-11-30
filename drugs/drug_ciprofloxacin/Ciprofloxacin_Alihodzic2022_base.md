@@ -33,6 +33,8 @@ Alihodzic D, Wicha SG, Frey OR, König C, Baehr M, Jarczak D et al. Ciprofloxaci
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ciprofloxacin v1_ciprofloxacin q_ciprofloxacin v2_ciprofloxacin kabs_ciprofloxacin tlag_ciprofloxacin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L/h) | CL | 13.6 | L/h | 12 |
@@ -41,6 +43,8 @@ Alihodzic D, Wicha SG, Frey OR, König C, Baehr M, Jarczak D et al. Ciprofloxaci
 | V2 (L) | V2 | 88.3 | L | 17 |
 | Ka (h−1) | kabs | 1.0 | h−1 |  |
 | t LAG | tlag | 0.33 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Alihodzic2022_base/Ciprofloxacin_Alihodzic2022_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

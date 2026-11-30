@@ -33,6 +33,8 @@ Verma A, Wu S, Shah DK. Oral Bioavailability of Monoclonal Antibody. Pharmaceuti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_trastuzumab q_trastuzumab v1_trastuzumab v2_trastuzumab fab_trastuzumab kabs_trastuzumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.21 |  |
@@ -41,6 +43,8 @@ Verma A, Wu S, Shah DK. Oral Bioavailability of Monoclonal Antibody. Pharmaceuti
 | V2 | V2 | 41.18 |  |
 | F | Fab | 0.013 |  |
 | ka | kabs | 0.78 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trastuzumab/Trastuzumab_Verma2025_mouse/Trastuzumab_Verma2025_mouse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

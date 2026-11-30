@@ -33,11 +33,15 @@ Nikolic VN, Jankovic SM, Dimitrijevic ZM, Sokolovic MJ, Andric BR, Petrovic DS e
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_bisoprolol v_bisoprolol cl_bisoprolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F, l/h | CL/F | 0.12 | l/h |
 | Volume of distribution, l | V | 44.8 | l |
 | CLcr, l/h | CL | 6.33 | l/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bisoprolol/Bisoprolol_Nikolic2016_reference/Bisoprolol_Nikolic2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

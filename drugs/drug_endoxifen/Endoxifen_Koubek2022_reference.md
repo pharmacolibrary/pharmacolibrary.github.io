@@ -28,11 +28,15 @@ Koubek EJ, Ralya AT, Larson TR, McGovern RM, Buhrow SA, Covey JM et al. Populati
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_z_endoxifen v1_f_z_endoxifen v2_f_z_endoxifen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent total clearance | CL/F | 4.89 | L/h |
 | apparent central volume of distribution | V1/F | 323 | L |
 | apparent peripheral volume of distribution | V2/F | 39.7 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_endoxifen/Endoxifen_Koubek2022_reference/Endoxifen_Koubek2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

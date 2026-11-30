@@ -33,11 +33,15 @@ Walle N, Dings C, Zaher O, Doerr AA, Peters B, Laschke MW et al. Does a carboxam
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_cannabinoids v_f_cannabinoids q_cannabinoids"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cumyl-5F-P7AICACL/Fa [L/min/kg] | CL/F | 0.21 | L/min/kg |
 | Cumyl-5F-P7AICAVz/Fa [L/kg] | V/F | 23.0 | L/kg |
 | Cumyl-5F-P7AICACL/Fa [L/min/kg] | Q | 0.04 | L/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cannabinoids/Cannabinoids_Walle2025_reference/Cannabinoids_Walle2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

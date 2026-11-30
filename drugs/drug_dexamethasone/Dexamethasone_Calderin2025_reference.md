@@ -33,12 +33,16 @@ Calderin JM, Resendiz-Galvan JE, Abdelgawad N, Davis A, Stek C, Wiesner L et al.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_dexamethasone cl_f_dexamethasone kabs_dexamethasone tlag_dexamethasone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V/F | V/F | 26.6 | L |
 | CL/F | CL/F | 131 | L/h |
 | K a | kabs | 0.773 | day -1 |
 | t lag (h) | tlag | 0.29 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexamethasone/Dexamethasone_Calderin2025_reference/Dexamethasone_Calderin2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

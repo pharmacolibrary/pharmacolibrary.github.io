@@ -33,6 +33,8 @@ Idkaidek NM, Amidon GL, Smith DE, Najib NM, Hassan MM. Determination of the popu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k13_diclofenac kcomp_diclofenac ki0_diclofenac v_f_diclofenac tlag_diclofenac fab_diclofenac kabs_diclofenac"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | K 13 (h -1 ) | k13 | 0.437 | h -1 |  |
@@ -42,6 +44,8 @@ Idkaidek NM, Amidon GL, Smith DE, Najib NM, Hassan MM. Determination of the popu
 | Lag time 2 (h) | tlag | 1.91 | h | 37.12 (None% RSE) |
 | Fraction absorbed from depot 1 (A1) | Fab | 0.568 | 1.71×10 -9 |  |
 | k a (h À1 ) | kabs | 0.94 | h À1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diclofenac/Diclofenac_Idkaidek1998_enteric_coated/Diclofenac_Idkaidek1998_enteric_coated_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

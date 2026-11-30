@@ -32,12 +32,16 @@ Li X, Qu M, Li H, Li T. Plasma pharmacokinetics of the combination of potassium 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="c0_potassium tmax_potassium cmax_potassium kabs_potassium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C0(mmol/L) | C0 | 4.1 | mmol/L |
 | Tmax(h) | tmax | 1.0 | h |
 | Cmax(mmol/L) | Cmax | 4.9 | mmol/L |
 | Ka of KCl extended-release tablets alone | kabs | 0.1 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_potassium_chloride/PotassiumChloride_Li2025_literature_2_granules_50_meq/PotassiumChloride_Li2025_literature_2_granules_50_meq_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

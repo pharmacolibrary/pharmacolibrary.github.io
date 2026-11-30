@@ -31,6 +31,8 @@ Suleiman AA, Khatri A, Minocha M, Othman AA. Population Pharmacokinetics of the 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_risankizumab v1_risankizumab q_risankizumab v2_risankizumab kabs_risankizumab fe_risankizumab theta_q319_body_weight_power_risankizumab theta_q319_body_weight_power_risankizumab_2"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Clearance (CL; L/day) | CL | 0.30 | CL; L/day | 3 |
@@ -41,6 +43,8 @@ Suleiman AA, Khatri A, Minocha M, Othman AA. Population Pharmacokinetics of the 
 | Absolute SC bioavailability (F) | fe | 0.72 | F | 2 |
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 0.93 |  | 10 |
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 0.99 |  | 11 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_risankizumab/Risankizumab_Suleiman2019v2_reference/Risankizumab_Suleiman2019v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

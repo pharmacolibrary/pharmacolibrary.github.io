@@ -31,6 +31,8 @@ Khwarg J, Yang E, Park CS, Ji SC, Yu KS, Lee S. Effect of SLC22A1 polymorphism o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auclast_proguanil cmax_proguanil tmax_proguanil t1_2z_proguanil auclast_cycloguanil cmax_cycloguanil auc_ratio_proguanil tmax_cycloguanil t1_2z_cycloguanil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUClast (h*μg/L) | AUClast | 1143.06 | h*μg/L |
@@ -42,6 +44,8 @@ Khwarg J, Yang E, Park CS, Ji SC, Yu KS, Lee S. Effect of SLC22A1 polymorphism o
 | Metabolic ratio a | AUC ratio | 0.4 |  |
 | T max (h) | tmax | 6.00 | h |
 | t 1/2 (h) | t1/2z | 11.23 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_proguanil/Proguanil_Khwarg2024_cc/Proguanil_Khwarg2024_cc_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

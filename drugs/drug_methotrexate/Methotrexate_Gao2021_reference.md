@@ -33,6 +33,8 @@ Gao X, Qian XW, Zhu XH, Yu Y, Miao H, Meng JH et al. Population Pharmacokinetics
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_methotrexate v1_methotrexate q_methotrexate v2_methotrexate q2_methotrexate v3_methotrexate tlag_methotrexate"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/h) | CL | 6.9 | L/h | 2.5 | 17.5 (None% RSE) |
@@ -42,6 +44,8 @@ Gao X, Qian XW, Zhu XH, Yu Y, Miao H, Meng JH et al. Population Pharmacokinetics
 | Q2 (L/h) | Q2 | 0.217 | L/h | 8.7 |  |
 | VP2 (L) | V3 | 3.17 | L | 9.8 |  |
 | t lag,oral | tlag | 0.36 | hour |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Gao2021_reference/Methotrexate_Gao2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

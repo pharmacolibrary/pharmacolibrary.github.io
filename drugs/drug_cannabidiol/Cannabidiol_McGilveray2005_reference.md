@@ -27,10 +27,14 @@ McGilveray IJ. Pharmacokinetics of cannabinoids. Pain research & management 10 S
 <figure class="pk-models-diagram"><img src="drugs/drug_cannabidiol/Cannabidiol_McGilveray2005_reference/Cannabidiol_McGilveray2005_reference.svg" alt="Cannabidiol_McGilveray2005_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_cannabidiol v_f_cannabidiol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 0.2 | L/kg⋅h |
 | apparent volume of distribution | V/F | 10.0 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cannabidiol/Cannabidiol_McGilveray2005_reference/Cannabidiol_McGilveray2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

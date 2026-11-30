@@ -33,6 +33,8 @@ Dorantes A, Stavchansky S. Pharmacokinetic and metabolic disposition of p-chloro
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_p_chloro_m_xylenol mrt_p_chloro_m_xylenol vss_p_chloro_m_xylenol cl_p_chloro_m_xylenol fab_p_chloro_m_xylenol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life | t1/2z | 1.84 | hr |
@@ -40,6 +42,8 @@ Dorantes A, Stavchansky S. Pharmacokinetic and metabolic disposition of p-chloro
 | apparent volume of distribution at steady state | Vss | 22.4 | liters |
 | plasma clearance | CL | 14.6 | liters/hr |
 | bioavailability of PCMX | Fab | 21 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_chloroxylenol/Chloroxylenol_Dorantes1992_reference/Chloroxylenol_Dorantes1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

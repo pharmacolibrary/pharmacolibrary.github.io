@@ -31,10 +31,14 @@ Caldwell JE, Castagnoli KP, Canfell PC, Fahey MR, Lynam DP, Fisher DM et al. Pip
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_pipecuronium_and_pancuronium cl_pipecuronium_and_pancuronium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Pipecuronium Vss | Vss | 309 | ml kg-1 |
 | Pipecuronium Cl | CL | 2.4 | ml kg-1 min-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pipecuronium/Pipecuronium_Caldwell1988_reference/Pipecuronium_Caldwell1988_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

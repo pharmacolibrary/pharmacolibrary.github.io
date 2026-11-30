@@ -31,6 +31,8 @@ Hassan-Alin M, Andersson T, Niazi M, Röhss K. A pharmacokinetic study comparing
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_omeprazole cmax_omeprazole t1_2z_omeprazole cl_omeprazole v_omeprazole kabs_omeprazole tlag_omeprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC (µmol×h/l) | AUC | 5.79 | µmol×h/l |
@@ -40,6 +42,8 @@ Hassan-Alin M, Andersson T, Niazi M, Röhss K. A pharmacokinetic study comparing
 | volume of distribution (Vd) | V | 7.47 | L |
 | k 01 | kabs | 0.05 | min À1 |
 | lag time (ALAG1, h) | tlag | 0.26 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omeprazole/Omeprazole_HassanAlin2005_reference/Omeprazole_HassanAlin2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

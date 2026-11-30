@@ -29,6 +29,8 @@ Green MH, Ford JL, Green JB. A Compartmental Model Describing the Kinetics of β
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_betacarotene cl_betacarotene v_betacarotene kabs_betacarotene tlag_betacarotene"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean (range) β-carotene absorption (bioavailability) | Fab | 9.5 | % |
@@ -36,6 +38,8 @@ Green MH, Ford JL, Green JB. A Compartmental Model Describing the Kinetics of β
 | Vd (L/kg); IIV | V | 8.83 | L/kg |
 | KA (h-1); IIV | kabs | 1.3 | h-1 |
 | Absorption lag time (h) | tlag | 0.39 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_betacarotene/Betacarotene_Green2021_reference/Betacarotene_Green2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

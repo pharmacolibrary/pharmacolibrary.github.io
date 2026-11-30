@@ -30,6 +30,8 @@ Dogterom P, Riesenberg R, de Greef R, Dennie J, Johnson M, Pilla Reddy V et al. 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_asenapine v2_f_asenapine q_f_asenapine v3_f_asenapine kabs_asenapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl/F (L/h) | CL/F | 296 | L/h |
@@ -37,6 +39,8 @@ Dogterom P, Riesenberg R, de Greef R, Dennie J, Johnson M, Pilla Reddy V et al. 
 | Q/F (L/h) | Q/F | 120 | L/h |
 | V3/F (L)b | V3/F | 2490 | L |
 | KA (hours)b | kabs | 2.98 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

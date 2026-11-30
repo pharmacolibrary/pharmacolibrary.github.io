@@ -31,6 +31,8 @@ Hannam JA, Murto KT, Anderson BJ, Dembo G, Kharasch ED. Modeling adult COX-2 cer
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vnorm_f_celecoxib clnorm_f_celecoxib t1_2ka_celecoxib tlag_celecoxib cl_f_celecoxib v_f_celecoxib t1_2z_celecoxib"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Vstd/F (l˙70 kg−1) | Vnorm/F | 80.1 | l˙70 kg−1 | 41.9 | 0.268 (None% RSE) |
@@ -40,6 +42,8 @@ Hannam JA, Murto KT, Anderson BJ, Dembo G, Kharasch ED. Modeling adult COX-2 cer
 | CL/F | CL/F | 1 |  |  |  |
 | V/F | V/F | -0.660 |  |  | 1 (None% RSE) |
 | T1/2 keq (h) | t1/2z | 0.839 | h | 49.2 | 0.374 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_celecoxib/Celecoxib_Hannam2023_reference/Celecoxib_Hannam2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

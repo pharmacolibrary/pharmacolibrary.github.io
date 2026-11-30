@@ -33,12 +33,16 @@ Wasfi IA, Abdel Hadi AA, Elghazali M, Boni NS, Alkatheeri NA, Barezaig IM et al.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_tripelennamine clb_tripelennamine vss_tripelennamine v_tripelennamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal elimination half-lives | t1/2z | 2.39 | h |
 | total body clearances | CLb | 0.97 | L/h/kg |
 | volumes of distribution at steady state | Vss | 2.87 | L/kg |
 | volumes of the central compartment of the two compartment pharmacokinetic model | V | 1.75 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tripelennamine/Tripelennamine_Wasfi2000_reference/Tripelennamine_Wasfi2000_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

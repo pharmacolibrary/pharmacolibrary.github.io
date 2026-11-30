@@ -33,6 +33,8 @@ Tamai T, Hayato S, Hojo S, Suzuki T, Okusaka T, Ikeda K et al. Dose Finding of L
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_lenvatinib q_f_lenvatinib q2_f_lenvatinib v1_f_lenvatinib v2_f_lenvatinib v3_f_lenvatinib kabs_lenvatinib d1_lenvatinib theta_q319_body_weight_lenvatinib theta_q40_formulation_f1_capsule_vs_tablet_lenvatinib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Basal CL/F in L/h [ΘCL] | CL/F | 6.43 | L/h | 2.19 |
@@ -45,6 +47,8 @@ Tamai T, Hayato S, Hojo S, Suzuki T, Okusaka T, Ikeda K et al. Dose Finding of L
 | D1 (hours) | D1 | 1.06 | hours | 5.77 |
 | theta_q319_body_weight | theta_q319_body_weight | 0.708 |  | 6.58 |
 | theta_q40_formulation_f1_capsule_vs_tablet | theta_q40_formulation_f1_capsule_vs_tablet | 0.867 |  | 1.00 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lenvatinib/Lenvatinib_Tamai2017_final_final_model_population_mean_rse/Lenvatinib_Tamai2017_final_final_model_population_mean_rse_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

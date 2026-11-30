@@ -28,10 +28,14 @@ Liu W, Xu N, Li W, Mak WY, He T, Qin H et al. Pharmacokinetics and safety of rif
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tss_rifapentine cl_ratio_rifapentine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | plateau reached after | tss | 21 | days |
 | increasing clearance | CL_ratio | 70.4 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rifapentine/Rifapentine_Liu2025_reference/Rifapentine_Liu2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

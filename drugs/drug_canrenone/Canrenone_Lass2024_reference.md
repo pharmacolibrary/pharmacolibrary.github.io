@@ -31,6 +31,8 @@ Lass J, Leroux S, Kõrgvee LT, Varendi H, Kipper K, Takkis K et al. Pharmacokine
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_spironolactone v_f_spironolactone fm_spironolactone fm_canrenone cl_7_alpha_thiomethylspironolactone equation_variable_spironolactone clsp_f_spironolactone"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Ka | kabs | 17.5 | 1/h |  |
@@ -40,6 +42,8 @@ Lass J, Leroux S, Kõrgvee LT, Varendi H, Kipper K, Takkis K et al. Pharmacokine
 | CLTMS = Θ5 x (CW/4300) 0.75 | CL | 0.98 | L/h | 24 |
 | VTMS=VCAN | equation variable | 115 |  |  |
 | CLSP/F | CLSP/F | 51.1 | L/h | 22.6 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_canrenone/Canrenone_Lass2024_reference/Canrenone_Lass2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

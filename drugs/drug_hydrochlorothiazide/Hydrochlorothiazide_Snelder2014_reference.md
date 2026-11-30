@@ -33,11 +33,15 @@ Snelder N, Ploeger BA, Luttringer O, Rigel DF, Fu F, Beil M et al. Drug effects 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_hydrochlorothiazide v_hydrochlorothiazide kabs_hydrochlorothiazide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | BSL_CO_SHR | CL | 69.0 | mL min -1 |
 | V (derived from CL·t½/ln2) | V | 52.1422 | L |
 | Ka | kabs | 1.17 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Snelder2014_reference/Hydrochlorothiazide_Snelder2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

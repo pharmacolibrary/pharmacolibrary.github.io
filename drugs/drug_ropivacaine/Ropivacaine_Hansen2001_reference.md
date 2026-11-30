@@ -31,11 +31,15 @@ Hansen TG, Ilett KF, Reid C, Lim SI, Hackett LP, Bergesio R. Caudal ropivacaine 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ropivacaine v_ropivacaine kabs_ropivacaine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean clearance | CL | 0.31 | l.h(-1).kg(-1) |
 | volume of distribution | V | 2.12 | l/kg |
 | absorption rate constant | kabs | 1.61 | h(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ropivacaine/Ropivacaine_Hansen2001_reference/Ropivacaine_Hansen2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

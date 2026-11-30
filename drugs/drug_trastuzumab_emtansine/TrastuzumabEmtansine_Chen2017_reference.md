@@ -31,6 +31,8 @@ Chen SC, Kagedal M, Gao Y, Wang B, Harle-Yge ML, Girish S et al. Population phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_trastuzumab_emtansine v1_trastuzumab_emtansine q_trastuzumab_emtansine v2_trastuzumab_emtansine km_trastuzumab_emtansine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | linear clearance (CL) | CL | 0.79 | L/day |
@@ -38,6 +40,8 @@ Chen SC, Kagedal M, Gao Y, Wang B, Harle-Yge ML, Girish S et al. Population phar
 | distribution clearance (Q) | Q | 0.62 | L/day |
 | volume of distribution in the peripheral compartment (V p) | V2 | 1.49 | L |
 | KM | Km | 1.63 | μg/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trastuzumab_emtansine/TrastuzumabEmtansine_Chen2017_reference/TrastuzumabEmtansine_Chen2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

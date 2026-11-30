@@ -27,12 +27,16 @@ Fauchet F, Treluyer JM, Préta LH, Valade E, Pannier E, Urien S et al. Populatio
 <figure class="pk-models-diagram"><img src="drugs/drug_abacavir/Abacavir_Fauchet2014_reference/Abacavir_Fauchet2014_reference.svg" alt="Abacavir_Fauchet2014_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_abacavir cl_f_abacavir v_f_abacavir equation_variable_abacavir"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | K a (h Ϫ1 ) | kabs | 1.8 | h Ϫ1 |  |
 | CL/F (liter • h Ϫ1 ) | CL/F | 41.3 | L/h | 4.5 |
 | V/F (liters) | V/F | 119 | liters | 5.8 |
 | ABC | equation variable | 0.438 |  | 13.6 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abacavir/Abacavir_Fauchet2014_reference/Abacavir_Fauchet2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

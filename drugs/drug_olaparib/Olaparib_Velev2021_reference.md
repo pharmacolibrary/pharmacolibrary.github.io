@@ -33,6 +33,8 @@ Velev M, Puszkiel A, Blanchet B, de Percin S, Delanoy N, Medioni J et al. Associ
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_olaparib v1_olaparib v2_olaparib q_olaparib frel_olaparib kabs_olaparib d1_olaparib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L h−1) | CL | 3.60 | L h−1 |
@@ -42,6 +44,8 @@ Velev M, Puszkiel A, Blanchet B, de Percin S, Delanoy N, Medioni J et al. Associ
 | Frel capsule b | Frel | 0.282 | Mean Estimate from Zhou et al. |
 | ka (h−1) capsule | kabs | 0.247 | 1/h |
 | D1 (h) capsule | D1 | 0.901 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_olaparib/Olaparib_Velev2021_reference/Olaparib_Velev2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

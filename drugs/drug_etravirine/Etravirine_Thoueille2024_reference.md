@@ -31,11 +31,15 @@ Thoueille P, Delarive L, Cavassini M, Buclin T, Decosterd LA, Marzolini C et al.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_etravirine v_etravirine kabs_etravirine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 3.48 | L/h |
 | V | V | 75.2 | L |
 | k a | kabs | 1.9 | h À1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etravirine/Etravirine_Thoueille2024_reference/Etravirine_Thoueille2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

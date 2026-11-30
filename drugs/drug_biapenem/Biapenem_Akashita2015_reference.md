@@ -33,6 +33,8 @@ Akashita G, Hosaka Y, Noda T, Isoda K, Shimada T, Sawamoto K et al. PK/PD analys
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_biapenem k12_biapenem k21_biapenem kel_biapenem k13_biapenem cl_crrt_biapenem cl_biapenem kabs_biapenem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V 1 (L) | V | 13.46 | L |
@@ -43,6 +45,8 @@ Akashita G, Hosaka Y, Noda T, Isoda K, Shimada T, Sawamoto K et al. PK/PD analys
 | CLCHDF (L/hr) | CL_CRRT | 1.53 | L/hr |
 | CLnon-CHDF (L/hr) | CL | 4.86 | L/hr |
 | Ka (final) | kabs | 0.5 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_biapenem/Biapenem_Akashita2015_reference/Biapenem_Akashita2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -28,11 +28,15 @@ Barrett JS, Joshi AS, Chai M, Ludden TM, Fiske WD, Pieniaszek HJ. Population pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_efavirenz kabs_efavirenz tlag_efavirenz"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 2.65 | l/h |
 | absorption rate constant | kabs | 0.397 | h−1 |
 | absorption lag time | tlag | 0.825 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_efavirenz/Efavirenz_Barrett2002_reference/Efavirenz_Barrett2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

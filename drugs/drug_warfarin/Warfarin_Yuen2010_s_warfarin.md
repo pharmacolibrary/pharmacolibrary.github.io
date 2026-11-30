@@ -33,10 +33,14 @@ Yuen E, Gueorguieva I, Wise S, Soon D, Aarons L. Ethnic differences in the popul
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_warfarin equation_variable_s_warfarin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Parameter estimates / Estimate | equation variable | 0.276 |  |
 | Parameter estimates / Estimate | equation variable | 0.180 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_warfarin/Warfarin_Yuen2010_s_warfarin/Warfarin_Yuen2010_s_warfarin_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

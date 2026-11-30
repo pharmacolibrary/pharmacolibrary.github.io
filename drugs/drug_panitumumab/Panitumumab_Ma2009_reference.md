@@ -28,12 +28,16 @@ Ma P, Yang BB, Wang YM, Peterson M, Narayanan A, Sutjandra L et al. Population p
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_panitumumab v1_panitumumab v2_panitumumab km_panitumumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | linear clearance (CL) | CL | 0.273 | L/d |
 | central volume of distribution (V(1)) | V1 | 3.95 | L |
 | peripheral volume of distribution (V(2)) | V2 | 2.59 | L |
 | Michaelis-Menten constant (K(m)) | Km | 0.426 | mcg/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_panitumumab/Panitumumab_Ma2009_reference/Panitumumab_Ma2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

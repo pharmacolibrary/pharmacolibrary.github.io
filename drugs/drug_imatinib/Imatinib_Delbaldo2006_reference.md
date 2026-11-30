@@ -29,11 +29,15 @@ Delbaldo C, Chatelut E, Ré M, Deroussent A, Séronie-Vivien S, Jambu A et al. P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_imatinib clfm_cgp_74588 auc_ratio_imatinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 7.97 | L/h |
 | CLM/fm (L/h) | CLfm | 58.6 | L/h |
 | CGP 74588/imatinib area under the curve (AUC) ratio | AUC ratio | 0.25 | at steady state |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_imatinib/Imatinib_Delbaldo2006_reference/Imatinib_Delbaldo2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Zhao Y, Guo N, Zhu Y, Shang J, Chen J, Luo X et al. Population Pharmacokinetic M
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_venetoclax q_f_venetoclax v2_f_venetoclax v3_f_venetoclax v_f_venetoclax kabs_venetoclax"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/Day) | CL/F | 360 | L/Day |
@@ -41,6 +43,8 @@ Zhao Y, Guo N, Zhu Y, Shang J, Chen J, Luo X et al. Population Pharmacokinetic M
 | V3/F (L) | V3/F | 217 | L |
 | apparent volume of distribution (Vd/F) | V/F | 181.0 | L |
 | ka value | kabs | 0.16 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_venetoclax/Venetoclax_Zhao2024_gong_202316/Venetoclax_Zhao2024_gong_202316_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

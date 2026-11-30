@@ -31,12 +31,16 @@ Hellinga M, Algera MH, Olofsen E, van der Schrier R, Sarton E, van Velzen M et a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_carbon_dioxide v1_carbon_dioxide v2_carbon_dioxide q_carbon_dioxide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 76.0 | L/h |
 | volume of compartment 1 | V1 | 37.0 | L |
 | volume of compartment 2 | V2 | 411.0 | L |
 | intercompartmental clearance | Q | 510.0 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carbon_dioxide/CarbonDioxide_Hellinga2023_reference/CarbonDioxide_Hellinga2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

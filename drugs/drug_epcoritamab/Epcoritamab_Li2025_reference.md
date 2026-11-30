@@ -31,12 +31,16 @@ Li T, Gibiansky L, Parikh A, van der Linden M, Sanghavi K, Putnins M et al. Popu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_epcoritamab v_epcoritamab cl_f_epcoritamab t1_2z_epcoritamab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | median time to maximum concentration (tmax) after the first full dose | tmax | 4 | days |
 | geometric mean of the apparent total volume of distribution | V | 25.6 | L |
 | geometric mean of apparent total clearance | CL/F | 0.53 | L/day |
 | geometric mean of terminal half-life | t1/2z | 22 | days |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_epcoritamab/Epcoritamab_Li2025_reference/Epcoritamab_Li2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

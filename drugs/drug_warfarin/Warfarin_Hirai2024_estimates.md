@@ -29,6 +29,8 @@ Hirai T, Aoyama T, Tsuji Y, Itoh T, Matsumoto Y, Iwamoto T. Kinetic-pharmacodyna
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_warfarin kabs_warfarin mtt_warfarin egfr_on_edr50_warfarin v_warfarin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ke / h | kel | 0.0284 |  |
@@ -36,6 +38,8 @@ Hirai T, Aoyama T, Tsuji Y, Itoh T, Matsumoto Y, Iwamoto T. Kinetic-pharmacodyna
 | MTT1, h | MTT | 28.2 | h |
 | egfr_on_edr50 | egfr_on_edr50 | 0.118 |  |
 | Vd | V | 14.3 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_warfarin/Warfarin_Hirai2024_estimates/Warfarin_Hirai2024_estimates_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

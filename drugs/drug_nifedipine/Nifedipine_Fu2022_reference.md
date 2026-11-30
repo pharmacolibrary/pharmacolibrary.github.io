@@ -29,11 +29,15 @@ Fu C, Pei Q, Liang W, Yang B, Li W, Liu J et al. Population Pharmacokinetic Mode
 <figure class="pk-models-diagram"><img src="drugs/drug_nifedipine/Nifedipine_Fu2022_reference/Nifedipine_Fu2022_reference.svg" alt="Nifedipine_Fu2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v_nifedipine cl_nifedipine r1_nifedipine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | tvV(L) | V | 2330.24 | L | 2.41 | 45.644 (None% RSE) |
 | tvCL(L/h) | CL | 49.53 | L/h | 1.62 | 58.32 (None% RSE) |
 | tvK0(mg/h) | R1 | 4.13 | mg/h | 3.68 | 55.80 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nifedipine/Nifedipine_Fu2022_reference/Nifedipine_Fu2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

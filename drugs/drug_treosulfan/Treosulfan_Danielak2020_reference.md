@@ -33,6 +33,8 @@ Danielak D, Romański M, Kasprzyk A, Teżyk A, Główka F. Population pharmacoki
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_treosulfan v1_f_treosulfan cl_f_treosulfan v2_f_treosulfan cl_f_ebdm q_f_treosulfan k41_treosulfan v1_f_ebdm q2_f_treosulfan clint_treosulfan equation_variable_ebdm"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | k12 [1/h] | Q | 5.12 | 1/h | 17 |
@@ -46,6 +48,8 @@ Danielak D, Romański M, Kasprzyk A, Teżyk A, Główka F. Population pharmacoki
 | Q3/F [L/h/kg] | Q2/F | 0.0122 | L/h/kg | 10 |
 | BBB1 | CLint | 0.120 |  | 5 |
 | BBB2 | equation variable | 0.317 |  | 5 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_treosulfan/Treosulfan_Danielak2020_reference/Treosulfan_Danielak2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

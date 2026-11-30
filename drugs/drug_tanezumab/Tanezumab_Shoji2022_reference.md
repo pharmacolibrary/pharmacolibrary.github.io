@@ -28,6 +28,8 @@ Shoji S, Suzuki A, Gaitonde P, Cai CH, Marshall S. Population pharmacokinetics o
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tanezumab v1_tanezumab v2_tanezumab km_tanezumab cmax_tanezumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.133 | L d-1 |
@@ -35,6 +37,8 @@ Shoji S, Suzuki A, Gaitonde P, Cai CH, Marshall S. Population pharmacokinetics o
 | Vp | V2 | 1.77 | L |
 | KM | Km | 31.2 | μg L-1 |
 | Cmax | Cmax | 8.9 | days |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tanezumab/Tanezumab_Shoji2022_reference/Tanezumab_Shoji2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

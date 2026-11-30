@@ -31,12 +31,16 @@ Nie Y, Sun X, Cao R, Tang S, Zhou Q, Zhou M et al. Population Pharmacokinetic of
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sufentanil v1_sufentanil q_sufentanil v2_sufentanil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 176 | L/h |
 | V1 (L) | V1 | 519 | L |
 | CL2 (L/h) | Q | 0.0134 | L/h |
 | V2 (L) | V2 | 0.187 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sufentanil/Sufentanil_Nie2025_reference/Sufentanil_Nie2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

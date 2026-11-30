@@ -33,6 +33,8 @@ Büsker S, Jäger W, Poschner S, Mayr L, Al Jalali V, Gojo J et al. Pharmacokine
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_temozolomide cl_temozolomide v_temozolomide q_temozolomide ktr_temozolomide"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Kab (h−1) | kabs | 9.64 | h−1 | 13.33 |  |
@@ -40,6 +42,8 @@ Büsker S, Jäger W, Poschner S, Mayr L, Al Jalali V, Gojo J et al. Pharmacokine
 | Vcd (liter) | V | 10.5 | liter | 15.82 |  |
 | Qf (liter/h) | Q | 0.0327 | liter/h | 18.21 |  |
 | KTRg (h−1) | ktr | 0.983 | h−1 | 15.23 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_temozolomide/Temozolomide_Bsker2022_reference/Temozolomide_Bsker2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

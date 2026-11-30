@@ -27,12 +27,16 @@ Ber J, Wiczling P, Hołysz M, Klupczyńska A, Bartkowska-Śniatkowska A, Bieda K
 <figure class="pk-models-diagram"><img src="drugs/drug_dexmedetomidine/Dexmedetomidine_Ber2020_reference/Dexmedetomidine_Ber2020_reference.svg" alt="Dexmedetomidine_Ber2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v1_dexmedetomidine v2_dexmedetomidine cl_dexmedetomidine q_dexmedetomidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | central volume of distribution | V1 | 22.5 | L |
 | peripheral volume of distribution | V2 | 86.1 | L |
 | systemic clearance | CL | 34.7 | L/h |
 | distribution clearance | Q | 40.8 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexmedetomidine/Dexmedetomidine_Ber2020_reference/Dexmedetomidine_Ber2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

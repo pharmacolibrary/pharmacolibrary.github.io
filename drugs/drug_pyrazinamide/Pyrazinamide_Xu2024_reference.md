@@ -30,11 +30,15 @@ Xu AY, Velásquez GE, Zhang N, Chang VK, Phillips PPJ, Nahid P et al. Pyrazinami
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_pyrazinamide v_f_pyrazinamide mtt_pyrazinamide"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F, L/h | CL/F | 3.53 | L/h | 25.1 (None% RSE) |
 | Vc/F, L | V/F | 33.4 | L |  |
 | MTT, h | MTT | 1.31 | h | 95.8 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pyrazinamide/Pyrazinamide_Xu2024_reference/Pyrazinamide_Xu2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

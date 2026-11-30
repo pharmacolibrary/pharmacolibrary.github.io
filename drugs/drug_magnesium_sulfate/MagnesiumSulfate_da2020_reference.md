@@ -31,11 +31,15 @@ da Costa TX, Azeredo FJ, Ururahy MAG, da Silva Filho MA, Martins RR, Oliveira AG
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_magnesium_sulfate cl_magnesium_sulfate v2_magnesium_sulfate"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | V_pop | V | 13.3 | L | 0.112 |
 | CL_pop | CL | 1.38 | L/h | 0.0239 |
 | Beta_V_Weith_kg | V2 | 28 |  | 0.0187 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_magnesium_sulfate/MagnesiumSulfate_da2020_reference/MagnesiumSulfate_da2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ van der Laan LE, Garcia-Prats AJ, Schaaf HS, Winckler JL, Draper H, Norman J et 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ethionamide v1_ethionamide v2_ethionamide q_ethionamide kabs_ethionamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 10.8 | L/h |
@@ -38,6 +40,8 @@ van der Laan LE, Garcia-Prats AJ, Schaaf HS, Winckler JL, Draper H, Norman J et 
 | Vp (L) | V2 | 69.8 | L |
 | Q (L/h) | Q | 2.25 | L/h |
 | ka (1/h) | kabs | 1.07 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ethionamide/Ethionamide_van2021_reference/Ethionamide_van2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Axelsen LN, Kümmel A, Perez Ruixo JJ, Russu A. Population pharmacokinetics of s
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_selexipag v_f_selexipag kabs_selexipag"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 1.3 | L/h |
 | V/F | V/F | 38.9 | L |
 | ka | kabs | 1.5 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_selexipag/Selexipag_Axelsen2024_reference/Selexipag_Axelsen2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

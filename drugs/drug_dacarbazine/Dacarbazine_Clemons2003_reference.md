@@ -33,6 +33,8 @@ Clemons M, Ranson M, Margison JM, El Teraifi H, Griffiths A, Kelly J et al. Phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_5_azacytidine v1_5_azacytidine clm_f_5_azacytidine q_5_azacytidine q2_5_azacytidine t1_2_5_azacytidine t1_2_5_azacytidine_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC (hr · μg/ml) | AUC | 32.3 | hr · μg/ml |
@@ -42,6 +44,8 @@ Clemons M, Ranson M, Margison JM, El Teraifi H, Griffiths A, Kelly J et al. Phar
 | K21 | Q2 | 0.53 | hr-1 |
 | t1/2 α (hr) | t1/2α | 0.44 | hr |
 | t1/2 β (hr) | t1/2β | 1.9 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dacarbazine/Dacarbazine_Clemons2003_reference/Dacarbazine_Clemons2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

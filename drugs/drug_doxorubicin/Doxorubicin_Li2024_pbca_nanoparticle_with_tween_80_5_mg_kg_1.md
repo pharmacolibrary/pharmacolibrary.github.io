@@ -33,12 +33,16 @@ Li Z, Kovshova T, Malinovskaya J, Knoll J, Shanehsazzadeh S, Osipova N et al. Bl
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_doxorubicin ktr_doxorubicin t1_2z_doxorubicin v_doxorubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | kb_deg (h−1) | kel | 4.17 | h−1 |
 | kCellTraf (h−1) | ktr | 0.32 | h−1 |
 | t1/2 (h) | t1/2z | 4.57 | h |
 | V c [l] (%CV) | V | 0.0764 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Li2024_pbca_nanoparticle_with_tween_80_5_mg_kg_1/Doxorubicin_Li2024_pbca_nanoparticle_with_tween_80_5_mg_kg_1_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

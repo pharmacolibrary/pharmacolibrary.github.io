@@ -31,10 +31,14 @@ Wright DFB, Hishe HZ, Stocker SL, Dalbeth N, Horne A, Drake J et al. The develop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_allopurinol v_allopurinol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ CL (L/h) a | CL | 0.85 | L/h |
 | θ V (L) b | V | 59.3 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_allopurinol/Allopurinol_Wright2024_reference/Allopurinol_Wright2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

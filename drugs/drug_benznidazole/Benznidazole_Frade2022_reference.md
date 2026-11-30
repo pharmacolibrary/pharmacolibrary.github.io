@@ -33,11 +33,15 @@ Frade VP, Moreira CHV, Sabino EC, Bedor DCG, Ghilard FR, Oliveira CDL et al. Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_benznidazole v_benznidazole kabs_benznidazole"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L/h) | CL | 6.32 | L/h | 1.4 |
 | V (L) | V | 37.66 | L | 21.4 |
 | Ka (h-1) | kabs | 1.67 | h-1 | 2.0 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_benznidazole/Benznidazole_Frade2022_reference/Benznidazole_Frade2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

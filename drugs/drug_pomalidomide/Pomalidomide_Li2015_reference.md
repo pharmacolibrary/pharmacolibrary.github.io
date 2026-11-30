@@ -31,6 +31,8 @@ Li Y, Xu Y, Liu L, Wang X, Palmisano M, Zhou S. Population pharmacokinetics of p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_pomalidomide v2_f_pomalidomide v3_f_pomalidomide q_f_pomalidomide cl_f_pomalidomide tlag_pomalidomide cl_ratio_pomalidomide theta_v2_f_weight_pomalidomide theta_cl_f_sex_pomalidomide"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | ka, h−1 | kabs | 1.25 | h−1 |  |
@@ -42,6 +44,8 @@ Li Y, Xu Y, Liu L, Wang X, Palmisano M, Zhou S. Population pharmacokinetics of p
 | CL/FMM patient/HNP | CL_ratio | 0.913 |  |  |
 | theta_v2_f_weight | theta_v2_f_weight | 0.686 |  |  |
 | theta_cl_f_sex | theta_cl_f_sex | -0.234 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pomalidomide/Pomalidomide_Li2015_reference/Pomalidomide_Li2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

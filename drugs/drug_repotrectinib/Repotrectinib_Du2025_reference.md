@@ -31,6 +31,8 @@ Du S, Hu Z, Shen J, Hamuro L, Lam J, Lu M et al. A Novel Empirical Autoinduction
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_repotrectinib v1_repotrectinib v2_repotrectinib q_repotrectinib fab_repotrectinib frel_repotrectinib tlag_repotrectinib clqwt_body_weight_on_cl_and_q_repotrectinib equation_variable_repotrectinib theta_q49_fasted_ka_h_absorption_rate_constant_at_fasted_repotrectinib theta_q49_fed_ka_h_absorption_rate_constant_at_fed_repotrectinib theta_q49_fasted_kamodified_hour_absorption_rate_constant_at_modified_repotrectinib theta_q49_food_kaunknown_h_absorption_rate_constant_at_unknown_status_repotrectinib theta_q319_body_weight_repotrectinib theta_cl_age_repotrectinib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L/h); systemic clearance | CL | 7.1 | L/h | 4.5 |
@@ -48,6 +50,8 @@ Du S, Hu Z, Shen J, Hamuro L, Lam J, Lu M et al. A Novel Empirical Autoinduction
 | theta_q49_food_kaunknown_h_absorption_rate_constant_at_unknown_status | theta_q49_food_kaunknown_h_absorption_rate_constant_at_unknown_status | 0.193 |  | 3.6 |
 | theta_q319_body_weight | theta_q319_body_weight | 0.962 |  | 5.4 |
 | theta_cl_age | theta_cl_age | -0.292 |  | 9.2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_repotrectinib/Repotrectinib_Du2025_reference/Repotrectinib_Du2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

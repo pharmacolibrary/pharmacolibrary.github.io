@@ -30,6 +30,8 @@ Morcos PN, Moss J, Austin R, Hiemeyer F, Zinzani PL, Beckert V et al. Copanlisib
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_copanlisib v1_copanlisib q_copanlisib v2_copanlisib q3_copanlisib v3_copanlisib equation_variable_copanlisib cl_f_copanlisib"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CLpop | CL | 22.2 | L/h | 3.18 | 0.124 (6.07% RSE) |
@@ -40,6 +42,8 @@ Morcos PN, Moss J, Austin R, Hiemeyer F, Zinzani PL, Beckert V et al. Copanlisib
 | V3 | V3 | 522 | L | 4.26 |  |
 | ΘRIFCL | equation variable | 1.91 | THETA | 3.56 |  |
 | ΘJAPCL | CL/F | -0.204 | THETA | 29.3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_copanlisib/Copanlisib_Morcos2023_reference/Copanlisib_Morcos2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

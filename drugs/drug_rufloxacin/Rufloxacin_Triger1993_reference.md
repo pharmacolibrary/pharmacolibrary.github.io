@@ -29,6 +29,8 @@ Triger DR, Granai F, Woodcock J, Wise R, Imbimbo BP. Multiple-dose pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_rufloxacin t1_2z_rufloxacin auc_rufloxacin clr_rufloxacin clnr_rufloxacin equation_variable_rufloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | plasma clearance (41 +/- 4 ml/min, mean +/- S.E.M.) | CL | 41 | ml/min |
@@ -37,6 +39,8 @@ Triger DR, Granai F, Woodcock J, Wise R, Imbimbo BP. Multiple-dose pharmacokinet
 | renal clearance (18 +/- 2 ml/min) | CLR | 18 | ml/min |
 | nonrenal clearance (22 ml/min in cirrhotic patients | CLNR | 22 | ml/min |
 | r (0.681) | equation variable | 0.681 | S.E.M. |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rufloxacin/Rufloxacin_Triger1993_reference/Rufloxacin_Triger1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

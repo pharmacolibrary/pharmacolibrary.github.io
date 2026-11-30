@@ -28,10 +28,14 @@ Neale MG, Brown K, Foulds RA, Lal S, Morris DA, Thomas D. The pharmacokinetics o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nedocromil_sodium t1_2z_nedocromil_sodium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 10.2 | ml min-1 kg-1 |
 | half-life | t1/2z | 2 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nedocromil/Nedocromil_Neale1987_reference/Nedocromil_Neale1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

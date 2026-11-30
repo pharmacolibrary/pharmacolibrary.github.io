@@ -31,10 +31,14 @@ Yoo SD, Rurak DW, Taylor SM, Axelson JE. Transplacental and nonplacental clearan
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fu_diphenhydramine cl_diphenhydramine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | free fraction of diphenhydramine determined in the fetus | fu | 0.277 |  |
 | total fetal clearance | CL | 472.7 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diphenhydramine/Diphenhydramine_Yoo1993_reference/Diphenhydramine_Yoo1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

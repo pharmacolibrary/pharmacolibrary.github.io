@@ -35,6 +35,8 @@ de Kock M, Tarning J, Workman L, Allen EN, Tekete MM, Djimde AA et al. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_sulfadoxine cl_f_sulfadoxine v_f_sulfadoxine kabs_sulfadoxine theta_fab_category_sulfadoxine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | F | Fab | 1 |  | 38.4 (None% RSE) |
@@ -42,6 +44,8 @@ de Kock M, Tarning J, Workman L, Allen EN, Tekete MM, Djimde AA et al. Populatio
 | V/F (liters)b | V/F | 5.29 | L |  |
 | ka (/h) | kabs | 0.521 | /h | 126 (None% RSE) |
 | theta_fab_category | theta_fab_category | -15.3 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulfadoxine/Sulfadoxine_de2018_reference/Sulfadoxine_de2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

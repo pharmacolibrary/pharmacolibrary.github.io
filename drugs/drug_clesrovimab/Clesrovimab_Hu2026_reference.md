@@ -30,6 +30,8 @@ Hu Z, Hellmann F, Zang X, Plock N, Parmar K, Railkar RA et al. Population Pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_clesrovimab q_f_clesrovimab v1_f_clesrovimab v2_f_clesrovimab kabs_clesrovimab cl_clesrovimab equation_variable_clesrovimab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F, L/daya | CL/F | 0.0197 | L/day | 21.3 | 14.4 (2.58% RSE) |
@@ -39,6 +41,8 @@ Hu Z, Hellmann F, Zang X, Plock N, Parmar K, Railkar RA et al. Population Pharma
 | K a, 1/day | kabs | 0.286 | 1/day | 3.13 |  |
 | β CL a | CL | 0.579 |  | 20.5 |  |
 | T50CL, monthsa | equation variable | 20.3 |  | 21.1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clesrovimab/Clesrovimab_Hu2026_reference/Clesrovimab_Hu2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

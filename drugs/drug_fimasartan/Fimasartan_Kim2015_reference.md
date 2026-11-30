@@ -33,12 +33,16 @@ Kim TH, Shin S, Landersdorfer CB, Chi YH, Paik SH, Myung J et al. Population Pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fimasartan v1_fimasartan v2_fimasartan q_fimasartan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | the associated clearance was over | CL | 500 | L/h |
 | Volume of distribution of central compartment | V1 | 22.0 | L |
 | Volume of distribution of shallow peripheral compartment | V2 | 25.2 | L |
 | Distribution clearance from central to liver compartment | Q | 60.2 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fimasartan/Fimasartan_Kim2015_reference/Fimasartan_Kim2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

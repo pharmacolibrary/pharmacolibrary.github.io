@@ -31,6 +31,8 @@ Tilstone WJ, Fine A. Furosemide kinetics in renal failure. Clinical pharmacology
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_furosemide v1_furosemide v2_furosemide t1_2z_furosemide fab_furosemide q_furosemide kabs_furosemide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total body clearance of furosemide | CL | 1.53 | ml/min/kg |
@@ -40,6 +42,8 @@ Tilstone WJ, Fine A. Furosemide kinetics in renal failure. Clinical pharmacology
 | bioavailability of 500-mg tablets of furosemide | Fab | 43.4 | % |
 | Q | Q | 0.63 | L/h |
 | Ka (h−1) | kabs | 4.51 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_furosemide/Furosemide_Tilstone1978_reference/Furosemide_Tilstone1978_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

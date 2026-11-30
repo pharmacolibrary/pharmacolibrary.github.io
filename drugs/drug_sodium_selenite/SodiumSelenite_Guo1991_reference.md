@@ -29,6 +29,8 @@ Guo JA, Wang XY, Dai LM. [Pharmacokinetics of sodium selenite in human body at d
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_selenium t1_2ka_selenium auc_selenium cl_selenium v_selenium equation_variable_selenium aumc_selenium mrt_selenium t1_2z_selenium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T1/2g | t1/2γ | 1.8 | h |
@@ -40,6 +42,8 @@ Guo JA, Wang XY, Dai LM. [Pharmacokinetics of sodium selenite in human body at d
 | AUMC (S1) | AUMC | 130 | S1 |
 | MRT | MRT | 55 | h |
 | T1/2 | t1/2z | 3.4 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_selenite/SodiumSelenite_Guo1991_reference/SodiumSelenite_Guo1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

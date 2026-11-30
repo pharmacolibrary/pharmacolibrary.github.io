@@ -35,6 +35,8 @@ Bustinduy AL, Waterhouse D, de Sousa-Figueiredo JC, Roberts SA, Atuhaire A, Van 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_praziquantel_racemate_r_pzq_plus_s_pzq cl_f_praziquantel_racemate_r_pzq_plus_s_pzq v_f_praziquantel_racemate_r_pzq_plus_s_pzq k12_praziquantel_racemate_r_pzq_plus_s_pzq k21_praziquantel_racemate_r_pzq_plus_s_pzq tlag_praziquantel_racemate_r_pzq_plus_s_pzq"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (h−1) | kabs | 14.89 | h−1 |
@@ -43,6 +45,8 @@ Bustinduy AL, Waterhouse D, de Sousa-Figueiredo JC, Roberts SA, Atuhaire A, Van 
 | Kcp (h−1) | k12 | 25.90 | h−1 |
 | Kpc (h−1) | k21 | 33.30 | h−1 |
 | Tlag (h) | tlag | 1.94 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_arpraziquantel/Arpraziquantel_Bustinduy2016_mean/Arpraziquantel_Bustinduy2016_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Kawakatsu S, Nikanjam M, Lin M, Le S, Saunders I, Kuo DJ et al. Population pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_methotrexate v1_methotrexate v2_methotrexate equation_variable_methotrexate theta_q319_gfr_methotrexate q_methotrexate tlag_methotrexate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ₁ (CL) | CL | 12.0 | CL |
@@ -40,6 +42,8 @@ Kawakatsu S, Nikanjam M, Lin M, Le S, Saunders I, Kuo DJ et al. Population pharm
 | theta_q319_gfr | theta_q319_gfr | 0.48 |  |
 | Q | Q | 0.178 | L/h |
 | t lag,oral | tlag | 0.36 | hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Kawakatsu2019_reference/Methotrexate_Kawakatsu2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

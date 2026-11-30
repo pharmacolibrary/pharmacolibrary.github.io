@@ -28,11 +28,15 @@ Ferry N, Cuisinaud G, Cochat P, Pozet N, Zech PY, Sassard J. Influence of renal 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_zimeldine cl_norzimelidine auct_zimeldine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | renal clearance ... Z | CLR | 15.7 | ml/min |
 | renal clearance ... NZ | CL | 33.0 | ml/min |
 | AUC0-144 | AUCt | 17.3 | mumol X l-1 X h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zimeldine/Zimeldine_Ferry1985_reference/Zimeldine_Ferry1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

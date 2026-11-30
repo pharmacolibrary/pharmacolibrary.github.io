@@ -31,10 +31,14 @@ Yoon S, Jeong S, Jung E, Kim KS, Jeon I, Lee Y et al. Effect of CYP3A4 metabolis
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_zolpidem v_f_zolpidem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L h−1) Male (n = 15) | CL/F | 21.4 | L h−1 |
 | Vd/F (L) Male (n = 15) | V/F | 80.3 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zolpidem/Zolpidem_Yoon2021_reference/Zolpidem_Yoon2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

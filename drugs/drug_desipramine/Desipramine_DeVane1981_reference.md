@@ -30,6 +30,8 @@ DeVane CL, Savett M, Jusko WJ. Desipramine and 2-hydroxy-desipramine pharmacokin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_desipramine t1_2ka_desipramine cl_desipramine vnorm_desipramine t1_2z_desipramine auc_desipramine ct_desipramine auct_desipramine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cp m~x [ng/ml] | Cmax | 11.5 | ng/ml |
@@ -40,6 +42,8 @@ DeVane CL, Savett M, Jusko WJ. Desipramine and 2-hydroxy-desipramine pharmacokin
 | AUC [h . ng/ml] 259 | AUC | 487 |  |
 | Cp m~ [ng/ml] | Ct | 11.8 | ng/ml |
 | AUC [h -ng/ml] 243 | AUCt | 391 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_desipramine/Desipramine_DeVane1981_reference/Desipramine_DeVane1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

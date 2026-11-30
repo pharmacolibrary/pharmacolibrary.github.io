@@ -29,6 +29,8 @@ Ekhart C, Rodenhuis S, Schellens JH, Beijnen JH, Huitema AD. Carboplatin dosing 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_carboplatin cl_carboplatin v_carboplatin kabs_carboplatin tlag_carboplatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ABW | equation variable | 18.7 |  |
@@ -36,6 +38,8 @@ Ekhart C, Rodenhuis S, Schellens JH, Beijnen JH, Huitema AD. Carboplatin dosing 
 | volume of distribution | V | 3.93 | L/kg |
 | Ka | kabs | 0.26 | 1/hr |
 | LAGT | tlag | 0.058 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carboplatin/Carboplatin_Ekhart2009_reference/Carboplatin_Ekhart2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

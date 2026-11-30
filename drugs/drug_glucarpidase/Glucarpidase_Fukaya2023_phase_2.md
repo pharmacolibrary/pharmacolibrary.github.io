@@ -32,10 +32,14 @@ Fukaya Y, Kimura T, Hamada Y, Yoshimura K, Hiraga H, Yuza Y et al. Development o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_methotrexate v_methotrexate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLCPG2 =tvCLCPG2 x BSAθ 1 | CL | 32.826 | L/h |
 | VCPG2 =tvVCPG2 x BSAθ 1 | V | 32.133 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glucarpidase/Glucarpidase_Fukaya2023_phase_2/Glucarpidase_Fukaya2023_phase_2_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Huh KY, Hwang S, Park SY, Lim HJ, Jin M, Oh J et al. Population Pharmacokinetic 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_sorafenib auclast_sorafenib t1_2z_sorafenib v_sorafenib cl_sorafenib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (μg/L) | Cmax | 4899.4 | μg/L |
@@ -40,6 +42,8 @@ Huh KY, Hwang S, Park SY, Lim HJ, Jin M, Oh J et al. Population Pharmacokinetic 
 | t1/2 (h) | t1/2z | 24.7 | h |
 | Volume of distribution (V) | V | 8.17 | L |
 | clearance (CL) in the central compartment | CL | 3.33 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sorafenib/Sorafenib_Huh2021_syo_1644_150_mg/Sorafenib_Huh2021_syo_1644_150_mg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

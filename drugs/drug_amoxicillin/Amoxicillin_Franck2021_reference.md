@@ -33,6 +33,8 @@ Franck S, Michelet R, Casilag F, Sirard JC, Wicha SG, Kloft C. A Model-Based Pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_amoxicillin tlag_amoxicillin v1_f_amoxicillin v2_f_amoxicillin q_f_amoxicillin cl_f_amoxicillin cl_ratio_amoxicillin kel_amoxicillin mtt_amoxicillin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | ka [h−1] | kabs | 5.04 | h−1 |  |
@@ -44,6 +46,8 @@ Franck S, Michelet R, Casilag F, Sirard JC, Wicha SG, Kloft C. A Model-Based Pha
 | kg [h−1] | CL_ratio | 0.477 | h−1 | 7.00 |
 | klag [h−1] | kel | 0.0595 | h−1 | 46.2 |
 | MTT [h] | MTT | 40.8 | h | 4.30 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Franck2021_reference/Amoxicillin_Franck2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

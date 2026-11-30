@@ -30,6 +30,8 @@ Dai HR, Yang Y, Wang CY, Chen YT, Cui YF, Li PJ et al. Trilaciclib dosage in Chi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_trilaciclib v1_trilaciclib v2_trilaciclib v3_trilaciclib q_trilaciclib q3_trilaciclib theta_v2_sex_trilaciclib"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 157 | L/h | 27.5 (None% RSE) |
@@ -39,6 +41,8 @@ Dai HR, Yang Y, Wang CY, Chen YT, Cui YF, Li PJ et al. Trilaciclib dosage in Chi
 | Q 2 (L/h) | Q | 134 | L/h |  |
 | Q 3 (L/h) | Q3 | 262 | L/h |  |
 | theta_v2_sex | theta_v2_sex | -0.159 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trilaciclib/Trilaciclib_Dai2024_reference/Trilaciclib_Dai2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

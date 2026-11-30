@@ -29,10 +29,14 @@ Eichelbaum M, Kroemer HK, Fromm MF. Impact of P450 genetic polymorphism on the f
 <figure class="pk-models-diagram"><img src="drugs/drug_sparteine/Sparteine_Eichelbaum1997_reference/Sparteine_Eichelbaum1997_reference.svg" alt="Sparteine_Eichelbaum1997_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_sparteine v_sparteine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Sparteine s.d. CL (ml / min) EM | CL | 7.2 | ml / min |
 | V (derived from CL·t½/ln2) | V | 1.4335 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sparteine/Sparteine_Eichelbaum1997_reference/Sparteine_Eichelbaum1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

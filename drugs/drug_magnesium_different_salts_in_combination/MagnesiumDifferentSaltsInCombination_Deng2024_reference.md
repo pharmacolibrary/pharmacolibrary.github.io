@@ -29,10 +29,14 @@ Deng J, Peng L, Wang Y, Li J, Tang L, Yu Y. Population pharmacokinetics and dose
 <figure class="pk-models-diagram"><img src="drugs/drug_magnesium_different_salts_in_combination/MagnesiumDifferentSaltsInCombination_Deng2024_reference/MagnesiumDifferentSaltsInCombination_Deng2024_reference.svg" alt="MagnesiumDifferentSaltsInCombination_Deng2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_magnesium_different_salts_in_combination v_magnesium_different_salts_in_combination"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | tvCL (L/h) | CL | 2.98 | L/h |
 | tvV(L) | V | 25.07 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_magnesium_different_salts_in_combination/MagnesiumDifferentSaltsInCombination_Deng2024_reference/MagnesiumDifferentSaltsInCombination_Deng2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

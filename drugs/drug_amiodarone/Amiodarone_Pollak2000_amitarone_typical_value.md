@@ -31,6 +31,8 @@ Pollak PT, Bouillon T, Shafer SL. Population pharmacokinetics of long-term oral 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_f_amiodarone cl_f_amiodarone q_f_amiodarone kel_amiodarone kabs_amiodarone"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | V₁/F | V1/F | 882 | L | 32.4 |
@@ -38,6 +40,8 @@ Pollak PT, Bouillon T, Shafer SL. Population pharmacokinetics of long-term oral 
 | CL₂/F | Q/F | 588 | L/d | 13.9 |
 | Elimination | kel | 55 | 1/d |  |
 | K a (h−1) | kabs | 0.82 | h−1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amiodarone/Amiodarone_Pollak2000_amitarone_typical_value/Amiodarone_Pollak2000_amitarone_typical_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,6 +29,8 @@ Priestley T, Chappa AK, Mould DR, Upton RN, Shusterman N, Passik S et al. Conver
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_buprenorphine v1_buprenorphine q_buprenorphine v2_buprenorphine q3_buprenorphine v3_buprenorphine equation_variable_buprenorphine fab_buprenorphine kabs_buprenorphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 30.5 |  |
@@ -40,6 +42,8 @@ Priestley T, Chappa AK, Mould DR, Upton RN, Shusterman N, Passik S et al. Conver
 | KBASE | equation variable | 0 |  |
 | FB | Fab | 0.426 |  |
 | KAB | kabs | 0.159 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_buprenorphine/Buprenorphine_Priestley2018_reference/Buprenorphine_Priestley2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

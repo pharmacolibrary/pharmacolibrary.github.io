@@ -31,6 +31,8 @@ Ter Avest M, Langemeijer SMC, van den Heuvel LPWJ, Baas LM, van de Kar NCAJ, Ter
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_classical_pathway_activity v1_classical_pathway_activity v2_classical_pathway_activity q_classical_pathway_activity vmax_classical_pathway_activity theta_q321_category_classical_pathway_activity"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Clearance (L/day) | CL | 0.163 | L/day | 6.1 | 0.155 (24.8% RSE) |
@@ -39,6 +41,8 @@ Ter Avest M, Langemeijer SMC, van den Heuvel LPWJ, Baas LM, van de Kar NCAJ, Ter
 | Q (L/day) | Q | 0.62 | L/day | 13.3 |  |
 | Maximum rate (Vmax) [mg/day] | Vmax | 25.6 | mg/day | 5.2 |  |
 | theta_q321_category | theta_q321_category | 13.5 |  | 37.4 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eculizumab/Eculizumab_Ter2025_reference/Eculizumab_Ter2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

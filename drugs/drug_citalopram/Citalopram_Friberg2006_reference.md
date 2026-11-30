@@ -31,6 +31,8 @@ Friberg LE, Isbister GK, Duffull SB. Pharmacokinetic-pharmacodynamic modelling o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_citalopram equation_variable_citalopram cl_citalopram v_f_citalopram kabs_citalopram v_citalopram"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | α | λ1 | 0.364 | 1/h |
@@ -39,6 +41,8 @@ Friberg LE, Isbister GK, Duffull SB. Pharmacokinetic-pharmacodynamic modelling o
 | apparent volume of distribution | V/F | 1280 | l |
 | absorption rate constant | kabs | 1.48 | h -1 |
 | volume of distribution | V | 52 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_citalopram/Citalopram_Friberg2006_reference/Citalopram_Friberg2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

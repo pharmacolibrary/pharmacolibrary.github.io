@@ -29,10 +29,14 @@ Lin CC, Yen JC, Wu YT, Lin LC, Tsai TH. Chemical analysis and transplacental tra
 <figure class="pk-models-diagram"><img src="drugs/drug_oseltamivir/Oseltamivir_Lin2012_reference/Oseltamivir_Lin2012_reference.svg" alt="Oseltamivir_Lin2012_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_oseltamivir v_oseltamivir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (L/min/kg) | CL | 0.16 | L/min/kg |
 | Vd (L/kg) | V | 27.0 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oseltamivir/Oseltamivir_Lin2012_reference/Oseltamivir_Lin2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

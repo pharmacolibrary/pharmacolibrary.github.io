@@ -30,12 +30,16 @@ Gibiansky E, Gibiansky L, Buchheit V, Frey N, Brewster M, Fingerle-Rowson G et a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cavg_obinutuzumab age_as_a_continuous_covariate_increase_of_1_y_obinutuzumab cl_obinutuzumab v2_obinutuzumab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Cmean (as a continuous covariate) | Cavg | -0.0027 | mg/L | 17.42 |
 | age_as_a_continuous_covariate_increase_of_1_y | age_as_a_continuous_covariate_increase_of_1_y | 0.05785 |  | 21.73 |
 | decay coefficient of time dependent clearance (kdes) | CL | 0.11 | day−1 |  |
 | peripheral volume of distribution (V2) | V2 | 1.23 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_obinutuzumab/Obinutuzumab_Gibiansky2019_reference/Obinutuzumab_Gibiansky2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

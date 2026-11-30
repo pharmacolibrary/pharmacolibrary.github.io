@@ -33,6 +33,8 @@ Kumar S, Srivastava AK, Dumka VK, Kumar N, Raina RK. Plasma pharmacokinetics and
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_ceftriaxone auc_ceftriaxone t1_2_ceftriaxone cl_ceftriaxone mrt_ceftriaxone kabs_ceftriaxone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vd(area) | V | 0.50 | L.kg(-1) |
@@ -41,6 +43,8 @@ Kumar S, Srivastava AK, Dumka VK, Kumar N, Raina RK. Plasma pharmacokinetics and
 | Cl(B) | CL | 0.30 | L.kg(-1).h(-1) |
 | MRT | MRT | 1.55 | h |
 | Ka (h−1)   1 0.55 | kabs | 1.0 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ceftriaxone/Ceftriaxone_Kumar2010_reference/Ceftriaxone_Kumar2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

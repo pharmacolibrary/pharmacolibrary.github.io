@@ -32,6 +32,8 @@ Cho A, Jeong HC, Kim M, Cho I, Na HJ, Ko KC et al. Development of Integrated Par
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auclast_alverine auc_alverine cl_alverine v_alverine t1_2z_alverine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUClast (μmol·h/L) | AUClast | 0.5660 | μmol·h/L |
@@ -39,6 +41,8 @@ Cho A, Jeong HC, Kim M, Cho I, Na HJ, Ko KC et al. Development of Integrated Par
 | CL (L/h/kg) | CL | 18.5030 | L/h/kg |
 | Vd (L/kg) | V | 34.6808 | L/kg |
 | t1/2 (h) | t1/2z | 1.2991 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alverine/Alverine_Cho2026_parent_alverine/Alverine_Cho2026_parent_alverine_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

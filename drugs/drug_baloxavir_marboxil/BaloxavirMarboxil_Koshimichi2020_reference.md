@@ -33,6 +33,8 @@ Koshimichi H, Retout S, Cosson V, Duval V, De Buck S, Tsuda Y et al. Population 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_baloxavir_acid v1_f_baloxavir_acid q_f_baloxavir_acid v2_f_baloxavir_acid q2_f_baloxavir_acid v3_f_baloxavir_acid kabs_baloxavir_acid tlag_baloxavir_acid theta_cl_f_wt_baloxavir_acid theta_v1_f_wt_baloxavir_acid theta_cl_f_race_baloxavir_acid theta_v1_f_race_baloxavir_acid theta_kabs_gender_baloxavir_acid"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (liters/h) | CLm/F | 10.4 | liters/h | 39.3 (None% RSE) |
@@ -48,6 +50,8 @@ Koshimichi H, Retout S, Cosson V, Duval V, De Buck S, Tsuda Y et al. Population 
 | theta_cl_f_race | theta_cl_f_race | 0.495 |  |  |
 | theta_v1_f_race | theta_v1_f_race | 0.523 |  |  |
 | theta_kabs_gender | theta_kabs_gender | 0.566 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_baloxavir_marboxil/BaloxavirMarboxil_Koshimichi2020_reference/BaloxavirMarboxil_Koshimichi2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

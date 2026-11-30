@@ -33,6 +33,8 @@ Eto T, Taoka T, Felices M, Pitrou C. Pharmacokinetics and safety of gadopiclenol
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_gadopiclenol auc_gadopiclenol auc_dose_gadopiclenol t1_2z_gadopiclenol v_gadopiclenol cl_gadopiclenol clr_gadopiclenol fe_gadopiclenol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (µg/mL) | Cmax | 992.0 | µg/mL |
@@ -43,6 +45,8 @@ Eto T, Taoka T, Felices M, Pitrou C. Pharmacokinetics and safety of gadopiclenol
 | Cl (L/h) | CL | 5.8 | L/h |
 | Clr (L/h) | CLR | 6.0 | L/h |
 | fe (%)* | fe | 103.5 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gadopiclenol/Gadopiclenol_Eto2025_0_1_mmol_kg/Gadopiclenol_Eto2025_0_1_mmol_kg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

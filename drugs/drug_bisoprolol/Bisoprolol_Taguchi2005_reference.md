@@ -31,12 +31,16 @@ Taguchi M, Nozawa T, Igawa A, Inoue H, Takesono C, Tahara K et al. Pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_bisoprolol q3_bisoprolol cl_f_bisoprolol v_f_bisoprolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | q 1 (l/h/kg) | Q | 0.0612 | l/h/kg |
 | q 3 | Q3 | 1.15 | L/h |
 | w CL/F (%) | CL/F | 22.0 |  |
 | w V/F (%) | V/F | 12.6 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bisoprolol/Bisoprolol_Taguchi2005_reference/Bisoprolol_Taguchi2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Morgan JL, Kogutt BK, Meek C, Stehel EK, McIntire DD, Sheffield JS et al. Pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_amlodipine tmax_amlodipine cmax_amlodipine t1_2z_amlodipine cl_amlodipine v_amlodipine kabs_amlodipine tlag_amlodipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC (hr*ng/mL) | AUC | 53.4 | hr*ng/mL |
@@ -43,6 +45,8 @@ Morgan JL, Kogutt BK, Meek C, Stehel EK, McIntire DD, Sheffield JS et al. Pharma
 | reported estimates of Vc | V | 13.8 | l |
 | ka (h−1) | kabs | 0.69 | h−1 |
 | ALAG (h) | tlag | 0.87 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amlodipine/Amlodipine_Morgan2018_reference/Amlodipine_Morgan2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

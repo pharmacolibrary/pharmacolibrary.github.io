@@ -33,6 +33,8 @@ Ieiri I, Nishimura C, Maeda K, Sasaki T, Kimura M, Chiyoda T et al. Pharmacokine
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k12_telmisartan cl_f_telmisartan v_f_telmisartan kcomp_telmisartan t1_2z_telmisartan tlag_telmisartan effectugt1a3_2a_for_cl_f_telmisartan effectugt1a3_4a_for_cl_f_telmisartan kabs_telmisartan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K12 (h−1) | k12 | 99.8 | h−1 |
@@ -44,6 +46,8 @@ Ieiri I, Nishimura C, Maeda K, Sasaki T, Kimura M, Chiyoda T et al. Pharmacokine
 | effectugt1a3_2a_for_cl_f | effectugt1a3_2a_for_cl_f | 2.19 |  |
 | effectugt1a3_4a_for_cl_f | effectugt1a3_4a_for_cl_f | 0.550 |  |
 | Ka | kabs | 4.53 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_telmisartan/Telmisartan_Ieiri2011_reference/Telmisartan_Ieiri2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

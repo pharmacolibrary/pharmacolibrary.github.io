@@ -28,10 +28,14 @@ Drugeon HB, Pannier M, Courtieu AL. [Pharmacokinetics of azlocillin in the burn 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_azlocillin clr_azlocillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t 1/2 beta | kel | 1.17 | h |
 | Renal clearances | CLR | 30.9 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azlocillin/Azlocillin_Drugeon1984_reference/Azlocillin_Drugeon1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

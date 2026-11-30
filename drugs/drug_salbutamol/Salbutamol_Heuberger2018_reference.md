@@ -33,6 +33,8 @@ Heuberger JAAC, van Dijkman SC, Cohen AF. Futility of current urine salbutamol d
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_salbutamol fg_salbutamol tlag_salbutamol cl_salbutamol cl_sulphated_salbutamol qb_salbutamol kabs_salbutamol clr_salbutamol v1_salbutamol v2_salbutamol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cardiac output (×weight 0.79 ) (l min −1 ) | Q | 0.166 | l min −1 |
@@ -45,6 +47,8 @@ Heuberger JAAC, van Dijkman SC, Cohen AF. Futility of current urine salbutamol d
 | Renal clearance salbutamol (L/h) | CLR | 17.5 | L/h |
 | Central volume salbutamol (L/kg) | V1 | 1.4 | L/kg |
 | Peripheral volume salbutamol (L/kg) | V2 | 4.8 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_salbutamol/Salbutamol_Heuberger2018_reference/Salbutamol_Heuberger2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

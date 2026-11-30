@@ -31,6 +31,8 @@ Wang B, Deng R, Hennig S, Badovinac Crnjevic T, Kaewphluk M, Kågedal M et al. P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="theta_q318_category_pertuzumab q_pertuzumab cl_pertuzumab v1_pertuzumab v2_pertuzumab kabs_pertuzumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | theta_q318_category | theta_q318_category | 31.0 |  |
@@ -39,6 +41,8 @@ Wang B, Deng R, Hennig S, Badovinac Crnjevic T, Kaewphluk M, Kågedal M et al. P
 | θ2 Vc, L | V1 | 2.77 | L |
 | θ4 Vp, L | V2 | 2.49 | L |
 | θ5 ka, d | kabs | 0.348 | d |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pertuzumab/Pertuzumab_Wang2021_reference/Pertuzumab_Wang2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

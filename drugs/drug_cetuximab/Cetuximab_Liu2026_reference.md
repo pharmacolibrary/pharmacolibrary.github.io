@@ -29,10 +29,14 @@ Liu T, Li Z, Wei G, Yang Y, Wang F, Wang Y et al. Advances in Therapeutic Drug M
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cetuximab v_cetuximab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | linezolid CL | CL | 101.28 | L/day |
 | volume of distribution (Vd) | V | 45.8 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cetuximab/Cetuximab_Liu2026_reference/Cetuximab_Liu2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

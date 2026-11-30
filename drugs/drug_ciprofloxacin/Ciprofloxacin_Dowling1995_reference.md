@@ -33,6 +33,8 @@ Dowling PM, Wilson RC, Tyler JW, Duran SH. Pharmacokinetics of ciprofloxacin in 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="a1_ciprofloxacin 1_ciprofloxacin t1_2_ciprofloxacin equation_variable_ciprofloxacin kel_ciprofloxacin t1_2_ciprofloxacin_2 auc_ciprofloxacin mrt_ciprofloxacin cl_ciprofloxacin v_ciprofloxacin auct_ciprofloxacin fab_ciprofloxacin kabs_ciprofloxacin tlag_ciprofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A | A1 | 4.31 | µg/mL |
@@ -49,6 +51,8 @@ Dowling PM, Wilson RC, Tyler JW, Duran SH. Pharmacokinetics of ciprofloxacin in 
 | F(%) | Fab | 6.80 | % |
 | Ka (h−1) | kabs | 1.0 | h−1 |
 | t LAG | tlag | 0.33 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Dowling1995_reference/Ciprofloxacin_Dowling1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

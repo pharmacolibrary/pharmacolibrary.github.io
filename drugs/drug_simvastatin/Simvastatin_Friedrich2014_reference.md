@@ -31,6 +31,8 @@ Friedrich S, Kastelein JJ, James D, Waterhouse T, Nissen SE, Nicholls SJ et al. 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_simvastatin v1_simvastatin v2_simvastatin q_f_simvastatin kabs_simvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Oral clearance (CL/F) (l/hour) | CL/F | 15.3 | l/hour |
@@ -38,6 +40,8 @@ Friedrich S, Kastelein JJ, James D, Waterhouse T, Nissen SE, Nicholls SJ et al. 
 | Peripheral volume of distribution (V3/F) (l) | V2 | 827.0 | l |
 | Intercompartmental clearance (Q/F) (l/hour) | Q/F | 9.79 | l/hour |
 | Rate of absorption (Ka) (hour -1 ) | kabs | 0.3 | hour -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_simvastatin/Simvastatin_Friedrich2014_reference/Simvastatin_Friedrich2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

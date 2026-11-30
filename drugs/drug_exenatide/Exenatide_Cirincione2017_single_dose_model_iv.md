@@ -30,11 +30,15 @@ Cirincione B, Edwards J, Mager DE. Population Pharmacokinetics of an Extended-Re
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_exenatide fab_exenatide cl_exenatide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka (1/day) | kabs | 77.9 | 1/day |
 | f1 (%) | Fab | 83 | % |
 | CL | CL | 0.059 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_exenatide/Exenatide_Cirincione2017_single_dose_model_iv/Exenatide_Cirincione2017_single_dose_model_iv_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

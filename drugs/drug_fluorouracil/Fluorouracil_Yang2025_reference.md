@@ -31,10 +31,14 @@ Yang J, Yamada A, Shitara K, Xu RH, Ilson D, Lonardi S et al. Clinical Pharmacol
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fluorouracil v_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | population mean steady-state clearance (CL ss ) | CL | 0.0117 | L/h |
 | volume of distribution | V | 5.53 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Yang2025_reference/Fluorouracil_Yang2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

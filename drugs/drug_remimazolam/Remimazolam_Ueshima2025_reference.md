@@ -31,6 +31,8 @@ Ueshima S, Nagahara S, Nakaya K, Kawamura M, Hira D, Matsuura Y et al. Pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_remimazolam v2_remimazolam v3_remimazolam q_remimazolam q2_remimazolam cl_remimazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θV1 (L) | V1 | 6.38 | L |
@@ -39,6 +41,8 @@ Ueshima S, Nagahara S, Nakaya K, Kawamura M, Hira D, Matsuura Y et al. Pharmacok
 | θQ2 (L/min) | Q | 1.04 | L/min |
 | θQ3 (L/min) | Q2 | 0.19 | L/min |
 | θCL | θCL | 1.38 | L/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_remimazolam/Remimazolam_Ueshima2025_reference/Remimazolam_Ueshima2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

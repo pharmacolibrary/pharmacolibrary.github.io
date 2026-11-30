@@ -32,12 +32,16 @@ Shemesh CS, Agarwal P, Lu T, Lee C, Dere RC, Li X et al. Pharmacokinetics of pol
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_acmmae auc_acmmae t1_2z_acmmae vss_acmmae"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (ng/mL) | Cmax | 1800 | ng/mL |
 | AUCinf (ng day/mL) | AUC∞ | 4.87 | ng day/mL |
 | t1/2 (day) | t1/2z | 85.6 | day |
 | Vss (mL/kg) | Vss | 18.2 | mL/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_polatuzumab_vedotin/PolatuzumabVedotin_Shemesh2020_g_chp_pola_1_8_mg_kg/PolatuzumabVedotin_Shemesh2020_g_chp_pola_1_8_mg_kg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

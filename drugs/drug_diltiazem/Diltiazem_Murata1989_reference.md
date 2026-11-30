@@ -31,9 +31,13 @@ Murata K, Yamahara H, Kobayashi M, Noda K, Samejima M. Pharmacokinetics of an or
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_diltiazem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability of HER-SR compared with that of a conventional diltiazem preparation (HER) in dogs | Fab | 80 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diltiazem/Diltiazem_Murata1989_reference/Diltiazem_Murata1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

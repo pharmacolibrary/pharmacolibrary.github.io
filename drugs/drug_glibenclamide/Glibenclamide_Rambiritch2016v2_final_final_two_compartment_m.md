@@ -31,6 +31,8 @@ Rambiritch V, Naidoo P, Maharaj B, Pillai G. Population pharmacokinetic modeling
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_glibenclamide cl_f_glibenclamide v2_f_glibenclamide q_f_glibenclamide v3_f_glibenclamide"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Ka (1/h) | kabs | 0.53 | 1/h | 8.33 |
@@ -38,6 +40,8 @@ Rambiritch V, Naidoo P, Maharaj B, Pillai G. Population pharmacokinetic modeling
 | V2/f (L) | V2/F | 11.70 | L | 9.49 |
 | Q/f (L/h) | Q/F | 3.84 | L/h | 14.97 |
 | V3/f (L) | V3/F | 68.10 | L | 8.81 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glibenclamide/Glibenclamide_Rambiritch2016v2_final_final_two_compartment_m/Glibenclamide_Rambiritch2016v2_final_final_two_compartment_m_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

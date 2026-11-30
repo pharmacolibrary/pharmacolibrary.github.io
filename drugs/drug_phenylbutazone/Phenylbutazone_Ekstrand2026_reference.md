@@ -31,6 +31,8 @@ Ekstrand C, Michanek P, Hernlund E, Gehring R, Spjut K, Salomonsson M. Differenc
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_phenylbutazone v_f_phenylbutazone v2_f_phenylbutazone kabs_phenylbutazone tlag_phenylbutazone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl/F | CL/F | 35.41 | L/h/kg |
@@ -38,6 +40,8 @@ Ekstrand C, Michanek P, Hernlund E, Gehring R, Spjut K, Salomonsson M. Differenc
 | V2/F | V2/F | 13.53 | L/kg |
 | k a | kabs | 1.32 | 1/h |
 | t lag | tlag | 0.45 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_phenylbutazone/Phenylbutazone_Ekstrand2026_reference/Phenylbutazone_Ekstrand2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

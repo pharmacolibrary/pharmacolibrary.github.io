@@ -28,10 +28,14 @@ Yano I, Takayama A, Takano M, Inatani M, Tanihara H, Ogura Y et al. Pharmacokine
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_acetazolamide equation_variable_acetazolamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent oral volume of distribution | V/F | 0.231 | l x kg(-1) |
 | plasma concentration | equation variable | 4 | microg x ml(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_acetazolamide/Acetazolamide_Yano1998_reference/Acetazolamide_Yano1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

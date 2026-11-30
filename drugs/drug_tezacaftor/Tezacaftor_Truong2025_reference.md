@@ -31,12 +31,16 @@ Truong NH, Benaboud S, Bouazza N, Barboura M, Bardin E, Miralles M et al. Elexac
 <figure class="pk-models-diagram"><img src="drugs/drug_tezacaftor/Tezacaftor_Truong2025_reference/Tezacaftor_Truong2025_reference.svg" alt="Tezacaftor_Truong2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="tlag_tezacaftor kabs_tezacaftor cl_f_tezacaftor v_f_tezacaftor"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | T lag (h) | tlag | 0.70 | h |  |
 | K a (h−1) | kabs | 0.42 | h−1 |  |
 | CL/F (L/h/70 kg) | CL/F | 13.4 | L/h/70 kg | 3.9 |
 | V/F (L/70 kg) | V/F | 183 | L/70 kg | 9.9 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tezacaftor/Tezacaftor_Truong2025_reference/Tezacaftor_Truong2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

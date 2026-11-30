@@ -31,6 +31,8 @@ Yang H, Huang Z, Chen Y, Zhu Y, Cao G, Wang J et al. Pharmacokinetics, Safety an
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_omadacycline v2_omadacycline v3_omadacycline cl_omadacycline q_omadacycline cmax_omadacycline tmax_omadacycline auc_omadacycline auc_omadacycline_2 t1_2z_omadacycline css_omadacycline v_omadacycline auc_ratio_omadacycline fe_omadacycline clr_omadacycline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V 1 (L) | V1 | 17.2 | L |
@@ -48,6 +50,8 @@ Yang H, Huang Z, Chen Y, Zhu Y, Cao G, Wang J et al. Pharmacokinetics, Safety an
 | Rac (AUC) | AUC ratio | 1.51 | AUC |
 | Fe(%) | fe | 31.6 |  |
 | CLR (L/h) | CLR | 3.13 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omadacycline/Omadacycline_Yang2022_intravenous_administration/Omadacycline_Yang2022_intravenous_administration_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

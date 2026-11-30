@@ -31,6 +31,8 @@ Saleh S, Becker C, Frey R, Mück W. Population pharmacokinetics and the pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_riociguat cl_riociguat v_riociguat kabs_m1 cl_m1 v_m1"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | riociguat absorption rate constant | kabs | 2.17 | /h |
@@ -39,6 +41,8 @@ Saleh S, Becker C, Frey R, Mück W. Population pharmacokinetics and the pharmaco
 | M1 absorption rate constant | kabs | 0.258 | /h |
 | M1 clearance | CL | 3.16 | L/h |
 | M1 volume of distribution | V | 124 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_riociguat/Riociguat_Saleh2016_reference/Riociguat_Saleh2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

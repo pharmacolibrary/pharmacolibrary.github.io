@@ -30,9 +30,13 @@ Flasch H, Heniz N. Pharmacokinetics of dihydrodigitoxin in the cat. A comparison
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_digitoxin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution of DH-DGT | V | 0.241 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_digitoxin/Digitoxin_Flasch1979_reference/Digitoxin_Flasch1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

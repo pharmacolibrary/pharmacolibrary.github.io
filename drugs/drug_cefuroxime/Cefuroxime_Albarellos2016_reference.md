@@ -31,6 +31,8 @@ Albarellos GA, Montoya L, Lorenzini PM, Passini SM, Lupi MP, Landoni MF. Pharmac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_cefuroxime tmax_cefuroxime fab_cefuroxime fe_cefuroxime t1_2z_cefuroxime mrt_cefuroxime ct_cefuroxime cl_cefuroxime v_cefuroxime kabs_cefuroxime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (intramuscular) | Cmax | 22.99 | μg/mL |
@@ -43,6 +45,8 @@ Albarellos GA, Montoya L, Lorenzini PM, Passini SM, Lupi MP, Landoni MF. Pharmac
 | CL (L/h/kg) Mean (SD) 0.12 mg/kg | CL | 0.011 | L/h/kg |
 | Vz (L/kg) Mean (SD) 0.12 mg/kg | V | 0.065 | L/kg |
 | Ka (h−1) | kabs | 9.78 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefuroxime/Cefuroxime_Albarellos2016_reference/Cefuroxime_Albarellos2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

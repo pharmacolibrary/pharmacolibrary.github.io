@@ -31,12 +31,16 @@ Doki K, Homma M, Kuga K, Aonuma K, Kohda Y. CYP2D6 genotype affects age-related 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_flecainide kabs_flecainide v_f_flecainide cl_f_flecainide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | y 1 | equation variable | 8.83 |  |
 | K a | kabs | 0.62 | /h |
 | V/F | V/F | 6.0 | l/kg |
 | interpatient variability in CL/F with the base model (no covariates) | CL/F | 31.4 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flecainide/Flecainide_Doki2012_reference/Flecainide_Doki2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

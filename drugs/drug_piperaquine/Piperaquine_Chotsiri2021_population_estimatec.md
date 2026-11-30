@@ -31,6 +31,8 @@ Chotsiri P, Gutman JR, Ahmed R, Poespoprodjo JR, Syafruddin D, Khairallah C et a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mtt_piperaquine cl_f_piperaquine v1_f_piperaquine q_f_piperaquine v2_f_piperaquine v3_f_piperaquine frel_piperaquine fab_piperaquine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | MTT (h) | MTT | 2.10 | h |  |
@@ -41,6 +43,8 @@ Chotsiri P, Gutman JR, Ahmed R, Poespoprodjo JR, Syafruddin D, Khairallah C et a
 | VP2/F (liters) | V3/F | 18800 | liters |  |
 | CFCAP-VEN | Frel | 2.62 |  |  |
 | F | Fab | 1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_piperaquine/Piperaquine_Chotsiri2021_population_estimatec/Piperaquine_Chotsiri2021_population_estimatec_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

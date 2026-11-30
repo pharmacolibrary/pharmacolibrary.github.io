@@ -31,11 +31,15 @@ Gapińska N, Wlaź P, Wyska E, Świerczek A, Kamiński K, Jakubiec M et al. Effe
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tetracaine v_f_tetracaine q_tetracaine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance (CL/F) | CL/F | 0.0778 | L/min/kg |
 | volume of distribution during the terminal phase (Vz/F) | V/F | 11.13 | L/kg |
 | flow rate | Q | 0.5 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tetracaine/Tetracaine_Gapiska2025_reference/Tetracaine_Gapiska2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

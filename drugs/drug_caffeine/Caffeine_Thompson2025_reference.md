@@ -31,10 +31,14 @@ Thompson EJ, Gonzalez D, Dumond J, Hornik CP, Kilborn A, Laughon MM et al. Popul
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_caffeine v_caffeine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | population clearance | CL | 0.445 | L/h/70 kg |
 | volume of distribution | V | 87.1 | L/70 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_caffeine/Caffeine_Thompson2025_reference/Caffeine_Thompson2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Askholt J, Nielsen-Kudsk F. Ibuprofen, pharmacokinetics and pharmacodynamics in 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_ibuprofen 2_ibuprofen t1_2_ibuprofen_2 equation_variable_ibuprofen kel_ibuprofen k12_ibuprofen k21_ibuprofen v1_ibuprofen v2_ibuprofen cl_ibuprofen kabs_ibuprofen tlag_ibuprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | α, min.-1 | t1/2α | 1.226 |  |
@@ -47,6 +49,8 @@ Askholt J, Nielsen-Kudsk F. Ibuprofen, pharmacokinetics and pharmacodynamics in 
 | Cl, ml.min.-1 | CL | 22.85 | ml/min |
 | absorption rate constant | kabs | 0.6562 | hour−1 |
 | T lag | tlag | 0.1 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibuprofen/Ibuprofen_Askholt1985_reference/Ibuprofen_Askholt1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

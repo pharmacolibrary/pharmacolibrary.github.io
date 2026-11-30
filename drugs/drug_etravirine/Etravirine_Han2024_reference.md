@@ -31,6 +31,8 @@ Han X, Sun J, Zhang Y, Jiang T, Zheng Q, Peng H et al. Population pharmacokineti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_etravirine v1_f_etravirine v2_f_etravirine q_f_etravirine q_etravirine tlag_etravirine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F, L/h | CL/F | 6.46 | L/h |
@@ -39,6 +41,8 @@ Han X, Sun J, Zhang Y, Jiang T, Zheng Q, Peng H et al. Population pharmacokineti
 | Q/F, L/h | Q/F | 17.6 | L/h |
 | *KA, L/h | Q | 0.0985 | L/h |
 | ALAG, h | tlag | 0.208 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etravirine/Etravirine_Han2024_reference/Etravirine_Han2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

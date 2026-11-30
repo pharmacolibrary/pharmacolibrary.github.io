@@ -31,6 +31,8 @@ Baldwin JR, Phillips BA, Overmyer SK, Hatfield NZ, Narang PK. Influence of the c
 <figure class="pk-models-diagram"><img src="drugs/drug_doxorubicin/Doxorubicin_Baldwin1992_dexrazoxane/Doxorubicin_Baldwin1992_dexrazoxane.svg" alt="Doxorubicin_Baldwin1992_dexrazoxane diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kel_doxorubicin t1_2z_doxorubicin cl_doxorubicin clr_doxorubicin v_doxorubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | λz (h-1) | kel | 0.0228 | h-1 |
@@ -38,6 +40,8 @@ Baldwin JR, Phillips BA, Overmyer SK, Hatfield NZ, Narang PK. Influence of the c
 | CLs (ml min-1 kg-1) | CL | 17.9 | ml/min/kg |
 | CLr (ml min-1 kg-1) | CLR | 1.66 | ml/min/kg |
 | Va, λz (l/kg) | V | 47.2 | l/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Baldwin1992_dexrazoxane/Doxorubicin_Baldwin1992_dexrazoxane_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

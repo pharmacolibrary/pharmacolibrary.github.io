@@ -31,6 +31,8 @@ Tatipalli M, Siripuram VK, Long T, Shuster D, Bernstein G, Martineau P et al. Mo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_spironolactone v1_spironolactone q_spironolactone v2_spironolactone kabs_spironolactone v1_canrenone cl_canrenone q_canrenone v2_canrenone tlag_spironolactone fm_canrenone clfm_canrenone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 629.00 | L/h |
@@ -45,6 +47,8 @@ Tatipalli M, Siripuram VK, Long T, Shuster D, Bernstein G, Martineau P et al. Mo
 | ALAG1 | tlag | 0.156 | h |
 | Fm | fm | 0.70 |  |
 | CLM1 | CLfm | 217.00 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_spironolactone/Spironolactone_Tatipalli2021_adults/Spironolactone_Tatipalli2021_adults_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

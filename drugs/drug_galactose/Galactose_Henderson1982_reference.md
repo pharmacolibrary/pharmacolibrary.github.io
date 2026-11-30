@@ -27,6 +27,8 @@ Henderson JM, Kutner MH, Bain RP. First-order clearance of plasma galactose: the
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tss_galactose cl_ratio_galactose clu_galactose cl_galactose clh_galactose"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | attain 95% of plasma steady state | tss | 80 | min |
@@ -34,6 +36,8 @@ Henderson JM, Kutner MH, Bain RP. First-order clearance of plasma galactose: the
 | Extrahepatic clearance ... in the urine | CLu | 2 | L/h |
 | Extrahepatic clearance ... by erythrocyte metabolism | CL | 2.3 | L/h |
 | overall mean clearance ... stable cirrhotics | CLH | 918 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_galactose/Galactose_Henderson1982_reference/Galactose_Henderson1982_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

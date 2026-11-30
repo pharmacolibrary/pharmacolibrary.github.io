@@ -35,6 +35,8 @@ Aarons L, Mandema JW, Danhof M. A population analysis of the pharmacokinetics an
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_midazolam vss_midazolam 1_midazolam 2_midazolam fe_midazolam kabs_midazolam equation_variable_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L · min-1 · kg-1) | CL | 0.068 | L · min-1 · kg-1 |
@@ -44,6 +46,8 @@ Aarons L, Mandema JW, Danhof M. A population analysis of the pharmacokinetics an
 | Fe | fe | 0.39 |  |
 | ka (min-1) | kabs | 0.073 | min-1 |
 | po | equation variable | 40 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Aarons1991_population_fita_estimate/Midazolam_Aarons1991_population_fita_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

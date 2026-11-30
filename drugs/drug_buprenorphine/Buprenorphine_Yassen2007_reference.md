@@ -31,6 +31,8 @@ Yassen A, Olofsen E, Romberg R, Sarton E, Teppema L, Danhof M et al. Mechanism-b
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kon_buprenorphine koff_buprenorphine kd_buprenorphine equation_variable_buprenorphine cl_buprenorphine v_buprenorphine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | k on (ml/ng/min) | kon | 0.246 | ml/ng/min | 26.4 |
@@ -39,6 +41,8 @@ Yassen A, Olofsen E, Romberg R, Sarton E, Teppema L, Danhof M et al. Mechanism-b
 | N | equation variable | 2.68 |  | 74.6 |
 | Mean clearance | CL | 3.5 | L/hr/kg |  |
 | mean volume of distribution | V | 2.8 | L/kg |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_buprenorphine/Buprenorphine_Yassen2007_reference/Buprenorphine_Yassen2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

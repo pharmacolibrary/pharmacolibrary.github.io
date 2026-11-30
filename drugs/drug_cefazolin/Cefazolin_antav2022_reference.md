@@ -31,6 +31,8 @@
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cefazolin v1_cefazolin v_cefazolin q_cefazolin v2_cefazolin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL_pop (L/h) | CL | 0.045 | L/h |
@@ -38,6 +40,8 @@
 | β_Vd1_BSA | V | 0.51 |  |
 | Q_pop (L/h) | Q | 0.28 | L/h |
 | Vd2_pop (L) | V2 | 22.07 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefazolin/Cefazolin_antav2022_reference/Cefazolin_antav2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

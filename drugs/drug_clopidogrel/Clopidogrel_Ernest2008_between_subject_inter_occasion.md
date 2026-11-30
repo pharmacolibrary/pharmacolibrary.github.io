@@ -33,6 +33,8 @@ Ernest CS, Small DS, Rohatagi S, Salazar DE, Wallentin L, Winters KJ et al. Popu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_platelet_aggregation tlag_prasugrel kfm_prasugrel_active_metabolite kabs_prasugrel_thiolactone kcomp_prasugrel_active_metabolite cl_f_prasugrel_active_metabolite v1_f_prasugrel_active_metabolite q_f_prasugrel_active_metabolite v2_f_prasugrel_active_metabolite"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MPA 0 (%) | AUC | 72.2 | % |
@@ -44,6 +46,8 @@ Ernest CS, Small DS, Rohatagi S, Salazar DE, Wallentin L, Winters KJ et al. Popu
 | V 2 /F (l) | V1/F | 66.4 | l |
 | CL 32 /F (l/h) | Q/F | 36.9 | l/h |
 | V 3 /F (l) | V2/F | 60.5 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clopidogrel/Clopidogrel_Ernest2008_between_subject_inter_occasion/Clopidogrel_Ernest2008_between_subject_inter_occasion_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

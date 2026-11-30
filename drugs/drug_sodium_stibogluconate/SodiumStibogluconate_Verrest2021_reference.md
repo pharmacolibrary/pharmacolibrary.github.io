@@ -31,11 +31,15 @@ Verrest L, Wasunna M, Kokwaro G, Aman R, Musa AM, Khalil EAG et al. Geographical
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sodium_stibogluconate v_sodium_stibogluconate kabs_sodium_stibogluconate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clpop (L/h) | CL | 4.38 | L/h |
 | Vd,pop (L) | V | 15.6 | L |
 | ka,pop (h–1) | kabs | 1.99 | h–1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_stibogluconate/SodiumStibogluconate_Verrest2021_reference/SodiumStibogluconate_Verrest2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

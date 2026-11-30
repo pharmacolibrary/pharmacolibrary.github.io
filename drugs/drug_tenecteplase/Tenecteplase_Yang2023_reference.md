@@ -30,11 +30,15 @@ Yang Y, Gu B, Xu XY. In Silico Study of Different Thrombolytic Agents for Fibrin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_urokinase kd_urokinase km_alteplase"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka | kabs | 0 |  |
 | Dissociation constant kd | KD | 0 |  |
 | KM | Km | 0.16 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tenecteplase/Tenecteplase_Yang2023_reference/Tenecteplase_Yang2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

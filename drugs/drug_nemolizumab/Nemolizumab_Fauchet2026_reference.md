@@ -33,6 +33,8 @@ Fauchet F, Largajolli A, Jauslin PM, Schindler E, Hamimed M, Kantasiripitak W et
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_nemolizumab v_f_nemolizumab kabs_nemolizumab tlag_nemolizumab theta_cl_f_albumin_nemolizumab theta_cl_f_crcl_nemolizumab theta_cl_f_ethnicity_nemolizumab theta_cl_f_race_nemolizumab theta_cl_f_sex_nemolizumab theta_q319_bodyweight_nemolizumab theta_v_f_albumin_nemolizumab theta_v_f_bodyweight_nemolizumab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/day) | CL/F | 0.263 | L/day | 1.3 | 0.109 (2.2% RSE) |
@@ -47,6 +49,8 @@ Fauchet F, Largajolli A, Jauslin PM, Schindler E, Hamimed M, Kantasiripitak W et
 | theta_q319_bodyweight | theta_q319_bodyweight | 0.662 |  | 6.0 |  |
 | theta_v_f_albumin | theta_v_f_albumin | -0.535 |  | 29.0 |  |
 | theta_v_f_bodyweight | theta_v_f_bodyweight | 0.802 |  | 5.3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nemolizumab/Nemolizumab_Fauchet2026_reference/Nemolizumab_Fauchet2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

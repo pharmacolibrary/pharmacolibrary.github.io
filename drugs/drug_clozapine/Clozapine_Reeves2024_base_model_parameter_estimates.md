@@ -29,6 +29,8 @@ Reeves S, Bertrand J, Obee SJ, Hunter S, Howard R, Flanagan RJ. A population pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_clozapine v1_f_clozapine equation_variable_clozapine cl_f_clozapine kfm_norclozapine cl_f_norclozapine c0_norclozapine cl_f_norclozapine_norclozapine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | ka (h⁻¹; fixed) | kabs | 0.69 | unit |  |
@@ -39,6 +41,8 @@ Reeves S, Bertrand J, Obee SJ, Hunter S, Howard R, Flanagan RJ. A population pha
 | β Weight_CL/  F_norclozapine | CL/F | 0.75 | unit |  |
 | α-intercept Norclozapine (mg L−1) | C0 | 0.02 | mg L−1 |  |
 | CL/F_norclozapine | CL/F_norclozapine | 12.1 | L h⁻¹ |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clozapine/Clozapine_Reeves2024_base_model_parameter_estimates/Clozapine_Reeves2024_base_model_parameter_estimates_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

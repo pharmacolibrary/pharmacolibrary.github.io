@@ -31,6 +31,8 @@ Pang Y, Khatri A, Suleiman AA, Othman AA. Clinical Pharmacokinetics and Pharmaco
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_risankizumab v2_risankizumab v_risankizumab cl_risankizumab kabs_risankizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution of the central (Vc) | V1 | 6.52 | L |
@@ -38,6 +40,8 @@ Pang Y, Khatri A, Suleiman AA, Othman AA. Clinical Pharmacokinetics and Pharmaco
 | steady-state volume of distribution (Vss) | V | 11.2 | L |
 | CL | CL | 0.19 | L/day |
 | ka | kabs | 0.908 | day−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_risankizumab/Risankizumab_Pang2020_reference/Risankizumab_Pang2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

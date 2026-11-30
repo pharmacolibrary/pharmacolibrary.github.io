@@ -28,6 +28,8 @@ Zapadniuk VI, Korkushko OV, Bezverkhaia IS, Belyĭ AA. [Age-related characterist
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_acetylsalicylic_acid cl_acetylsalicylic_acid v_acetylsalicylic_acid kabs_acetylsalicylic_acid tlag_acetylsalicylic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The half-life in elderly patients | t1/2z | 6.19 | hrs |
@@ -35,6 +37,8 @@ Zapadniuk VI, Korkushko OV, Bezverkhaia IS, Belyĭ AA. [Age-related characterist
 | VTFV | V | 2660.0 | L |
 | first-order absorption rate constant (ka) | kabs | 1.1 | h -1 |
 | Lag 0 (h) | tlag | 2.81 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Zapadniuk1987_reference/AcetylsalicylicAcid_Zapadniuk1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

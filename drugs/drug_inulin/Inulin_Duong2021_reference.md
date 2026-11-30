@@ -31,10 +31,14 @@ Duong A, Simard C, Wang YL, Williamson D, Marsot A. Aminoglycosides in the Inten
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_inulin v_inulin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (amikacin, median) | CL | 3.7 | L/h |
 | Vd (amikacin, median) | V | 34.9 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_inulin/Inulin_Duong2021_reference/Inulin_Duong2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

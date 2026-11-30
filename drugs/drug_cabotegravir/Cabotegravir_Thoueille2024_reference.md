@@ -31,6 +31,8 @@ Thoueille P, Saldanha SA, Schaller F, Choong E, Veuve F, Munting A et al. Popula
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_cabotegravir v_cabotegravir cl_cabotegravir bmi_cabotegravir bodyweight_cabotegravir"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | k a-oral (h -1 ) | kabs | 1.12 | h -1 | 37.7 (None% RSE) |
@@ -38,6 +40,8 @@ Thoueille P, Saldanha SA, Schaller F, Choong E, Veuve F, Munting A et al. Popula
 | CL (L/h) | CL | 0.201 | L/h | 25.6 (None% RSE) |
 | θ BMI | θ BMI | -0.999 |  |  |
 | θ Bodyweight | θ Bodyweight | 0.46 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cabotegravir/Cabotegravir_Thoueille2024_reference/Cabotegravir_Thoueille2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

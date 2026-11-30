@@ -28,11 +28,15 @@ Welling PG, Patel RB, Patel UR, Gillespie WR, Craig WA, Albert KS. Bioavailabili
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_tolazamide t1_2z_tolazamide frel_tolazamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean absorption half-time | t1/2ka | 1.0 | hr |
 | elimination half-life | t1/2z | 4.6 | hr |
 | mean cumulative relative fraction of dose absorbed | Frel | 1.0 | Formulations A |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolazamide/Tolazamide_Welling1982_reference/Tolazamide_Welling1982_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

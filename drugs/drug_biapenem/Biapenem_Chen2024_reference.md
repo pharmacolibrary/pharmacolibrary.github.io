@@ -31,11 +31,15 @@ Chen D, Wu X, Zhang H, Yao H, Jin L, Luo X et al. Population pharmacokinetics, d
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_biapenem cl_biapenem kabs_biapenem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ3 | equation variable | 3.75 |  |
 | mean CL of BPM in patients with sepsis | CL | 8.33 | L/h |
 | Ka (final) | kabs | 0.5 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_biapenem/Biapenem_Chen2024_reference/Biapenem_Chen2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

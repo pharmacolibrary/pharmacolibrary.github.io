@@ -31,6 +31,8 @@ Timmermann S, Hall A. Population pharmacokinetics of brodalumab in patients with
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_brodalumab v1_brodalumab cl_brodalumab vmax_brodalumab km_brodalumab q_brodalumab v2_brodalumab fab_brodalumab theta_q319_weight_power_brodalumab theta_q319_weight_power_brodalumab_2 theta_q319_weight_power_brodalumab_3"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Ka (d−1) | kabs | 0.300 | d−1 | 2.8 |
@@ -44,6 +46,8 @@ Timmermann S, Hall A. Population pharmacokinetics of brodalumab in patients with
 | theta_q319_weight_power | theta_q319_weight_power | 0.938 |  | 1.1 |
 | theta_q319_weight_power | theta_q319_weight_power | 0.767 |  | 1.02 |
 | theta_q319_weight_power | theta_q319_weight_power | 0.769 |  | 0.91 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brodalumab/Brodalumab_Timmermann2019_value_rse/Brodalumab_Timmermann2019_value_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

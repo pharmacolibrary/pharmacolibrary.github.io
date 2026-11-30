@@ -32,12 +32,16 @@ Green MH, Lopez-Teros V, Green JB, Lietz G, Kumordzie SM, Oxley A et al. Use of 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_retinol v2_retinol v3_retinol clm_f_retinol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | M(5) (μmol) | V1 | 3.362 | μmol |
 | M(6) (μmol) | V2 | 920.458 | μmol |
 | M(7) (μmol) | V3 | 52.6608 | μmol |
 | R(8,5) (μmol/d) | CLm/F | 0.651488 | μmol/d |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_retinol/Retinol_Green2024v2_reference/Retinol_Green2024v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,10 +32,14 @@ Shemesh CS, Agarwal P, Lu T, Lee C, Dere RC, Li X et al. Pharmacokinetics of pol
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_acmmae auclast_acmmae"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUCinf (ng day/mL) | AUC∞ | 15 | ng day/mL |
 | AUClast (ng day/mL) | AUClast | 20 | ng day/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_polatuzumab_vedotin/PolatuzumabVedotin_Shemesh2020_go29044_pola_r_chp_dlbcl/PolatuzumabVedotin_Shemesh2020_go29044_pola_r_chp_dlbcl_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,10 +29,14 @@ Park J, Kim CO, Jin BH, Yang S, Park MS, Hong T. Pharmacokinetic drug interactio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_atorvastatin v_atorvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL ss /F (L/h) | CL | 500.36 | L/h |
 | Vd ss /F (L) | V | 5456.98 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atorvastatin/Atorvastatin_Park2017_reference/Atorvastatin_Park2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

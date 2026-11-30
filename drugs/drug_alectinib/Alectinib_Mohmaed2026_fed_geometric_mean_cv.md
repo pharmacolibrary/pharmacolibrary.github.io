@@ -33,12 +33,16 @@ Mohmaed Ali MI, van der Heijden LT, Tibben M, Rosing H, Kalicharan R, Ruiter G e
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_2h6_alectinib auct_2h6_alectinib cl_f_2h6_alectinib v_f_2h6_alectinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max (pg/mL) | Cmax | 78.2 | pg/mL |
 | AUC0‐24h (pg*hour/mL) | AUCt | 980.8 | pg*hour/mL |
 | CL/F | CL/F | 84.2 | L/h |
 | VD/F | V/F | 776 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alectinib/Alectinib_Mohmaed2026_fed_geometric_mean_cv/Alectinib_Mohmaed2026_fed_geometric_mean_cv_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

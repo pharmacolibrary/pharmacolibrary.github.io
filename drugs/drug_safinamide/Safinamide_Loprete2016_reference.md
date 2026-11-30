@@ -30,12 +30,16 @@ Loprete L, Leuratti C, Cattaneo C, Thapar MM, Farrell C, Sardina M. Population p
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_safinamide v_f_safinamide kabs_safinamide fab_safinamide"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 3.59 | L/h | 2.67 |
 | Vd/F (L) | V/F | 120 | L | 4.38 |
 | KA (h−1) | kabs | 0.582 | h−1 | 21.6 |
 | F (STUD016) | Fab | 0.724 | STUD016 | 2.49 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_safinamide/Safinamide_Loprete2016_reference/Safinamide_Loprete2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

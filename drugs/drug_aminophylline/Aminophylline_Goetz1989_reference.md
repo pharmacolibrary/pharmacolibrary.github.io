@@ -35,12 +35,16 @@ Goetz TE, Munsiff IJ, McKiernan BC. Pharmacokinetic disposition of an immediate-
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_theophylline vm_norm_f_theophylline clm_norm_f_theophylline fab_theophylline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination rate constant (lambda z) | kel | 0.07 | h-1 |
 | apparent volume of distribution (Vz) | Vm,norm/F | 0.8 | l/kg |
 | clearance (Cl) | CLm,norm/F | 0.06 | l/kg/h |
 | Absolute bioavailability | Fab | 87 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aminophylline/Aminophylline_Goetz1989_reference/Aminophylline_Goetz1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

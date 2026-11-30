@@ -30,10 +30,14 @@ De Cassai A, Bonanno C, Padrini R, Geraldini F, Boscolo A, Navalesi P et al. Pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmin_lidocaine cmax_lidocaine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Min | Cmin | 1.83 |  |
 | Max | Cmax | 5.61 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lidocaine/Lidocaine_De2021_reference/Lidocaine_De2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

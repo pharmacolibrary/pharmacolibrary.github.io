@@ -32,6 +32,8 @@ Isla A, Alarcia-Lacalle A, Solinís MÁ, Del Pozo-Rodríguez A, Abajo Z, Cabero 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_fosfomycin v_f_fosfomycin q_f_fosfomycin vss_fosfomycin kabs_fosfomycin t1_2ka_fosfomycin tlag_fosfomycin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) = θCL*e(θCLCR*(CLCR-108)) | CL/F | 23.7 | L/h | 5 | 15.7 (27% RSE) |
@@ -41,6 +43,8 @@ Isla A, Alarcia-Lacalle A, Solinís MÁ, Del Pozo-Rodríguez A, Abajo Z, Cabero 
 | KA (capsules) = θKA1 | kabs | 0.15 | 1/h | 10 | 32.7 (18% RSE) |
 | KA (suspension) = θKA1x θKA2 | t1/2ka | 1.17 |  | 9 |  |
 | TLAG (capsules) = θTLAG1 | tlag | 0.84 | h | 2 | 4.8 (34% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fosfomycin/Fosfomycin_Isla2024_reference/Fosfomycin_Isla2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

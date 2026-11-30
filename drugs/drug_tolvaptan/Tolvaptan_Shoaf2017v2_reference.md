@@ -31,10 +31,14 @@ Shoaf SE, Chapman AB, Torres VE, Ouyang J, Czerwiec FS. Pharmacokinetics and Pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tolvaptan v_f_tolvaptan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F, mL/min/kg | CL/F | 3.78 | mL/min/kg |
 | V/F (derived from CL·t½/ln2) | V/F | 103.069 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolvaptan/Tolvaptan_Shoaf2017v2_reference/Tolvaptan_Shoaf2017v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

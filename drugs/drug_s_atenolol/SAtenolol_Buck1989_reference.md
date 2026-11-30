@@ -31,6 +31,8 @@ Buck ML, Wiest D, Gillette PC, Trippel D, Krull J, O'Neal W. Pharmacokinetics an
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_atenolol v_atenolol vss_atenolol t1_2_atenolol t1_2z_atenolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total body clearance | CL | 0.15 | L/hr/kg |
@@ -38,6 +40,8 @@ Buck ML, Wiest D, Gillette PC, Trippel D, Krull J, O'Neal W. Pharmacokinetics an
 | volume of distribution at steady state | Vss | 0.83 | L/kg |
 | distributive elimination half-life | t1/2α | 0.29 | hour |
 | terminal elimination half-life | t1/2z | 4.56 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_s_atenolol/SAtenolol_Buck1989_reference/SAtenolol_Buck1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

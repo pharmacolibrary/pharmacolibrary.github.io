@@ -33,12 +33,16 @@ Fratoni AJ, Mah JW, Nicolau DP, Kuti JL. Imipenem/cilastatin/relebactam pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_relebactam v_relebactam k12_relebactam k21_relebactam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 17.31 | L/h |
 | Vc | V | 16.15 | L |
 | k12 | k12 | 1.62 | h-1 |
 | k21 | k21 | 3.53 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_relebactam/Relebactam_Fratoni2022_reference/Relebactam_Fratoni2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

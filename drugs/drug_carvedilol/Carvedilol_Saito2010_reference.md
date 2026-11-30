@@ -33,10 +33,14 @@ Saito M, Kawana J, Ohno T, Hanada K, Kaneko M, Mihara K et al. Population pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_r_carvedilol_s_carvedilol cl_f_carvedilol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (l/h/kg) | CL/F | 1.29 | l/h/kg |
 | CL/F (l/h/kg) | CL/F | 1.40 | l/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carvedilol/Carvedilol_Saito2010_reference/Carvedilol_Saito2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

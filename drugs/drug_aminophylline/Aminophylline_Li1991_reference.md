@@ -33,12 +33,16 @@ Li JH, Yang SM, Deng ZH. The effects of atropine on pharmacokinetics of theophyl
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_theophylline kel_theophylline t1_2z_theophylline clm_norm_f_theophylline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | maximal serum concentration of theophylline | Cmax | 23.6 | mg/l |
 | K (elimination rate constant) | kel | 0.23 | /h |
 | t1/2 (half life) | t1/2z | 3.04 | h |
 | Cl (clearance) | CLm,norm/F | 0.26 | l/kg/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aminophylline/Aminophylline_Li1991_reference/Aminophylline_Li1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

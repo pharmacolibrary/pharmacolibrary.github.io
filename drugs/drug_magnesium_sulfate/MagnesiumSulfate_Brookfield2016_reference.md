@@ -31,10 +31,14 @@ Brookfield KF, Su F, Elkomy MH, Drover DR, Lyell DJ, Carvalho B. Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_magnesium css_magnesium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Magnesium clearance | CL | 3.98 | L/h |
 | Steady-state concentration of magnesium | Css | 7.2 | mg/dL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_magnesium_sulfate/MagnesiumSulfate_Brookfield2016_reference/MagnesiumSulfate_Brookfield2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

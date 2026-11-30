@@ -27,11 +27,15 @@ Aouri M, Barcelo C, Guidi M, Rotger M, Cavassini M, Hizrel C et al. Population P
 <figure class="pk-models-diagram"><img src="drugs/drug_rilpivirine/Rilpivirine_Aouri2017_reference/Rilpivirine_Aouri2017_reference.svg" alt="Rilpivirine_Aouri2017_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_rilpivirine v_rilpivirine mat_rilpivirine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | average RPV clearance (CL) | CL | 11.7 | liters/h |
 | average volume of distribution | V | 401 | liters |
 | mean absorption time | MAT | 4 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rilpivirine/Rilpivirine_Aouri2017_reference/Rilpivirine_Aouri2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Williams PE, Brown AN, Rajaguru S, Francis RJ, Bell AJ, Dewland PM. Pharmacokine
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_cilazaprilat tmax_cilazaprilat ct_cilazaprilat auct_cilazaprilat t1_2_cilazaprilat t1_2z_cilazaprilat cl_cilazapril v_cilazapril tlag_cilazapril"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Maximum conc. [ng/ml] | Cmax | 50.9 | ng/ml |
@@ -42,6 +44,8 @@ Williams PE, Brown AN, Rajaguru S, Francis RJ, Bell AJ, Dewland PM. Pharmacokine
 | Cilazaprilat 1 Chinese Single dose 28 2.5 mg | CL | 270.0 | mL/kg/h |
 | Vd | V | 8.7 | L |
 | Ego-onset ( h) | tlag | -1.6 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cilazapril/Cilazapril_Williams1990_eighth_dose/Cilazapril_Williams1990_eighth_dose_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

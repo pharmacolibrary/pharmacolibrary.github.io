@@ -35,11 +35,15 @@ Corum O, Marín P, Badillo E, Durna Corum D, Yuksel M, Oguz H et al. Pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_tolfenamic_acid v_tolfenamic_acid cl_tolfenamic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2ʎz (h) d | t1/2γ | 6.64 | h |
 | Volume of distribution at steady state (Vdss) | V | 0.67 | L/kg |
 | ClT (L/h/kg) | CL | 0.17 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolfenamic_acid/TolfenamicAcid_Corum2026_reference/TolfenamicAcid_Corum2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

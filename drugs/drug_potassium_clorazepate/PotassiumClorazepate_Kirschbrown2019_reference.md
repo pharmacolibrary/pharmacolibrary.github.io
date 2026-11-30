@@ -31,10 +31,14 @@ Kirschbrown WP, Wynne C, Kågedal M, Wada R, Li H, Wang B et al. Development of 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_potassium_clorazepate v1_potassium_clorazepate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance rate | CL | 0.176 | L/d |
 | volume of distribution of the central compartment | V1 | 3.73 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_potassium_clorazepate/PotassiumClorazepate_Kirschbrown2019_reference/PotassiumClorazepate_Kirschbrown2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

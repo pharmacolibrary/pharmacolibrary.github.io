@@ -31,11 +31,15 @@ Yu R, Toutain PL, Ekstrand C, Jusko WJ. Meta-Analysis and Physiologically-Based 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clu_dexamethasone v_dexamethasone kabs_dexamethasone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V u | CLu | 494.0 | mL/h |
 | V SF | V | 16.9 | mL |
 | k a | kabs | 2.95 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexamethasone/Dexamethasone_Yu2026_reference/Dexamethasone_Yu2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

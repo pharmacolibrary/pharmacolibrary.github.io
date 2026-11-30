@@ -31,6 +31,8 @@ Qi Y, Mould DR, Zhou H, Merilainen M, Musson DG. A prospective population pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_sapropterin v_f_sapropterin t1_2ka_sapropterin tlag_sapropterin c0_sapropterin theta_cl_f_weight_sapropterin theta_v1_f_weight_sapropterin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 2710 | L/h | 9.8 |
@@ -40,6 +42,8 @@ Qi Y, Mould DR, Zhou H, Merilainen M, Musson DG. A prospective population pharma
 | C0 (μg/L) | C0 | 16.6 | μg/L | 4.1 |
 | theta_cl_f_weight | theta_cl_f_weight | 0.864 |  | 7.3 |
 | theta_v1_f_weight | theta_v1_f_weight | 0.644 |  | 18.9 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sapropterin/Sapropterin_Qi2015_reference/Sapropterin_Qi2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

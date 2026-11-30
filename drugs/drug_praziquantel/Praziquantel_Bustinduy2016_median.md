@@ -33,6 +33,8 @@ Bustinduy AL, Waterhouse D, de Sousa-Figueiredo JC, Roberts SA, Atuhaire A, Van 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_praziquantel cl_f_praziquantel v_f_praziquantel k12_praziquantel k21_praziquantel tlag_praziquantel"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (h−1) | kabs | 9.88 | h−1 |
@@ -41,6 +43,8 @@ Bustinduy AL, Waterhouse D, de Sousa-Figueiredo JC, Roberts SA, Atuhaire A, Van 
 | Kcp (h−1) | k12 | 22.28 | h−1 |
 | Kpc (h−1) | k21 | 25.71 | h−1 |
 | Tlag (h) | tlag | 1.67 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_praziquantel/Praziquantel_Bustinduy2016_median/Praziquantel_Bustinduy2016_median_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

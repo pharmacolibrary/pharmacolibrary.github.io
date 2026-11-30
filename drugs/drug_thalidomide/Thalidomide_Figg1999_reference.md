@@ -31,6 +31,8 @@ Figg WD, Raje S, Bauer KS, Tompkins A, Venzon D, Bergan R et al. Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_thalidomide v_f_thalidomide t1_2z_thalidomide kabs_thalidomide tlag_thalidomide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | oral clearance | CL/F | 7.41 | L/h |
@@ -38,6 +40,8 @@ Figg WD, Raje S, Bauer KS, Tompkins A, Venzon D, Bergan R et al. Pharmacokinetic
 | elimination half-lives | t1/2z | 7.08 | h |
 | K a (1/h) | kabs | 0.4 | 1/h |
 | T lag (h) | tlag | 0.73 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_thalidomide/Thalidomide_Figg1999_reference/Thalidomide_Figg1999_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

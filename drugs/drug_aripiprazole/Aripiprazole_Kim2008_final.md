@@ -29,6 +29,8 @@ Kim JR, Seo HB, Cho JY, Kang DH, Kim YK, Bahk WM et al. Population pharmacokinet
 <figure class="pk-models-diagram"><img src="drugs/drug_aripiprazole/Aripiprazole_Kim2008_final/Aripiprazole_Kim2008_final.svg" alt="Aripiprazole_Kim2008_final diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_aripiprazole v_f_aripiprazole kabs_aripiprazole cl_f_dehydroaripiprazole v1_f_dehydroaripiprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/FI (l h -1 ) † | CL | 3.15 | l h -1 |
@@ -36,6 +38,8 @@ Kim JR, Seo HB, Cho JY, Kang DH, Kim YK, Bahk WM et al. Population pharmacokinet
 | ka (h -1 ) | kabs | 1.06 | h -1 |
 | CL(m)/fm (l h -1 ) | CL/F | 8.02 | l h -1 |
 | V(m)/fm (l) | V1/F | 587 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aripiprazole/Aripiprazole_Kim2008_final/Aripiprazole_Kim2008_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

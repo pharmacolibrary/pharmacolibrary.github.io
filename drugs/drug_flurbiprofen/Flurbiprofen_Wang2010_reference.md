@@ -30,6 +30,8 @@ Wang CL, Lin WW, Gong SJ, Huang PF. [Population pharmacokinetic modeling of flur
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_flurbiprofen v1_flurbiprofen q_flurbiprofen v2_flurbiprofen clm_f_flurbiprofen_2 v1_flurbiprofen_2 q_flurbiprofen_2 v2_flurbiprofen_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L x h(-1)) | CLm/F | 1.28 | L x h(-1) |
@@ -40,6 +42,8 @@ Wang CL, Lin WW, Gong SJ, Huang PF. [Population pharmacokinetic modeling of flur
 | V1 | V1 | 5.23 | L |
 | Q | Q | 8.45 | L x h(-1) |
 | V2 | V2 | 4.37 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flurbiprofen/Flurbiprofen_Wang2010_reference/Flurbiprofen_Wang2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

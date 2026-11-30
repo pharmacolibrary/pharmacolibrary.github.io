@@ -31,6 +31,8 @@ Lachi-Silva L, Barth AB, Santos GML, Ahamadi M, Bruschi ML, Kimura E et al. Popu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_bromopride fr_bromopride tlag_bromopride v_bromopride cl_bromopride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | first-order absorption rate (ka) | kabs | 0.08 | h - 1 |
@@ -38,6 +40,8 @@ Lachi-Silva L, Barth AB, Santos GML, Ahamadi M, Bruschi ML, Kimura E et al. Popu
 | latency time (Tlag) | tlag | 0.47 | h |
 | volume of distribution | V | 230 | l |
 | clearance | CL | 46.8 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bromopride/Bromopride_LachiSilva2020_reference/Bromopride_LachiSilva2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

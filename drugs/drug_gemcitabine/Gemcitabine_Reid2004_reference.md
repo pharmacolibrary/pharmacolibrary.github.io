@@ -29,10 +29,14 @@ Reid JM, Qu W, Safgren SL, Ames MM, Krailo MD, Seibel NL et al. Phase I trial an
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_gemcitabine t1_2z_gemcitabine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean gemcitabine clearance | CL | 2140 | mL/min |
 | half-life | t1/2z | 13.7 | minutes |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gemcitabine/Gemcitabine_Reid2004_reference/Gemcitabine_Reid2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

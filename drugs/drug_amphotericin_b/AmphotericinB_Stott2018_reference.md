@@ -29,11 +29,15 @@ Stott KE, Beardsley J, Whalley S, Kibengo FM, Mai NTH, Tùng NLN et al. Populati
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k12_amphotericin_b k21_amphotericin_b auct_amphotericin_b"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | first-order rate constant from central compartment to peripheral compartment | k12 | 5.36 | h-1 |
 | first-order rate constant from peripheral compartment to central compartment | k21 | 9.92 | h-1 |
 | area under concentration-time curve from h 144 to h 168 (AUC144-168) | AUCt | 5.83 | mg · h/liter |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amphotericin_b/AmphotericinB_Stott2018_reference/AmphotericinB_Stott2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

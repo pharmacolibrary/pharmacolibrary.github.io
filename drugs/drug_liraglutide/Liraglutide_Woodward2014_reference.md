@@ -29,10 +29,14 @@ Woodward HN, Anderson SL. Once-weekly albiglutide in the management of type 2 di
 <figure class="pk-models-diagram"><img src="drugs/drug_liraglutide/Liraglutide_Woodward2014_reference/Liraglutide_Woodward2014_reference.svg" alt="Liraglutide_Woodward2014_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_liraglutide v_liraglutide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | plasma clearance | CL | 68.7 | mL/hour |
 | volume of distribution | V | 12.6 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_liraglutide/Liraglutide_Woodward2014_reference/Liraglutide_Woodward2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

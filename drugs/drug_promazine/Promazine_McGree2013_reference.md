@@ -33,10 +33,14 @@ McGree JM, Noble G, Schneiders F, Dunstan AJ, McKinney AR, Boston R et al. A Bay
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_promazine v_f_promazine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl/F P M | CL/F | 769.0 | L/hr |
 | V /F P M | V/F | 6874.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_promazine/Promazine_McGree2013_reference/Promazine_McGree2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Elkomy MH, Drover DR, Glotzbach KL, Galinkin JL, Frymoyer A, Su F et al. Pharmac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_morphine v1_morphine q_morphine v2_morphine kabs_m6g clint_m3g km_m6g"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | θCL | CL | 8.7 | L/h | 12 | 0.20 (None% RSE) |
@@ -40,6 +42,8 @@ Elkomy MH, Drover DR, Glotzbach KL, Galinkin JL, Frymoyer A, Su F et al. Pharmac
 | θKint, M6G | kabs | 0.24 | h⁻¹ | 13 |  |
 | Cint,50, M3G | CLint | 40.4 | nM | 32 | 1.26 (None% RSE) |
 | Cint,50, M6G | Km | 21.9 | nM | 27 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_morphine/Morphine_Elkomy2016_reference/Morphine_Elkomy2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

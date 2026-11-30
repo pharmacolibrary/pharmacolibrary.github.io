@@ -33,6 +33,8 @@ Xie H, Zheng Y, Zhang H, Guo Y, Liu M, Weng Q et al. Association of NR1I2 Polymo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_midazolam v_midazolam cl_1_hydroxymidazolam v_1_hydroxymidazolam fm_1_hydroxymidazolam kabs_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLMDZ (L/h) | CL | 17.50 | L/h | 11 |
@@ -42,6 +44,8 @@ Xie H, Zheng Y, Zhang H, Guo Y, Liu M, Weng Q et al. Association of NR1I2 Polymo
 | FMET | fm | 0.6 |  |  |
 | ka (h-1) | kabs | 0.52 | h-1 |  |
 | median onset time | tlag | 1.2 | min |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Xie2025_base/Midazolam_Xie2025_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

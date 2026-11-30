@@ -31,11 +31,15 @@ Park J, Kim SH, Hahn J, Kang HC, Lee SG, Kim HD et al. Population pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_everolimus kabs_everolimus equation_variable_everolimus"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V (L) | V | 293 | L |
 | KA (/h) | kabs | 0.585 | /h |
 | θBSA on CL | equation variable | 9.71 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_everolimus/Everolimus_Park2023_final/Everolimus_Park2023_final_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

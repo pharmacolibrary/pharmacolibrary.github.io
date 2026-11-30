@@ -28,10 +28,14 @@ Hamitouche N, Comets E, Ribot M, Alvarez JC, Bellissant E, Laviolle B. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_fludrocortisone_hydrocortisone cl_fludrocortisone_hydrocortisone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean plasma half-life | t1/2z | 1.4 | h |
 | Clearance | CL | 40.8 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydrocortisone/Hydrocortisone_Hamitouche2017_reference/Hydrocortisone_Hamitouche2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

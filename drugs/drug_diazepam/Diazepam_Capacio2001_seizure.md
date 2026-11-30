@@ -35,6 +35,8 @@ Capacio BR, Whalley CE, Byers CE, McDonough JH. Intramuscular diazepam pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_diazepam kabs_diazepam kel_diazepam auc_diazepam t1_2ka_diazepam tmax_diazepam cmax_diazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V d (l kg -1 ) | V | 9.25 | l kg -1 |
@@ -44,6 +46,8 @@ Capacio BR, Whalley CE, Byers CE, McDonough JH. Intramuscular diazepam pharmacok
 | K 01 HL (min) | t1/2ka | 3.01 | min |
 | T max (min) | tmax | 16.93 | min |
 | C max (µg ml -1 ) | Cmax | 0.991 | µg ml -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diazepam/Diazepam_Capacio2001_seizure/Diazepam_Capacio2001_seizure_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

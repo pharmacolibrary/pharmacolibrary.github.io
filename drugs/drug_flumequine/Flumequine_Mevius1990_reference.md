@@ -30,6 +30,8 @@ Mevius DJ, Breukink HJ, Guelen PJ, Jansen T, De Grève B. Pharmacokinetics, meta
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_flumequine clb_flumequine v_flumequine v1_flumequine cmax_flumequine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The Vd beta ... of 1-week-old calves | Vss | 1.07 | l/kg |
@@ -37,6 +39,8 @@ Mevius DJ, Breukink HJ, Guelen PJ, Jansen T, De Grève B. Pharmacokinetics, meta
 | The Vd beta ... of ... 5-week-old ... calves | V | 1.89 | l/kg |
 | The Vd beta ... of ... 18-week-old calves | V1 | 1.57 | l/kg |
 | Cmax ... in 1-week-old | Cmax | 9.27 | micrograms/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flumequine/Flumequine_Mevius1990_reference/Flumequine_Mevius1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

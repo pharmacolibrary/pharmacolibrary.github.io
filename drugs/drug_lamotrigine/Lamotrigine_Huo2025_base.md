@@ -33,11 +33,15 @@ Huo J, Liu Y, Yang J, Chen M, Yang L, Wang L et al. Dosing Optimization of Lamot
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_lamotrigine v_lamotrigine cl_lamotrigine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (h−1) | kabs | 1.93 | h−1 |
 | Vd (L) | V | 68.8 | L |
 | CL (L/h) | CL | 3.43 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lamotrigine/Lamotrigine_Huo2025_base/Lamotrigine_Huo2025_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

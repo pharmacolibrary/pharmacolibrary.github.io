@@ -31,6 +31,8 @@ Vincent J, Elliott HL, Meredith PA, Reid JL. Doxazosin, an alpha 1-adrenoceptor 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_doxazosin fab_doxazosin cl_doxazosin v_doxazosin kabs_doxazosin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal elimination half-life following oral and intravenous doxazosin was about | t1/2z | 9 | h |
@@ -38,6 +40,8 @@ Vincent J, Elliott HL, Meredith PA, Reid JL. Doxazosin, an alpha 1-adrenoceptor 
 | Doxazosin clearance from whole blood was | CL | 139 | ml/min |
 | Doxazosin (0.3 mgkg-') | V | 45.1 | l kg-1 |
 | ka | kabs | 0.077 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxazosin/Doxazosin_Vincent1983_reference/Doxazosin_Vincent1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

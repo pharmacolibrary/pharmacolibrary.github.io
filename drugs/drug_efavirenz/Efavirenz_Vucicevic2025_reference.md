@@ -28,6 +28,8 @@ Vucicevic K, Michalickova D, Obradovic B, Ranin J, Jevtovic D, Lukic R et al. Po
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_efavirenz rsa_efavirenz rsb_efavirenz kabs_efavirenz tlag_efavirenz"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLp (L/h) | CL | 13.9 | L/h | 4 |
@@ -35,6 +37,8 @@ Vucicevic K, Michalickova D, Obradovic B, Ranin J, Jevtovic D, Lukic R et al. Po
 | θRSB | θRSB | -0.268 |  |  |
 | absorption rate constant | kabs | 0.397 | h−1 |  |
 | absorption lag time | tlag | 0.825 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_efavirenz/Efavirenz_Vucicevic2025_reference/Efavirenz_Vucicevic2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

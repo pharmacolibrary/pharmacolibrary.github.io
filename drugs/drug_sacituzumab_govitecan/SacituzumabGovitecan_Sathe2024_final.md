@@ -31,6 +31,8 @@ Sathe AG, Singh I, Singh P, Diderichsen PM, Wang X, Chang P et al. Population Ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sacituzumab_govitecan q_sacituzumab_govitecan v1_sacituzumab_govitecan v2_sacituzumab_govitecan baseline_serum_albumin_exponent_on_clsg_sacituzumab_govitecan cl_total_antibody q_total_antibody v1_total_antibody v2_total_antibody male_sex_on_v1tab_total_antibody theta_q319_weight_power_sacituzumab_govitecan theta_q319_weight_power_sacituzumab_govitecan_2 theta_q319_weight_power_total_antibody theta_q319_weight_power_total_antibody_2 theta_q319_albumin_power_total_antibody"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLSG, L/h | CL | 0.133 | L/h | 1.01 |
@@ -48,6 +50,8 @@ Sathe AG, Singh I, Singh P, Diderichsen PM, Wang X, Chang P et al. Population Ph
 | theta_q319_weight_power | theta_q319_weight_power | 0.372 |  | 10.2 |
 | theta_q319_weight_power | theta_q319_weight_power | 0.446 |  | 2.26 |
 | theta_q319_albumin_power | theta_q319_albumin_power | -0.735 |  | 20.2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sacituzumab_govitecan/SacituzumabGovitecan_Sathe2024_final/SacituzumabGovitecan_Sathe2024_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

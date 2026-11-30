@@ -31,12 +31,16 @@ Behrens E, König C, Jarczak D, Martens-Lobenhoffer J, Bode-Böger SM, Kluge S e
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_bromhexine v1_bromhexine v2_bromhexine q_bromhexine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL [L/h] | CL | 4.13 | L/h |
 | V1 [L] | V1 | 7.99 | L |
 | V2 [L] | V2 | 293.0 | L |
 | Q [L/h] | Q | 91.2 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bromhexine/Bromhexine_Behrens2026_reference/Bromhexine_Behrens2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

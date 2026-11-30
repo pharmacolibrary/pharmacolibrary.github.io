@@ -34,6 +34,8 @@ Jones HJ, Vernon DI, Brown SB. Photodynamic therapy effect of m-THPC (Foscan) in
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_m_thpc_temoporfin t1_2z_m_thpc_temoporfin t1_2_m_thpc_temoporfin_2 mrt_m_thpc_temoporfin qh_m_thpc_temoporfin v_14c_m_thpc_temoporfin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 of first compartment | t1/2α | 0.46 | h |
@@ -42,6 +44,8 @@ Jones HJ, Vernon DI, Brown SB. Photodynamic therapy effect of m-THPC (Foscan) in
 | Mean residence time (MRT) | MRT | 32.5 | h |
 | Liver | QH | 97.3 | h |
 | initial volume of distribution of the central compartment, calculated from the initial plasma concentration (Dose/C0), was estimated to be | V | 32.0 | ml kg−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_temoporfin/Temoporfin_Jones2003_reference/Temoporfin_Jones2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -28,6 +28,8 @@ Tang BH, Guan Z, Allegaert K, Wu YE, Manolis E, Leroux S et al. Drug Clearance i
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_latamoxef q2_latamoxef cl_latamoxef clr_latamoxef cl_latamoxef_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ1 | equation variable | 0.863 |  |
@@ -35,6 +37,8 @@ Tang BH, Guan Z, Allegaert K, Wu YE, Manolis E, Leroux S et al. Drug Clearance i
 | Total Clearance (mL/min) | CL | 87 | mL/min |
 | Renal Clearance (mL/min) | CLR | 66 | mL/min |
 | θCL | θCL | 0.0680 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_latamoxef/Latamoxef_Tang2021_reference/Latamoxef_Tang2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

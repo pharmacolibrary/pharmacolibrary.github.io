@@ -29,12 +29,16 @@ Abbasi MY, Chaijamorn W, Wiwattanawongsa K, Charoensareerat T, Doungngern T. Rec
 <figure class="pk-models-diagram"><img src="drugs/drug_gentamicin/Gentamicin_Abbasi2023_reference/Gentamicin_Abbasi2023_reference.svg" alt="Gentamicin_Abbasi2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="auc_ratio_gentamicin auc_gentamicin v_gentamicin cl_gentamicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 5 (368.2±87.9) | AUC ratio | 0.4 |  |
 | 8 (586.0±143.0) | AUC | 3.0 | mg*h/L |
 | Vd | V | 0.33 | L/kg |
 | CL | CL | 4.70 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gentamicin/Gentamicin_Abbasi2023_reference/Gentamicin_Abbasi2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

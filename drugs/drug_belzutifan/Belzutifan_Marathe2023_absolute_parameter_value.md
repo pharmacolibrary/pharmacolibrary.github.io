@@ -31,11 +31,15 @@ Marathe DD, Jauslin PM, Kleijn HJ, de Miranda Silva C, Chain A, Bateman T et al.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_belzutifan cl_f_belzutifan f_belzutifan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | KA | kabs | 1.26 | 1/h |
 | CL/F | CL/F | 3.60 | L/h |
 | F | F | 1.11 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_belzutifan/Belzutifan_Marathe2023_absolute_parameter_value/Belzutifan_Marathe2023_absolute_parameter_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

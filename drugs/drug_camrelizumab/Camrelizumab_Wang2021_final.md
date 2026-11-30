@@ -33,6 +33,8 @@ Wang CY, Sheng CC, Ma GL, Xu D, Liu XQ, Wang YY et al. Population pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_camrelizumab vmax_camrelizumab km_camrelizumab v1_camrelizumab q_camrelizumab weight_on_q_camrelizumab v2_camrelizumab theta_cl_albumin_camrelizumab"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL linear (L/day) | CL | 0.231 | L/day | 50.8 (None% RSE) |
@@ -43,6 +45,8 @@ Wang CY, Sheng CC, Ma GL, Xu D, Liu XQ, Wang YY et al. Population pharmacokineti
 | weight_on_q | weight_on_q | 1.22 |  |  |
 | V 2 (L) | V2 | 2.9 | L |  |
 | theta_cl_albumin | theta_cl_albumin | -1.98 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_camrelizumab/Camrelizumab_Wang2021_final/Camrelizumab_Wang2021_final_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

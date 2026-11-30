@@ -31,12 +31,16 @@ Lu D, Li C, Riggs M, Polhamus D, French J, Agarwal P et al. Pharmacokinetics of 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ctrough_trastuzumab_emtansine_conjugate auc_trastuzumab_emtansine_conjugate cmax_trastuzumab_emtansine_conjugate cl_trastuzumab_emtansine_conjugate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cycle 1 Ctrough | Ctrough | 1.34 | µg/mL |
 | area under the concentration-time curve from time zero to infinity after first dose (AUCinf) | AUC∞ | 338 | µg*day/mL |
 | Cycle 1 pertuzumab Cmax | Cmax | 276 | µg/mL |
 | CL (mL/day/kg) | CL | 22.8 | mL/day/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trastuzumab_emtansine/TrastuzumabEmtansine_Lu2019_reference/TrastuzumabEmtansine_Lu2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

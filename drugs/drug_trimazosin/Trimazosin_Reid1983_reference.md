@@ -28,11 +28,15 @@ Reid JL, Meredith PA, Elliott HL. Pharmacokinetics and pharmacodynamics of trima
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_trimazosin t1_2z_cp_23445 fab_trimazosin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal elimination half-life of trimazosin | t1/2z | 2.73 | hours |
 | elimination half-life of the metabolite | t1/2z | 1.47 | hours |
 | bioavailability of oral trimazosin | Fab | 61 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trimazosin/Trimazosin_Reid1983_reference/Trimazosin_Reid1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,12 +30,16 @@ Brillac C, Sémiond D, Oprea C, Baruchel A, Zwaan CM, Nguyen L. Selection of isa
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_isatuximab v2_isatuximab cl_isatuximab q_isatuximab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1 (L) | V1 | 1.98 | L |
 | V2 (L) | V2 | 2.20 | L |
 | CL | CL | 0.00556 | L/h |
 | Q | Q | 0.0358 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_isatuximab/Isatuximab_Brillac2025_final/Isatuximab_Brillac2025_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

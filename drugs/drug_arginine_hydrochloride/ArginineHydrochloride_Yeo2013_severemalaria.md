@@ -33,12 +33,16 @@ Yeo TW, Lampah DA, Rooslamiati I, Gitawati R, Tjitra E, Kenangalem E et al. A ra
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_l_arginine_hydrochloride v1_l_arginine_hydrochloride v2_l_arginine_hydrochloride q_l_arginine_hydrochloride"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 61.8 | L/h | 0.116 (None% RSE) |
 | V1 (L) | V1 | 115 | L | 0.0103 (None% RSE) |
 | V2 (L) | V2 | 70.9 | L |  |
 | Q (L/h) | Q | 21.4 | L/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_arginine_hydrochloride/ArginineHydrochloride_Yeo2013_severemalaria/ArginineHydrochloride_Yeo2013_severemalaria_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

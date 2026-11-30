@@ -30,6 +30,8 @@ Namour F, Diderichsen PM, Cox E, Vayssière B, Van der Aa A, Tasset C et al. Pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_filgotinib cl_f_filgotinib effect_of_weight_filgotinib v_filgotinib effect_of_sex_filgotinib q_f_filgotinib v_f_filgotinib cl_f_active_metabolite v1_f_active_metabolite cmax_filgotinib auc_filgotinib t1_2z_filgotinib auct_filgotinib ct_filgotinib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | ka a (/h) | kabs | -0.733 | /h | 5.64 |
@@ -46,6 +48,8 @@ Namour F, Diderichsen PM, Cox E, Vayssière B, Van der Aa A, Tasset C et al. Pha
 | t1/2,λz (h) | t1/2z | 5.72 | h |  |
 | AUC0–t (ng × h/mL) | AUCt | 758 | ng × h/mL |  |
 | C t (ng/mL) | Ct | 9.52 | ng/mL |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_filgotinib/Filgotinib_Namour2015_estimate_rse/Filgotinib_Namour2015_estimate_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

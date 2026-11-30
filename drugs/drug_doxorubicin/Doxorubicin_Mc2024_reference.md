@@ -33,6 +33,8 @@ Mc Laughlin AM, Hess D, Michelet R, Colombo I, Haefliger S, Bastian S et al. Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_doxorubicin_entrapped cl_doxorubicin v1_doxorubicin_free v2_doxorubicin_free q_doxorubicin_free v3_doxorubicin_free clfm_doxorubicinol v_doxorubicinol cl_doxorubicinol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1 [L] | V1 | 3.39 | L |
@@ -44,6 +46,8 @@ Mc Laughlin AM, Hess D, Michelet R, Colombo I, Haefliger S, Bastian S et al. Pop
 | CL2 [L/h] | CLfm | 0.450 | L/h |
 | V4 [L] | V | 8152 | L |
 | CL4 [L/h] | CL | 74.6 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Mc2024_reference/Doxorubicin_Mc2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

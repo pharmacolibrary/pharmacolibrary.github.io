@@ -27,6 +27,8 @@ Foo LK, Duffull SB, Calver L, Schneider J, Isbister GK. Population pharmacokinet
 <figure class="pk-models-diagram"><img src="drugs/drug_droperidol/Droperidol_Foo2016_reference/Droperidol_Foo2016_reference.svg" alt="Droperidol_Foo2016_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_droperidol cl_droperidol v_droperidol t1_2_droperidol t1_2_droperidol_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | half-life | t1/2z | 5 | min |
@@ -34,6 +36,8 @@ Foo LK, Duffull SB, Calver L, Schneider J, Isbister GK. Population pharmacokinet
 | volume of distribution of the central compartment | V | 73.6 | l |
 | initial (alpha) half-life | t1/2α | 0.32 | h |
 | second (beta) half-life | t1/2β | 3.0 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_droperidol/Droperidol_Foo2016_reference/Droperidol_Foo2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

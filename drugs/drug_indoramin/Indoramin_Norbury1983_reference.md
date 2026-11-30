@@ -27,12 +27,16 @@ Norbury HM, Franklin RA, Marrott PK, Warrington SJ. Pharmacokinetics of intraven
 <figure class="pk-models-diagram"><img src="drugs/drug_indoramin/Indoramin_Norbury1983_reference/Indoramin_Norbury1983_reference.svg" alt="Indoramin_Norbury1983_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_indoramin cl_indoramin v_indoramin fu_indoramin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean elimination half-life | t1/2z | 4.0 | h |
 | mean plasma clearance | CL | 19.9 | ml/min/kg |
 | mean volume of distribution | V | 7.4 | l/kg |
 | Protein binding of indoramin | fu | 85.6 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_indoramin/Indoramin_Norbury1983_reference/Indoramin_Norbury1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

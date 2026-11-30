@@ -27,11 +27,15 @@ Millart H, Lamiable D, Houin G, Plat M, Choisy H, Tillement JP. Pharmacokinetic 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_vincamine cmax_vincamine auc_vincamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tmax | tmax | 1.4 | h-1 |
 | Cmax | Cmax | 155 | micrograms |
 | AUC | AUC | 443 | micrograms |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vincamine/Vincamine_Millart1983_reference/Vincamine_Millart1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

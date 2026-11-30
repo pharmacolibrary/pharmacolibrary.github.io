@@ -29,11 +29,15 @@ Lobo ED, Quinlan T, Prakash A. Pharmacokinetics of orally administered duloxetin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_duloxetine t1_2z_duloxetine cavg_duloxetine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 79.7 | L/h |
 | half-life (t 1/2) | t1/2z | 10.4 | h |
 | average steady-state duloxetine concentration | Cavg | 30 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_duloxetine/Duloxetine_Lobo2014_reference/Duloxetine_Lobo2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -35,6 +35,8 @@ Li N, Yu J, Wu J, Zhang J, Ma Y, Zhang C et al. Pharmacokinetics of Nirmatrelvir
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="aucss_nirmatrelvir cmax_nirmatrelvir ae_nirmatrelvir fe_nirmatrelvir clr_nirmatrelvir t1_2z_nirmatrelvir cl_f_nirmatrelvir v_f_nirmatrelvir kabs_nirmatrelvir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC12, µg·h/mL | AUCSS | 19.66 | µg·h/mL |
@@ -46,6 +48,8 @@ Li N, Yu J, Wu J, Zhang J, Ma Y, Zhang C et al. Pharmacokinetics of Nirmatrelvir
 | CL/F, L/h | CL/F | 9.379 | L/h |
 | Vz/F, L | V/F | 91.01 | L |
 | Ka | kabs | 0.2 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nirmatrelvir/Nirmatrelvir_Li2026_reference/Nirmatrelvir_Li2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

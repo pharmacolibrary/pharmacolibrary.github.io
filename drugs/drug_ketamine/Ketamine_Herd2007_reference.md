@@ -33,6 +33,8 @@ Herd DW, Anderson BJ, Holford NH. Modeling the norketamine metabolite in childre
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_norketamine v2_norketamine cl_norketamine q_norketamine clfm_norketamine cl_norketamine_2 t1_2z_norketamine kabs_norketamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | central volume (V1) | V1 | 22 | l.70 kg(-1) |
@@ -43,6 +45,8 @@ Herd DW, Anderson BJ, Holford NH. Modeling the norketamine metabolite in childre
 | elimination clearance (CLM) | CL | 13.5 | l.h(-1).70 kg(-1) |
 | elimination half-life | t1/2z | 2.1 | h |
 | MET absorption rate in rats (ka) | kabs | 0.66 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketamine/Ketamine_Herd2007_reference/Ketamine_Herd2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

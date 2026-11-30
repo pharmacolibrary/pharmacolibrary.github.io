@@ -33,12 +33,16 @@ Balevic SJ, Green TP, Clowse MEB, Eudy AM, Schanberg LE, Cohen-Wolkowiez M. Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_hydroxychloroquine v_f_hydroxychloroquine cl_f_hydroxychloroquine equation_variable_hydroxychloroquine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka* (1/hr) | kabs | 1.15 | 1/hr |
 | V/F (L/70kg) | V/F | 2332 | L/70kg |
 | CL/F (L/hr) | CL/F | 52 | L/hr |
 | dVdWT* | equation variable | 1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydroxychloroquine/Hydroxychloroquine_Balevic2019_reference/Hydroxychloroquine_Balevic2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

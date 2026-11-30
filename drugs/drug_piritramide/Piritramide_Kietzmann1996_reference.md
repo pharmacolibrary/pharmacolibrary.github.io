@@ -27,12 +27,16 @@ Kietzmann D, Briede I, Bouillon T, Gundert-Remy U, Kettler D. Pharmacokinetics o
 <figure class="pk-models-diagram"><img src="drugs/drug_piritramide/Piritramide_Kietzmann1996_reference/Piritramide_Kietzmann1996_reference.svg" alt="Piritramide_Kietzmann1996_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="vss_piritramide cl_piritramide clr_piritramide t1_2z_piritramide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution at steady state | Vss | 4.7 | l/kg |
 | systemic plasma clearance | CL | 7.8 | ml/kg/min |
 | Renal clearance of unchanged piritramide | CLR | 0.13 | ml/kg/min |
 | terminal elimination half-life | t1/2z | 8.0 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_piritramide/Piritramide_Kietzmann1996_reference/Piritramide_Kietzmann1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

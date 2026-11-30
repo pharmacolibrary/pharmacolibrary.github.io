@@ -31,6 +31,8 @@ Lane S, Al-Zubiedi S, Hatch E, Matthews I, Jorgensen AL, Deloukas P et al. The p
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_warfarin v_warfarin allometric_exponent_warfarin equation_variable_warfarin age_r_warfarin_and_s_warfarin kabs_r_warfarin_and_s_warfarin tlag_r_warfarin_and_s_warfarin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (l h-1) | CL | 0.125 | l h-1 | 43.0 (None% RSE) |
@@ -40,6 +42,8 @@ Lane S, Al-Zubiedi S, Hatch E, Matthews I, Jorgensen AL, Deloukas P et al. The p
 | θage | θage | -0.00657 |  |  |
 | ka (1/h) | kabs | 0.214 | 1/h |  |
 | Lag (h) | tlag | 1.29 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_warfarin/Warfarin_Lane2012_r_warfarin_9334_estimate/Warfarin_Lane2012_r_warfarin_9334_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

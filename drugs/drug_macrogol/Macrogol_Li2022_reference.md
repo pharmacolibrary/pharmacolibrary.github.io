@@ -35,10 +35,14 @@ Li Y, Zhang L, Wang Y, Zou J, Yang R, Luo X et al. Generative deep learning enab
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_macrogol v_macrogol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (mL/min/kg) | CL | 18.5 | mL/min/kg |
 | V (derived from CL·t½/ln2) | V | 235.4045 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_macrogol/Macrogol_Li2022_reference/Macrogol_Li2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

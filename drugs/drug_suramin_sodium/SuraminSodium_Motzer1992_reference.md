@@ -28,10 +28,14 @@ Motzer RJ, Nanus DM, O'Moore P, Scher HI, Bajorin DF, Reuter V et al. Phase II t
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_suramin t1_2_suramin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution | V | 15.2 | liters/m2 |
 | t1/2-beta | t1/2β | 20.6 | days |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_suramin_sodium/SuraminSodium_Motzer1992_reference/SuraminSodium_Motzer1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

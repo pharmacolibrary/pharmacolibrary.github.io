@@ -30,9 +30,13 @@ Liu J, Lin S, Huynh A, Tan W. Effects of H2-Receptor Antagonists on the Exposure
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ctrough_dacomitinib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Dacomitinib Ctrough,ss | Ctrough | 57.56 | ng/mL | 8.4 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dacomitinib/Dacomitinib_Liu2024_geometric_mean_ng_ml_geometric_cv/Dacomitinib_Liu2024_geometric_mean_ng_ml_geometric_cv_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,11 +29,15 @@ Shin CW, Knych H, Desprez I, Ambros B. Pharmacokinetics of methadone after intra
 <figure class="pk-models-diagram"><img src="drugs/drug_methadone/Methadone_Shin2024_reference/Methadone_Shin2024_reference.svg" alt="Methadone_Shin2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_methadone v_methadone t1_2z_methadone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | systemic clearance (Clss) | CL | 78.9 | mL min-1 kg-1 |
 | volume of distribution (Vdss) | V | 9.8 | L kg-1 |
 | Elimination half-life | t1/2z | 2.0 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methadone/Methadone_Shin2024_reference/Methadone_Shin2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

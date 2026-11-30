@@ -33,6 +33,8 @@ Kim S, Lee J, Shin D, Lim KS, Kim YS, Jang IJ et al. Effect of renal function on
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fimasartan v1_fimasartan kabs_fimasartan v2_fimasartan q_fimasartan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 77 | L/h |
@@ -40,6 +42,8 @@ Kim S, Lee J, Shin D, Lim KS, Kim YS, Jang IJ et al. Effect of renal function on
 | Ka (h−1) | kabs | 3.8 | h−1 |
 | Vp (L) | V2 | 203 | L |
 | Q (L/h) | Q | 19.4 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fimasartan/Fimasartan_Kim2014v2_estimate/Fimasartan_Kim2014v2_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

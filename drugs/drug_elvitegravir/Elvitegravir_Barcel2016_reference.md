@@ -27,10 +27,14 @@ Barceló C, Gaspar F, Aouri M, Panchaud A, Rotger M, Guidi M et al. Population p
 <figure class="pk-models-diagram"><img src="drugs/drug_elvitegravir/Elvitegravir_Barcel2016_reference/Elvitegravir_Barcel2016_reference.svg" alt="Elvitegravir_Barcel2016_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_elvitegravir v_elvitegravir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 7.6 | L/h |
 | volume of distribution | V | 61 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_elvitegravir/Elvitegravir_Barcel2016_reference/Elvitegravir_Barcel2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

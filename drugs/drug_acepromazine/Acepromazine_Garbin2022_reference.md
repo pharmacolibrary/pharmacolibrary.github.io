@@ -33,10 +33,14 @@ Garbin M, Benito J, Ruel HLM, Watanabe R, Monteiro BP, Cagnardi P et al. Pharmac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_acepromazine v_f_acepromazine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 5.3 | mL/min/kg |
 | V/F (derived from CL·t½/ln2) | V/F | 135.4157 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_acepromazine/Acepromazine_Garbin2022_reference/Acepromazine_Garbin2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

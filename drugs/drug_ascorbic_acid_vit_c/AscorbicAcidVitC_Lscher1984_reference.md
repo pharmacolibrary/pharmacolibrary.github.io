@@ -30,10 +30,14 @@ Löscher W, Jaeschke G, Keller H. Pharmacokinetics of ascorbic acid in horses. E
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_ascorbic_acid fab_ascorbic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vd(ss) | V | 0.6 | litre/kg |
 | bioavailability | Fab | 82 | per cent |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ascorbic_acid_vit_c/AscorbicAcidVitC_Lscher1984_reference/AscorbicAcidVitC_Lscher1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

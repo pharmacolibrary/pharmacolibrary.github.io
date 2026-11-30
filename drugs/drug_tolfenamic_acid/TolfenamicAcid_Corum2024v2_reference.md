@@ -33,11 +33,15 @@ Corum O, Durna Corum D, Marin P, Acar OF, Aksoy M, Uney K. Pharmacokinetics, bio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tolfenamic_acid v_tolfenamic_acid q_tolfenamic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ClT | CL | 0.03 | L/h/kg |
 | V (derived from CL·t½/ln2) | V | 10.5129 | L |
 | mammals | Q | 0.07 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolfenamic_acid/TolfenamicAcid_Corum2024v2_reference/TolfenamicAcid_Corum2024v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

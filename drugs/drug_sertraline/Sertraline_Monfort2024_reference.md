@@ -29,6 +29,8 @@ Monfort A, Cardoso E, Eap CB, Ansermot N, Crettol S, Fischer Fumeaux CJ et al. A
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_sertraline kabs_sertraline auc_ratio_sertraline fab_sertraline theta_q27_cyp2c19_sertraline"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | VSERT/F (L) | V/F | 2320 | L | 18.4 |
@@ -36,6 +38,8 @@ Monfort A, Cardoso E, Eap CB, Ansermot N, Crettol S, Fischer Fumeaux CJ et al. A
 | MPR | AUC ratio | 1.42 |  | 6.3 |
 | FAT on MPR (%) | Fab | 93.1 | % | 27.9 |
 | theta_q27_cyp2c19 | theta_q27_cyp2c19 | 69.6 |  | 19.3 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sertraline/Sertraline_Monfort2024_reference/Sertraline_Monfort2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

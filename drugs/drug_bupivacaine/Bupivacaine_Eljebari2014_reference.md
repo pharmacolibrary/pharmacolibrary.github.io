@@ -31,6 +31,8 @@ Eljebari H, Jebabli N, Salouage I, Gaies E, Lakhal M, Boussofara M et al. Popula
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_bupivacaine cmax_bupivacaine tmax_bupivacaine cl_bupivacaine v_bupivacaine kabs_bupivacaine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T1/2 (min) | t1/2z | 100.43 | min |
@@ -39,6 +41,8 @@ Eljebari H, Jebabli N, Salouage I, Gaies E, Lakhal M, Boussofara M et al. Popula
 | population clearance | CL | 930 | ml/min |
 | central volume of distribution | V | 134 | L |
 | -k 0 /D [h À1 ] 0-order absorption rate constant/Dose = Fr/ τ 0 | kabs | -0.254 | h À1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bupivacaine/Bupivacaine_Eljebari2014_reference/Bupivacaine_Eljebari2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

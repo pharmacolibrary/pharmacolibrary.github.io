@@ -31,12 +31,16 @@ Semere Gebreyesus M, Wasmann RE, McIlleron H, Oladokun R, Okonkwo P, Wiesner L e
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_rifabutin v_rifabutin kabs_rifabutin tlag_rifabutin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance conversion | CL | 16.2 | L/h |
 | volume | V | 0.135 | L |
 | Ka | kabs | 0.16 | h−1 |
 | LAGAM | tlag | 0.825 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rifabutin/Rifabutin_Semere2024_reference/Rifabutin_Semere2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

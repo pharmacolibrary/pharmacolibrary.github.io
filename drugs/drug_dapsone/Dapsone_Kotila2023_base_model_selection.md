@@ -31,6 +31,8 @@ Kotila OA, Ajayi DT, Masimirembwa C, Thelingwani R, Odetunde A, Falusi AG et al.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_dapsone kabs_dapsone v_f_dapsone cl_f_dapsone sex_on_cl_f_dapsone"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Tlag (h) | tlag | 0.40 | h | 10.0 (None% RSE) |
@@ -38,6 +40,8 @@ Kotila OA, Ajayi DT, Masimirembwa C, Thelingwani R, Odetunde A, Falusi AG et al.
 | V/F (L) | V/F | 89.25 | L | 21.6 (32.3% RSE) |
 | Cl/F (L/h) | CL/F | 1.32 | L/h | 27.7 (28.9% RSE) |
 | sex_on_cl_f | sex_on_cl_f | 0.94 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dapsone/Dapsone_Kotila2023_base_model_selection/Dapsone_Kotila2023_base_model_selection_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

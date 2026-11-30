@@ -30,10 +30,14 @@ Kraus VB, Conaghan PG, Aazami HA, Mehra P, Kivitz AJ, Lufkin J et al. Synovial a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_triamcinolone v_triamcinolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | GM clearance | CL | 0.0001 | mL/h/kg |
 | V (ss) (Observed) (mL/kg) | V | 0.0497 | mL/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_triamcinolone/Triamcinolone_Kraus2018_reference/Triamcinolone_Kraus2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

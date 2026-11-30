@@ -29,6 +29,8 @@ Matzuka B, Chittenden J, Monteleone J, Tran H. Stochastic nonlinear mixed effect
 <figure class="pk-models-diagram"><img src="drugs/drug_metformin/Metformin_Matzuka2016_2_cpt_oral/Metformin_Matzuka2016_2_cpt_oral.svg" alt="Metformin_Matzuka2016_2_cpt_oral diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_metformin q_f_metformin v_f_metformin v2_f_metformin kabs_metformin k12_metformin k21_metformin kel_metformin t1_2z_metformin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (L h⁻¹) | CL | 17.79 | L h⁻¹ |
@@ -40,6 +42,8 @@ Matzuka B, Chittenden J, Monteleone J, Tran H. Stochastic nonlinear mixed effect
 | k21 (h⁻¹) | k21 | 0.0017 | h⁻¹ |
 | kel (h⁻¹) | kel | 0.03 | h⁻¹ |
 | t1/2 (elim) (h) | t1/2z | 23.10 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Matzuka2016_2_cpt_oral/Metformin_Matzuka2016_2_cpt_oral_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

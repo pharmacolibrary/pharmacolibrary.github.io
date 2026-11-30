@@ -31,6 +31,8 @@ Spyker DA, Rugloski RJ, Vann RL, O'Brien WM. Pharmacokinetics of amoxicillin: do
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_amoxicillin k12_amoxicillin k21_amoxicillin kel_amoxicillin cl_amoxicillin v1_amoxicillin v_amoxicillin ae_amoxicillin v2_amoxicillin kabs_amoxicillin tlag_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Alpha (/h) | λ1 | 4.30 | /h |
@@ -44,6 +46,8 @@ Spyker DA, Rugloski RJ, Vann RL, O'Brien WM. Pharmacokinetics of amoxicillin: do
 | V2 (L/70 kg) | V2 | 3.12 | L/70 kg |
 | ka (h−1) | kabs | 0.17 | h−1 |
 | tlag [h] | tlag | 0.125 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Spyker1977_means/Amoxicillin_Spyker1977_means_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

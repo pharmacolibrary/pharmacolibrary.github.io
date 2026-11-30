@@ -29,11 +29,15 @@ Punyawudho B, Ramsay ER, Brundage RC, Macias FM, Collins JF, Birnbaum AK. Popula
 <figure class="pk-models-diagram"><img src="drugs/drug_carbamazepine/Carbamazepine_Punyawudho2012_reference/Carbamazepine_Punyawudho2012_reference.svg" alt="Carbamazepine_Punyawudho2012_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_carbamazepine v_f_carbamazepine kabs_carbamazepine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 3.59 | L/h |
 | V/F (L) | V/F | 102 | L |
 | Ka (h-1) | kabs | 0.197 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carbamazepine/Carbamazepine_Punyawudho2012_reference/Carbamazepine_Punyawudho2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

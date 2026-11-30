@@ -35,6 +35,8 @@ Sandbaumhüter FA, Gittel C, Larenza-Menzies MP, Theurillat R, Thormann W, Braun
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="a1_l_methadone a2_l_methadone 1_l_methadone kel_l_methadone t1_2_l_methadone t1_2_l_methadone_2 k12_l_methadone k21_l_methadone v2_l_methadone v1_l_methadone vss_l_methadone auc_l_methadone mrt_l_methadone clb_l_methadone c0_l_methadone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A (ng/mL) | A1 | 2936.1 | ng/mL |
@@ -52,6 +54,8 @@ Sandbaumhüter FA, Gittel C, Larenza-Menzies MP, Theurillat R, Thormann W, Braun
 | MRT (min) | MRT | 69.43 | min |
 | ClB (mL/min/kg) * | CLb | 7.44 | mL/min/kg |
 | C0 (ng/mL) | C0 | 3320.3 | ng/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levomethadone/Levomethadone_Sandbaumhter20212_reference/Levomethadone_Sandbaumhter20212_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

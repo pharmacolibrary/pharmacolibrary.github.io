@@ -33,11 +33,15 @@ Soback S, Bor A, Paz R, Ziv G. Clinical pharmacology of mecillinam in calves. Jo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clb_chloramphenicol v_chloramphenicol kabs_chloramphenicol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C~B | CLb | 73.8 | ml/min/kg |
 | V (derived from CL·t½/ln2) | V | 397.2429 | L |
 | a | kabs | 0.059 | min-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_chloramphenicol/Chloramphenicol_Soback1986_reference/Chloramphenicol_Soback1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

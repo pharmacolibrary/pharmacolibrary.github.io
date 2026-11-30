@@ -31,10 +31,14 @@ Eriksen PL, Djernes L, Vilstrup H, Ott P. Clearance and production of ammonia qu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sodium_phenylbutyrate v_sodium_phenylbutyrate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ammonia clearance | CL | 2.7 | L/min |
 | V d of ammonia | V | 13.6 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_phenylbutyrate/SodiumPhenylbutyrate_Eriksen2023_reference/SodiumPhenylbutyrate_Eriksen2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

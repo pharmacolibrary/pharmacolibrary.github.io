@@ -27,12 +27,16 @@ Lou Y, Liu YX, Wang J, Cai L, He L, Yang X et al. Population pharmacokinetics an
 <figure class="pk-models-diagram"><img src="drugs/drug_daptomycin/Daptomycin_Lou2021_reference/Daptomycin_Lou2021_reference.svg" alt="Daptomycin_Lou2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_daptomycin v1_daptomycin q_daptomycin v2_daptomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 0.316 | L/h |
 | central volume of distribution | V1 | 6.04 | L |
 | intercompartmental clearance | Q | 2.31 | L/h |
 | peripheral volume of distribution | V2 | 2.46 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_daptomycin/Daptomycin_Lou2021_reference/Daptomycin_Lou2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

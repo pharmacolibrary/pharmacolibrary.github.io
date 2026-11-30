@@ -31,11 +31,15 @@ Purohit D, van Wijk R, Kafeero P, Kibengo F, Zimmerman M, D'artois V et al. Impa
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ethionamide v_ethionamide kabs_ethionamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 6.01 | L/h |
 | V | V | 27.7 | L |
 | ka | kabs | 0.4 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ethionamide/Ethionamide_Purohit2026_reference/Ethionamide_Purohit2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

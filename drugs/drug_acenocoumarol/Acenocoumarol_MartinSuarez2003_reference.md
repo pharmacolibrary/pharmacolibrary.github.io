@@ -31,10 +31,14 @@ Martin-Suarez A, Atencio DR, Lopez FG, Santos M, Zarzuelo A, Mendez ME et al. Ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_acenocoumarol v_acenocoumarol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Single Clp (ml/min/kg) q 1 | CL | 123.87 | ml/min/kg |
 | Single Vd (l/kg) q 3 | V | 66.67 | l/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_acenocoumarol/Acenocoumarol_MartinSuarez2003_reference/Acenocoumarol_MartinSuarez2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

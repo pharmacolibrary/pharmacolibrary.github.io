@@ -33,12 +33,16 @@ Storgaard IK, Nielsen RL, Houlind MB, Bornæs O, Christensen LWS, Andersen AL et
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_cannabinoids v_f_cannabinoids v2_f_cannabinoids q_f_cannabinoids"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLF/F | CL/F | 765.0 | L h−1 |
 | V/F | V/F | 1669.0 | L |
 | V2MET/F | V2/F | 539.0 | L |
 | QMET/F | Q/F | 183.0 | L h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cannabinoids/Cannabinoids_Storgaard2026_reference/Cannabinoids_Storgaard2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -28,11 +28,15 @@ Rosario M, Dirks NL, Milch C, Parikh A, Bargfrede M, Wyant T et al. A Review of 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_mercaptopurine v1_mercaptopurine v2_mercaptopurine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL L were 0.159 L/day for patients with UC | CL | 0.159 | L/day |
 | volume of distribution in the central compartment (V c ) | V1 | 3.19 | L |
 | vedolizumab V ss was estimated to be 4.84 L for both patients with UC and patients with CD [volume of distribution in the central compartment (V c ) = 3.19 L plus volume of distribution in the peripheral compartment (V p ) = 1.65 L] | V2 | 4.84 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mercaptopurine/Mercaptopurine_Rosario2017v2_reference/Mercaptopurine_Rosario2017v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

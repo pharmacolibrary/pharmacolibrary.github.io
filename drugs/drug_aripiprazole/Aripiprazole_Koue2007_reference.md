@@ -31,6 +31,8 @@ Koue T, Kubo M, Funaki T, Fukuda T, Azuma J, Takaai M et al. Nonlinear mixed eff
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_aripiprazole 2_aripiprazole v2_aripiprazole q_aripiprazole q2_aripiprazole v1_f_aripiprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ₁ (h) | λ1 | 0.805 | h |
@@ -39,6 +41,8 @@ Koue T, Kubo M, Funaki T, Fukuda T, Azuma J, Takaai M et al. Nonlinear mixed eff
 | θ₄ (l/h/kg) | Q | 0.0645 | l/h/kg |
 | θ₈ (l/kg) | Q2 | 1.54 | l/kg |
 | ω_V₁/F | V1/F | 0.381 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aripiprazole/Aripiprazole_Koue2007_reference/Aripiprazole_Koue2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

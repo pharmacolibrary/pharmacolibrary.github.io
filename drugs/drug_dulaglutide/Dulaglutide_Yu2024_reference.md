@@ -31,11 +31,15 @@ Yu H, Ueckert S, Zhou L, Cheng J, Robertson D, Hansen L et al. Exposure-response
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_dulaglutide v_f_dulaglutide kabs_dulaglutide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance (CL/F) | CL/F | 1.05 | L/h |
 | apparent volume of distribution (V/F) | V/F | 20.0 | L |
 | absorption rate constant (Ka) | kabs | 0.38 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dulaglutide/Dulaglutide_Yu2024_reference/Dulaglutide_Yu2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

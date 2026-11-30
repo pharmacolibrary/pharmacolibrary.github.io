@@ -33,6 +33,8 @@ Mohmaed Ali MI, Nijstad AL, Boosman RJ, Crombag MBS, Barnett S, Veal GJ et al. A
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_doxorubicin v1_doxorubicin q_doxorubicin v2_doxorubicin q3_doxorubicin v3_doxorubicin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/h) | CL | 48.3 | L/h | 4.4 | 55.5 (11.9% RSE) |
@@ -41,6 +43,8 @@ Mohmaed Ali MI, Nijstad AL, Boosman RJ, Crombag MBS, Barnett S, Veal GJ et al. A
 | V2 (L) | V2 | 23.7 | L | 18.2 | 20.9 (125.2% RSE) |
 | Q3 (L/h) | Q3 | 50.0 | L/h | 7.0 | 75.3 (13.6% RSE) |
 | V3 (L) | V3 | 1063 | L | 8.8 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Mohmaed2024_reference/Doxorubicin_Mohmaed2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

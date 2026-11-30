@@ -33,10 +33,14 @@ Zhao Y, Perlin DS. Review of the Novel Echinocandin Antifungal Rezafungin: Anima
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_rezafungin_acetate v_rezafungin_acetate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 19.0 | mL/h/kg |
 | volume of distribution | V | 1360.0 | mL/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rezafungin_acetate/RezafunginAcetate_Zhao2020_reference/RezafunginAcetate_Zhao2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

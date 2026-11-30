@@ -30,6 +30,8 @@ Nayak S, Suzuki A, Ravva P, Raje S. Clinical Pharmacokinetics and Pharmacodynami
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_marstacimab v1_marstacimab cl_marstacimab tlag_marstacimab v2_marstacimab v_marstacimab q_marstacimab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Maximum peak TGA, P MAX (nM) 91.4 | Cmax | 12.2 |  | 13.3 |
@@ -39,6 +41,8 @@ Nayak S, Suzuki A, Ravva P, Raje S. Clinical Pharmacokinetics and Pharmacodynami
 | V p | V2 | 4.99 | L |  |
 | total volume of distribution | V | 8.6 | L |  |
 | -Q (L/h) | Q | 0.00489 | L/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_marstacimab/Marstacimab_Nayak2026_reference/Marstacimab_Nayak2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

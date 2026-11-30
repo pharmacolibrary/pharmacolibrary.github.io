@@ -30,10 +30,14 @@ Mühler MR, Clément O, Salomon LJ, Balvay D, Autret G, Vayssettes C et al. Mate
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_gadoterate_meglumine t1_2_gadoterate_meglumine_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | first half-life of distribution | t1/2α | 47 | minutes |
 | second half-life of elimination | t1/2β | 107 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gadoteric_acid/GadotericAcid_Mhler2011_reference/GadotericAcid_Mhler2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

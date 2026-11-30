@@ -29,10 +29,14 @@ Pitsiu M, Hussein Z, Majid O, Aarons L, de Longueville M, Stockis A. Retrospecti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_cetirizine v_f_cetirizine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance (CL/F) and age with the former increasing by | CL/F | 0.12 | L/h |
 | apparent volume of distribution (V/F) and age with the former increasing by | V/F | 1.4 | l year(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cetirizine/Cetirizine_Pitsiu2004_reference/Cetirizine_Pitsiu2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

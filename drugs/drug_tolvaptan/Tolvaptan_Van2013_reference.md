@@ -33,6 +33,8 @@ Van Wart SA, Shoaf SE, Mallikaarjun S, Mager DE. Population pharmacokinetics of 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_tolvaptan kabs_tolvaptan cl_f_tolvaptan v1_f_tolvaptan q_f_tolvaptan v2_f_tolvaptan theta_q319_weight_power_tolvaptan theta_cl_f_chf_nyha_class_1_or_2_tolvaptan theta_cl_f_chf_nyha_class_3_or_4_tolvaptan theta_cl_f_cirrhosis_child_pugh_score_ge_6_l_h_tolvaptan theta_cl_f_hyponatremia_moderate_hyponatremia_tolvaptan theta_q319_weight_power_tolvaptan_2 theta_v1_f_chf_nyha_class_1_or_2_tolvaptan theta_v1_f_chf_nyha_class_3_or_4_tolvaptan theta_v1_f_cirrhosis_child_pugh_score_ge_10_l_tolvaptan theta_q314_category_tolvaptan theta_q315_category_tolvaptan theta_q312_category_tolvaptan"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | t_lag (h) | tlag | 0.154 | h | 2.28 |
@@ -53,6 +55,8 @@ Van Wart SA, Shoaf SE, Mallikaarjun S, Mager DE. Population pharmacokinetics of 
 | theta_q314_category | theta_q314_category | 0.244 |  | 26.0 |
 | theta_q315_category | theta_q315_category | 0.271 |  | 5.79 |
 | theta_q312_category | theta_q312_category | 1.95 |  | 13.0 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolvaptan/Tolvaptan_Van2013_reference/Tolvaptan_Van2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

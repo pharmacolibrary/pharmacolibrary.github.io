@@ -31,6 +31,8 @@ Thakkar N, Guptill JT, Aleš K, Jacobus D, Jacobus L, Peloquin C et al. Populati
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_3_4_diaminopyridine cl_f_3_4_diaminopyridine v1_f_3_4_diaminopyridine q_f_3_4_diaminopyridine v2_f_3_4_diaminopyridine cl_3_n_acetyl_3_4_diaminopyridine v_3_n_acetyl_3_4_diaminopyridine exponent_for_scr_on_clm_f3acdapc_3_n_acetyl_3_4_diaminopyridine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Ka, h-1 | kabs | 0.9 | h-1 | 8.9 | 36.2 (47.3% RSE) |
@@ -41,6 +43,8 @@ Thakkar N, Guptill JT, Aleš K, Jacobus D, Jacobus L, Peloquin C et al. Populati
 | CLm/F3AcDAP, L/h | CL | 20.5 | L/h | 6 |  |
 | Vm/F3AcDAP, L | V | 36 | L | 10.7 |  |
 | exponent_for_scr_on_clm_f3acdapc | exponent_for_scr_on_clm_f3acdapc | 0.7 |  | 31.8 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amifampridine/Amifampridine_Thakkar2017_reference/Amifampridine_Thakkar2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

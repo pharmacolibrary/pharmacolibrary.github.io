@@ -35,6 +35,8 @@ Anadón A, Bringas P, Martinez-Larrañaga MR, Diaz MJ. Bioavailability, pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="a1_chloramphenicol a2_chloramphenicol a3_chloramphenicol 1_chloramphenicol kel_chloramphenicol kabs_chloramphenicol t1_2_chloramphenicol t1_2_chloramphenicol_2 v_chloramphenicol auc_chloramphenicol fab_chloramphenicol mrt_chloramphenicol cl_chloramphenicol cmax_chloramphenicol tmax_chloramphenicol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A1 (µg/ml) | A1 | 57.69 | µg/ml |
@@ -52,6 +54,8 @@ Anadón A, Bringas P, Martinez-Larrañaga MR, Diaz MJ. Bioavailability, pharmaco
 | Cl (ml/h/kg) | CL | 0.220 | ml/h/kg |
 | Cmax (µg/ml) | Cmax | 27.36 | µg/ml |
 | tmax (h) | tmax | 0.60 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_chloramphenicol/Chloramphenicol_Anadn1994_50_mg_kg/Chloramphenicol_Anadn1994_50_mg_kg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

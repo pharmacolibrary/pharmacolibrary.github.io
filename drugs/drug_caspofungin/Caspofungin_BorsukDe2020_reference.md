@@ -29,12 +29,16 @@ Borsuk-De Moor A, Sysiak-Sławecka J, Rypulak E, Borys M, Piwowarczyk P, Raszews
 <figure class="pk-models-diagram"><img src="drugs/drug_caspofungin/Caspofungin_BorsukDe2020_reference/Caspofungin_BorsukDe2020_reference.svg" alt="Caspofungin_BorsukDe2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_caspofungin v1_caspofungin q_caspofungin v2_caspofungin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | θCL day 1 (liter/h) | CL | 0.563 | liter/h | 6.7 |  |
 | θV1 day 1(liter) | V1 | 6.04 | liter | 7.0 | 0.868 (34.9% RSE) |
 | θQ (liter/h) | Q | 1.31 | liter/h | 15.7 |  |
 | θV2 (liter) | V2 | 5.13 | liter | 13.7 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_caspofungin/Caspofungin_BorsukDe2020_reference/Caspofungin_BorsukDe2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

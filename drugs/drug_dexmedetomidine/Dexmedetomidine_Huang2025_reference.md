@@ -33,6 +33,8 @@ Huang Y, Xu S, Djebli N, Jiang H, Yang G. Population pharmacokinetic modeling of
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dexmedetomidine v1_dexmedetomidine q_dexmedetomidine v2_dexmedetomidine kabs_dexmedetomidine equation_variable_dexmedetomidine fab_dexmedetomidine tlag_dexmedetomidine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL, L/h | CL | 32.987 | L/h | 22.4 (10.5% RSE) |
@@ -43,6 +45,8 @@ Huang Y, Xu S, Djebli N, Jiang H, Yang G. Population pharmacokinetic modeling of
 | state on KA | equation variable | 0.603 |  |  |
 | F1, % | Fab | 0.049 |  |  |
 | ALAG,h | tlag | 0.484 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexmedetomidine/Dexmedetomidine_Huang2025_reference/Dexmedetomidine_Huang2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,6 +32,8 @@ Li H, Han TH, Hunder NN, Jang G, Zhao B. Population Pharmacokinetics of Brentuxi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_mmae v1_mmae 1_mmae kfm_mmae q_mmae v2_mmae fm_mmae allometric_exponent_mmae cl_brentuximab_vedotin_adc v1_brentuximab_vedotin_adc q_brentuximab_vedotin_adc v2_brentuximab_vedotin_adc q2_brentuximab_vedotin_adc v3_brentuximab_vedotin_adc allometric_exponent_brentuximab_vedotin_adc equation_variable_brentuximab_vedotin_adc"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CLM | CL | 55.7 | L/d | 5.2 | 46.9 (20% RSE) |
@@ -50,6 +52,8 @@ Li H, Han TH, Hunder NN, Jang G, Zhao B. Population Pharmacokinetics of Brentuxi
 | V3 | V3 | 9.52 | L | 8.8 | 106 (19% RSE) |
 | ΘBW,CL,Q2,Q3 b | allometric_exponent | 0.698 |  | 8.8 |  |
 | ΘSEX,V1 | equation variable | 0.873 |  | 2.5 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brentuximab_vedotin/BrentuximabVedotin_Li2017_reference/BrentuximabVedotin_Li2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

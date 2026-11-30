@@ -32,9 +32,13 @@ Kinsale TS, Cottrell ML, Li L, Brand R, Gatto G, Luecke E et al. Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_islatravir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ISL_plus | equation variable | 0.9855 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_islatravir/Islatravir_Kinsale2024_ritger_peppas_b_r2/Islatravir_Kinsale2024_ritger_peppas_b_r2_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Freshwater T, Kondic A, Ahamadi M, Li CH, de Greef R, de Alwis D et al. Evaluati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_pembrolizumab ctrough_pembrolizumab aucss_pembrolizumab cl_pembrolizumab v_pembrolizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (mcg/mL) | Cmax | 66.3 | mcg/mL |
@@ -37,6 +39,8 @@ Freshwater T, Kondic A, Ahamadi M, Li CH, de Greef R, de Alwis D et al. Evaluati
 | AUCss, 0-6-weeks (mcg*day/mL) | AUCSS | 1316.5 | mcg*day/mL |
 | estimated median clearance of pembrolizumab in the patients receiving | CL | 200 | L/day |
 | volume of distribution | V | 6.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pembrolizumab/Pembrolizumab_Freshwater2017_median/Pembrolizumab_Freshwater2017_median_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

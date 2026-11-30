@@ -32,6 +32,8 @@ Marachelian A, Desai A, Balis F, Katzenstein H, Qayed M, Armstrong M et al. Comp
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ch14_18_utc_ch14_18_nci_dinutuximab q_ch14_18_utc_ch14_18_nci_dinutuximab v1_ch14_18_utc_ch14_18_nci_dinutuximab v2_ch14_18_utc_ch14_18_nci_dinutuximab vss_ch14_18_utc_ch14_18_nci_dinutuximab kel_ch14_18_utc_ch14_18_nci_dinutuximab k12_ch14_18_utc_ch14_18_nci_dinutuximab k21_ch14_18_utc_ch14_18_nci_dinutuximab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/d) | CL | 0.683 | L/d |
@@ -42,6 +44,8 @@ Marachelian A, Desai A, Balis F, Katzenstein H, Qayed M, Armstrong M et al. Comp
 | Kel (1/d) | kel | 0.489 | 1/d |
 | Kcp (1/d) | k12 | 0.552 | 1/d |
 | Kpc (1/d) | k21 | 0.199 | 1/d |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dinutuximab/Dinutuximab_Marachelian2016_ch14_18_utc/Dinutuximab_Marachelian2016_ch14_18_utc_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

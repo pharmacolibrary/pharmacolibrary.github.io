@@ -31,10 +31,14 @@ Kohno H, Ichida F, Hirono K, Ozawa S, Yoshimura N, Nakamura T et al. Plasma conc
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tadalafil v_f_tadalafil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 0.149 | L·h-1·kg-1 |
 | V/F | V/F | 1.87 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tadalafil/Tadalafil_Kohno2014_reference/Tadalafil_Kohno2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

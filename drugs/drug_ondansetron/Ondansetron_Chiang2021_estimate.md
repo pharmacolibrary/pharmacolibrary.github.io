@@ -33,6 +33,8 @@ Chiang MD, Frey K, Lee C, Kharasch ED, Tallchief D, Sawyer C et al. Plasma and c
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ondansetron v1_ondansetron q_ondansetron v_ondansetron kp_ondansetron v2_ondansetron"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 24.6 | L/h |
@@ -41,6 +43,8 @@ Chiang MD, Frey K, Lee C, Kharasch ED, Tallchief D, Sawyer C et al. Plasma and c
 | Vr (L) | V | 107 | L |
 | KP | Kp | 0.145 |  |
 | V 2 (l) | V2 | 108.0 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ondansetron/Ondansetron_Chiang2021_estimate/Ondansetron_Chiang2021_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

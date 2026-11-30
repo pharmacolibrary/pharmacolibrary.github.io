@@ -31,6 +31,8 @@ Zou Y, Nedelman J, Lombardi A, Pappas F, Karlsson MO, Svensson EM. Characterizin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_pretomanid v_f_pretomanid mtt_pretomanid kabs_pretomanid fab_pretomanid theta_q319_weight_pretomanid theta_q319_weight_pretomanid_2"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Apparent clearance (CL/F, L/h) | CL/F | 2.81 | L/h | 14 | 24.9 (32% RSE) |
@@ -40,6 +42,8 @@ Zou Y, Nedelman J, Lombardi A, Pappas F, Karlsson MO, Svensson EM. Characterizin
 | Bioavailability (F) | Fab | 1 | F |  | 7.49 (13% RSE) |
 | theta_q319_weight | theta_q319_weight | 0.75 |  |  |  |
 | theta_q319_weight | theta_q319_weight | 1 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pretomanid/Pretomanid_Zou2022_reference/Pretomanid_Zou2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

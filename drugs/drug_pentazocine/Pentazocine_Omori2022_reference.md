@@ -31,12 +31,16 @@ Omori T, Aoyama T, Miyamoto A, Matsumoto Y. Pharmacokinetic/Pharmacodynamic Mode
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pentazocine v1_pentazocine v2_pentazocine q_pentazocine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h/kg) | CL | 1.19 | L/h/kg |
 | V c (L/kg) | V1 | 1.04 | L/kg |
 | V p (L/kg) | V2 | 3.02 | L/kg |
 | Q(L/h/kg) | Q | 3.44 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pentazocine/Pentazocine_Omori2022_reference/Pentazocine_Omori2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

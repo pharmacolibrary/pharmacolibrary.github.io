@@ -29,6 +29,8 @@ Wang CY, Sheng CC, Ma GL, Xu D, Liu XQ, Wang YY et al. Population pharmacokineti
 <figure class="pk-models-diagram"><img src="drugs/drug_camrelizumab/Camrelizumab_Wang2021_base/Camrelizumab_Wang2021_base.svg" alt="Camrelizumab_Wang2021_base diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_camrelizumab vmax_camrelizumab km_camrelizumab v1_camrelizumab q_camrelizumab v2_camrelizumab"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL linear (L/day) | CL | 0.242 | L/day | 57.0 (None% RSE) |
@@ -37,6 +39,8 @@ Wang CY, Sheng CC, Ma GL, Xu D, Liu XQ, Wang YY et al. Population pharmacokineti
 | V 1 (L) | V1 | 3.08 | L | 40.2 (None% RSE) |
 | Q (L/day) | Q | 0.385 | L/day |  |
 | V 2 (L) | V2 | 2.88 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_camrelizumab/Camrelizumab_Wang2021_base/Camrelizumab_Wang2021_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

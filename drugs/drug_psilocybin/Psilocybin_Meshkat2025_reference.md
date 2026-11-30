@@ -29,10 +29,14 @@ Meshkat S, Al-Shamali H, Perivolaris A, Tullu T, Zeifman RJ, Zhang Y et al. Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_psilocybin v_psilocybin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance for psilocybin 20 mg | CL | 155.0 | L/h |
 | Vd for psilocin IV | V | 277.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_psilocybin/Psilocybin_Meshkat2025_reference/Psilocybin_Meshkat2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

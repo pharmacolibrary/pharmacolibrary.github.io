@@ -31,6 +31,8 @@ Krause A, Machacek M, Lott D, Hurst N, Bruderer S, Dingemanse J. Population Mode
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_selexipag kabs_selexipag v2_f_selexipag cl_f_selexipag total_bilirubin_on_cl_f_selexipag q_selexipag q2_selexipag v1_f_act_333679 body_weight_on_vm_f_act_333679 kfm_act_333679 q_act_333679 q2_act_333679 kel_act_333679 km_act_333679 theta_q352_body_weight_selexipag theta_cl_f_body_weight_selexipag theta_km_sex_act_333679"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | tlag (h) | tlag | 0.67 | h | 1.92 (None% RSE) |
@@ -50,6 +52,8 @@ Krause A, Machacek M, Lott D, Hurst N, Bruderer S, Dingemanse J. Population Mode
 | theta_q352_body_weight | theta_q352_body_weight | 1.20 |  |  |
 | theta_cl_f_body_weight | theta_cl_f_body_weight | 0.61 |  |  |
 | theta_km_sex | theta_km_sex | 0.15 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_selexipag/Selexipag_Krause2017_reference/Selexipag_Krause2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

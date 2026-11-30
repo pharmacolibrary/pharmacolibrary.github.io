@@ -35,6 +35,8 @@ Elsheikh HA, Taha AA, Khalafalla AE, Osman IA, Wasfi IA. Pharmacokinetics of amo
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="c0_amoxicillin_trihydrate t1_2_amoxicillin_trihydrate t1_2_amoxicillin_trihydrate_2 1_amoxicillin_trihydrate 2_amoxicillin_trihydrate auc_amoxicillin_trihydrate v1_amoxicillin_trihydrate v2_amoxicillin_trihydrate vss_amoxicillin_trihydrate cl_amoxicillin_trihydrate cmax_amoxicillin_trihydrate tmax_amoxicillin_trihydrate t1_2z_amoxicillin_trihydrate mrt_amoxicillin_trihydrate fab_amoxicillin_trihydrate q_amoxicillin kabs_amoxicillin tlag_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C₁ (µg/ml) | C0 | 44.35 | µg/ml |
@@ -55,6 +57,8 @@ Elsheikh HA, Taha AA, Khalafalla AE, Osman IA, Wasfi IA. Pharmacokinetics of amo
 | Q (L/h/70 kg) | Q | 3.26 | L/h/70 kg |
 | ka (h−1) | kabs | 0.17 | h−1 |
 | tlag [h] | tlag | 0.125 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Elsheikh1999_sheep/Amoxicillin_Elsheikh1999_sheep_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

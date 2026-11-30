@@ -30,10 +30,14 @@ Pan WJ, Hedaya MA. An animal model for simultaneous pharmacokinetic/pharmacodyna
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_cocaine auc_ratio_cocaine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | average cocaine bioavailability after i.p. administration | Fab | 71 | % |
 | brain ECF/plasma distribution ratio | AUC ratio | 2.02 | ratio of the brain ECF AUC to the plasma AUC |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cocaine/Cocaine_Pan1998_reference/Cocaine_Pan1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

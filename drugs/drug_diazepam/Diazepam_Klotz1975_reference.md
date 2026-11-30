@@ -33,12 +33,16 @@ Klotz U, Avant GR, Hoyumpa A, Schenker S, Wilkinson GR. The effects of age and l
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_diazepam v_diazepam cl_f_diazepam clb_diazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | drug clearance | CL | 13.0 | ml/min |
 | Vd(os)/kg, liter/kg | V | 1.13 | liter/kg |
 | Plasma clearance. ml/min | CL/F | 26.6 | ml/min |
 | Blood clearance, ml/misn | CLb | 44.8 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diazepam/Diazepam_Klotz1975_reference/Diazepam_Klotz1975_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

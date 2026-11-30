@@ -29,9 +29,13 @@ Blackman MH, Yelvington B, Beck C, Cortez M, Choi L. Development and validation 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_methotrexate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Parameter | equation variable | -2407.3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Blackman2026_final/Methotrexate_Blackman2026_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

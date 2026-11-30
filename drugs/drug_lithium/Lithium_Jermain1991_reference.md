@@ -26,10 +26,14 @@ Jermain DM, Crismon ML, Martin ES. Population pharmacokinetics of lithium. Clini
 <figure class="pk-models-diagram"><img src="drugs/drug_lithium/Lithium_Jermain1991_reference/Lithium_Jermain1991_reference.svg" alt="Lithium_Jermain1991_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v_lithium cl_lithium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean lithium volume of distribution | V | 32.8 | L |
 | mean lithium clearance | CL | 1.36 | L/hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lithium/Lithium_Jermain1991_reference/Lithium_Jermain1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

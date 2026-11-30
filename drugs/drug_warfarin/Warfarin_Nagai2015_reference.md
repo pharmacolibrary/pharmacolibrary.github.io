@@ -29,6 +29,8 @@ Nagai R, Ohara M, Cavallari LH, Drozda K, Patel SR, Nutescu EA et al. Factors in
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_s_warfarin theta_cl_cyp2c9_s_warfarin v_s_warfarin kabs_s_warfarin tlag_s_warfarin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL(S) (ml/h)§ | CL | 179 | ml/h |
@@ -36,6 +38,8 @@ Nagai R, Ohara M, Cavallari LH, Drozda K, Patel SR, Nutescu EA et al. Factors in
 | Vd | V | 14.3 | L |
 | ka (1/h) | kabs | 0.214 | 1/h |
 | Lag (h) | tlag | 1.29 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_warfarin/Warfarin_Nagai2015_reference/Warfarin_Nagai2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

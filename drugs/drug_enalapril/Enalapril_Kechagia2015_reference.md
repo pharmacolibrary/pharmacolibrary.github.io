@@ -33,6 +33,8 @@ Kechagia IA, Kalantzi L, Dokoumetzidis A. Extrapolation of enalapril efficacy fr
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_enalapril v1_f_enalapril tlag_enalapril kabs_enalapril q_enalapril v2_f_enalapril inter_group_variability_for_cl_cv_enalapril inter_group_variability_for_v1_cv_enalapril theta_q319_wt_power_enalapril theta_q319_wt_power_enalapril_2"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL a , L/h | CL/F | 8.31 | L/h | 0.498 |
@@ -45,6 +47,8 @@ Kechagia IA, Kalantzi L, Dokoumetzidis A. Extrapolation of enalapril efficacy fr
 | inter_group_variability_for_v1_cv | inter_group_variability_for_v1_cv | 2.97 |  | 16 |
 | theta_q319_wt_power | theta_q319_wt_power | 0.82 |  | 0.0417 |
 | theta_q319_wt_power | theta_q319_wt_power | 0.66 |  | 0.1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_enalapril/Enalapril_Kechagia2015_reference/Enalapril_Kechagia2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

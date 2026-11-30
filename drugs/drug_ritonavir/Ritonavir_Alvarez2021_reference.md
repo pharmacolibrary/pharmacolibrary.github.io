@@ -31,11 +31,15 @@ Alvarez JC, Moine P, Davido B, Etting I, Annane D, Larabi IA et al. Population p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ritonavir v_f_ritonavir kabs_ritonavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F of lopinavir without ritonavir in Covid-19 patients | CL/F | 4.88 | L/h |
 | V/F in our patients | V/F | 94.8 | L |
 | absorption rate constant (fixed in our study) | kabs | 0.572 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ritonavir/Ritonavir_Alvarez2021_reference/Ritonavir_Alvarez2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,12 +33,16 @@ Knebel W, Corcoran M, Ermer J, Gastonguay MR. Population Pharmacokinetic Modelin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_guanfacine v_f_guanfacine kabs_guanfacine tlag_guanfacine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 33.1 | L/h |
 | V/F | V/F | 804 | L |
 | Ka | kabs | 0.552 | h -1 |
 | ALAG | tlag | 0.651 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_guanfacine/Guanfacine_Knebel2015_reference/Guanfacine_Knebel2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

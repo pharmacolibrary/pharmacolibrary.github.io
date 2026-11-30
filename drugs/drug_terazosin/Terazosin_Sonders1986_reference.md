@@ -31,6 +31,8 @@ Sonders RC. Pharmacokinetics of terazosin. The American journal of medicine 80(5
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fu_terazosin v_terazosin cl_f_terazosin clr_terazosin t1_2_terazosin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bound to plasma proteins | fu | 90 | percent |
@@ -38,6 +40,8 @@ Sonders RC. Pharmacokinetics of terazosin. The American journal of medicine 80(5
 | Plasma clearances | CL/F | 80 | L/h |
 | renal clearances | CLR | 10 | L/h |
 | mean beta-phase half-life | t1/2β | 12 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_terazosin/Terazosin_Sonders1986_reference/Terazosin_Sonders1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

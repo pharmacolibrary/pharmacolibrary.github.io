@@ -31,6 +31,8 @@ Maitre PO, Funk B, Crevoisier C, Ha HR. Pharmacokinetics of midazolam in patient
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tss_midazolam t1_2z_midazolam equation_variable_midazolam d1_midazolam e_midazolam fab_midazolam kel_midazolam cl_midazolam v_midazolam kabs_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | at steady-state | tss | 103.61 |  |
@@ -44,6 +46,8 @@ Maitre PO, Funk B, Crevoisier C, Ha HR. Pharmacokinetics of midazolam in patient
 | V~s (L. min -1 9 kg -1) | V | 0.068 | L. min -1 9 kg -1 |
 | ka (h-1) | kabs | 0.52 | h-1 |
 | median onset time | tlag | 1.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Maitre1989_reference/Midazolam_Maitre1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -28,6 +28,8 @@ el-Yazigi A, Ernst P, al-Rawithi S, Legayada E, Raines DA. Pharmacokinetics of m
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_mesna t1_2_mesna_2 v1_mesna vss_mesna v2_mesna cl_mesna mrt_mesna t1_2z_mesna auc_ratio_mesna fu_mesna clr_mesna"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | distributive phase half-life (t1/2 alpha) | t1/2α | 0.12 | hours |
@@ -41,6 +43,8 @@ el-Yazigi A, Ernst P, al-Rawithi S, Legayada E, Raines DA. Pharmacokinetics of m
 | ratio of the area under the concentration-time curve (AUC) of mesna to that of dimesna | AUC ratio | 1.21 | not specified |
 | fractions of dose excreted in urine in the form of mesna and dimesna in 20 hours (fu) | fu | 0.361 | not specified |
 | renal clearance (ClR) | CLR | 0.244 | L/hr.kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mesna/Mesna_elYazigi1997_reference/Mesna_elYazigi1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

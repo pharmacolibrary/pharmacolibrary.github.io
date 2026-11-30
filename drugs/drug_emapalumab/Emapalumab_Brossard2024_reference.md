@@ -31,6 +31,8 @@ Brossard P, Laveille C. Population Pharmacokinetics of the Anti-Interferon-Gamma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_emapalumab v1_emapalumab q_emapalumab v2_emapalumab clnr_emapalumab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLL, l/h/70 kg | CL | 0.00876 | L/h/kg | 11.2 |
@@ -38,6 +40,8 @@ Brossard P, Laveille C. Population Pharmacokinetics of the Anti-Interferon-Gamma
 | Q, l/h/70 kg | Q | 0.0814 | L/h/kg | 14.4 |
 | V2, l/70 kg | V2 | 4.21 | L/kg | 10.4 |
 | CLNL_IFNγ | CLNR | 0.562 |  | 14.9 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_emapalumab/Emapalumab_Brossard2024_reference/Emapalumab_Brossard2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -35,6 +35,8 @@ Dohoo S, Tasker RA, Donald A. Pharmacokinetics of parenteral and oral sustained-
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_morphine cmax_morphine tmax_morphine t1_2z_morphine fab_morphine cl_morphine v_morphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC | AUC | 5070 | ng min/ml |
@@ -44,6 +46,8 @@ Dohoo S, Tasker RA, Donald A. Pharmacokinetics of parenteral and oral sustained-
 | F | Fab | 21.2 |  |
 | propofol clearance capacity in a 38 postmenstrual weeks newborn at birth | CL | 0.029 | l.min−1 |
 | distribution volume | V | 0.6 | l.kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_morphine/Morphine_Dohoo1994_15_osr/Morphine_Dohoo1994_15_osr_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

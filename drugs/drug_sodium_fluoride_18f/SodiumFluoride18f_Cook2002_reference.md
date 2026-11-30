@@ -28,10 +28,14 @@ Cook GJ, Blake GM, Marsden PK, Cronin B, Fogelman I. Quantification of skeletal 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sodium_fluoride_18f v_sodium_fluoride_18f"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | plasma clearance to bone mineral (Ki; 1.03 x 10(-1) vs. | CL | 1.03 | ml/min per milliliter |
 | Vd | V | 61.8 | mL kg−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_fluoride_18f/SodiumFluoride18f_Cook2002_reference/SodiumFluoride18f_Cook2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

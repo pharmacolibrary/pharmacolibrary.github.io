@@ -35,6 +35,8 @@ Kim TH, Shin S, Shin JC, Bulitta JB, Weon KY, Yoo SD et al. Effect of Sipjeondae
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auclast_tegafur auc_tegafur cl_f_tegafur v_f_tegafur tmax_tegafur kabs_tegafur"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUCall (ng·h/mL) | AUClast | 46842.4 | ng·h/mL |
@@ -43,6 +45,8 @@ Kim TH, Shin S, Shin JC, Bulitta JB, Weon KY, Yoo SD et al. Effect of Sipjeondae
 | Vz/F (L/kg) | V/F | 0.5 | L/kg |
 | Tmax (h) | tmax | 2.4 | h |
 | Ka | kabs | 0.08 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tegafur/Tegafur_Kim2017_multiple_dose/Tegafur_Kim2017_multiple_dose_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

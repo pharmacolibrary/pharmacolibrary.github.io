@@ -28,11 +28,15 @@ Grognet JM, Rivière R, Istin M, Zanotti A, Coppi G. [The pharmacokinetics of di
 <figure class="pk-models-diagram"><img src="drugs/drug_dihydroergocristine/Dihydroergocristine_Grognet1992_reference/Dihydroergocristine_Grognet1992_reference.svg" alt="Dihydroergocristine_Grognet1992_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_dihydroergocristine cl_dihydroergocristine v_dihydroergocristine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 | t1/2z | 13.6 | h |
 | systemic clearance | CL | 2.65 | L/h |
 | volume of distribution | V | 52 | l.kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dihydroergocristine/Dihydroergocristine_Grognet1992_reference/Dihydroergocristine_Grognet1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Lubomirov R, Pérez-Ramos L, Fudio S, Asín-Prieto E, Ibarra-Gómez L, Zubiaur P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_lurbinectedin v_lurbinectedin v1_lurbinectedin cl_lurbinectedin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 0 | equation variable | 3542.05 | ng × h/L |
 | volume of distribution at steady state | V | 438 | L |
 | central volume | V1 | 11.6 | L |
 | CL | CL | 11.2 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lurbinectedin/Lurbinectedin_Lubomirov2025_reference/Lurbinectedin_Lubomirov2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Belle DJ, Ring BJ, Allerheiligen SR, Heathman MA, O'Brien LM, Sinha V et al. A p
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="km_acetaminophen cl_acetaminophen v_acetaminophen kabs_acetaminophen tlag_acetaminophen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K M1 (M) | Km | 38.5 | M |
@@ -40,6 +42,8 @@ Belle DJ, Ring BJ, Allerheiligen SR, Heathman MA, O'Brien LM, Sinha V et al. A p
 | V | V | 6.35 | liters |
 | ka | kabs | 9.76 | h -1 |
 | Tlag | tlag | 4.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paracetamol/Paracetamol_Belle2000_final/Paracetamol_Belle2000_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -28,10 +28,14 @@ Zhang L, Li S, Zhang Y, Zhan J, Zou BY, Smith R et al. Pharmacokinetics and tole
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_vandetanib t1_2z_vandetanib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vandetanib plasma clearance | CL | 7.8 | L/h |
 | half-life | t1/2z | 8 | days |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vandetanib/Vandetanib_Zhang2011_reference/Vandetanib_Zhang2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Bardol M, Sheng Y, Baarslag M, Ceci A, Dörje F, Ilmoja ML et al. Pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_midazolam v_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL clon (L/h/70 kg) | CL | 28.0 | L/h/70 kg |
 | V mid (L/70 kg) | V | 85.8 | L/70 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Bardol2025_reference/Midazolam_Bardol2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

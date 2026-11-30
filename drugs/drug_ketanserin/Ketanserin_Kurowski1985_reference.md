@@ -29,6 +29,8 @@ Kurowski M. Bioavailability and pharmacokinetics of ketanserin in elderly subjec
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_ketanserin frel_ketanserin cmax_ketanserin t1_2z_ketanserin aucss_ketanserin auc_ketanserin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absolute bioavailability of ketanserin tablets | Fab | 52.7 | % |
@@ -37,6 +39,8 @@ Kurowski M. Bioavailability and pharmacokinetics of ketanserin in elderly subjec
 | half-life | t1/2z | 17.7 | h |
 | AUC over one dosing interval at steady-state | AUCSS | 666 | ng X h/ml |
 | AUC extrapolated to infinity | AUC∞ | 1200 | ng X h/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketanserin/Ketanserin_Kurowski1985_reference/Ketanserin_Kurowski1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

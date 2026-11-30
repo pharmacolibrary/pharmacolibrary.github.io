@@ -31,6 +31,8 @@ Kim H, Park SS, Choi S, Han S, Han S, Lee Y et al. Population Pharmacokinetics a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_lenalidomide v1_f_lenalidomide q_f_lenalidomide v2_f_lenalidomide fu_lenalidomide cl_lenalidomide v_lenalidomide cmax_lenalidomide tmax_lenalidomide auct_lenalidomide t1_2z_lenalidomide v_f_lenalidomide clegfr_lenalidomide"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | θ CL/F (L/h) | CL/F | 0 | L/h | -9 (None% RSE) |
@@ -46,6 +48,8 @@ Kim H, Park SS, Choi S, Han S, Han S, Lee Y et al. Population Pharmacokinetics a
 | T1/2 (h) | t1/2z | 5.69 | h |  |
 | Vz/F (L) | V/F | 45.59 | L |  |
 | θ CLeGFR | θ CLeGFR | 0.8 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lenalidomide/Lenalidomide_Kim2026_moderate_ri/Lenalidomide_Kim2026_moderate_ri_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

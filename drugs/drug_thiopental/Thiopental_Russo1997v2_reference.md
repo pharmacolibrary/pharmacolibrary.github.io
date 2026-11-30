@@ -29,10 +29,14 @@ Russo H, Dubboin MP, Bressolle F, Urien S. Time-dependent pharmacokinetics of hi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_thiopental kabs_thiopental"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean initial and final clearance rates | CL | 1.22 | mL/min/kg |
 | KA | kabs | 1.68 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_thiopental/Thiopental_Russo1997v2_reference/Thiopental_Russo1997v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

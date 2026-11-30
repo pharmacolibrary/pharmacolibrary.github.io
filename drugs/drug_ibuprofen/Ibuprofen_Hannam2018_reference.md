@@ -31,6 +31,8 @@ Hannam JA, Anderson BJ, Potts A. Acetaminophen, ibuprofen, and tramadol analgesi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_acetaminophen_ibuprofen cl_acetaminophen_ibuprofen v_acetaminophen_ibuprofen kabs_acetaminophen_ibuprofen tlag_acetaminophen_ibuprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Estimate | equation variable | 1.61 |  |
@@ -38,6 +40,8 @@ Hannam JA, Anderson BJ, Potts A. Acetaminophen, ibuprofen, and tramadol analgesi
 | Vd | V | 62.1 | ml/kg |
 | absorption rate constant | kabs | 0.6562 | hour−1 |
 | T lag | tlag | 0.1 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibuprofen/Ibuprofen_Hannam2018_reference/Ibuprofen_Hannam2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

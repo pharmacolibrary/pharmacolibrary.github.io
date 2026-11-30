@@ -33,6 +33,8 @@ Dow J, Francesco GF, Berg C. Comparison of the pharmacokinetics of dolasetron an
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_dolasetron cl_dolasetron v_f_dolasetron fab_dolasetron v1_dolasetron kfm_dolasetron tmax_dolasetron kabs_dolasetron"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal elimination half-life (t1/2) | t1/2z | 0.1 | h |
@@ -43,6 +45,8 @@ Dow J, Francesco GF, Berg C. Comparison of the pharmacokinetics of dolasetron an
 | apparent first-order formation rate constant (ki) | kfm | 7 | h-1 |
 | median Tmax | tmax | 0.33 | h |
 | first-order absorption rate constants (ka) | kabs | 14 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dolasetron/Dolasetron_Dow1996_reference/Dolasetron_Dow1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

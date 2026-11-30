@@ -33,6 +33,8 @@ ter Heine R, Binkhorst L, de Graan AJ, de Bruijn P, Beijnen JH, Mathijssen RH et
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_dextromethorphan v2_dextromethorphan kabs_dextromethorphan tlag_dextromethorphan cl_dextrorphan cl_3_hydroxymorphinan cl_3_methoxymorphinan q_dextromethorphan q2_dextromethorphan kel_3_hydroxymorphinan kel_3_methoxymorphinan"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Central Vd dextromethorphan (l) | V1 | 188 | l | 32.4 |  |
@@ -46,6 +48,8 @@ ter Heine R, Binkhorst L, de Graan AJ, de Bruijn P, Beijnen JH, Mathijssen RH et
 | Q2 (l h -1 ) | Q2 | 200 | l h -1 | 37.3 |  |
 | k57 (h -1 ) | kel | 1.11 | h -1 | 19.5 |  |
 | k68 (h -1 ) | kel | 13.4 | h -1 | 12.4 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tamoxifen/Tamoxifen_ter2014_reference/Tamoxifen_ter2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

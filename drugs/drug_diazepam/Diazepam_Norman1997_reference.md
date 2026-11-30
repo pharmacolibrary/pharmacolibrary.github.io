@@ -28,11 +28,15 @@ Norman WM, Court MH, Greenblatt DJ. Age-related changes in the pharmacokinetic d
 <figure class="pk-models-diagram"><img src="drugs/drug_diazepam/Diazepam_Norman1997_reference/Diazepam_Norman1997_reference.svg" alt="Diazepam_Norman1997_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_diazepam fu_diazepam v_diazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 5.06 | ml/kg/min |
 | free fraction | fu | 51 | ml/kg/min |
 | Volume of distribution | V | 1.57 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diazepam/Diazepam_Norman1997_reference/Diazepam_Norman1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Nie X, Gao X, Gao J, Heng T, Zhang Y, Sun Y et al. Population pharmacokinetics o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nalbuphine v1_nalbuphine q_nalbuphine v2_nalbuphine kabs_nalbuphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 32.9 | L/h |
@@ -40,6 +42,8 @@ Nie X, Gao X, Gao J, Heng T, Zhang Y, Sun Y et al. Population pharmacokinetics o
 | Q | Q | 245 | L/h |
 | V2 | V2 | 83.5 | L |
 | -KA (1/h) θ 5 First order absorption rate constant | kabs | 0.826 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nalbuphine/Nalbuphine_Nie2023_final_model/Nalbuphine_Nie2023_final_model_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

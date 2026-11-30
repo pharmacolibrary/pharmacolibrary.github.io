@@ -30,6 +30,8 @@ Gögebakan T, Eraslan G. Single-dose toxicokinetics of permethrin in broiler chi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_permethrin mrt_permethrin auc_permethrin cmax_permethrin tmax_permethrin t1_2_permethrin_2 fab_permethrin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | half-life at λ phase (t1/2λ) | t1/2β | 4.73 | h |
@@ -39,6 +41,8 @@ Gögebakan T, Eraslan G. Single-dose toxicokinetics of permethrin in broiler chi
 | tmax | tmax | 0.55 | h |
 | t1/2λ | t1/2α | 5.54 | h |
 | bioavailability | Fab | 0.11 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_permethrin/Permethrin_Ggebakan2015_reference/Permethrin_Ggebakan2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

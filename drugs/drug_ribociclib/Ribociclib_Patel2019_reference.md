@@ -30,9 +30,13 @@ Patel YT, Davis A, Baker SJ, Campagne O, Stewart CF. CNS penetration of the CDK4
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_ribociclib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean unbound ribociclib plasma exposure | AUC | 6812 | ng/ml*h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ribociclib/Ribociclib_Patel2019_reference/Ribociclib_Patel2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

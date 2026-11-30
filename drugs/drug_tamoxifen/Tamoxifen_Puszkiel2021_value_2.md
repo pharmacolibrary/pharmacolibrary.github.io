@@ -31,10 +31,14 @@ Puszkiel A, Arellano C, Vachoux C, Evrard A, Le Morvan V, Boyer JC et al. Model-
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="effect_of_cyp2b6_6_6_genotype_d_n_desmethyltamoxifen effect_of_age_n_desmethyltamoxifen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | effect_of_cyp2b6_6_6_genotype_d | effect_of_cyp2b6_6_6_genotype_d | 0.767 |  |
 | effect_of_age | effect_of_age | -0.293 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tamoxifen/Tamoxifen_Puszkiel2021_value_2/Tamoxifen_Puszkiel2021_value_2_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Marathe DD, Jauslin PM, Kleijn HJ, de Miranda Silva C, Chain A, Bateman T et al.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_belzutifan v2_f_belzutifan q_f_belzutifan v3_f_belzutifan kabs_belzutifan tlag_belzutifan cl_ugt2b17_extensive_metabolizers_belzutifan cl_ugt2b17_poor_metabolizers_belzutifan f_ugt2b17_poor_metabolizers_belzutifan cl_belzutifan theta_cl_cyp2c19_belzutifan"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 5.63 | L/h | 0.15 (None% RSE) |
@@ -44,6 +46,8 @@ Marathe DD, Jauslin PM, Kleijn HJ, de Miranda Silva C, Chain A, Bateman T et al.
 | f_ugt2b17_poor_metabolizers | f_ugt2b17_poor_metabolizers | 0.11 |  |  |
 | CL‐AGE | CL | -0.36 |  |  |
 | theta_cl_cyp2c19 | theta_cl_cyp2c19 | -0.36 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_belzutifan/Belzutifan_Marathe2023_estimate/Belzutifan_Marathe2023_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

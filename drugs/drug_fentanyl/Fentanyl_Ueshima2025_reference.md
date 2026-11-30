@@ -31,12 +31,16 @@ Ueshima S, Nagahara S, Nakaya K, Kawamura M, Hira D, Matsuura Y et al. Pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fentanyl v1_fentanyl v2_fentanyl q_fentanyl"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/min) = θ CL • ( BW 60.4 ) 0.75 θ CL (L/min) 1.38 (1.12-1.62) 9.49 1.34 (1.11-1.63) | CL | 1.38 | L/min |
 | The mean V 1 | V1 | 6.38 | L |
 | V2 (L) = θ V 2 θ V 2 (L) 4.11 (2.40-5.82) 21.3 4.34 (2.16-7.72) | V2 | 4.11 | L |
 | flow rate | Q | 0.3 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fentanyl/Fentanyl_Ueshima2025_reference/Fentanyl_Ueshima2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Itohara K, Yano I, Nakagawa S, Sugimoto M, Hirai M, Yonezawa A et al. Population
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_everolimus kabs_everolimus 1_everolimus"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ 2 (TDM effect) | equation variable | 0.310 | TDM effect |
 | θ 3 | kabs | 0.823 | 1/h |
 | θ 1 | θ 1 | 6.89 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_everolimus/Everolimus_Itohara2022_reference/Everolimus_Itohara2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

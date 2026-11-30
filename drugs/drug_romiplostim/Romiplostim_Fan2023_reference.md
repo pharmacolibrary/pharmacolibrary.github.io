@@ -32,10 +32,14 @@ Fan X, Krzyzanski W, Wong RSM, Liu D, Yan X. Novel Combination of Erythropoietin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_romiplostim kabs_romiplostim"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | KE (×10–4/h) | kel | 52.94 | units | 16.02 |
 | KAE (1/h) | kabs | 0.0269 | 1/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_romiplostim/Romiplostim_Fan2023_reference/Romiplostim_Fan2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

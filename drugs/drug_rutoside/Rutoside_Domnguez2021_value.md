@@ -33,6 +33,8 @@ Domínguez Moré GP, Cardona MI, Sepúlveda PM, Echeverry SM, Oliveira Simões C
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_quercetin tlag_quercetin vnorm_rutin kel_rutin k12_rutin k21_rutin equation_variable_rutin v_rutin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | ka1_pop (h−1) | kabs | 0.104 | h−1 |  |
@@ -43,6 +45,8 @@ Domínguez Moré GP, Cardona MI, Sepúlveda PM, Echeverry SM, Oliveira Simões C
 | k21_pop (h−1) | k21 | 13.6 | h−1 |  |
 | a | equation variable | 38.9 |  |  |
 | k V | V | -0.701 |  | 0.306 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rutoside/Rutoside_Domnguez2021_value/Rutoside_Domnguez2021_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

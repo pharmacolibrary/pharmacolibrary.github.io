@@ -33,6 +33,8 @@ Suyagh M, Hawwa AF, Collier PS, Millership JS, Kole P, Millar M et al. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_norm_f_canrenone v_f_canrenone kfm_canrenone theta_q319_weight_power_canrenone theta_q76_weight_power_canrenone"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/hr/70 kg) θCL/F | CLm,norm/F | 12.73 | L/h | 38.76 | 39.4 (43.83% RSE) |
@@ -40,6 +42,8 @@ Suyagh M, Hawwa AF, Collier PS, Millership JS, Kole P, Millar M et al. Populatio
 | kf (hr⁻¹) θkf | kfm | 4.48 | 1/h | 60.01 |  |
 | theta_q319_weight_power | theta_q319_weight_power | 0.798 |  | 16.44 |  |
 | theta_q76_weight_power | theta_q76_weight_power | 1.07 |  | 26.05 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_potassium_canrenoate/PotassiumCanrenoate_Suyagh2012_two_experimentally_determined/PotassiumCanrenoate_Suyagh2012_two_experimentally_determined_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

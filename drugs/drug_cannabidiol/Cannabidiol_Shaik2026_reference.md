@@ -33,10 +33,14 @@ Shaik RB, Padala SKR, Gupta M, Devi DR, Basavaiah K, Rao BM. Structural and In s
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cannabidiol v_cannabidiol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 7.874 | mL/min/kg |
 | V (derived from CL·t½/ln2) | V | 35.9264 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cannabidiol/Cannabidiol_Shaik2026_reference/Cannabidiol_Shaik2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

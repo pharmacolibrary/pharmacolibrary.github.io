@@ -35,6 +35,8 @@ García-García I, Hernández-González I, Díaz-Machado A, González-Delgado CA
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_interferon_alfa_2b kabs_interferon_alfa_2b fab_interferon_alfa_2b v_interferon_alfa_2b kel_interferon_alfa_2b cl_interferon_alfa_2b"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | S0 (ng/mL) | equation variable | 33.9 | ng/mL |
@@ -43,6 +45,8 @@ García-García I, Hernández-González I, Díaz-Machado A, González-Delgado CA
 | V (L) | V | 38.4 | L |
 | k (h−1) | kel | 0.21 | h−1 |
 | Cl (L/h) | CL | 1.8 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_interferon_alfa_2b/InterferonAlfa2b_GarcaGarca2016_reference/InterferonAlfa2b_GarcaGarca2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Di Marco MP, Chen J, Wainer IW, Ducharme MP. A population pharmacokinetic-metabo
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kcomp_ciprofloxacin v3_f_ciprofloxacin clnorm_ciprofloxacin kel_ciprofloxacin t1_2z_ciprofloxacin auc_ciprofloxacin cl_ciprofloxacin v_f_ciprofloxacin kabs_ciprofloxacin tlag_ciprofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K45 (1/h) | kcomp | 0.244 | 1/h |
@@ -43,6 +45,8 @@ Di Marco MP, Chen J, Wainer IW, Ducharme MP. A population pharmacokinetic-metabo
 | V d /F (L/kg) | V/F | 5.75 | L/kg |
 | Ka (h−1) | kabs | 1.0 | h−1 |
 | t LAG | tlag | 0.33 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Di2004_reference/Ciprofloxacin_Di2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

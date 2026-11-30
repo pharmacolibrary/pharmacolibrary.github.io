@@ -32,6 +32,8 @@ Li XG, Li L, Zhou X, Chen Y, Ren YP, Zhou TY et al. Pharmacokinetic/pharmacodyna
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_glucose cl_f_glucose v1_f_glucose q_f_glucose v2_f_glucose"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | k a (h -1 ) | kabs | 4.45 | h -1 | 12.3 |
@@ -39,6 +41,8 @@ Li XG, Li L, Zhou X, Chen Y, Ren YP, Zhou TY et al. Pharmacokinetic/pharmacodyna
 | V c /F (L) | V1/F | 0.397 | L | 8.82 |
 | Q/F (L/h) | Q/F | 0.086 | L/h | 18.6 |
 | V p /F (L) | V2/F | 1.18 | L | 27.0 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_exenatide/Exenatide_Li2012_reference/Exenatide_Li2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

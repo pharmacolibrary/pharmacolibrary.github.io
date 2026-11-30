@@ -27,11 +27,15 @@ Li Y, Huang Q, Zeng X, Wang R, Li W. Population Pharmacokinetics of Atorvastatin
 <figure class="pk-models-diagram"><img src="drugs/drug_atorvastatin/Atorvastatin_Li2024_reference/Atorvastatin_Li2024_reference.svg" alt="Atorvastatin_Li2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_atorvastatin cl_atorvastatin v_f_atorvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | first-order absorption rate | kabs | 0.76 | hour-1 |
 | clearance | CL | 174.22 | L/h |
 | apparent volume of distribution | V/F | 1119.62 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atorvastatin/Atorvastatin_Li2024_reference/Atorvastatin_Li2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

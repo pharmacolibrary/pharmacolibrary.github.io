@@ -31,6 +31,8 @@ Csajka C, Haller CA, Benowitz NL, Verotta D. Mechanistic pharmacokinetic modelli
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_caffeine v_caffeine kabs_caffeine cl_ephedrine frel_ephedrine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Caffeine clearance | CL | 0.083 | l min(-1) |
@@ -38,6 +40,8 @@ Csajka C, Haller CA, Benowitz NL, Verotta D. Mechanistic pharmacokinetic modelli
 | absorption rate constant | kabs | 0.064 | l min(-1) |
 | clearance | CL | 0.34 | l min(-1) |
 | relative bioavailability | Frel | 32 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_caffeine/Caffeine_Csajka2005_reference/Caffeine_Csajka2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

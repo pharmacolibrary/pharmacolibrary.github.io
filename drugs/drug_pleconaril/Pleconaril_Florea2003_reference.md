@@ -31,12 +31,16 @@ Florea NR, Maglio D, Nicolau DP. Pleconaril, a novel antipicornaviral agent. Pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_pleconaril tmax_pleconaril v_f_pleconaril fab_pleconaril"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (mg/L)a 200 mg | Cmax | 1.1 | mg/L |
 | Tmax (hrs)a 200 mg | tmax | 6.0 | hrs |
 | Vd/F (L)a 200 mg | V/F | 1762 | L |
 | Bioavailability (%) | Fab | 70 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pleconaril/Pleconaril_Florea2003_reference/Pleconaril_Florea2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

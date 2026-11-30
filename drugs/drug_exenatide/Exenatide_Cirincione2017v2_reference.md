@@ -30,6 +30,8 @@ Cirincione B, Mager DE. Population pharmacokinetics of exenatide. British journa
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clint_exenatide km_exenatide q_exenatide vmax_exenatide v2_exenatide vnorm_exenatide fab_exenatide fr_exenatide kabs_exenatide"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Cl_int (l h −1 ) | CLint | 4.58 | l h −1 |  | 33.9 (None% RSE) |
@@ -41,6 +43,8 @@ Cirincione B, Mager DE. Population pharmacokinetics of exenatide. British journa
 | F | Fab | 1 |  |  |  |
 | fr | FR | 0.628 |  | 3.5 |  |
 | ka | kabs | 0.006 | h-1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_exenatide/Exenatide_Cirincione2017v2_reference/Exenatide_Cirincione2017v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

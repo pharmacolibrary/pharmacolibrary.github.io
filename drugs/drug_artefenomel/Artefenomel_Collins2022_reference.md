@@ -31,11 +31,15 @@ Collins KA, Abd-Rahman AN, Marquart L, Ballard E, Gobeau N, Griffin P et al. Ant
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_artefenomel v_artefenomel kabs_artefenomel"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | parasite clearance half-life | CL | 8.67 | hours |
 | estimated volume of distribution | V | 1.5 | mL |
 | ka, hour−1 | kabs | 0.943 | hour−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_artefenomel/Artefenomel_Collins2022_reference/Artefenomel_Collins2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

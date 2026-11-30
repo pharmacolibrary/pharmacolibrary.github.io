@@ -33,10 +33,14 @@ Nahar S, Kanda S, Chatha U, Odoma VA, Pitliya A, AlEdani EM et al. Current Statu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_bosentan v_bosentan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 17.0 | L/h |
 | volume of distribution | V | 30.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bosentan/Bosentan_Nahar2023_reference/Bosentan_Nahar2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

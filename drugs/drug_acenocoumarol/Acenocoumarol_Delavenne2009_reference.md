@@ -27,6 +27,8 @@ Delavenne X, Laporte S, Demasles S, Mallouk N, Basset T, Tod M et al. Investigat
 **Availability:** Model available in **Models**; browser simulation unavailable.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_acenocoumarol v2_acenocoumarol q_acenocoumarol kabs_acenocoumarol v_acenocoumarol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (L/h) | CL | 4.08 | L/h |
@@ -34,6 +36,8 @@ Delavenne X, Laporte S, Demasles S, Mallouk N, Basset T, Tod M et al. Investigat
 | Q (L/h) | Q | 1.8 | L/h |
 | Ka (/h) | kabs | 4.04 | /h |
 | volume of distribution | V | 4.7 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_acenocoumarol/Acenocoumarol_Delavenne2009_reference/Acenocoumarol_Delavenne2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

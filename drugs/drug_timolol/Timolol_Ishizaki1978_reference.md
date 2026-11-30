@@ -28,12 +28,16 @@ Ishizaki T, Tawara K, Oyama Y, Nakaya H. Clinical pharmacologic observations on 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_timolol tmax_timolol v_timolol cl_timolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | overall elimination half-life | t1/2z | 3.2 | hours |
 | observed peak time | tmax | 2.0 | hours |
 | extrapolated volume of distribution | V | 1.81 | liter/kg |
 | total plasma clearance | CL | 557 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_timolol/Timolol_Ishizaki1978_reference/Timolol_Ishizaki1978_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

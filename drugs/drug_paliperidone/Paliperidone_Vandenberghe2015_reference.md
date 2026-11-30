@@ -33,6 +33,8 @@ Vandenberghe F, Guidi M, Choong E, von Gunten A, Conus P, Csajka C et al. Geneti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cyp2d6_pm_9_hydroxyrisperidone_paliperidone clm_f_9_hydroxyrisperidone_paliperidone clm_f_9_hydroxyrisperidone_paliperidone_2 vm_f_9_hydroxyrisperidone_paliperidone kabs_9_hydroxyrisperidone_paliperidone kfm_9_hydroxyrisperidone_paliperidone theta_q45_em_9_hydroxyrisperidone_paliperidone theta_q314_cyp2d6_9_hydroxyrisperidone_paliperidone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | cyp2d6_pm | cyp2d6_pm | -6.3 |  |
@@ -43,6 +45,8 @@ Vandenberghe F, Guidi M, Choong E, von Gunten A, Conus P, Csajka C et al. Geneti
 | k 23 (h -1 ) | kfm | 64 | h -1 |
 | theta_q45_em | theta_q45_em | 2.6 |  |
 | theta_q314_cyp2d6 | theta_q314_cyp2d6 | -0.87 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paliperidone/Paliperidone_Vandenberghe2015_reference/Paliperidone_Vandenberghe2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

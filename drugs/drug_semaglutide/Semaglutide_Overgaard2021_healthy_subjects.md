@@ -31,6 +31,8 @@ Overgaard RV, Navarria A, Ingwersen SH, Bækdal TA, Kildemoes RJ. Clinical Pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_semaglutide v1_semaglutide v2_semaglutide v_semaglutide q_semaglutide kabs_semaglutide fab_semaglutide t1_2z_semaglutide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL(L/h) | CL | 0.033 | L/h |
@@ -41,6 +43,8 @@ Overgaard RV, Navarria A, Ingwersen SH, Bækdal TA, Kildemoes RJ. Clinical Pharm
 | ka(h−1) | kabs | 2.09 | h−1 |
 | F(%) | Fab | 0.76 | % |
 | t½(h) | t1/2z | 158 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_semaglutide/Semaglutide_Overgaard2021_healthy_subjects/Semaglutide_Overgaard2021_healthy_subjects_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

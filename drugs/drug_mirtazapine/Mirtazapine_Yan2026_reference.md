@@ -28,12 +28,16 @@ Yan H, Huang W, Xia H, Luo Y, Li Y, Shang D. Optimizing Mirtazapine Initial Dosi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_mirtazapine cl_f_mirtazapine v_f_mirtazapine cl_mirtazapine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Ka (L/h) | kabs | 1.2 | L/h |  |
 | CL/F (L/h) | CL/F | 28.9 | L/h | 0.0613 (None% RSE) |
 | V/F (L) | V/F | 310 | L | 0.131 (None% RSE) |
 | ΘCL-Paroxetine | CL | -0.269 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mirtazapine/Mirtazapine_Yan2026_reference/Mirtazapine_Yan2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

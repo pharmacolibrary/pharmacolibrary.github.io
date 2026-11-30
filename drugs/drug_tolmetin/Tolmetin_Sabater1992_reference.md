@@ -30,10 +30,14 @@ Sabater J, Domenéch J, Obach R. Pharmacokinetic study of tolmetin in the rat. A
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_tolmetin ae_tolmetin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability | Fab | 96.94 | % |
 | excretion of the unchanged drug | Ae | 6.12 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolmetin/Tolmetin_Sabater1992_reference/Tolmetin_Sabater1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

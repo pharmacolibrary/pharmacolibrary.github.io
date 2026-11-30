@@ -35,6 +35,8 @@ Mensing S, Polepally AR, König D, Khatri A, Liu W, Podsadecki TJ et al. Populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_paritaprevir cl_f_paritaprevir v1_f_paritaprevir q_paritaprevir v2_f_paritaprevir"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | ka, day−1 | kabs | 4.97 | day−1 |  |
@@ -42,6 +44,8 @@ Mensing S, Polepally AR, König D, Khatri A, Liu W, Podsadecki TJ et al. Populat
 | Vc/F, L | V1/F | 164 | L | 59 (None% RSE) |
 | QF, L/day | Q | 224 | L/day |  |
 | Vp/F, L | V2/F | 345 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paritaprevir/Paritaprevir_Mensing2016_ombitasavire/Paritaprevir_Mensing2016_ombitasavire_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

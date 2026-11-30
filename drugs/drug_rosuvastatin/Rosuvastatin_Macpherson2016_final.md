@@ -31,12 +31,16 @@ Macpherson M, Hamrén B, Braamskamp MJ, Kastelein JJ, Lundström T, Martin PD. P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_rosuvastatin cl_f_rosuvastatin v_f_rosuvastatin q_f_rosuvastatin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Ka (h-1) | kabs | 0.183 | h-1 |  |
 | CL/F (L/h) | CL/F | 157 | L/h | 44.7 (None% RSE) |
 | Vc/F (L) | V/F | 316 | L | 107 (None% RSE) |
 | Q/F (L/h) | Q/F | 92.3 | L/h | 63.1 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rosuvastatin/Rosuvastatin_Macpherson2016_final/Rosuvastatin_Macpherson2016_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

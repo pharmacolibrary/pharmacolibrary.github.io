@@ -31,6 +31,8 @@ Kim JH, Kang DW, Choi GW, Lee SB, Lee S, Cho HY. Evaluation of Lidocaine and Met
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_hyaluronic_acid v1_f_hyaluronic_acid v2_f_hyaluronic_acid q_f_hyaluronic_acid kabs_hyaluronic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLd/F Estimate | CL/F | 0.13 | L/h |
@@ -38,6 +40,8 @@ Kim JH, Kang DW, Choi GW, Lee SB, Lee S, Cho HY. Evaluation of Lidocaine and Met
 | V2/F Estimate | V2/F | 0.07 | L |
 | CLd/F Bootstrap 95% CI (Lower) | Q/F | 0.1323 | L/h |
 | Ka1 Estimate | kabs | 5.92 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hyaluronic_acid/HyaluronicAcid_Kim2021_reference/HyaluronicAcid_Kim2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

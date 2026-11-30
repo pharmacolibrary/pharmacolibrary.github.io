@@ -29,11 +29,15 @@ Cundy KC, Li ZH, Hitchcock MJ, Lee WA. Pharmacokinetics of cidofovir in monkeys.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cidofovir t1_2z_cidofovir fh_cidofovir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance of cidofovir | CL | 211 | ml/hr/kg |
 | half-life | t1/2z | 23 | hr |
 | Oral bioavailabilities of cidofovir | FH | 21.8 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cidofovir/Cidofovir_Cundy1996_reference/Cidofovir_Cundy1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

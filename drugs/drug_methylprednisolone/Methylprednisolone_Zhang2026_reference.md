@@ -31,11 +31,15 @@ Zhang GY, Jin YW, Wang J, Ding KW, Zhao SY, Ping ZH et al. Initial Dosage Optimi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_methylprednisolone v_f_methylprednisolone kabs_methylprednisolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 20.3 | L/h |
 | V/F (L) | V/F | 1920.0 | L |
 | Ka (h−1) | kabs | 4.48 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methylprednisolone/Methylprednisolone_Zhang2026_reference/Methylprednisolone_Zhang2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

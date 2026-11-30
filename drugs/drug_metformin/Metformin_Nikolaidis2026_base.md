@@ -29,11 +29,15 @@ Nikolaidis S, Kosmidis I, Papadopoulos S, Lioupi A, Gandanidou M, Gika H et al. 
 <figure class="pk-models-diagram"><img src="drugs/drug_metformin/Metformin_Nikolaidis2026_base/Metformin_Nikolaidis2026_base.svg" alt="Metformin_Nikolaidis2026_base diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_metformin v_f_metformin cl_f_metformin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | θka (h−1) | kabs | 0.44 | h−1 | 19.70 | 0.48 (34.33% RSE) |
 | θV/F (L) | V/F | 185.6 | L | 18.5 | 0.40 (37.77% RSE) |
 | θCL/F (l h−1) | CL/F | 71.5 | l h−1 | 6.4 | 0.17 (32.80% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Nikolaidis2026_base/Metformin_Nikolaidis2026_base_provenance.json" list="off"></dbs-provenance></details>
 
 ## Curated through the ground truth
 

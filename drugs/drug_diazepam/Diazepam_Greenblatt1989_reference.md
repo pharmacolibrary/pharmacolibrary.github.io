@@ -33,6 +33,8 @@ Greenblatt DJ, Ehrenberg BL, Gunderman J, Locniskar A, Scavone JM, Harmatz JS et
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_diazepam vnorm_diazepam vnorm_midazolam t1_2z_diazepam t1_2z_midazolam cl_diazepam cl_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc (L/kg) | V | 0.13 | L/kg |
@@ -42,6 +44,8 @@ Greenblatt DJ, Ehrenberg BL, Gunderman J, Locniskar A, Scavone JM, Harmatz JS et
 | Elimination t1/2 (hr) | t1/2z | 2.79 | hr |
 | CL (ml/min/kg) | CL | 0.50 | ml/min/kg |
 | CL (ml/min/kg) | CL | 11.0 | ml/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diazepam/Diazepam_Greenblatt1989_reference/Diazepam_Greenblatt1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

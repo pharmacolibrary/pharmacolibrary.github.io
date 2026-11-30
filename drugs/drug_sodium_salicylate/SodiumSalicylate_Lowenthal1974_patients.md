@@ -32,6 +32,8 @@ Lowenthal DT, Briggs WA, Levy G. Kinetics of salicylate elimination by anephric 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_salicylic_acid 1_salicylic_acid kel_salicylic_acid k13_salicylic_acid k31_salicylic_acid kcomp_salicylic_acid v_salicylic_acid vnorm_salicylic_acid t1_2z_salicylic_acid tlag_salicylic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A, mg/liter | equation variable | 123 | mg/liter |
@@ -44,6 +46,8 @@ Lowenthal DT, Briggs WA, Levy G. Kinetics of salicylate elimination by anephric 
 | Vₐ (area), liter/kg | Vnorm | 0.168 | liter/kg |
 | t₁/₂ (β), min | t1/2z | 266 | min |
 | lag time | tlag | 0.42 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_salicylate/SodiumSalicylate_Lowenthal1974_patients/SodiumSalicylate_Lowenthal1974_patients_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

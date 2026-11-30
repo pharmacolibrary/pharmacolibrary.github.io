@@ -30,6 +30,8 @@ Dao K, Thoueille P, Decosterd LA, Mercier T, Guidi M, Bardinet C et al. Sultiame
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sultiame v1_sultiame v_sultiame kabs_sultiame kon_sultiame koff_sultiame bmax_sultiame"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLplasma (L/h) | CL | 9.95 | L/h |
@@ -39,6 +41,8 @@ Dao K, Thoueille P, Decosterd LA, Mercier T, Guidi M, Bardinet C et al. Sultiame
 | kon (h−1·µM−1) | kon | 2018 | h−1·µM−1 |
 | koff (h−1) | koff | 8080 | h−1 |
 | Btot (mg) | Bmax | 111 | mg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sultiame/Sultiame_Dao2020_reference/Sultiame_Dao2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

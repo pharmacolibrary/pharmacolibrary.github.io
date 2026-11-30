@@ -31,12 +31,16 @@ Würthwein G, Lanvers-Kaminsky C, Siebel C, Gerß J, Möricke A, Zimmermann M et
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_pegaspargase cl_pegaspargase q_pegaspargase clnorm_pegaspargase"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | V [L/m2] | V | 1.69 |  | 1.6 |
 | CLinitial [L/day/m2] | CL | 0.126 |  | 0.9 |
 | Qtr [L/day/m2] | Q | 0.918 |  | 2.4 |
 | FbBSA on CLinitial + Qtr | CLnorm | 1.44 |  | 2.3 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pegaspargase/Pegaspargase_Wrthwein2021_reference/Pegaspargase_Wrthwein2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

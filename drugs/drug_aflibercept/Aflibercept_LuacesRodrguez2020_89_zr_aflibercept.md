@@ -31,6 +31,8 @@ Luaces-Rodríguez A, Del Amo EM, Mondelo-García C, Gómez-Lado N, Gonzalez F, R
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_aflibercept kel_aflibercept t1_2z_aflibercept tmax_aflibercept cmax_aflibercept auc_aflibercept v_aflibercept cl_aflibercept 1_aflibercept kel_aflibercept_2 t1_2_aflibercept t1_2_aflibercept_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K a (day -1 ) | kabs | 5.40 | day -1 |
@@ -45,6 +47,8 @@ Luaces-Rodríguez A, Del Amo EM, Mondelo-García C, Gómez-Lado N, Gonzalez F, R
 | β (day -1 ) | kel | 0.56 | day -1 |
 | t 1/2α (day) | t1/2α | 0.08 | day |
 | t 1/2β (day) | t1/2β | 1.29 | day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aflibercept/Aflibercept_LuacesRodrguez2020_89_zr_aflibercept/Aflibercept_LuacesRodrguez2020_89_zr_aflibercept_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

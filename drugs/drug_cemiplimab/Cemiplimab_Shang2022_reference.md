@@ -31,12 +31,16 @@ Shang J, Huang L, Huang J, Ren X, Liu Y, Feng Y. Population pharmacokinetic mode
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_cemiplimab v2_cemiplimab vc_cemiplimab cl_cemiplimab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Q (L/Day) | Q | 0.638 | L/Day |
 | VP(L) | V2 | 1.65 | L |
 | VC | VC | 3.32 | L |
 | CL | CL | 0.290 | L/Day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cemiplimab/Cemiplimab_Shang2022_reference/Cemiplimab_Shang2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

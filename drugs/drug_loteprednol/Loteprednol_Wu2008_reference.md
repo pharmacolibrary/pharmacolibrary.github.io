@@ -32,11 +32,15 @@ Wu WM, Huang F, Lee Y, Buchwald P, Bodor N. Pharmacokinetics of the sequential m
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_delta1_cortienic_acid_etabonate_delta1_cortienic_acid cl_delta1_cortienic_acid_etabonate_delta1_cortienic_acid kel_delta1_cortienic_acid_etabonate_delta1_cortienic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t(1/2)(beta) | t1/2β | 12.46 | min |
 | CL total | CL | 101.94 | mL min(-1) kg(-1) |
 | K el | kel | 0.24 | min(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_loteprednol/Loteprednol_Wu2008_reference/Loteprednol_Wu2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

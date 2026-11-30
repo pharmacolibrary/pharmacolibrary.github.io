@@ -27,10 +27,14 @@ Mariño EL, Fernandez Lastra C, Gonzalez Lopez F, Martin Rey A, Dominguez-Gil A,
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmin_bentazepam cmax_bentazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | highest value of the minimum at steady state | Cmin | 168.7 | ng/ml |
 | lowest value of the maximum value at steady state | Cmax | 129.3 | ng/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bentazepam/Bentazepam_Mario1987_reference/Bentazepam_Mario1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

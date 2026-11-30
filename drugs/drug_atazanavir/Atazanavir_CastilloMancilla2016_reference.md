@@ -31,10 +31,14 @@ Castillo-Mancilla JR, Aquilante CL, Wempe MF, Smeaton LM, Firnhaber C, LaRosa AM
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="expresser_atazanavir non_expresser_atazanavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | expresser | expresser | 0.0065 |  |
 | non_expresser | non_expresser | 0.0050 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atazanavir/Atazanavir_CastilloMancilla2016_reference/Atazanavir_CastilloMancilla2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

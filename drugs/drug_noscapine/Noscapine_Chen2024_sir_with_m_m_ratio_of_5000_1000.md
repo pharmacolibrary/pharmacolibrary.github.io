@@ -30,6 +30,8 @@ Chen Z, Taubert M, Chen C, Boland J, Dong Q, Bilal M et al. A Semi-Mechanistic P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="d1_noscapine cl_f_noscapine v1_f_noscapine q_f_noscapine q2_f_noscapine v3_f_noscapine fab_noscapine ktr_noscapine age_on_qp1_f_noscapine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | D1 (h) | D1 | 0.0663 | h | 247 (None% RSE) |
@@ -41,6 +43,8 @@ Chen Z, Taubert M, Chen C, Boland J, Dong Q, Bilal M et al. A Semi-Mechanistic P
 | F1 (%) | Fab | 83.1 |  | 34.5 (None% RSE) |
 | TR (1/h) | ktr | 13.0 | 1/h |  |
 | age_on_qp1_f | age_on_qp1_f | 0.343 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_noscapine/Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000/Noscapine_Chen2024_sir_with_m_m_ratio_of_5000_1000_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

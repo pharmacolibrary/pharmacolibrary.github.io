@@ -31,12 +31,16 @@ Chen J, Wang X, Chen D, Liu X, Peng K, Tang R et al. Population pharmacokinetic 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_flumazenil v1_flumazenil v2_flumazenil q_flumazenil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance (CL) | CL | 70.3 | L/h |
 | volume of the central compartment (V1) | V1 | 25.5 | L |
 | volume of the peripheral compartment (V2) | V2 | 34.5 | L |
 | peripheral compartmental clearance (Q) | Q | 21.9 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flumazenil/Flumazenil_Chen2025_reference/Flumazenil_Chen2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

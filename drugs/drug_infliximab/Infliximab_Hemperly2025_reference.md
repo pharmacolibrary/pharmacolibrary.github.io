@@ -29,6 +29,8 @@ Hemperly A, Yang J, Ta A, Vande Casteele N. Pharmacokinetics and Exposure-Respon
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_infliximab v2_infliximab q_infliximab theta_q900_albumin_infliximab theta_q900_albumin_infliximab_2 2_infliximab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Θ1 (VC; L) | V1 | 3.43 | L | 0.224 |
@@ -37,6 +39,8 @@ Hemperly A, Yang J, Ta A, Vande Casteele N. Pharmacokinetics and Exposure-Respon
 | theta_q900_albumin | theta_q900_albumin | -1.73 |  | 0.31 |
 | theta_q900_albumin | theta_q900_albumin | -0.906 |  | 0.27 |
 | Θ2 | Θ2 | 0.252 | CL; L/day | 0.0244 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_infliximab/Infliximab_Hemperly2025_reference/Infliximab_Hemperly2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

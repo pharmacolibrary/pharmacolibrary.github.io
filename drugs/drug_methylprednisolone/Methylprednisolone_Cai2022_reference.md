@@ -29,11 +29,15 @@ Cai XJ, Li RD, Li JH, Tao YF, Zhang QB, Shen CH et al. Prospective population ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_methylprednisolone v_f_methylprednisolone kabs_methylprednisolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL pl /F | CL/F | 456.0 | L h−1 |
 | V pl /F | V/F | 10.0 | L h−1 |
 | Ka | kabs | 4.48 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methylprednisolone/Methylprednisolone_Cai2022_reference/Methylprednisolone_Cai2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

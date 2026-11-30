@@ -33,6 +33,8 @@ O'Brien L, Westwood P, Gao L, Heathman M. Population pharmacokinetic meta-analys
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ramucirumab v1_ramucirumab q_ramucirumab v2_ramucirumab theta_q23_body_weight_ramucirumab theta_v1_body_weight_ramucirumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance (CL), l h −1 | CL | 0.0148 | l h −1 |
@@ -41,6 +43,8 @@ O'Brien L, Westwood P, Gao L, Heathman M. Population pharmacokinetic meta-analys
 | Peripheral volume of distribution (V 2 ), l | V2 | 2.04 | l |
 | theta_q23_body_weight | theta_q23_body_weight | 0.499 |  |
 | theta_v1_body_weight | theta_v1_body_weight | 0.556 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ramucirumab/Ramucirumab_OBrien2017_reference/Ramucirumab_OBrien2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

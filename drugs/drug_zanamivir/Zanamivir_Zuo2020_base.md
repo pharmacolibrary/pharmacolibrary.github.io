@@ -29,12 +29,16 @@ Zuo P, Collins J, Okour M, Barth A, Shortino D, Yates P et al. Population Pharma
 <figure class="pk-models-diagram"><img src="drugs/drug_zanamivir/Zanamivir_Zuo2020_base/Zanamivir_Zuo2020_base.svg" alt="Zanamivir_Zuo2020_base diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_zanamivir v1_zanamivir q_zanamivir v2_zanamivir"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL, L/hour | CL | 4.12 | L/hour | 3 |
 | V1, L | V1 | 12.9 | L | 2 |
 | Q, L/hour | Q | 2.59 | L/hour | 12 |
 | V2, L | V2 | 4.32 | L | 7 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zanamivir/Zanamivir_Zuo2020_base/Zanamivir_Zuo2020_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

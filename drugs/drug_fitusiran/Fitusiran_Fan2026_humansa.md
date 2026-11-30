@@ -32,6 +32,8 @@ Fan X, Xiao Y, Cao K, Zhang R, Yan X. A computational model-powered platform to 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_fitusiran fu_fitusiran rtot_fitusiran vmax_fitusiran km_fitusiran koff_fitusiran kint_fitusiran kel_fitusiran"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka (1/h) | kabs | 0.23 | 1/h |
@@ -42,6 +44,8 @@ Fan X, Xiao Y, Cao K, Zhang R, Yan X. A computational model-powered platform to 
 | koff (1/h) | koff | 0.023 | 1/h |
 | kint (1/h) | kint | 4.69 | 1/h |
 | KDEGE (∗10−6 h−1) | kel | 0.0076 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fitusiran/Fitusiran_Fan2026_humansa/Fitusiran_Fan2026_humansa_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

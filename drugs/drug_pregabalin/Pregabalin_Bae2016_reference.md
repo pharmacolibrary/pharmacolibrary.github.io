@@ -31,11 +31,15 @@ Bae EK, Lee J, Shin JW, Moon J, Lee KJ, Shin YW et al. Factors influencing topir
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_pregabalin v_f_pregabalin kabs_pregabalin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | u 1 Typical value of apparent clearance (L/h) | CL/F | 1.16 | L/h |
 | u 2 Apparent volume of distribution (L) | V/F | 109.0 | L |
 | Absorption rate constant (k a ) | kabs | 2.0 | h À1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pregabalin/Pregabalin_Bae2016_reference/Pregabalin_Bae2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

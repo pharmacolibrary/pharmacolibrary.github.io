@@ -31,6 +31,8 @@ Yoshida H, Goto M, Honda A, Nabeshima T, Kumazawa T, Inagaki J et al. Pharmacoki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_doxorubicin kel_doxorubicin q_doxorubicin kfm_doxorubicinol kel_doxorubicinol q_doxorubicinol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vd | V | 0.577 | L |
@@ -39,6 +41,8 @@ Yoshida H, Goto M, Honda A, Nabeshima T, Kumazawa T, Inagaki J et al. Pharmacoki
 | kl~ | kfm | 0.183 | 1/h |
 | k30 | kel | 0.325 | 1/h |
 | k34 | Q | 3.139 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Yoshida1994_non_hd_group/Doxorubicin_Yoshida1994_non_hd_group_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,12 +30,16 @@ Basile AS, Hutmacher MM, Kowalski KG, Gandelman KY, Nickens DJ. Population pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_pegaptanib cmax_pegaptanib tmax_pegaptanib t1_2z_pegaptanib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0–inf, ng·h/mL | AUC∞ | 1279 | ng·h/mL |
 | Cmax (single dose), ng/mL | Cmax | 3.6 | ng/mL |
 | Tmax (single dose), h | tmax | 84.4 | h |
 | T½z, d | t1/2z | 6.9 | d |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pegaptanib/Pegaptanib_Basile2015_57/Pegaptanib_Basile2015_57_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

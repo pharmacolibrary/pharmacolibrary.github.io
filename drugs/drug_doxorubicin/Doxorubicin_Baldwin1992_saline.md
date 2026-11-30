@@ -33,6 +33,8 @@ Baldwin JR, Phillips BA, Overmyer SK, Hatfield NZ, Narang PK. Influence of the c
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_doxorubicin t1_2z_doxorubicin cl_doxorubicin clr_doxorubicin v_doxorubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | λz (h-1) | kel | 0.0234 | h-1 |
@@ -40,6 +42,8 @@ Baldwin JR, Phillips BA, Overmyer SK, Hatfield NZ, Narang PK. Influence of the c
 | CLs (ml min-1 kg-1) | CL | 17.2 | ml min-1 kg-1 |
 | CLr (ml min-1 kg-1) | CLR | 1.06 | ml min-1 kg-1 |
 | Va, λz (l/kg) | V | 44.4 | l/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Baldwin1992_saline/Doxorubicin_Baldwin1992_saline_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,6 +29,8 @@ Pérez-Blanco JS, Santos-Buelga D, Fernández de Gatta MD, Hernández-Rivas JM, 
 <figure class="pk-models-diagram"><img src="drugs/drug_doxorubicin/Doxorubicin_PrezBlanco2016_reference/Doxorubicin_PrezBlanco2016_reference.svg" alt="Doxorubicin_PrezBlanco2016_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_doxorubicin v1_doxorubicin q_doxorubicin v2_doxorubicin q3_doxorubicin v3_doxorubicin v1_doxorubicinol cl_doxorubicinol clfm_doxorubicinol v2_doxorubicinol q_doxorubicinol"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (l h⁻¹) | CL | 63.4 | l h⁻¹ | 22.3 (None% RSE) |
@@ -42,6 +44,8 @@ Pérez-Blanco JS, Santos-Buelga D, Fernández de Gatta MD, Hernández-Rivas JM, 
 | Fr | CLfm | 0.232 | L/h |  |
 | V₅ (l) | V2 | 653 | l |  |
 | Q₅ (l h⁻¹) | Q | 468.6 | l h⁻¹ |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_PrezBlanco2016_reference/Doxorubicin_PrezBlanco2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

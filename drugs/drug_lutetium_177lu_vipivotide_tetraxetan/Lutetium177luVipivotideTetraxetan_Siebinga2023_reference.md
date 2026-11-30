@@ -33,6 +33,8 @@ Siebinga H, Privé BM, Peters SMB, Nagarajah J, Dorlo TPC, Huitema ADR et al. Po
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_lutetium_177lu_vipivotide_tetraxetan k12_lutetium_177lu_vipivotide_tetraxetan k21_lutetium_177lu_vipivotide_tetraxetan k13_lutetium_177lu_vipivotide_tetraxetan k31_lutetium_177lu_vipivotide_tetraxetan k14_lutetium_177lu_vipivotide_tetraxetan k41_lutetium_177lu_vipivotide_tetraxetan kcomp_lutetium_177lu_vipivotide_tetraxetan v_lutetium_177lu_vipivotide_tetraxetan"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | k 10 (h−1) | kel | 0.288 | h−1 | 7.6 | 17.2 (13.7% RSE) |
@@ -44,6 +46,8 @@ Siebinga H, Privé BM, Peters SMB, Nagarajah J, Dorlo TPC, Huitema ADR et al. Po
 | k 41 (h−1) | k41 | 0.0283 | h−1 | 4.6 | 9.5 (16.8% RSE) |
 | k 15 (h−1) | kcomp | 0.000248 | h−1 | 14.0 | 58.8 (17.3% RSE) |
 | V1 (L) | V | 10.3 | L | 4.5 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lutetium_177lu_vipivotide_tetraxetan/Lutetium177luVipivotideTetraxetan_Siebinga2023_reference/Lutetium177luVipivotideTetraxetan_Siebinga2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

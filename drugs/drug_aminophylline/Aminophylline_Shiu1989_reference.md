@@ -33,10 +33,14 @@ Shiu GK, LeMarchand A, Sager AO, Velagapudi RB, Skelly JP. The beagle dog as an 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_theophylline v_theophylline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The total plasma theophylline clearance | CL | 0.128 | liter/hr/kg |
 | volume of distribution | V | 0.8 | liter/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aminophylline/Aminophylline_Shiu1989_reference/Aminophylline_Shiu1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

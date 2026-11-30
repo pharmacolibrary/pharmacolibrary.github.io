@@ -27,6 +27,8 @@ Koike Y, Shimamura K, Shudo I, Saito H. Pharmacokinetics of verapamil in man. Re
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_verapamil t1_2_verapamil_2 v_f_verapamil cl_verapamil tmax_verapamil cmax_verapamil fab_verapamil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The half-lives of distribution (T 1/2 alpha) | t1/2α | 0.23 | hour |
@@ -36,6 +38,8 @@ Koike Y, Shimamura K, Shudo I, Saito H. Pharmacokinetics of verapamil in man. Re
 | After oral administration, the time to reach peak blood level (Tmax) | tmax | 1.84 | hour |
 | the peak serum concentration | Cmax | 219.09 | ng/ml |
 | The bioavailability | Fab | 22.47 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_verapamil/Verapamil_Koike1979_reference/Verapamil_Koike1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

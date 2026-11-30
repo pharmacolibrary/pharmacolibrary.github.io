@@ -29,9 +29,13 @@ Dickinson L, Boffito M, Back DJ, Khoo SH, Pozniak AL, Mugyenyi P et al. Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_saquinavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | saquinavir CL/F | CL/F | 89.0 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_saquinavir/Saquinavir_Dickinson2008_reference/Saquinavir_Dickinson2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

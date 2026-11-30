@@ -27,10 +27,14 @@ Bilal M, El Tabei L, Büsker S, Krauss C, Fuhr U, Taubert M. Clinical Pharmacoki
 <figure class="pk-models-diagram"><img src="drugs/drug_meropenem/Meropenem_Bilal2021_reference/Meropenem_Bilal2021_reference.svg" alt="Meropenem_Bilal2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_meropenem v_meropenem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 5.95 | L/h |
 | Vz (L) | V | 15.8 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_meropenem/Meropenem_Bilal2021_reference/Meropenem_Bilal2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

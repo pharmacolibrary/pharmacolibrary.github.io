@@ -31,12 +31,16 @@ Urien S, Doz F, Giraud C, Rey E, Gentet JC, Chastagner P et al. Developmental ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="allometric_exponent_etoposide vc_70_etoposide q_70_etoposide vp_70_etoposide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL 70 ( L/h/70kg) CL = CL 70 (BWi/70) 3/4 | allometric_exponent | 2.05 |  |
 | Vc 70 | Vc 70 | 9.3 | L/70kg |
 | Q 70 | Q 70 | 0.68 | L/h/70 kg |
 | Vp 70 | Vp 70 | 5.7 | L/70 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etoposide/Etoposide_Urien2011_reference/Etoposide_Urien2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

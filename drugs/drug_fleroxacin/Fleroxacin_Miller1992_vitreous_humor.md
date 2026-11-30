@@ -30,12 +30,16 @@ Miller MH, Madu A, Samathanam G, Rush D, Madu CN, Mathisson K et al. Fleroxacin 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_fleroxacin auc_fleroxacin cmax_fleroxacin tmax_fleroxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | tl,2\| (h) | t1/2α | 3.878 | h |
 | AUC (mg h/liter) | AUC | 3.363 | mg h/liter |
 | Cmax (pg/mi) | Cmax | 0.50 | pg/mi |
 | Tmax (h) | tmax | 1.091 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fleroxacin/Fleroxacin_Miller1992_vitreous_humor/Fleroxacin_Miller1992_vitreous_humor_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

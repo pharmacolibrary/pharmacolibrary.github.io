@@ -30,6 +30,8 @@ Wang K, Feng L, Zhang J, Zou Q, Xu F, Sun Z et al. Population Pharmacokinetic An
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_dorzagliatin v1_f_dorzagliatin q_f_dorzagliatin v2_f_dorzagliatin kabs_dorzagliatin d1_dorzagliatin cl_dorzagliatin v1_dorzagliatin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 10.4 | L/h |  |
@@ -40,6 +42,8 @@ Wang K, Feng L, Zhang J, Zou Q, Xu F, Sun Z et al. Population Pharmacokinetic An
 | D1 (h) | D1 | 0.418 | h | 82.8 (None% RSE) |
 | CLBW | CL | 0.255 | L/h/kg | 22.5 (None% RSE) |
 | Vc,BW | V1 | 0.553 | L/kg | 14.9 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dorzagliatin/Dorzagliatin_Wang2023_reference/Dorzagliatin_Wang2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Weir S, Gao Y, Henney HR. Population pharmacokinetics and pharmacodynamics of da
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_fampridine v_fampridine kabs_fampridine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | population median estimated oral clearance | CL/F | 36 | L/h |
 | typical volume of distribution | V | 304 | L |
 | estimated absorption rate constant | kabs | 1.22 | hours(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fampridine/Fampridine_Weir2013_reference/Fampridine_Weir2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

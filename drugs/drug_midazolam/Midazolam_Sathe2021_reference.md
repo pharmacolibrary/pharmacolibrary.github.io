@@ -31,6 +31,8 @@ Sathe AG, Othman AA, Mohamed MF. Therapeutic Protein Drug Interaction Potential 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_midazolam q_f_midazolam v2_f_midazolam theta_q319_weight_power_midazolam theta_q290_age_power_midazolam v_f_midazolam kabs_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 73.9 | L/h | 36.7 (None% RSE) |
@@ -41,6 +43,8 @@ Sathe AG, Othman AA, Mohamed MF. Therapeutic Protein Drug Interaction Potential 
 | apparent volume of distribution | V/F | 1.65 | L/kg |  |
 | ka (h-1) | kabs | 0.52 | h-1 |  |
 | median onset time | tlag | 1.2 | min |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Sathe2021_reference/Midazolam_Sathe2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

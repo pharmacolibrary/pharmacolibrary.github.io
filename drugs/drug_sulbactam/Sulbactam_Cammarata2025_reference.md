@@ -33,6 +33,8 @@ Cammarata AP, Safir MC, Trang M, Larson KB, O'Donnell JP, Bhavnani SM et al. Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sulbactam v1_sulbactam q_sulbactam v2_sulbactam fe_sulbactam qd_sulbactam v_sulbactam v3_sulbactam v3_f_sulbactam theta_q26_weight_power_sulbactam kabs_sulbactam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 14.0 | L/h |
@@ -46,6 +48,8 @@ Cammarata AP, Safir MC, Trang M, Larson KB, O'Donnell JP, Bhavnani SM et al. Pop
 | V3INFTYPN2 (VABP) | V3/F | 19.5 | L |
 | theta_q26_weight_power | theta_q26_weight_power | 20.8 |  |
 | K a | kabs | 8.28 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulbactam/Sulbactam_Cammarata2025_reference/Sulbactam_Cammarata2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

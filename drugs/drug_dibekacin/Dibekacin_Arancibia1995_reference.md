@@ -26,6 +26,8 @@ Arancibia A, Baillarie D, Bravo M, Chávez J. Disposition kinetics of dibekacin 
 <figure class="pk-models-diagram"><img src="drugs/drug_dibekacin/Dibekacin_Arancibia1995_reference/Dibekacin_Arancibia1995_reference.svg" alt="Dibekacin_Arancibia1995_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2_dibekacin kel_dibekacin cl_dibekacin v_dibekacin equation_variable_dibekacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 beta | t1/2β | 2.12 | h |
@@ -33,6 +35,8 @@ Arancibia A, Baillarie D, Bravo M, Chávez J. Disposition kinetics of dibekacin 
 | Cl | CL | 0.882 | L/h |
 | Vd(area) | V | 0.162 | l/kg |
 | r | equation variable | 0.982 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dibekacin/Dibekacin_Arancibia1995_reference/Dibekacin_Arancibia1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

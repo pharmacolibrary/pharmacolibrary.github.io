@@ -33,6 +33,8 @@ Baker B, Schaeffler B, Beliveau M, Rubets I, Pederson S, Trinh M et al. Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_eptinezumab cmax_eptinezumab cavg_eptinezumab ctrough_eptinezumab css_eptinezumab cl_eptinezumab v_eptinezumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0‐12wk, mean (CV%), h·μg mL−1 | AUCt | 158 | h·μg mL−1 |
@@ -42,6 +44,8 @@ Baker B, Schaeffler B, Beliveau M, Rubets I, Pederson S, Trinh M et al. Populati
 | Css,avg, mean (CV%), μg mL−1 | Css | 0.0910 | μg mL−1 |
 | CL | CL | 0.0062 | L h−1 |
 | the central volume of distribution (Vc) | V | 3.64 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eptinezumab/Eptinezumab_Baker2020_reference/Eptinezumab_Baker2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Lee LS, Seng KY, Wang LZ, Yong WP, Hee KH, Soh TI et al. Phenotyping of UGT1A1 A
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_raltegravir mtt_raltegravir fab_raltegravir kabs_raltegravir n_transit_raltegravir v_raltegravir fm_raltegravir_glucuronide cl_raltegravir_glucuronide v_raltegravir_glucuronide"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLRAL/F (L/h) | CL/F | 41.7 | L/h | 24.9 |
@@ -42,6 +44,8 @@ Lee LS, Seng KY, Wang LZ, Yong WP, Hee KH, Soh TI et al. Phenotyping of UGT1A1 A
 | FMET | fm | 0.0324 |  | 10.4 |
 | CLGLU (L/h) | CL | 0.715 | L/h | 10.2 |
 | VGLU (L) | V | 1 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Lee2016_reference/Midazolam_Lee2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

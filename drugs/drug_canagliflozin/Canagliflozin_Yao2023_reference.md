@@ -29,6 +29,8 @@ Yao X, Zhou J, Song L, Ren Y, Hu P, Liu D. A model-based meta analysis study of 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_canagliflozin v1_canagliflozin q_canagliflozin v_canagliflozin kel_canagliflozin fab_canagliflozin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/h) | CL | 4.25 | L/h | 6.10 | 2.50 (None% RSE) |
@@ -37,6 +39,8 @@ Yao X, Zhou J, Song L, Ren Y, Hu P, Liu D. A model-based meta analysis study of 
 | VT (L) | V | 28.3 | L | 26.5 |  |
 | K t (h−1) | kel | 4.13 | h−1 | 6.90 |  |
 | Fed | Fab | 0.254 |  | 29.8 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_canagliflozin/Canagliflozin_Yao2023_reference/Canagliflozin_Yao2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

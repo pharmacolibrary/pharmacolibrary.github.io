@@ -27,11 +27,15 @@ Mück W, Ritter W, Ochmann K, Unger S, Ahr G, Wingender W et al. Absolute and re
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_cerivastatin frel_cerivastatin cl_cerivastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absolute bioavailability of tablet | Fab | 60.0 | % |
 | relative bioavailability of tablet compared with solution | Frel | 100.7 | % |
 | CL = 102.043 ≈ 110 mL/min | CL | 110.0 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cerivastatin/Cerivastatin_Mck1997_reference/Cerivastatin_Mck1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

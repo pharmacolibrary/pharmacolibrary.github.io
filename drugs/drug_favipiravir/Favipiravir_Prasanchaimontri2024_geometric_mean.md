@@ -29,11 +29,15 @@ Prasanchaimontri IO, Manosuthi W, Pertinez H, Owen A, Niyomnaitham S, Sirijatuph
 <figure class="pk-models-diagram"><img src="drugs/drug_favipiravir/Favipiravir_Prasanchaimontri2024_geometric_mean/Favipiravir_Prasanchaimontri2024_geometric_mean.svg" alt="Favipiravir_Prasanchaimontri2024_geometric_mean diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_favipiravir v_f_favipiravir kabs_favipiravir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) [%RSE] | CL/F | 1.0 | L/h |
 | V/F (L) [%RSE] | V/F | 19.5 | L |
 | K_A (h-1) [%RSE] | kabs | 3.4 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_favipiravir/Favipiravir_Prasanchaimontri2024_geometric_mean/Favipiravir_Prasanchaimontri2024_geometric_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

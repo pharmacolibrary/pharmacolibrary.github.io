@@ -30,12 +30,16 @@ Cao M, Katial R, Liu Y, Lu X, Gu Q, Chen C et al. Safety, efficacy, and immunoge
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_valoctocogene_roxaparvovec v1_valoctocogene_roxaparvovec v2_valoctocogene_roxaparvovec q_valoctocogene_roxaparvovec"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h/kg) | CL | 0.011 | L/h/kg |
 | Vc | V1 | 3.23 | L/h |
 | Vp | V2 | 14.2 | L/h |
 | Q | Q | 0.591 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_valoctocogene_roxaparvovec/ValoctocogeneRoxaparvovec_Cao2025_reference/ValoctocogeneRoxaparvovec_Cao2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

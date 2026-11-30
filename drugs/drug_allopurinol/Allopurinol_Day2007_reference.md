@@ -31,10 +31,14 @@ Day RO, Graham GG, Hicks M, McLachlan AJ, Stocker SL, Williams KM. Clinical phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_allopurinol v_f_allopurinol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL or CL/F | CL/F | 11.4 | mL/min/kg |
 | Vd or Vd/F | V/F | 0.58 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_allopurinol/Allopurinol_Day2007_reference/Allopurinol_Day2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

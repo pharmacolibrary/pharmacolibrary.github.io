@@ -28,6 +28,8 @@ Maguire KP, Burrows GD, Norman TR, Scoggins BA. Metabolism and pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_dothiepin t1_2_dothiepin t1_2z_dothiepin v_f_dothiepin cl_f_dothiepin t1_2z_dothiepin_s_oxide t1_2z_northiaden"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption half life | t1/2ka | 1.2 | h |
@@ -37,6 +39,8 @@ Maguire KP, Burrows GD, Norman TR, Scoggins BA. Metabolism and pharmacokinetics 
 | oral clearance | CL/F | 1.36 | l kg-1 h-1 |
 | half-life of elimination of dothiepin S-oxide | t1/2z | 19 | h |
 | half-life of elimination of northiaden | t1/2z | 33 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dosulepin/Dosulepin_Maguire1981_reference/Dosulepin_Maguire1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

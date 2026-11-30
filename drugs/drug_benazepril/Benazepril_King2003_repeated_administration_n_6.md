@@ -34,6 +34,8 @@ King JN, Maurer M, Toutain PL. Pharmacokinetic/pharmacodynamic modelling of the 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_benazeprilat kel_benazeprilat bmax_benazeprilat cmax_benazeprilat kd_benazeprilat fab_benazeprilat kabs_benazeprilat auc_benazeprilat"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V c /F (L/kg) | V/F | 1.95 | L/kg |
@@ -44,6 +46,8 @@ King JN, Maurer M, Toutain PL. Pharmacokinetic/pharmacodynamic modelling of the 
 | F circ (%) | Fab | 9.4 | n ¼ 6 |
 | T 1/2 K a (h) | kabs | 0.62 | h |
 | AUC free(0-inf) (ng h/mL) 152 ± 85 | AUC∞ | 1139 | n ¼ 6 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_benazepril/Benazepril_King2003_repeated_administration_n_6/Benazepril_King2003_repeated_administration_n_6_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

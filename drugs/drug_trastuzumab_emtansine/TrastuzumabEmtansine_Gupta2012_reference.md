@@ -31,12 +31,16 @@ Gupta M, Lorusso PM, Wang B, Yi JH, Burris HA, Beeram M et al. Clinical implicat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_trastuzumab_emtansine v1_trastuzumab_emtansine v2_trastuzumab_emtansine q_trastuzumab_emtansine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 0.7 | L/d |
 | central compartment volume (V(c)) | V1 | 3.33 | L |
 | peripheral compartment volume (V(p)) | V2 | 0.89 | L |
 | intercompartmental clearance | Q | 0.78 | L/d |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trastuzumab_emtansine/TrastuzumabEmtansine_Gupta2012_reference/TrastuzumabEmtansine_Gupta2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

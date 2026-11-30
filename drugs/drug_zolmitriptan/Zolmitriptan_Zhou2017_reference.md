@@ -31,10 +31,14 @@ Zhou W, Li J, Birmingham B, Xu H, Lillieborg S, Zhou D et al. Population Pharmac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_zolmitriptan cl_f_zolmitriptan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | typical apparent volume of distribution | V/F | 136 | L |
 | typical apparent clearance | CL/F | 121 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zolmitriptan/Zolmitriptan_Zhou2017_reference/Zolmitriptan_Zhou2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

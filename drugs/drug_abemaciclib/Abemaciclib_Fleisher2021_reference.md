@@ -30,11 +30,15 @@ Fleisher B, Lezeau J, Werkman C, Jacobs B, Ait-Oudhia S. In vitro to Clinical Tr
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_abemaciclib cl_abemaciclib v1_abemaciclib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka 1/h) | kabs | 0.31 | 1/h |
 | CL (L/h) | CL | 21.7 | L/h |
 | Vc (L) | V1 | 592 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abemaciclib/Abemaciclib_Fleisher2021_reference/Abemaciclib_Fleisher2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

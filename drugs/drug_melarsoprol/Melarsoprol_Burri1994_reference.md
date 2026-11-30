@@ -29,11 +29,15 @@ Burri C, Onyango JD, Auma JE, Burudi EM, Brun R. Pharmacokinetics of melarsoprol
 <figure class="pk-models-diagram"><img src="drugs/drug_melarsoprol/Melarsoprol_Burri1994_reference/Melarsoprol_Burri1994_reference.svg" alt="Melarsoprol_Burri1994_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="mrt_melarsoprol v_melarsoprol cl_melarsoprol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean residence time | MRT | 18 | h |
 | volume of distribution | V | 3.6 | l/kg |
 | clearance | CL | 3.5 | ml/min*kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_melarsoprol/Melarsoprol_Burri1994_reference/Melarsoprol_Burri1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,10 +29,14 @@ Gracia M, Ankaoua V, Alonso M, Pasquet M, Chatelut E. A population pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_technetium_99mtc_succimer v_technetium_99mtc_succimer"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ1 | CL | 80.8 | mL/min |
 | θ7 | V | 256.0 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_technetium_99mtc_succimer/Technetium99mtcSuccimer_Gracia2025_reference/Technetium99mtcSuccimer_Gracia2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

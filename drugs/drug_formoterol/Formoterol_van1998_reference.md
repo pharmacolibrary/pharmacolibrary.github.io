@@ -29,11 +29,15 @@ van den Berg BT, Braat MC, van Boxtel CJ. Pharmacokinetics and effects of formot
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_formoterol auc_formoterol v_formoterol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka | kabs | 6.9 | h(-1) |
 | AUC | AUC | 741 | pg x h(-1) x l(-1) |
 | V(area/f) | V | 1470 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_formoterol/Formoterol_van1998_reference/Formoterol_van1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,12 +29,16 @@ Stricker PA, Gastonguay MR, Singh D, Fiadjoe JE, Sussman EM, Pruitt EY et al. Po
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_aminocaproic_acid q_aminocaproic_acid v1_aminocaproic_acid v2_aminocaproic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | plasma clearance | CL | 153 | ml min(-1) 70 kg(-1) |
 | intercompartmental clearance | Q | 200 | ml min(-1) 70 kg(-1) |
 | central volume of distribution | V1 | 8.78 | litre 70 kg(-1) |
 | peripheral volume of distribution | V2 | 15.8 | litre 70 kg(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aminocaproic_acid/AminocaproicAcid_Stricker2015_reference/AminocaproicAcid_Stricker2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

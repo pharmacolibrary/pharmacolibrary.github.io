@@ -27,11 +27,15 @@ Han HH, Zhang Y, Wang J, Tian X, Li Y, He SM et al. Population pharmacokinetics 
 <figure class="pk-models-diagram"><img src="drugs/drug_zopiclone/Zopiclone_Han2025_reference/Zopiclone_Han2025_reference.svg" alt="Zopiclone_Han2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_zopiclone v_f_zopiclone kabs_zopiclone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 29.6 | L/h |
 | V/F (L) | V/F | 308.0 | L |
 | Ka (h-1) | kabs | 1.3 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zopiclone/Zopiclone_Han2025_reference/Zopiclone_Han2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

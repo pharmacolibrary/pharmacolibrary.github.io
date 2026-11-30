@@ -31,6 +31,8 @@ Liu X, Ju G, Yang W, Chen L, Xu N, He Q et al. Escitalopram Personalized Dosing:
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_escitalopram cl_f_escitalopram v1_f_escitalopram cl_escitalopram theta_cl_f_im_escitalopram theta_cl_f_pm_escitalopram theta_cl_f_age_power_escitalopram theta_cl_f_age_power_escitalopram_2 theta_q352_bmi_power_escitalopram v_ka_escitalopram"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V/F=815 | V/F | 48.32 | L |
@@ -43,6 +45,8 @@ Liu X, Ju G, Yang W, Chen L, Xu N, He Q et al. Escitalopram Personalized Dosing:
 | theta_cl_f_age_power | theta_cl_f_age_power | 48.5 |  |
 | theta_q352_bmi_power | theta_q352_bmi_power | 62 |  |
 | V,Ka | V,Ka | 81.3 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_escitalopram/Escitalopram_Liu2023_reference/Escitalopram_Liu2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

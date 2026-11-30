@@ -29,11 +29,15 @@ Lim S, Lee HW, Yoon S, Han JW, Chung JY, Yoon S. Sex differences in efficacy/saf
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_lecanemab v1_lecanemab v2_lecanemab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Aducanumab CL | CL | 0.0159 | L/h |
 | Aducanumab V1 | V1 | 3.59 | L |
 | Aducanumab V2 | V2 | 6.04 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lecanemab/Lecanemab_Lim2025_reference/Lecanemab_Lim2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

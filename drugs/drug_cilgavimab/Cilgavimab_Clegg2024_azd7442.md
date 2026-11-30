@@ -33,10 +33,14 @@ Clegg LE, Stepanov O, Schmidt H, Tang W, Zhang H, Webber C et al. Accelerating t
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_azd7442 q_azd7442"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | FIM | Fab | 0 |  |
 | Q | Q | 0 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cilgavimab/Cilgavimab_Clegg2024_azd7442/Cilgavimab_Clegg2024_azd7442_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Frey N, Laveille C, Paraire M, Francillard M, Holford NH, Jochemsen R. Populatio
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_gliclazide cl_f_gliclazide v_f_gliclazide kabs_gliclazide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Gliclazide AUC 50 (mg.h ml -1 ) | AUCt | 60 | mg.h ml -1 |
 | apparent clearance | CL/F | 15 | ml min -1 |
 | apparent volume of distribution | V/F | 19 | l |
 | Absorption rate constant (/h) | kabs | 1.4 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gliclazide/Gliclazide_Frey2003_intersubject_variability/Gliclazide_Frey2003_intersubject_variability_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

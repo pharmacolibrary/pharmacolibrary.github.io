@@ -33,12 +33,16 @@ Menshykau D, Sidhu J, Shaughnessy L, Lledo-Garcia R, Dua P, Teil M et al. Popula
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_certolizumab_pegol allometric_exponent_certolizumab_pegol cl_f_certolizumab_pegol v_f_certolizumab_pegol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | ka (1/day) | kabs | 0.236 | 1/day | 12.9 |
 | CL‐WT | allometric_exponent | 0.872 |  | 16.7 |
 | CL/F (L/day) | CL/F | 0.416 | L/day | 7.2 |
 | V/F (L) | V/F | 7.86 | L | 8.4 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference/CertolizumabPegol_Menshykau2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Gade C, Sverrisdóttir E, Dalhoff K, Sonne J, Johansen MØ, Christensen HR et al
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_midazolam v1_midazolam q_midazolam v2_midazolam kout_peripheral_midazolam kabs_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 12 | L/h |
@@ -42,6 +44,8 @@ Gade C, Sverrisdóttir E, Dalhoff K, Sonne J, Johansen MØ, Christensen HR et al
 | ERR | kout_peripheral | 0.21 | 1/h |
 | ka (h-1) | kabs | 0.52 | h-1 |
 | median onset time | tlag | 1.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Gade2020_reference/Midazolam_Gade2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

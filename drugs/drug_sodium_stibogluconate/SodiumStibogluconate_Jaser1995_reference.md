@@ -33,12 +33,16 @@ Jaser MA, el-Yazigi A, Croft SL. Pharmacokinetics of antimony in patients treate
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_antimony v_antimony fe_antimony clr_antimony"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total body clearance (TBC) | CL | 17.67 | L/hr |
 | volume of distribution (Vd) | V | 45.7 | L |
 | fraction of dose of Sb excreted in the urine | fe | 0.80 |  |
 | renal clearance | CLR | 12.7 | L/hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_stibogluconate/SodiumStibogluconate_Jaser1995_reference/SodiumStibogluconate_Jaser1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

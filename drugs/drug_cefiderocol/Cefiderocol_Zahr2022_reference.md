@@ -31,12 +31,16 @@ Zahr N, Urien S, Llopis B, Noé G, Tissot N, Bihan K et al. Total and Unbound Ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_cefiderocol clu_cefiderocol q_cefiderocol theta_q46_albumin_power_cefiderocol"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | V1U, L | V | 17 | L | 22 |  |
 | CLU, L/h per CKD = 100 | CLu | 7.38 | L/h | 6.8 | 0.467 (10.4% RSE) |
 | QU, L/h | Q | 34 | L/h | 39 |  |
 | theta_q46_albumin_power | theta_q46_albumin_power | 0.036 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefiderocol/Cefiderocol_Zahr2022_reference/Cefiderocol_Zahr2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

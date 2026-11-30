@@ -32,6 +32,8 @@ Pastuszak AW, Bush M, Curd L, Vijayan S, Priestley T, Xiang Q et al. Population 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_testosterone kabs_testosterone clm_f_testosterone_2 q_testosterone theta_q319_weight_power_testosterone theta_kabs_weight_power_testosterone theta_q319_weight_power_testosterone_2"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F, L/h | CLm/F | 197 | L/h | 6.9 |
@@ -41,6 +43,8 @@ Pastuszak AW, Bush M, Curd L, Vijayan S, Priestley T, Xiang Q et al. Population 
 | theta_q319_weight_power | theta_q319_weight_power | 0.75 |  |  |
 | theta_kabs_weight_power | theta_kabs_weight_power | -1.83 |  | 12.0 |
 | theta_q319_weight_power | theta_q319_weight_power | 1.0 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_testosterone/Testosterone_Pastuszak2021_reference/Testosterone_Pastuszak2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

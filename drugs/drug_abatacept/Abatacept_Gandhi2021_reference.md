@@ -30,6 +30,8 @@ Gandhi Y, Passarell JA, Roy A, Murthy B. Model-Based Selection and Recommendatio
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_abatacept v1_abatacept cl_abatacept v2_abatacept q_abatacept fe_abatacept allometric_exponent_abatacept slope_abatacept theta_allometric_exponent_body_weight_power_abatacept theta_allometric_exponent_body_weight_power_abatacept_2 theta_q900_gfr_power_abatacept theta_q314_albumin_power_abatacept theta_q900_weight_power_abatacept theta_allometric_exponent_weight_power_abatacept theta_cl_sex_power_abatacept theta_allometric_exponent_body_weight_power_abatacept_3"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | KA (L/h) | kabs | 11.0 | L/h | 1.11 (None% RSE) |
@@ -48,6 +50,8 @@ Gandhi Y, Passarell JA, Roy A, Murthy B. Model-Based Selection and Recommendatio
 | theta_allometric_exponent_weight_power | theta_allometric_exponent_weight_power | 12.5 |  |  |
 | theta_cl_sex_power | theta_cl_sex_power | 21.4 |  |  |
 | theta_allometric_exponent_body_weight_power | theta_allometric_exponent_body_weight_power | 7.20 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abatacept/Abatacept_Gandhi2021_reference/Abatacept_Gandhi2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

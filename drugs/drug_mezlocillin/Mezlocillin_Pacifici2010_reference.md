@@ -31,10 +31,14 @@ Pacifici GM. Clinical Pharmacokinetics of Penicillins, Cephalosporins and Aminog
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_mezlocillin v_mezlocillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl | CL | 1.2 | mL/min/kg |
 | Vd | V | 0.41 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mezlocillin/Mezlocillin_Pacifici2010_reference/Mezlocillin_Pacifici2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Clausen WH, De Gaetano A, Vølund A. Within-patient variation of the pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_insulin_aspart auc_dose_insulin_aspart kel_insulin_aspart v_insulin_aspart cl_insulin_aspart tlag_insulin_aspart"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC(hpmoll−1) | AUC | 474.7 | hpmoll−1 |
@@ -38,6 +40,8 @@ Clausen WH, De Gaetano A, Vølund A. Within-patient variation of the pharmacokin
 | V(l/kg)(logV±sd) | V | 1.0403 | l/kg |
 | Cl(lmin−1kg−1) | CL | 0.0114 | L/min/kg |
 | tGIRlag | tlag | 0.48 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_insulin_aspart/InsulinAspart_Clausen2006_reference/InsulinAspart_Clausen2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

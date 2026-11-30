@@ -31,11 +31,15 @@ Le Jouan M, Jullien V, Tetanye E, Tran A, Rey E, Tréluyer JM et al. Quinine pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_quinine equation_variable_quinine ctrough_quinine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K a (1/h) | kabs | 0.934 | 1/h |
 | b (1/h) | equation variable | 0.001 | 1/h |
 | Mean T min (h) | Ctrough | 32 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quinine/Quinine_Le2005_reference/Quinine_Le2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

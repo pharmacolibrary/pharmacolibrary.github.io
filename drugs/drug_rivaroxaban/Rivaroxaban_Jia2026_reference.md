@@ -33,12 +33,16 @@ Jia M, Chai Y, Gao Y, Jing C, Zhu K, Zhu T et al. Population pharmacokinetics of
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_rivaroxaban cl_f_rivaroxaban v_f_rivaroxaban d1_rivaroxaban"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Ka (1/h) | kabs | 0.140 | 1/h | 5.97 |  |
 | CL/F (L/h) | CL/F | 7.48 | L/h | 9.52 | 61.5 (24.6% RSE) |
 | V d /F (L) | V/F | 4.75 | L | 37.4 | 83.4 (51.4% RSE) |
 | D1 (h) | D1 | 0.831 | h | 29.3 | 65.8 (69.4% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rivaroxaban/Rivaroxaban_Jia2026_reference/Rivaroxaban_Jia2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

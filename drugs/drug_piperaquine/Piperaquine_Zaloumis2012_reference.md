@@ -33,6 +33,8 @@ Zaloumis S, Humberstone A, Charman SA, Price RN, Moehrle J, Gamo-Benito J et al.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_piperaquine cl_f_piperaquine v_f_piperaquine v1_f_piperaquine q_f_piperaquine v2_f_piperaquine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka (/h) | kabs | 0.37 | /h |
@@ -41,6 +43,8 @@ Zaloumis S, Humberstone A, Charman SA, Price RN, Moehrle J, Gamo-Benito J et al.
 | Vc/F (L) | V1/F | 103 | L |
 | Q/F (L/h) | Q/F | 4.08 | L/h |
 | Vp/F (L) | V2/F | 272 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_piperaquine/Piperaquine_Zaloumis2012_reference/Piperaquine_Zaloumis2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

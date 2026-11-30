@@ -32,11 +32,15 @@ Serrano-Rodríguez JM, Miraz R, Saitua A, Díez de Castro E, Ledesma-Escobar C, 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_cannabigerol aucss_cannabigerol css_ratio_cannabigerol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC24 (μmol/L·h) | AUCt | 185128.28 | μmol/L·h |
 | AUCss (μmol/L·h) | AUCSS | 414732.88 | μmol/L·h |
 | Accumulation ratio | Css_ratio | 2.38 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_cbg_g_estimate/Cannabigerol_SerranoRodrguez2025_cbg_g_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

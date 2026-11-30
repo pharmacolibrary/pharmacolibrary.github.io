@@ -33,10 +33,14 @@ Panel N, Vo DD, Hübner H, Deluigi M, Pach S, Bélair F et al. Docking of virtua
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_milrinone v_milrinone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 90.0 | mL/h |
 | terminal volume of distribution | V | 1.4 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_milrinone/Milrinone_Panel2026_reference/Milrinone_Panel2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

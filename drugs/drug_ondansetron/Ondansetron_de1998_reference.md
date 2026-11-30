@@ -29,9 +29,13 @@ de Alwis DP, Aarons L, Palmer JL. Population pharmacokinetics of ondansetron: a 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_ondansetron"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLd | Q | 235.8 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ondansetron/Ondansetron_de1998_reference/Ondansetron_de1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

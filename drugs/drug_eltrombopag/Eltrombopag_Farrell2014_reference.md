@@ -31,6 +31,8 @@ Farrell C, Hayes SC, Wire M, Zhang J. Population pharmacokinetic/pharmacodynamic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_eltrombopag v1_f_eltrombopag v2_f_eltrombopag q_f_eltrombopag kabs_eltrombopag k21_eltrombopag mtt_eltrombopag"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (l h -1 ) | CL/F | 15.1 | l h -1 |  |
@@ -40,6 +42,8 @@ Farrell C, Hayes SC, Wire M, Zhang J. Population pharmacokinetic/pharmacodynamic
 | Ka1 (h -1 ) | kabs | 20.2 | h -1 | 1.61 (None% RSE) |
 | Ka2 (h -1 ) | k21 | 21.9 | h -1 |  |
 | MTIME (h) | MTT | 1.28 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eltrombopag/Eltrombopag_Farrell2014_reference/Eltrombopag_Farrell2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

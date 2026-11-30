@@ -29,12 +29,16 @@ Barakat A, Santoro L, Vivien M, Kotzki PO, Deshayes E, Khier S. Clinical Pharmac
 <figure class="pk-models-diagram"><img src="drugs/drug_lutetium_177lu_oxodotreotide/Lutetium177luOxodotreotide_Barakat2023_base/Lutetium177luOxodotreotide_Barakat2023_base.svg" alt="Lutetium177luOxodotreotide_Barakat2023_base diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_lutetium_177lu_oxodotreotide v1_lutetium_177lu_oxodotreotide q_lutetium_177lu_oxodotreotide v2_lutetium_177lu_oxodotreotide"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 4.99 | L/h |  |
 | V1 (L) | V1 | 8.18 | L | 28.9 (None% RSE) |
 | Q (L/h) | Q | 9.84 | L/h |  |
 | V2 (L) | V2 | 7.80 | L | 30.1 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lutetium_177lu_oxodotreotide/Lutetium177luOxodotreotide_Barakat2023_base/Lutetium177luOxodotreotide_Barakat2023_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

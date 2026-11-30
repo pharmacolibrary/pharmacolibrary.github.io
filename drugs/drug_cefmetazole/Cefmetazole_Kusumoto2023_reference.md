@@ -33,10 +33,14 @@ Kusumoto M, Motegi T, Uno H, Yokono M, Harada K. Pharmacokinetic-pharmacodynamic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cefmetazole v_cefmetazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 4.93 | L/h |
 | Vd (L) | V | 5.97 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefmetazole/Cefmetazole_Kusumoto2023_reference/Cefmetazole_Kusumoto2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

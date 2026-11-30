@@ -33,10 +33,14 @@ Ericsson H, Schwieler J, Lindmark BO, Löfdahl P, Thulin T, Regårdh CG. Enantio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clb_clevidipine_enantiomers vss_clevidipine_enantiomers"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean blood clearance values of (-)-R-clevidipine | CLb | 0.103 | l/min/kg |
 | volumes of distribution at steady state of (-)-R-clevidipine | Vss | 0.39 | l/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clevidipine/Clevidipine_Ericsson2001_reference/Clevidipine_Ericsson2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

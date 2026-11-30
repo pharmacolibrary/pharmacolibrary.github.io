@@ -31,6 +31,8 @@ Zhu M, Namdar R, Stambaugh JJ, Starke JR, Bulpitt AE, Berning SE et al. Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_ethionamide cl_ethionamide auc_ethionamide t1_2z_ethionamide kabs_ethionamide tlag_ethionamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volumes of distribution | V | 3.22 | l/kg |
@@ -39,6 +41,8 @@ Zhu M, Namdar R, Stambaugh JJ, Starke JR, Bulpitt AE, Berning SE et al. Populati
 | elimination half-life | t1/2z | 1.94 | h |
 | absorption rate constant (k a ) | kabs | 1.02 | h Ϫ1 |
 | T lag | tlag | 0.43 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ethionamide/Ethionamide_Zhu2002_reference/Ethionamide_Zhu2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

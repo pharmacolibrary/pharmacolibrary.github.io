@@ -33,11 +33,15 @@ Sällström J, Al-Saffar A, Pehrson R. Pharmacokinetic-pharmacodynamic modeling 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_flecainide v_flecainide kabs_flecainide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (L/h) | CL | 1.72 | L/h |
 | V (L/kg) | V | 6.34 | L/kg |
 | Ka (/h) | kabs | 1.03 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flecainide/Flecainide_Sllstrm2014_reference/Flecainide_Sllstrm2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

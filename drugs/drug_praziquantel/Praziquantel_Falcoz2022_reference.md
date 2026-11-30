@@ -31,9 +31,13 @@ Falcoz C, Guzy S, Kovač J, Meister I, Coulibaly J, Sayasone S et al. R-praziqua
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_r_praziquantel"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | BA decreased slightly in children with dose increase, and by 35% in adults with multiple dosing | Fab | 35 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_praziquantel/Praziquantel_Falcoz2022_reference/Praziquantel_Falcoz2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

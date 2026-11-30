@@ -33,6 +33,8 @@ Kobuchi S, Ito Y, Hayakawa T, Nishimura A, Shibata N, Takada K et al. Semi-physi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kint_fluorouracil ktr_fluorouracil mtt_fluorouracil t1_2_fluorouracil cl_fluorouracil v_fluorouracil kabs_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | kcirc (day−1) | kint | 0.29 | day−1 |
@@ -42,6 +44,8 @@ Kobuchi S, Ito Y, Hayakawa T, Nishimura A, Shibata N, Takada K et al. Semi-physi
 | CL5FU (L/h) | CL | 256.0 | L/h |
 | total volume of distribution (V1 + V2) minimum | V | 160.9 | L |
 | absorption rate | kabs | 0.13 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Kobuchi2015_reference/Fluorouracil_Kobuchi2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Deyme L, Barbolosi D, Gattacceca F. Population pharmacokinetics of FOLFIRINOX: a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fluorouracil v1_fluorouracil v2_fluorouracil v3_fluorouracil vss_fluorouracil vmax_fluorouracil km_fluorouracil q_fluorouracil 2_fluorouracil kabs_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 21.1 | L/h |
@@ -43,6 +45,8 @@ Deyme L, Barbolosi D, Gattacceca F. Population pharmacokinetics of FOLFIRINOX: a
 | Q2 (L/h) | Q | 33.4 | L/h |
 | kl2 (h-1) | λ2 | 0.0587 | h-1 |
 | absorption rate | kabs | 0.13 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Deyme2019_van_kuilenburg_36/Fluorouracil_Deyme2019_van_kuilenburg_36_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

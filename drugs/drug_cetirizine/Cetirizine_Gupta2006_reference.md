@@ -33,10 +33,14 @@ Gupta A, Hammarlund-Udenaes M, Chatelain P, Massingham R, Jonsson EN. Stereosele
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_levocetirizine_and_dextrocetirizine vss_levocetirizine_and_dextrocetirizine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The clearance (CL) of levocetirizine | CL | 1.2 | ml/min |
 | the volume of distribution at steady state (Vss) was | Vss | 457 | ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cetirizine/Cetirizine_Gupta2006_reference/Cetirizine_Gupta2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Iwama R, Nishida K, Ishii D, Iijima T. An integrated population pharmacokinetic 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_febuxostat v2_f_febuxostat q_f_febuxostat v3_f_febuxostat kabs_febuxostat fab_febuxostat"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F, L/h | CL/F | 6.53 | L/h | 0.0662 (None% RSE) |
@@ -39,6 +41,8 @@ Iwama R, Nishida K, Ishii D, Iijima T. An integrated population pharmacokinetic 
 | V3/F, L | V3/F | 15.6 | L | 0.307 (None% RSE) |
 | Ka, 1/h | kabs | 3.43 | 1/h | 2.34 (None% RSE) |
 | F1 (FED) | Fab | 0.838 | FED |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_febuxostat/Febuxostat_Iwama2024_estimate/Febuxostat_Iwama2024_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

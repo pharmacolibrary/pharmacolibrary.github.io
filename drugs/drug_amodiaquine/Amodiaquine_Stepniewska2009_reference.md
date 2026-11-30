@@ -33,6 +33,8 @@ Stepniewska K, Taylor W, Sirima SB, Ouedraogo EB, Ouedraogo A, Gansané A et al.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_dihydroartemisinin cl_dihydroartemisinin v1_f_dihydroartemisinin kabs_desethylamodiaquine clm_f_desethylamodiaquine q_desethylamodiaquine v1_f_desethylamodiaquine v2_f_desethylamodiaquine theta_q27_category_dihydroartemisinin theta_q76_age_dihydroartemisinin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Ka (h -1) | kabs | 4.271 | h -1 | 2.091 |
@@ -45,6 +47,8 @@ Stepniewska K, Taylor W, Sirima SB, Ouedraogo EB, Ouedraogo A, Gansané A et al.
 | Vperipheral/F (L kg-1) | V2/F | 87.9 | L kg-1 | 17.1 |
 | theta_q27_category | theta_q27_category | 0.662 |  | 0.160 |
 | theta_q76_age | theta_q76_age | 0.063 |  | 0.015 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amodiaquine/Amodiaquine_Stepniewska2009_reference/Amodiaquine_Stepniewska2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

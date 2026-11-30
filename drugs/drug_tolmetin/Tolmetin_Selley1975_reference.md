@@ -31,11 +31,15 @@ Selley ML, Glass J, Triggs EJ, Thomas J. Pharmacokinetic studies of tolmetin in 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_tolmetin t1_2z_tolmetin v_f_tolmetin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | overall mean elimination rate constant | kel | 0.839 | hr-1 |
 | plasma half-life | t1/2z | 0.83 | hr |
 | mean apparent volume of distribution | V/F | 0.098 | l/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolmetin/Tolmetin_Selley1975_reference/Tolmetin_Selley1975_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

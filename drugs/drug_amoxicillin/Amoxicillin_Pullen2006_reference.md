@@ -33,12 +33,16 @@ Pullen J, Stolk LM, Nieman FH, Degraeuwe PL, van Tiel FH, Zimmermann LJ. Populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_amoxicillin v_amoxicillin kabs_amoxicillin tlag_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean total body clearance of amoxicillin corrected for body weight (CL/W) | CL | 0.096 | L/kg/h |
 | mean volume of distribution of amoxicillin corrected for body weight (V/W) | V | 0.65 | L/kg |
 | ka (h−1) | kabs | 0.17 | h−1 |
 | tlag [h] | tlag | 0.125 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Pullen2006_reference/Amoxicillin_Pullen2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Methotrexate pharmacokinetics (1971).
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v2_methotrexate vmax_methotrexate v_methotrexate q_methotrexate cl_methotrexate tlag_methotrexate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V_P | V2 | 3000 |  |
@@ -38,6 +40,8 @@ Methotrexate pharmacokinetics (1971).
 | Q_M | Q | 420 |  |
 | CL = 7.63 L/hour (29%) | CL | 7.63 | L/hour |
 | t lag,oral | tlag | 0.36 | hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Bischoff1971_man/Methotrexate_Bischoff1971_man_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

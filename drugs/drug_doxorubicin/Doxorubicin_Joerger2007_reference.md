@@ -31,6 +31,8 @@ Joerger M, Huitema AD, Richel DJ, Dittrich C, Pavlidis N, Briasoulis E et al. Po
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_doxorubicin v1_doxorubicin q_doxorubicin v2_doxorubicin clfm_doxorubicin v1_f_doxorubicin cl_cyclophosphamide v1_cyclophosphamide"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/h) | CL | 47.6 | L/h | 5.3 | 24.6 (15.3% RSE) |
@@ -41,6 +43,8 @@ Joerger M, Huitema AD, Richel DJ, Dittrich C, Pavlidis N, Briasoulis E et al. Po
 | V3/fm (L) | V1/F | 1580 | L | 8.3 |  |
 | CL (L/h) | CL | 4.23 | L/h | 5.1 |  |
 | V1 (L) | V1 | 34.6 | L | 3.5 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Joerger2007_reference/Doxorubicin_Joerger2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Li X, Cheng Y, Chen B, Chen Y, Huang Y, Zhang B et al. Population pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_polymyxin_b v_polymyxin_b"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | typical population value of PMB clearance | CL | 2.43 | L/h |
 | volume of distribution | V | 23.11 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_polymyxin_b/PolymyxinB_Li2023_reference/PolymyxinB_Li2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

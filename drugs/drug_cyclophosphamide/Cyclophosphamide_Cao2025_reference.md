@@ -31,10 +31,14 @@ Cao D, Qian X, Wang P, Zheng X, Huang S, Wei Z et al. Semi-mechanistic populatio
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cyclophosphamide v_cyclophosphamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | typical CL | CL | 9.57 | L/h |
 | typical Vc | V | 28.2 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cyclophosphamide/Cyclophosphamide_Cao2025_reference/Cyclophosphamide_Cao2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

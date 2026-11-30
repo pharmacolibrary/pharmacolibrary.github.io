@@ -29,12 +29,16 @@ Shi ZY, Liu YO, Gu HY, Xu XQ, Yan C, Yang XY et al. Population pharmacokinetics 
 <figure class="pk-models-diagram"><img src="drugs/drug_methotrexate/Methotrexate_Shi2020_reference/Methotrexate_Shi2020_reference.svg" alt="Methotrexate_Shi2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_methotrexate v_methotrexate allometric_exponent_methotrexate tlag_methotrexate"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | θ1 CL (L/h) | CL | 9.23 | L/h | 0.03 (None% RSE) |
 | θ2 Vd (L) | V | 32.8 | L |  |
 | θ4 WT (m 2 ) | allometric_exponent | 0.00172 | m 2 |  |
 | t lag,oral | tlag | 0.36 | hour |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Shi2020_reference/Methotrexate_Shi2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

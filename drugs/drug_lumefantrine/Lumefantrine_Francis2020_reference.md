@@ -29,6 +29,8 @@ Francis J, Barnes KI, Workman L, Kredo T, Vestergaard LS, Hoglund RM et al. An I
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_lumefantrine v1_lumefantrine frel_lumefantrine mtt_lumefantrine n_transit_lumefantrine kabs_lumefantrine q_lumefantrine v2_lumefantrine q3_lumefantrine v3_lumefantrine fab_lumefantrine theta_q83_category_lumefantrine theta_q900_category_lumefantrine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance (CL) (liters/h)c | CL | 3.28 | L/h |
@@ -44,6 +46,8 @@ Francis J, Barnes KI, Workman L, Kredo T, Vestergaard LS, Hoglund RM et al. An I
 | Lopinavir-ritonavir on F (%) | Fab | 67.2 |  |
 | theta_q83_category | theta_q83_category | 4.30 |  |
 | theta_q900_category | theta_q900_category | 2.28 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lumefantrine/Lumefantrine_Francis2020_reference/Lumefantrine_Francis2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

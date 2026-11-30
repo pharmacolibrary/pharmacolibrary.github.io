@@ -31,10 +31,14 @@ Li M, Andrew MA, Wang J, Salinger DH, Vicini P, Grady RW et al. Effects of cranb
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_cefaclor v_f_cefaclor"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | amoxicillin CL/F | CL/F | 347.0 | ml/min |
 | V/F (liters) | V/F | 28.9 | liters |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefaclor/Cefaclor_Li2009_reference/Cefaclor_Li2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

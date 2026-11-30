@@ -35,6 +35,8 @@ Yamamoto PA, Vozmediano V, Cristofoletti R, Jiang J, Schmittgen TD, de Gaitani C
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_s_carvedilol fab_s_carvedilol cl_s_carvedilol v1_s_carvedilol q_s_carvedilol v2_s_carvedilol frel_s_carvedilol"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | ka1pop | kabs | 0.095 | 1/h | 8.89 |  |
@@ -44,6 +46,8 @@ Yamamoto PA, Vozmediano V, Cristofoletti R, Jiang J, Schmittgen TD, de Gaitani C
 | Qpop | Q | 1.54 | L/h | 0.09 |  |
 | V2pop | V2 | 23.21 | L | 66.4 | 0.71 (66.1% RSE) |
 | BIO1 | Frel | 0.17 |  | 0.36 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carvedilol/Carvedilol_Yamamoto2024_final/Carvedilol_Yamamoto2024_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

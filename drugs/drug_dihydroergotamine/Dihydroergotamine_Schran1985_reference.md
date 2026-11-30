@@ -27,11 +27,15 @@ Schran HF, Tse FL. Pharmacokinetics of dihydroergotamine following subcutaneous 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_dihydroergotamine cl_dihydroergotamine clr_dihydroergotamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The overall volume of distribution | V | 14.6 | l/kg |
 | The plasma clearance | CL | 1814 | ml/min |
 | renal clearance | CLR | 91 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dihydroergotamine/Dihydroergotamine_Schran1985_reference/Dihydroergotamine_Schran1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

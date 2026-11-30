@@ -33,6 +33,8 @@ Song IH, Chen G, Hayes S, Farrell C, Jomphe C, Gosselin NH et al. Population pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_maribavir v1_f_maribavir q_f_maribavir v2_f_maribavir kabs_maribavir tlag_maribavir theta_cl_f_weight_power_maribavir theta_v1_f_weight_power_maribavir theta_q_f_weight_power_maribavir theta_v2_f_weight_power_maribavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 52.5 | L/h |
@@ -45,6 +47,8 @@ Song IH, Chen G, Hayes S, Farrell C, Jomphe C, Gosselin NH et al. Population pha
 | theta_v1_f_weight_power | theta_v1_f_weight_power | 1 |  |
 | theta_q_f_weight_power | theta_q_f_weight_power | 0.75 |  |
 | theta_v2_f_weight_power | theta_v2_f_weight_power | 1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_maribavir/Maribavir_Song2024_reference/Maribavir_Song2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

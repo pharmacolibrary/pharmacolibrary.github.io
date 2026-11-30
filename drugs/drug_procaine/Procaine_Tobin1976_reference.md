@@ -31,6 +31,8 @@ Tobin T, Blake JW. A review of the pharmacology, pharmacokinetics and behavioral
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_procaine t1_2_procaine_2 t1_2z_procaine cl_procaine v_procaine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t 1/2 alpha | t1/2α | 5 | min |
@@ -38,6 +40,8 @@ Tobin T, Blake JW. A review of the pharmacology, pharmacokinetics and behavioral
 | half-life | t1/2z | 75 | minutes |
 | Cl | CL | 199.9 | mL/h/kg |
 | Vz | V | 0.51 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_procaine/Procaine_Tobin1976_reference/Procaine_Tobin1976_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

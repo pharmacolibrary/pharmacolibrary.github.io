@@ -31,6 +31,8 @@ Kemmerich B, Lode H, Belmega G, Jendroschek T, Borner K, Koeppe P. Comparative p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vnorm_cefotaxime vnorm_cefoperazone clr_cefotaxime fe_cefotaxime fe_cefoperazone cl_cefoperazone v_f_cefoperazone v_cefoperazone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vds (liters/70 kg) | Vnorm | 16.6 | liters/70 kg |
@@ -41,6 +43,8 @@ Kemmerich B, Lode H, Belmega G, Jendroschek T, Borner K, Koeppe P. Comparative p
 | a mean total clearance of | CL | 96.3 | mL/min/70kg |
 | The apparent volume of distribution (Vdss) was | V/F | 26.7 | L/100kg |
 | (32) found a volume of distribution of | V | 43.9 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefoperazone/Cefoperazone_Kemmerich1983_reference/Cefoperazone_Kemmerich1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

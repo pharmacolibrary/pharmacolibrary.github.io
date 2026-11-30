@@ -31,11 +31,15 @@ Zheng ZQ, Jin YW, Yin D, Chen X, He SM, Liu CX et al. Model-informed precision d
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_lorazepam v_f_lorazepam kabs_lorazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 76.1 | L/h |
 | V/F (L) | V/F | 530.0 | L |
 | Ka (h−1) | kabs | 1.46 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lorazepam/Lorazepam_Zheng2024_reference/Lorazepam_Zheng2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

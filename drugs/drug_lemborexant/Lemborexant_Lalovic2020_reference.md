@@ -28,6 +28,8 @@ Lalovic B, Majid O, Aluri J, Landry I, Moline M, Hussein Z. Population Pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_lemborexant v2_f_lemborexant q3_f_lemborexant v3_f_lemborexant q_f_lemborexant d1_lemborexant kabs_lemborexant tlag_lemborexant f1_food_lemborexant theta_cl_f_bmi_power_lemborexant theta_kabs_food_ka_lemborexant"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CL/F | 22.7 | L/h | 0.252 | 48.1 (3.68% RSE) |
@@ -41,6 +43,8 @@ Lalovic B, Majid O, Aluri J, Landry I, Moline M, Hussein Z. Population Pharmacok
 | f1_food | f1_food | 1.21 |  |  |  |
 | theta_cl_f_bmi_power | theta_cl_f_bmi_power | -0.428 |  | 12.9 |  |
 | theta_kabs_food_ka | theta_kabs_food_ka | 0.695 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lemborexant/Lemborexant_Lalovic2020_reference/Lemborexant_Lalovic2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -35,6 +35,8 @@ Magee MH, Blum RA, Lates CD, Jusko WJ. Pharmacokinetic/pharmacodynamic model for
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_prednisolone tlag_prednisolone v_f_prednisolone clm_f_prednisolone t1_2z_prednisolone auc_prednisolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k a (hx1) | kabs | 5.62 | 1/h |
@@ -43,6 +45,8 @@ Magee MH, Blum RA, Lates CD, Jusko WJ. Pharmacokinetic/pharmacodynamic model for
 | CL/F(lhx1) | CLm/F | 13.5 | L/h |
 | t 1/2 (h) | t1/2z | 2.33 | h |
 | AUC(ngmlx1h) | AUC | 1638 | ng·h/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_prednisone/Prednisone_Magee2002_reference/Prednisone_Magee2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

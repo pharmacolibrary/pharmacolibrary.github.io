@@ -29,6 +29,8 @@ Urien S, Lokiec F. Population pharmacokinetics of total and unbound plasma cispl
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_cisplatin cl_cisplatin v2_cisplatin t1_2_cisplatin t1_2z_cisplatin clnorm_cisplatin q_cisplatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V 1 (l) | V1 | 23.4 | l |
@@ -38,6 +40,8 @@ Urien S, Lokiec F. Population pharmacokinetics of total and unbound plasma cispl
 | T 1/2 , elimination (h) | t1/2z | 1.32 | h |
 | CL, q BSA | CLnorm | +0.83 | L/h |
 | Q (l h -1 ) | Q | 8.64 | l h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cisplatin/Cisplatin_Urien2004_reference/Cisplatin_Urien2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

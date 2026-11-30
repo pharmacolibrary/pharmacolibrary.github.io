@@ -28,9 +28,13 @@ Thompson TA, Vermeulen JD, Wagner WE, Le Sher AR. Aminoglutethimide bioavailabil
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cavg_aminoglutethimide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | average peak concentration | Cavg | 6.2 | micrograms/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aminoglutethimide/Aminoglutethimide_Thompson1981_reference/Aminoglutethimide_Thompson1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

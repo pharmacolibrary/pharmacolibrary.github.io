@@ -33,6 +33,8 @@ Li X, Chen Y, Zhao Z, Lu W, Zhou T. Pharmacokinetic/Pharmacodynamic Analysis of 
 <figure class="pk-models-diagram"><img src="drugs/drug_metformin/Metformin_Li2016_reference/Metformin_Li2016_reference.svg" alt="Metformin_Li2016_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="k31_metformin v1_f_metformin cl_f_metformin q_f_metformin v2_f_metformin kabs_metformin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | K₃ (h⁻¹) | k31 | 0.68 | h⁻¹ | 23.5 |
@@ -41,6 +43,8 @@ Li X, Chen Y, Zhao Z, Lu W, Zhou T. Pharmacokinetic/Pharmacodynamic Analysis of 
 | Q/F (L. kg⁻¹. h⁻¹) | Q/F | 4.41 | L. kg⁻¹. h⁻¹ | 25.7 |
 | Vₚ/F (L. kg⁻¹) | V2/F | 11.11 | L. kg⁻¹ | 28.9 |
 | Ka (h -1 ) Absorption rate constant | kabs | 0.41 | h -1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Li2016_reference/Metformin_Li2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

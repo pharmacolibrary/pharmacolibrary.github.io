@@ -29,6 +29,8 @@ Marier JF, Dubuc MC, Drouin E, Alvarez F, Ducharme MP, Brazier JL. Pharmacokinet
 <figure class="pk-models-diagram"><img src="drugs/drug_omeprazole/Omeprazole_Marier2004_children/Omeprazole_Marier2004_children.svg" alt="Omeprazole_Marier2004_children diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="equation_variable_omeprazole cl_f_omeprazole vss_omeprazole kel_omeprazole t1_2z_omeprazole tlag_omeprazole r1_omeprazole v_f_omeprazole kabs_omeprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MOF | equation variable | 507.811 |  |
@@ -40,6 +42,8 @@ Marier JF, Dubuc MC, Drouin E, Alvarez F, Ducharme MP, Brazier JL. Pharmacokinet
 | k 0 (mg/h) | R1 | 13.7 | mg/h |
 | V/F | V/F | 47.6 | L |
 | k 01 | kabs | 0.05 | min À1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omeprazole/Omeprazole_Marier2004_children/Omeprazole_Marier2004_children_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

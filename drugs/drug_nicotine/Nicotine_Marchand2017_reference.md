@@ -30,6 +30,8 @@ Marchand M, Brossard P, Merdjan H, Lama N, Weitkunat R, Lüdicke F. Nicotine Pop
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_f_nicotine cl_f_nicotine v2_f_nicotine q_f_nicotine d1_nicotine frel_nicotine c0_nicotine clfm_nicotine equation_variable_nicotine 1_nicotine t1_2_nicotine kel_nicotine t1_2z_nicotine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1/F (L) | V1/F | 1.9 | L |
@@ -45,6 +47,8 @@ Marchand M, Brossard P, Merdjan H, Lama N, Weitkunat R, Lüdicke F. Nicotine Pop
 | Initial half-life (h) | t1/2α | 1.35 | h |
 | Beta (1/min) | kel | 0.000678 | 1/min |
 | Terminal half-life (h) | t1/2z | 17.0 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nicotine/Nicotine_Marchand2017_reference/Nicotine_Marchand2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

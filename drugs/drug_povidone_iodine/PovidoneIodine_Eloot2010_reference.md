@@ -28,10 +28,14 @@ Eloot S, Dhondt A, Hoste E, Verstraete A, De Waele J, Colpaert K et al. How to r
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_iodine kel_iodine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V(1) | V | 19.4 | L |
 | K(12) | kel | 55 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_povidone_iodine/PovidoneIodine_Eloot2010_reference/PovidoneIodine_Eloot2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

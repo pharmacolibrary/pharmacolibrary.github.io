@@ -28,10 +28,14 @@ Hanley MJ, Diderichsen PM, Narasimhan N, Srivastava S, Gupta N, Venkatakrishnan 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cavg_ponatinib cl_f_ponatinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CaverageSS &gt; 10.7 ng/mL,a % of patients | Cavg | 87.2 |  |
 | Ponatinib CL/F | CL/F | 34.28 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ponatinib/Ponatinib_Hanley2022_daily_ponatinib_dose/Ponatinib_Hanley2022_daily_ponatinib_dose_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

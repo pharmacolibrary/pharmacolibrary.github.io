@@ -31,6 +31,8 @@ Kumar AR, Benson LS, Wymore EM, Phipers JE, Dempsey JC, Cort LA et al. Quantific
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="css_9_thc cmax_9_thc cmax_dose_9_thc aucss_9_thc cavg_9_thc clu_9_thc"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MP or NP Css,avg (nM/mg dose) | Css | 0.50 | nM/mg dose |
@@ -39,6 +41,8 @@ Kumar AR, Benson LS, Wymore EM, Phipers JE, Dempsey JC, Cort LA et al. Quantific
 | UVP Css,avg,u (nM/mg dose) | AUCSS | 0.0012 | nM/mg dose |
 | Fetal Brain Css,avg,u (nM/mg dose) | Cavg | 0.0009 | nM/mg dose |
 | CLu,cotyledon,11-OH-THC/CLu,cotyledon,midazolam | CLu | 0.397 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cannabinoids/Cannabinoids_Kumar2025_inhalation_9_thc_gw25/Cannabinoids_Kumar2025_inhalation_9_thc_gw25_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

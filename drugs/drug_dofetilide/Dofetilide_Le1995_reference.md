@@ -29,11 +29,15 @@ Le Coz F, Funck-Brentano C, Morell T, Ghadanfar MM, Jaillon P. Pharmacokinetic a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_dofetilide cl_dofetilide kabs_dofetilide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Dofetilide absolute bioavailability | Fab | 92 | % |
 | systemic clearance | CL | 0.35 | L/hr/kg |
 | ka | kabs | 0.05 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dofetilide/Dofetilide_Le1995_reference/Dofetilide_Le1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Yasuhara M, Hashimoto Y, Okumura K, Hori R, Sakurai T, Kawai C. Kinetics of ajma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_ajmaline 1_ajmaline k21_ajmaline kel_ajmaline cl_ajmaline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V (L/kg) | V | 12.0 | L/kg |
@@ -40,6 +42,8 @@ Yasuhara M, Hashimoto Y, Okumura K, Hori R, Sakurai T, Kawai C. Kinetics of ajma
 | k21 (min-1) | k21 | 0.323 | min-1 |
 | β (min-1) | kel | 0.0300 | min-1 |
 | CLt (ml/min/kg) | CL | 1.79 | ml/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ajmaline/Ajmaline_Yasuhara1987_dog_2/Ajmaline_Yasuhara1987_dog_2_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

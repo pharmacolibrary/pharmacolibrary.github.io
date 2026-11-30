@@ -35,12 +35,16 @@ Back HM, Song B, Pradhan S, Chae JW, Han N, Kang W et al. A mechanism-based phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_fenofibric_acid kfm_fenofibric_acid kel_fenofibric_acid v_f_fenofibric_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | kg (hr−1) | kabs | 0.042 | hr−1 |
 | km&a (hr− 1) | kfm | 0.172 | hr− 1 |
 | kel (hr− 1) | kel | 0.28 | hr− 1 |
 | Vc/F (L) | V/F | 11.91 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fenofibrate/Fenofibrate_Back2018_reference/Fenofibrate_Back2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

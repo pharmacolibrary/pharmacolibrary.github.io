@@ -37,6 +37,8 @@ Pertinez H, Rajoli RKR, Khoo SH, Owen A. Pharmacokinetic modelling to estimate i
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kfm_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp kel_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp fab_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp kabs_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp clm_f_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp vm_f_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp v_f_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | kin (h−1) | kfm | 0.048 | h−1 | 15.3 |  |
@@ -46,6 +48,8 @@ Pertinez H, Rajoli RKR, Khoo SH, Owen A. Pharmacokinetic modelling to estimate i
 | CL/F (L/h) | CLm/F | 2.96 | L/h |  | 0.274 (None% RSE) |
 | V/F (L) | Vm/F | 37.1 | L |  | 0.128 (None% RSE) |
 | V/F (L) | V/F | 22.1 | L |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_favipiravir/Favipiravir_Pertinez2021_reference/Favipiravir_Pertinez2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

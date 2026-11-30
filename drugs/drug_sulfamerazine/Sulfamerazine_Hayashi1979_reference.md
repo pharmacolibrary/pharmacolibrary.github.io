@@ -29,10 +29,14 @@ Hayashi M, Bourne DW, Bevill RF, Koritz GD. Disposition of sulfonamides in food-
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_sulfamerazine kabs_sulfamerazine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The biological half-life of the drug | t1/2z | 6.6 | hours |
 | The average value of the absorption rate constant | kabs | 0.433 | hour-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulfamerazine/Sulfamerazine_Hayashi1979_reference/Sulfamerazine_Hayashi1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

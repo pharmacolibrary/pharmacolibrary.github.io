@@ -31,6 +31,8 @@ Fontana V, Turner RM, Francis B, Yin P, Pütz B, Hiltunen TP et al. Chromosomal 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_bisoprolol t1_2ka_bisoprolol v_bisoprolol cl_bisoprolol clb_bisoprolol"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Tlag_pop | tlag | 0.149 |  | 0.038 (None% RSE) |
@@ -38,6 +40,8 @@ Fontana V, Turner RM, Francis B, Yin P, Pütz B, Hiltunen TP et al. Chromosomal 
 | V_pop | V | 218.00 |  | 0.03 (None% RSE) |
 | Cl_pop | CL | 0.382 |  | 0.015 (None% RSE) |
 | beta_Cl_DIURETIC | CLb | 0.000882 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bisoprolol/Bisoprolol_Fontana2022_reference/Bisoprolol_Fontana2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

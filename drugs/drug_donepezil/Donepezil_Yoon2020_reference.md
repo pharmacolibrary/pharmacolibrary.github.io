@@ -31,6 +31,8 @@ Yoon SK, Bae KS, Hong DH, Kim SS, Choi YK, Lim HS. Pharmacokinetic Evaluation by
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_donepezil tlag_donepezil v1_donepezil v2_donepezil q_donepezil vmax_donepezil km_donepezil cl_f_donepezil frel_donepezil"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Ka, h | kabs | 4456 | h | 0.05 (None% RSE) |
@@ -42,6 +44,8 @@ Yoon SK, Bae KS, Hong DH, Kim SS, Choi YK, Lim HS. Pharmacokinetic Evaluation by
 | Km, ng/mL | Km | 107.083 | ng/mL | 0.07 (None% RSE) |
 | CLFO, L/h | CL/F | 5.167 | L/h |  |
 | F2studyI | Frel | 0.13 | A |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_donepezil/Donepezil_Yoon2020_reference/Donepezil_Yoon2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

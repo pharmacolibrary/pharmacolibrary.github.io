@@ -31,6 +31,8 @@ Kielbasa W, Lobo E. Pharmacodynamics of norepinephrine reuptake inhibition: Mode
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_atomoxetine_duloxetine_edivoxetine cmax_atomoxetine_duloxetine_edivoxetine kabs_atomoxetine_duloxetine_edivoxetine cl_f_atomoxetine_duloxetine_edivoxetine v_f_atomoxetine_duloxetine_edivoxetine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F | Fab | 1 |  |
@@ -38,6 +40,8 @@ Kielbasa W, Lobo E. Pharmacodynamics of norepinephrine reuptake inhibition: Mode
 | k a (h À1 ) | kabs | 1.41 | h À1 |
 | CL/F (L/h) | CL/F | 17.7 | L/h |
 | V/F (L) | V/F | 95.5 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atomoxetine/Atomoxetine_Kielbasa2015v2_reference/Atomoxetine_Kielbasa2015v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

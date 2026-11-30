@@ -29,6 +29,8 @@ Langlois S, Kreeft JH, Chouinard G, Ross-Chouinard A, East S, Ogilvie RI. Midazo
 <figure class="pk-models-diagram"><img src="drugs/drug_midazolam/Midazolam_Langlois1987_reference/Midazolam_Langlois1987_reference.svg" alt="Midazolam_Langlois1987_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v_midazolam vss_midazolam t1_2_midazolam cl_midazolam kabs_midazolam tlag_midazolam fab_midazolam tmax_midazolam cmax_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc (l kg⁻¹) | V | 0.33 | l kg⁻¹ |
@@ -40,6 +42,8 @@ Langlois S, Kreeft JH, Chouinard G, Ross-Chouinard A, East S, Ogilvie RI. Midazo
 | Bioavailability (%) | Fab | 49.00 |  |
 | tmax (h) | tmax | 0.64 | h |
 | Cmax (mg l⁻¹) | Cmax | 0.05 | mg l⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Langlois1987_reference/Midazolam_Langlois1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

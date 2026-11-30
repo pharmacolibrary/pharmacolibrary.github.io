@@ -30,9 +30,13 @@ Höcht C, Di Verniero C, Opezzo JA, Bramuglia GF, Taira CA. Pharmacokinetic-phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_metoprolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vd | V | 3.4 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metoprolol/Metoprolol_Hcht2006_reference/Metoprolol_Hcht2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

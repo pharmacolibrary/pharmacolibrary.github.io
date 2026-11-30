@@ -27,12 +27,16 @@ Colino CI, Lastra CF, López FG, Ledesma A, Mariño EL. Open-loop feedback contr
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_bentazepam v_bentazepam kel_bentazepam t1_2z_bentazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka | kabs | 2.33 | l/h |
 | Vd | V | 1.209 | l/Kg |
 | Ke | kel | 0.16 | l/h |
 | elimination half-life | t1/2z | 4.33 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bentazepam/Bentazepam_Colino1991_reference/Bentazepam_Colino1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

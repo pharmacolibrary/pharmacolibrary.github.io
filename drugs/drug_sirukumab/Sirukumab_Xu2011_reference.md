@@ -29,12 +29,16 @@ Xu Z, Bouman-Thio E, Comisar C, Frederick B, Van Hartingsveldt B, Marini JC et a
 <figure class="pk-models-diagram"><img src="drugs/drug_sirukumab/Sirukumab_Xu2011_reference/Sirukumab_Xu2011_reference.svg" alt="Sirukumab_Xu2011_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_sirukumab v1_sirukumab q_sirukumab v2_sirukumab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (l day -1 ) | CL | 0.364 | l day -1 | 4.6 |
 | V1 (l) | V1 | 3.28 | l | 3.2 |
 | Q (l day -1 ) | Q | 0.588 | l day -1 | 13.6 |
 | V2 (l) | V2 | 4.97 | l | 6.8 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sirukumab/Sirukumab_Xu2011_reference/Sirukumab_Xu2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

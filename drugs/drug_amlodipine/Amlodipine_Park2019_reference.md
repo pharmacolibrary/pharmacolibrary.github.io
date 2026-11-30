@@ -31,10 +31,14 @@ Park JW, Kim KA, Il Kim Y, Park JY. Pharmacokinetic and haemodynamic interaction
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_amlodipine v_f_amlodipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 16.65 | L/h |
 | V/F (derived from CL·t½/ln2) | V/F | 2402.0872 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amlodipine/Amlodipine_Park2019_reference/Amlodipine_Park2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

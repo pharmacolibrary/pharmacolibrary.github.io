@@ -29,11 +29,15 @@ ter Laak MA, Roos C, Touw DJ, van Hattum PR, Kwee A, Lotgering FK et al. Pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_nifedipine fe_nifedipine cl_nifedipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean distribution volume | V | 6.2 | L/kg |
 | biological availability | fe | 0.45 | fixed |
 | median creatinine clearance | CL | 48.7 | ml min-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nifedipine/Nifedipine_ter2015_reference/Nifedipine_ter2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

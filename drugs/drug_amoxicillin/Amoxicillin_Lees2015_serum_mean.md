@@ -33,6 +33,8 @@ Lees P, Pelligand L, Illambas J, Potter T, Lacroix M, Rycroft A et al. Pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_amoxicillin tmax_amoxicillin t1_2z_amoxicillin auclast_amoxicillin auc_amoxicillin auct_amoxicillin mrt_amoxicillin cl_f_amoxicillin v_f_amoxicillin kabs_amoxicillin tlag_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (µg/mL) | Cmax | 2.91 | µg/mL |
@@ -46,6 +48,8 @@ Lees P, Pelligand L, Illambas J, Potter T, Lacroix M, Rycroft A et al. Pharmacok
 | Vd/F | V/F | 29.3 | L |
 | ka (h−1) | kabs | 0.17 | h−1 |
 | tlag [h] | tlag | 0.125 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Lees2015_serum_mean/Amoxicillin_Lees2015_serum_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

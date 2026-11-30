@@ -31,11 +31,15 @@ Bao S, Yang S, Hua Z, Li J, Zang Y, Li X. Ziprasidone population pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_ziprasidone cl_ziprasidone v_ziprasidone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka | kabs | 0.5 | h-1 |
 | ziprasidone clearance (CL) | CL | 18.74 | L/h |
 | volume of distribution (V) | V | 110.24 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ziprasidone/Ziprasidone_Bao2024_reference/Ziprasidone_Bao2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Robertson SS, Mouksassi MS, Varin F. Population Pharmacokinetic/Pharmacodynamic 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vm_f_o_desmethyltramadol clm_f_o_desmethyltramadol auc_ext_o_desmethyltramadol cl_f_o_desmethyltramadol v_f_o_desmethyltramadol kabs_o_desmethyltramadol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V/fm | Vm/F | 76 | % |
@@ -39,6 +41,8 @@ Robertson SS, Mouksassi MS, Varin F. Population Pharmacokinetic/Pharmacodynamic 
 | CLz/F (L/h/kg) | CL/F | 28.327 | L/h/kg |
 | Vz/F (L/kg) | V/F | 9.824 | L/kg |
 | kₐ | kabs | 0.65 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tramadol/Tramadol_Robertson2019_reference/Tramadol_Robertson2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

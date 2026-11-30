@@ -30,6 +30,8 @@ Kerbusch T, Wählby U, Milligan PA, Karlsson MO. Population pharmacokinetic mode
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_darifenacin v_darifenacin kcomp_darifenacin kabs_darifenacin theta_cl_em_darifenacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | KETO CL | CL | 24.8 | L/h |
@@ -37,6 +39,8 @@ Kerbusch T, Wählby U, Milligan PA, Karlsson MO. Population pharmacokinetic mode
 | K 23 (h -1 ) | kcomp | -0.555 | h -1 |
 | T 1/2 ,K a,IR (h) | kabs | 0.972 | h |
 | theta_cl_em | theta_cl_em | 12.6 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_darifenacin/Darifenacin_Kerbusch2003_reference/Darifenacin_Kerbusch2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Sassen SDT, Mathôt RAA, Pieters R, de Haas V, Kaspers GJL, van den Bos C et al.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ciprofloxacin v_f_ciprofloxacin cl_ciprofloxacin d1_ciprofloxacin kabs_ciprofloxacin tlag_ciprofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ΘCL/F (L/h/70kg) | CL/F | 88 | L/h/70kg |
@@ -39,6 +41,8 @@ Sassen SDT, Mathôt RAA, Pieters R, de Haas V, Kaspers GJL, van den Bos C et al.
 | ΘD1 | D1 | 0.65 |  |
 | Ka (h−1) | kabs | 1.0 | h−1 |
 | t LAG | tlag | 0.33 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Sassen2020_reference/Ciprofloxacin_Sassen2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

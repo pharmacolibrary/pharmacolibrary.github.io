@@ -27,11 +27,15 @@ Al-Shaer MH, Alghamdi WA, Alsultan A, An G, Ahmed S, Alkabab Y et al. Fluoroquin
 <figure class="pk-models-diagram"><img src="drugs/drug_ofloxacin/Ofloxacin_AlShaer2019_reference/Ofloxacin_AlShaer2019_reference.svg" alt="Ofloxacin_AlShaer2019_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_ofloxacin v_f_ofloxacin kabs_ofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (liters/h) | CL/F | 6.22 | liters/h |
 | V/F (liters) | V/F | 60.5 | liters |
 | Ka (h−1) | kabs | 2.95 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ofloxacin/Ofloxacin_AlShaer2019_reference/Ofloxacin_AlShaer2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

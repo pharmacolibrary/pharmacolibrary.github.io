@@ -33,11 +33,15 @@ Schwarz HJ. Pharmacokinetics and metabolism of temazepam in man and several anim
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="d1_temazepam fe_temazepam fab_temazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Dose (mg/kg) | D1 | 20 | mg/kg |
 | % Dose in urine | fe | 37.4 |  |
 | Probable absorption % | Fab | 100 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_temazepam/Temazepam_Schwarz1979_dog/Temazepam_Schwarz1979_dog_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

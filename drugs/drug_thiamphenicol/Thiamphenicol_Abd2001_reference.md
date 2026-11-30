@@ -29,11 +29,15 @@ Abd El-Aty AM, Abo El Sooud K, Goudah AM. Pharmacodisposition of thiamphenicol i
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mrt_thiamphenicol vss_thiamphenicol fab_thiamphenicol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean residence time's | MRT | 1.89 | h |
 | volume of distribution value at steady state | Vss | 1.47 | l/kg |
 | Bioavailability | Fab | 101.4 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_thiamphenicol/Thiamphenicol_Abd2001_reference/Thiamphenicol_Abd2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

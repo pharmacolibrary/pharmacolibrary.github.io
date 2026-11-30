@@ -32,12 +32,16 @@ Patel M, Xu H, Barriere O, Diderichsen P, Patwari P, Zhu AZX et al. Use of PopPK
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_adamts13 v1_adamts13 v2_adamts13 fu_adamts13"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance, L/h | CL | 0.0398 |  |
 | Central volume of distribution, L | V1 | 2.69 |  |
 | Peripheral volume of distribution, L | V2 | 3.71 |  |
 | Proportional (Fraction): 0.204 | fu | 14.7 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_apadamtase_alfa/ApadamtaseAlfa_Patel2025_estimate/ApadamtaseAlfa_Patel2025_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

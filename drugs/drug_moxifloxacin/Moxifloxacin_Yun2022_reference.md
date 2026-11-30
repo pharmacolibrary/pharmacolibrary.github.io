@@ -33,6 +33,8 @@ Yun HY, Chang V, Radtke KK, Wang Q, Strydom N, Chang MJ et al. Model-Based Effic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_moxifloxacin v_moxifloxacin cl_moxifloxacin q_moxifloxacin v2_moxifloxacin fab_moxifloxacin theta_cl_category_moxifloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K a (hr–1) | kabs | 20.2 | hr–1 |
@@ -42,6 +44,8 @@ Yun HY, Chang V, Radtke KK, Wang Q, Strydom N, Chang MJ et al. Model-Based Effic
 | V p (L) | V2 | 24.4 | L |
 | F (%)a | Fab | 100 |  |
 | theta_cl_category | theta_cl_category | 33.3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_moxifloxacin/Moxifloxacin_Yun2022_reference/Moxifloxacin_Yun2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

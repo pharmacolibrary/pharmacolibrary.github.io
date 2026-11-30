@@ -31,6 +31,8 @@ Rascher J, Cheng S, Johnston C, Härtter S, Jan-Georg W, Marquard J et al. Pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_empagliflozin v2_f_empagliflozin kabs_empagliflozin q_f_empagliflozin v3_f_empagliflozin d1_empagliflozin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 6.74 | L/h | 33.3 (None% RSE) |
@@ -39,6 +41,8 @@ Rascher J, Cheng S, Johnston C, Härtter S, Jan-Georg W, Marquard J et al. Pharm
 | Q/F (L/h) | Q/F | 5.51 | L/h |  |
 | V₃/F (L) | V3/F | 71.7 | L |  |
 | D1 (h) | D1 | 0.326 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_empagliflozin/Empagliflozin_Rascher2025_reference/Empagliflozin_Rascher2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,6 +29,8 @@ van der Galiën R, Boveneind-Vrubleuskaya NV, Peloquin C, Skrahina A, Touw DJ, A
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_cycloserine cmax_cycloserine kabs_cycloserine cl_cycloserine v_cycloserine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Median area under the concentration-time curve over 24 h (AUC0-24 h) | AUC | 888 | h mg/L |
@@ -36,6 +38,8 @@ van der Galiën R, Boveneind-Vrubleuskaya NV, Peloquin C, Skrahina A, Touw DJ, A
 | absorption constant Ka_po | kabs | 0.39 | h-1 |
 | metabolic clearance | CL | 1.05 | L/h |
 | volume | V | 38.7 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cycloserine/Cycloserine_van2020_reference/Cycloserine_van2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

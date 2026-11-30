@@ -33,11 +33,15 @@ Kaminskas LM, Landersdorfer CB, Bischof RJ, Leong N, Ibrahim J, Davies AN et al.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pirfenidone v1_pirfenidone v2_pirfenidone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL D,ELF | CL | 2.61 | L/h |
 | V 1 | V1 | 0.302 | L |
 | V 2 | V2 | 7.85 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pirfenidone/Pirfenidone_Kaminskas2019_reference/Pirfenidone_Kaminskas2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

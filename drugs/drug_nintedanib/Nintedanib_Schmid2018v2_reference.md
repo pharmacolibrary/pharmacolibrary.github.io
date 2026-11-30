@@ -33,6 +33,8 @@ Schmid U, Liesenfeld KH, Fleury A, Dallinger C, Freiwald M. Population pharmacok
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_nintedanib v1_f_nintedanib kabs_nintedanib tlag_nintedanib equation_variable_nintedanib allometric_exponent_nintedanib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F [L/h] (θ CL) | CL/F | 897 | L/h | 2.42 |
@@ -41,6 +43,8 @@ Schmid U, Liesenfeld KH, Fleury A, Dallinger C, Freiwald M. Population pharmacok
 | ALAG [h] | tlag | 0.417 | h | 5.59 |
 | θ Age | equation variable | 0.00959 |  | 16.0 |
 | θ WT | allometric_exponent | 0.619 |  | 16.5 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nintedanib/Nintedanib_Schmid2018v2_reference/Nintedanib_Schmid2018v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

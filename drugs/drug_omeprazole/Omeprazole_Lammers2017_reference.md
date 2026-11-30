@@ -29,6 +29,8 @@ Lammers LA, Achterbergh R, van Schaik RHN, Romijn JA, Mathôt RAA. Effect of Sho
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_caffeine cl_metoprolol cl_midazolam cl_omeprazole cl_warfarin v1_caffeine v1_metoprolol v1_midazolam v1_omeprazole v1_warfarin v1_f_caffeine v1_f_warfarin kabs_caffeine kabs_metoprolol kabs_midazolam kabs_warfarin fab_caffeine fab_metoprolol fab_midazolam fab_omeprazole fab_warfarin mtt_omeprazole q_metoprolol q_midazolam q_omeprazole q_warfarin v2_metoprolol v2_midazolam v2_omeprazole v2_warfarin q2_midazolam q2_warfarin v3_midazolam v3_warfarin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL, L h−1 | CL | 6.67 | L h−1 | 34.6 (None% RSE) |
@@ -65,6 +67,8 @@ Lammers LA, Achterbergh R, van Schaik RHN, Romijn JA, Mathôt RAA. Effect of Sho
 | Q 2, L h−1 | Q2 | 0.11 | L h−1 |  |
 | V 3, L | V3 | 30.2 | L |  |
 | V 3, L | V3 | 27.2 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omeprazole/Omeprazole_Lammers2017_reference/Omeprazole_Lammers2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

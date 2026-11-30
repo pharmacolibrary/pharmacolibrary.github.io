@@ -28,10 +28,14 @@ Fleuren HL, Thien TA, Verwey-van Wissen CP, van Rossum JM. Absolute bioavailabil
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_chlorthalidone fe_chlorthalidone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean plasma t1/2 after i.v. dosing | t1/2z | 36.5 | h |
 | mean total of ... % of the intranvenous dose was excreted in urine over infinite time | fe | 65.4 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_chlortalidone/Chlortalidone_Fleuren1979_reference/Chlortalidone_Fleuren1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

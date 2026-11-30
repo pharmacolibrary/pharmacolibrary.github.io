@@ -29,6 +29,8 @@ van Dyk J, Gebreyesus MS, Clements M, Standing JF, Moore DP, Dangor Z et al. Pop
 <figure class="pk-models-diagram"><img src="drugs/drug_amoxicillin/Amoxicillin_van2026_amoxicillin/Amoxicillin_van2026_amoxicillin.svg" alt="Amoxicillin_van2026_amoxicillin diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_amoxicillin v1_f_amoxicillin q_f_amoxicillin v2_f_amoxicillin fab_amoxicillin kabs_amoxicillin tlag_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance, CL/F (L/h) b | CL/F | 11.8 | L/h |
@@ -38,6 +40,8 @@ van Dyk J, Gebreyesus MS, Clements M, Standing JF, Moore DP, Dangor Z et al. Pop
 | First-order absorption, ka (h⁻¹) | Fab | 0.963 | h⁻¹ |
 | ka (h−1) | kabs | 0.17 | h−1 |
 | tlag [h] | tlag | 0.125 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_van2026_amoxicillin/Amoxicillin_van2026_amoxicillin_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

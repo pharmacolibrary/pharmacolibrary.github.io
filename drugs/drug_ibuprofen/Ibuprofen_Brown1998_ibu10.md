@@ -33,6 +33,8 @@ Brown RD, Kearns GL, Wilson JT. Integrated pharmacokinetic-pharmacodynamic model
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_ibuprofen kabs_ibuprofen kel_ibuprofen t1_2z_ibuprofen auc_ibuprofen v_f_ibuprofen cl_f_ibuprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | tlag (hr) x̄ | tlag | 0.29 | hr |
@@ -42,6 +44,8 @@ Brown RD, Kearns GL, Wilson JT. Integrated pharmacokinetic-pharmacodynamic model
 | AUC0→∞ (μg/ml*hr) x̄ | AUC∞ | 104.99 | μg/ml*hr |
 | Va/F (L/kg) x̄ | V/F | 0.22 | L/kg |
 | Clp/F (L/kg/hr) x̄ | CL/F | 0.11 | L/kg/hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibuprofen/Ibuprofen_Brown1998_ibu10/Ibuprofen_Brown1998_ibu10_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

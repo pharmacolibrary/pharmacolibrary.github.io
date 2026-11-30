@@ -33,6 +33,8 @@ He J, Jackson CGCA, Deva S, Hung T, Clarke K, Segelov E et al. Population pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_paclitaxel v2_paclitaxel q_paclitaxel v3_paclitaxel kabs_paclitaxel fab_paclitaxel theta_q900_formulation_paclitaxel"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L/h) a | CL | 33.7 | L/h | 4.2 |
@@ -42,6 +44,8 @@ He J, Jackson CGCA, Deva S, Hung T, Clarke K, Segelov E et al. Population pharma
 | KA (1/h) | kabs | 0.724 | 1/h | 5.2 |
 | F1 | Fab | 0.119 |  |  |
 | theta_q900_formulation | theta_q900_formulation | 0.895 |  | 28.5 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paclitaxel/Paclitaxel_He2022_reference/Paclitaxel_He2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

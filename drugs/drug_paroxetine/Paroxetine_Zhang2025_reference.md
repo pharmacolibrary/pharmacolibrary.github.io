@@ -27,11 +27,15 @@ Zhang C, Chen L, Duan YY, He SM, Tian YL, Gao Y et al. Drug-drug interaction of 
 <figure class="pk-models-diagram"><img src="drugs/drug_paroxetine/Paroxetine_Zhang2025_reference/Paroxetine_Zhang2025_reference.svg" alt="Paroxetine_Zhang2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_paroxetine v_f_paroxetine kabs_paroxetine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 19.6 | L/h |
 | V/F | V/F | 197.0 | L |
 | Ka | kabs | 0.861 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paroxetine/Paroxetine_Zhang2025_reference/Paroxetine_Zhang2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

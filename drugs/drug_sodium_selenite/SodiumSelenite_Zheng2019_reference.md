@@ -30,11 +30,15 @@ Zheng S, Xing H, Zhang Q, Xue H, Zhu F, Xu S. Pharmacokinetics of Sodium Selenit
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_sodium_selenite tmax_sodium_selenite t1_2z_sodium_selenite"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | the half-life of absorption | t1/2ka | 5.9026 | h |
 | the time of reaching maximum concentration | tmax | 23.03 | h |
 | the half-life of elimination | t1/2z | 131.13 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_selenite/SodiumSelenite_Zheng2019_reference/SodiumSelenite_Zheng2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

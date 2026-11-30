@@ -37,6 +37,8 @@ Parker TJ, Della Pasqua OE, Loizillon E, Chezaubernard C, Jochemsen R, Danhof M.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_clozapine e_clozapine cl_clozapine v1_clozapine q_clozapine v2_clozapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K | kel | 2.7 | h⁻¹ |
@@ -45,6 +47,8 @@ Parker TJ, Della Pasqua OE, Loizillon E, Chezaubernard C, Jochemsen R, Danhof M.
 | V1 | V1 | 12 | L |
 | Q | Q | 23 | L/h |
 | V2 | V2 | 42 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clozapine/Clozapine_Parker2001_reference/Clozapine_Parker2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

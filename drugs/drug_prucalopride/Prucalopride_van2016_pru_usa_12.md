@@ -30,11 +30,15 @@ van Schaick E, Benninga MA, Levine A, Magnusson M, Troy S. Development of a popu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_prucalopride v2_prucalopride auc_prucalopride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (l h−1) | CL | 12.1 | l h−1 |
 | V2 (l) | V2 | 192 | l |
 | AUC (ng mL−1 h) | AUC | 62.3 | ng mL−1 h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_prucalopride/Prucalopride_van2016_pru_usa_12/Prucalopride_van2016_pru_usa_12_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

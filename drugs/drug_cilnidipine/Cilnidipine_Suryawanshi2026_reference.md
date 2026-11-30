@@ -30,6 +30,8 @@ Suryawanshi A, Ratnaparkhi M, Shinde R. Preclinical evaluation of cilnidipine na
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_cilnidipine tmax_cilnidipine auc_cilnidipine mrt_cilnidipine v_cilnidipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 892.4 | ng/mL |
@@ -37,6 +39,8 @@ Suryawanshi A, Ratnaparkhi M, Shinde R. Preclinical evaluation of cilnidipine na
 | AUC0-ꚙ | AUC∞ | 6124.8 | ng·h/mL |
 | Mean residence time | MRT | 11.2 | h |
 | volume spread | V | 100.0 | µl |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cilnidipine/Cilnidipine_Suryawanshi2026_reference/Cilnidipine_Suryawanshi2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

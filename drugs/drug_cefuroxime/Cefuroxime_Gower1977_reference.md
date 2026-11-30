@@ -29,12 +29,16 @@ Gower PE, Dash CH. The pharmacokinetics of cefuroxime after intravenous injectio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_cefuroxime cl_cefuroxime v_cefuroxime kabs_cefuroxime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The ultimate serum half-life | t1/2z | 1.1 | h |
 | clearance | CL | 150 | L/h |
 | Vz (L/kg) Mean (SD) 0.12 mg/kg | V | 0.065 | L/kg |
 | Ka (h−1) | kabs | 9.78 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefuroxime/Cefuroxime_Gower1977_reference/Cefuroxime_Gower1977_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

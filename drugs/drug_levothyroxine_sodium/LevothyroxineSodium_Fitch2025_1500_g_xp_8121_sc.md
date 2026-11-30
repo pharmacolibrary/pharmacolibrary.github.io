@@ -32,9 +32,13 @@ Fitch R, Mould DR, Conoscenti V, Huang R, Harper D. Phase 1 Study Evaluating the
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_levothyroxine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean | equation variable | 46.9 | ng/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levothyroxine_sodium/LevothyroxineSodium_Fitch2025_1500_g_xp_8121_sc/LevothyroxineSodium_Fitch2025_1500_g_xp_8121_sc_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

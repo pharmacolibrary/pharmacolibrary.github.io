@@ -31,12 +31,16 @@ Cojutti PG, Tedeschi S, Zamparini E, Viale P, Pea F. Population Pharmacokinetics
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_protein_c v1_protein_c v2_protein_c q_protein_c"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 0.031 | L/h |
 | V1 (L) | V1 | 5.93 | L |
 | V2 (L) | V2 | 9.55 | L |
 | Q (L/h) | Q | 0.038 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_protein_c/ProteinC_Cojutti2024_reference/ProteinC_Cojutti2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

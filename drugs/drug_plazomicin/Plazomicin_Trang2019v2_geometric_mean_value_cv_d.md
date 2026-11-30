@@ -33,6 +33,8 @@ Trang M, Seroogy JD, Van Wart SA, Bhavnani SM, Kim A, Gibbons JA et al. Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_plazomicin cl_plazomicin cmax_plazomicin cmin_plazomicin t1_2_plazomicin t1_2_plazomicin_2 t1_2_plazomicin_3 vss_plazomicin v_plazomicin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | AUC0–24 (mg·h/liter)a | AUCt | 248 | mg·h/L | 16.0 |
@@ -44,6 +46,8 @@ Trang M, Seroogy JD, Van Wart SA, Bhavnani SM, Kim A, Gibbons JA et al. Populati
 | t1/2,γ (h) | t1/2γ | 25.8 | h | 37.6 |
 | Vss (liters) | Vss | 25.0 | liters | 23.9 |
 | Tigecycline 4 Vc (L) | V | 100.2 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_plazomicin/Plazomicin_Trang2019v2_geometric_mean_value_cv_d/Plazomicin_Trang2019v2_geometric_mean_value_cv_d_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

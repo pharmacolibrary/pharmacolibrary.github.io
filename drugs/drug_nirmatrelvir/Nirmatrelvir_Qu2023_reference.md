@@ -29,12 +29,16 @@ Qu Y, Su C, Xiang Z, Wang Y, Han J, Pan J et al. Population pharmacokinetic mode
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_nirmatrelvir v_f_nirmatrelvir kabs_nirmatrelvir auc_nirmatrelvir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance (CL/F) | CL/F | 4.16 | L/h |
 | apparent volumes of distribution (V/F) | V/F | 39.1 | L |
 | absorption rate constant (ka) | kabs | 0.776 | 1/h |
 | simulated AUCs | AUC | 26 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nirmatrelvir/Nirmatrelvir_Qu2023_reference/Nirmatrelvir_Qu2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

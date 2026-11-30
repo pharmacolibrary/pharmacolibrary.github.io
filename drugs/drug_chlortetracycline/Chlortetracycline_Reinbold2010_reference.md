@@ -30,6 +30,8 @@ Reinbold JB, Coetzee JF, Gehring R, Havel JA, Hollis LC, Olson KC et al. Plasma 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_chlortetracycline kel_chlortetracycline auc_dose_chlortetracycline cl_f_chlortetracycline t1_2z_chlortetracycline cmax_dose_chlortetracycline tmax_chlortetracycline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution (V/F | V/F | 40.9 | L/kg) |
@@ -39,6 +41,8 @@ Reinbold JB, Coetzee JF, Gehring R, Havel JA, Hollis LC, Olson KC et al. Plasma 
 | elimination half-life (t(1/2) | t1/2z | 16.2 | h) |
 | C(max/Dose) | Cmax/dose | 4.5 | ng/mL) |
 | time of C(max) (T(max) | tmax | 23.3 | h) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_chlortetracycline/Chlortetracycline_Reinbold2010_reference/Chlortetracycline_Reinbold2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

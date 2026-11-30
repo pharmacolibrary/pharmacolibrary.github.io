@@ -29,6 +29,8 @@ Chow DS, Teng Y, Toups EG, Aarabi B, Harrop JS, Shaffrey CI et al. Pharmacology 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_riluzole cmin_riluzole auc_riluzole cl_riluzole v_riluzole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C(max) | Cmax | 128.9 | ng/ml |
@@ -36,6 +38,8 @@ Chow DS, Teng Y, Toups EG, Aarabi B, Harrop JS, Shaffrey CI et al. Pharmacology 
 | AUC(0-12) | AUC | 982.0 | ng × hr/ml |
 | CL | CL | 49.5 | L/hour |
 | V | V | 557.1 | /L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_riluzole/Riluzole_Chow2012_reference/Riluzole_Chow2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

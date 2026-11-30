@@ -31,11 +31,15 @@ Uslu M, Corum O, Yazar E. Effect of Meloxicam on the Pharmacokinetics of Cefquin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_meloxicam v1_meloxicam v2_meloxicam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl T (L/h/kg) | CL | 0.17 | L/h/kg |
 | V 1 (L/kg) | V1 | 0.13 | L/kg |
 | V 2 (L/kg) | V2 | 0.08 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_meloxicam/Meloxicam_Uslu2025_reference/Meloxicam_Uslu2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

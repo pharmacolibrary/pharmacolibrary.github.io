@@ -33,6 +33,8 @@ Kamath BL, Lai CM, Gupta SD, Durrani MJ, Yacobi A. Pharmacokinetics of procainam
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_procainamide t1_2z_n_acetylprocainamide vnorm_procainamide v2_n_acetylprocainamide clr_procainamide cl_n_acetylprocainamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2, hr: I | t1/2z | 0.658 | hr |
@@ -41,6 +43,8 @@ Kamath BL, Lai CM, Gupta SD, Durrani MJ, Yacobi A. Pharmacokinetics of procainam
 | Vd, liters/kg: II | V2 | 3.82 | liters/kg |
 | Clr, liters/hr/kg: I | CLR | 1.92 | liters/hr/kg |
 | Clr, liters/hr/kg: II | CL | 0.919 | liters/hr/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_procainamide/Procainamide_Kamath1981_mean/Procainamide_Kamath1981_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

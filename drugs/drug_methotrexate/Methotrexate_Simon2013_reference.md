@@ -31,6 +31,8 @@ Simon N, Marsot A, Villard E, Choquet S, Khe HX, Zahr N et al. Impact of ABCC2 p
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q3_methotrexate q_methotrexate v2_methotrexate v3_methotrexate cl_methotrexate v_methotrexate tlag_methotrexate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ3 | Q3 | 1.64 | L/h |
@@ -40,6 +42,8 @@ Simon N, Marsot A, Villard E, Choquet S, Khe HX, Zahr N et al. Impact of ABCC2 p
 | CL = 7.63 L/hour (29%) | CL | 7.63 | L/hour |
 | V Glu1 | V | 0.3 | L |
 | t lag,oral | tlag | 0.36 | hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Simon2013_reference/Methotrexate_Simon2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

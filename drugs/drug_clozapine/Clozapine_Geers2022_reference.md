@@ -29,12 +29,16 @@ Geers LM, Cohen D, Wehkamp LM, van Wattum HJ, Kosterink JGW, Loonen AJM et al. P
 <figure class="pk-models-diagram"><img src="drugs/drug_clozapine/Clozapine_Geers2022_reference/Clozapine_Geers2022_reference.svg" alt="Clozapine_Geers2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kel_clozapine v_f_clozapine kabs_clozapine tlag_clozapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Kelm (h–1) | kel | 0.095 | h–1 |
 | Vd/F (L/kgLBMc) | V/F | 9.6 | L/kg |
 | K a (h–1) | kabs | 1.37 | h–1 |
 | Tlag (h) | tlag | 0 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clozapine/Clozapine_Geers2022_reference/Clozapine_Geers2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

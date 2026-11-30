@@ -27,11 +27,15 @@ Rodríguez-Fernández K, Mangas-Sanjuán V, Merino-Sanjuán M, Martorell-Calatay
 <figure class="pk-models-diagram"><img src="drugs/drug_brodalumab/Brodalumab_RodrguezFernndez2022_reference/Brodalumab_RodrguezFernndez2022_reference.svg" alt="Brodalumab_RodrguezFernndez2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_brodalumab v_f_brodalumab kabs_brodalumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 1.38 | L/d |
 | V/F | V/F | 24.9 | L |
 | ka | kabs | 0.908 | day−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brodalumab/Brodalumab_RodrguezFernndez2022_reference/Brodalumab_RodrguezFernndez2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

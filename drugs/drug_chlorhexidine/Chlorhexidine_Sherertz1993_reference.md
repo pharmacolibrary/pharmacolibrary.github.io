@@ -30,11 +30,15 @@ Sherertz RJ, Carruth WA, Hampton AA, Byron MP, Solomon DD. Efficacy of antibioti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_chlorhexidine t1_2_chlorhexidine_2 v_chlorhexidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | first-compartment t1/2 | t1/2α | 16.8 | h |
 | second-compartment t1/2 | t1/2β | 115.6 | h |
 | Vo | V | 5.0 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_chlorhexidine/Chlorhexidine_Sherertz1993_reference/Chlorhexidine_Sherertz1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

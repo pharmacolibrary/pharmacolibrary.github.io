@@ -30,6 +30,8 @@ Beck D, Winzenborg I, Liu M, Degner J, Mostafa NM, Noertersheuser P et al. Popul
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_elagolix v1_f_elagolix body_weight_on_vc_fc_elagolix kabs_elagolix q_f_elagolix v2_f_elagolix tlag_elagolix"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 125 | L/h | 0.198 (46.8% RSE) |
@@ -39,6 +41,8 @@ Beck D, Winzenborg I, Liu M, Degner J, Mostafa NM, Noertersheuser P et al. Popul
 | Q/F (L/h) | Q/F | 5.63 | L/h |  |
 | Vp/F (L) | V2/F | 51.7 | L |  |
 | Lag time (h) | tlag | 0.207 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_elagolix/Elagolix_Beck2022_reference/Elagolix_Beck2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

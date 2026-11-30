@@ -30,12 +30,16 @@ D'Agate S, Ruiz Gabarre D, Della Pasqua O. Population pharmacokinetics and dose 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_aciclovir theta_q22_wt_power_aciclovir theta_q63_wt_power_aciclovir cl_aciclovir"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θ3 | equation variable | 50 |  |  |
 | theta_q22_wt_power | theta_q22_wt_power | 0.748 |  | 18 |
 | theta_q63_wt_power | theta_q63_wt_power | 1.93 |  | 39 |
 | post‐hoc estimates of total clearance | CL | 71.0 | mL/min/1.73 m2 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aciclovir/Aciclovir_DAgate2024_reference/Aciclovir_DAgate2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

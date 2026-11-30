@@ -31,6 +31,8 @@ Bressolle F, Khier S, Rochette A, Kinowski JM, Dadure C, Capdevila X. Population
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nalbuphine v1_nalbuphine v2_nalbuphine q_nalbuphine q2_nalbuphine kabs_nalbuphine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (litre h 21 ) 130 | CL | 131 | L/h | 0.0324 (None% RSE) |
@@ -39,6 +41,8 @@ Bressolle F, Khier S, Rochette A, Kinowski JM, Dadure C, Capdevila X. Population
 | Q (litre h 21 ) 75.6 | Q | 75.8 | L/h |  |
 | v 2 Q | Q2 | 0.123 |  |  |
 | -KA (1/h) θ 5 First order absorption rate constant | kabs | 0.826 | 1/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nalbuphine/Nalbuphine_Bressolle2011_final/Nalbuphine_Bressolle2011_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

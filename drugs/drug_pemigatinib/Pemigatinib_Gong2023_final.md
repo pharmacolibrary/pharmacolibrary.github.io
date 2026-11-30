@@ -31,6 +31,8 @@ Gong X, Akil A, Ndi A, Ji T, Liu X, Lovern M et al. Population pharmacokinetic a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_pemigatinib v1_f_pemigatinib v2_f_pemigatinib q_f_pemigatinib kabs_pemigatinib d1_pemigatinib t1_2ka_pemigatinib male_sex_on_k_a_pemigatinib body_weight_to_v_p_f_pemigatinib theta_cl_f_sex_pemigatinib theta_q1_body_weight_pemigatinib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F, L/h | CL/F | 10.7 | L/h | 2.7 |
@@ -44,6 +46,8 @@ Gong X, Akil A, Ndi A, Ji T, Liu X, Lovern M et al. Population pharmacokinetic a
 | body_weight_to_v_p_f | body_weight_to_v_p_f | 1.13 |  | 13.0 |
 | theta_cl_f_sex | theta_cl_f_sex | 26.2 |  | 18.5 |
 | theta_q1_body_weight | theta_q1_body_weight | 0.842 |  | 14.3 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pemigatinib/Pemigatinib_Gong2023_final/Pemigatinib_Gong2023_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

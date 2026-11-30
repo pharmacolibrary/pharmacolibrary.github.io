@@ -28,12 +28,16 @@ Tjuljandin SA, Doig RG, Sobol MM, Watson DM, Sheridan WP, Morstyn G et al. Pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_epirubicin tss_epirubicin t1_2_epirubicin t1_2z_epirubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | median time to peak plasma concentrations (bolus) | tmax | 12 | min |
 | time to approach steady state (6-h infusion) | tss | 55 | min |
 | distribution half-life | t1/2α | 10 | min |
 | elimination half-life | t1/2z | 42.0 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_epirubicin/Epirubicin_Tjuljandin1990_reference/Epirubicin_Tjuljandin1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

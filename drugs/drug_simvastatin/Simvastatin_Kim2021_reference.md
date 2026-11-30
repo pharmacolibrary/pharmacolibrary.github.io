@@ -33,12 +33,16 @@ Kim MS, Baek IH. Pharmacokinetic analysis of two different doses of simvastatin 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_simvastatin cl_f_simvastatin q_f_simvastatin v_f_simvastatin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Ka (h-1) | kabs | 1.83 | h-1 | 24.8 |
 | CL/F (L/h) | CL/F | 292 | L/h | 14.6 |
 | Q/F ( L/h) | Q/F | 73.2 | L/h | 37.8 |
 | Vd/F | V/F | 40.18 | L/kg |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_simvastatin/Simvastatin_Kim2021_reference/Simvastatin_Kim2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

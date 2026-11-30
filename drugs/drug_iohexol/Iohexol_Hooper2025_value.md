@@ -31,6 +31,8 @@ Hooper L, Heung M, Wang L, Matvekas A, Alikhani R, Kenes MT et al. Pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_iohexol equation_variable_iohexol v1_iohexol q_iohexol v2_iohexol clnorm_iohexol"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Cl_pop | CL | 69.692 | mL/min | 0.145 (None% RSE) |
@@ -39,6 +41,8 @@ Hooper L, Heung M, Wang L, Matvekas A, Alikhani R, Kenes MT et al. Pharmacokinet
 | Q_pop | Q | 167.913 | mL/min | 0.525 (None% RSE) |
 | V2_pop | V2 | 6021.421 | mL | 0.212 (None% RSE) |
 | beta_Cl_logtBSA_mosteller | CLnorm | 0.589 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_iohexol/Iohexol_Hooper2025_value/Iohexol_Hooper2025_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

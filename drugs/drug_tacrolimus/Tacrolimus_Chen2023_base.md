@@ -27,6 +27,8 @@ Chen D, Yao Q, Chen W, Yin J, Hou S, Tian X et al. Population PK/PD model of tac
 <figure class="pk-models-diagram"><img src="drugs/drug_tacrolimus/Tacrolimus_Chen2023_base/Tacrolimus_Chen2023_base.svg" alt="Tacrolimus_Chen2023_base diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_tacrolimus v_f_tacrolimus kabs_tacrolimus tlag_tacrolimus equation_variable_tacrolimus"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 22.1 | L/h | 60.3 (None% RSE) |
@@ -34,6 +36,8 @@ Chen D, Yao Q, Chen W, Yin J, Hou S, Tian X et al. Population PK/PD model of tac
 | k a (h−1) | kabs | 0.502 | h−1 |  |
 | T lag (h) | tlag | 0.346 | h |  |
 | TS0 | equation variable | 11.4 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tacrolimus/Tacrolimus_Chen2023_base/Tacrolimus_Chen2023_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

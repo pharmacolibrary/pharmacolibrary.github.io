@@ -31,6 +31,8 @@ Edlund H, Bellanti F, Liu H, Vishwanathan K, Tomkinson H, Ware J et al. Improved
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_acalabrutinib v1_f_acalabrutinib q_f_acalabrutinib v2_f_acalabrutinib kabs_acalabrutinib mtt_acalabrutinib cl_f_acp_5862 v1_f_acp_5862 q_f_acp_5862 v2_f_acp_5862 frel_acalabrutinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 134 | L/h |
@@ -44,6 +46,8 @@ Edlund H, Bellanti F, Liu H, Vishwanathan K, Tomkinson H, Ware J et al. Improved
 | QM/F (L/h) | Q/F | 26.7 | L/h |
 | VpM/F (L) | V2/F | 89.2 | L |
 | PPI—F1 | Frel | -0.358 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_acalabrutinib/Acalabrutinib_Edlund2022_reference/Acalabrutinib_Edlund2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

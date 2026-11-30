@@ -33,6 +33,8 @@ Yang DZ, Hahn EM, Piscitelli J, Pithavala YK, Hibma JE. Population Pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_encorafenib cl_f_encorafenib v1_f_encorafenib q_f_encorafenib v2_f_encorafenib t1_2z_encorafenib equation_variable_encorafenib gamma_encorafenib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θKa (h−1) | kabs | 0.954 | h−1 | 3.342 |
@@ -43,6 +45,8 @@ Yang DZ, Hahn EM, Piscitelli J, Pithavala YK, Hibma JE. Population Pharmacokinet
 | θTurnover HL (h) | t1/2z | 64.279 | h | 5.882 |
 | θAge on CL/F day 1 (L/h) | equation variable | -0.326 | L/h | 20.74 |
 | θGamma | θGamma | 10.0 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_encorafenib/Encorafenib_Yang2026_reference/Encorafenib_Yang2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

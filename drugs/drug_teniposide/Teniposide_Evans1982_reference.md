@@ -29,9 +29,13 @@ Evans WE, Sinkule JA, Crom WR, Dow L, Look AT, Rivera G. Pharmacokinetics of Ten
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_teniposide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Systemic clearances determined by model-independent methods | CL | 5.2 | ml/min/m2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_teniposide/Teniposide_Evans1982_reference/Teniposide_Evans1982_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

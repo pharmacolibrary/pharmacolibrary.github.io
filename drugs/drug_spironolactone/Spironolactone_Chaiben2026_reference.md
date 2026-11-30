@@ -29,12 +29,16 @@ Chaiben S, Gandia P, Duly-Bouhanick B, Goldwirt L, Concordet D. Blood Never Lies
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_spironolactone v_spironolactone v2_spironolactone q_spironolactone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 629.0 | L/h |
 | V (derived from CL·t½/ln2) | V | 1814.9104 | L |
 | V2 | V2 | 517.0 | L |
 | Q | Q | 89.9 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_spironolactone/Spironolactone_Chaiben2026_reference/Spironolactone_Chaiben2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

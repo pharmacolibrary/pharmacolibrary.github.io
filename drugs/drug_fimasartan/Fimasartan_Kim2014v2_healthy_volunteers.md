@@ -31,6 +31,8 @@ Kim S, Lee J, Shin D, Lim KS, Kim YS, Jang IJ et al. Effect of renal function on
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_fimasartan auclast_fimasartan cl_f_fimasartan kel_fimasartan t1_2z_fimasartan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (μg/L) | Cmax | 281.9 | μg/L |
@@ -38,6 +40,8 @@ Kim S, Lee J, Shin D, Lim KS, Kim YS, Jang IJ et al. Effect of renal function on
 | CL/F (L/h) | CL/F | 140.5 | L/h |
 | ke (h) | kel | 0.071 | h |
 | t1/2 (h) | t1/2z | 9.8 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fimasartan/Fimasartan_Kim2014v2_healthy_volunteers/Fimasartan_Kim2014v2_healthy_volunteers_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

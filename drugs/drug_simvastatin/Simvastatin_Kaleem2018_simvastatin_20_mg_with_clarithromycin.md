@@ -32,6 +32,8 @@ Kaleem Z, Khan JA, Mushtaq Z, Altaf S, Javed I. Assessment of potential interact
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_simvastatin tmax_simvastatin kabs_simvastatin t1_2ka_simvastatin kel_simvastatin t1_2_simvastatin v_simvastatin clb_simvastatin auc_simvastatin mrt_simvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max | Cmax | 5.66 | ng mL -1 |
@@ -44,6 +46,8 @@ Kaleem Z, Khan JA, Mushtaq Z, Altaf S, Javed I. Assessment of potential interact
 | Cl B | CLb | 10.06 | L hr -1 kg -1 |
 | AUC (0-10) | AUC | 58.49 | ng.hr.mL-1 |
 | MRT | MRT | 4.87 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_simvastatin/Simvastatin_Kaleem2018_simvastatin_20_mg_with_clarithromycin/Simvastatin_Kaleem2018_simvastatin_20_mg_with_clarithromycin_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

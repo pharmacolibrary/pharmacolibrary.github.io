@@ -31,12 +31,16 @@ Chung TK, Lee HA, Lee KR, Jang SB, Yu KS, Lee H. A population PK-PD model of YH4
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_omeprazole v1_f_omeprazole kabs_omeprazole tlag_omeprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance (CL/F, L/h) | CL/F | 221.0 | L/h |
 | volumes of distribution of YH4808 in the central (V C /F, L) | V1/F | 121.0 | L |
 | absorption rate constant (K A , 1/h) | kabs | 0.95 | h−1 |
 | lag time (ALAG1, h) | tlag | 0.26 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omeprazole/Omeprazole_Chung2022_reference/Omeprazole_Chung2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

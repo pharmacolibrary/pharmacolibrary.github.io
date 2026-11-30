@@ -29,11 +29,15 @@ Papathanasiou T, Kaullen J, Polireddy K, Chen X, Ho YL, Taylor A et al. Populati
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dexamethasone v1_dexamethasone v2_dexamethasone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | initial systemic CL | CL | 0.926 | L/day |
 | cys-mcMMAF Vc | V1 | 12.3 | L |
 | ADC Vp | V2 | 6.63 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexamethasone/Dexamethasone_Papathanasiou2025_reference/Dexamethasone_Papathanasiou2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

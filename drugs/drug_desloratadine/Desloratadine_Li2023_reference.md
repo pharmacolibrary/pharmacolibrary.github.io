@@ -29,10 +29,14 @@ Li G, Zhang W, Zhang M, Xu J, Zhu G, Li J et al. An exploration on retro-constru
 <figure class="pk-models-diagram"><img src="drugs/drug_desloratadine/Desloratadine_Li2023_reference/Desloratadine_Li2023_reference.svg" alt="Desloratadine_Li2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_desloratadine v_desloratadine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total clearance (CL) | CL | 0.21 | L/h/kg |
 | volume of distribution | V | 0.69 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_desloratadine/Desloratadine_Li2023_reference/Desloratadine_Li2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

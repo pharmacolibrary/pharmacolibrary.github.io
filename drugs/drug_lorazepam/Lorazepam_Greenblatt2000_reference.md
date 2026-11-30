@@ -29,12 +29,16 @@ Greenblatt DJ, von Moltke LL, Ehrenberg BL, Harmatz JS, Corbett KE, Wallace DW e
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_lorazepam t1_2z_lorazepam cl_lorazepam e_lorazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution | V | 126 | L |
 | elimination half-life | t1/2z | 13.8 | hrs |
 | clearance | CL | 109 | mL/min |
 | maximum electroencephalographic effect | E | 12.7 | % over baseline |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lorazepam/Lorazepam_Greenblatt2000_reference/Lorazepam_Greenblatt2000_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

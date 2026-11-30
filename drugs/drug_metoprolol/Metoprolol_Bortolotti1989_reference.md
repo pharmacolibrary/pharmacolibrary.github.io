@@ -30,6 +30,8 @@ Bortolotti A, Castelli D, Verotta D, Bonati M. Pharmacokinetic and pharmacodynam
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fu_metoprolol cl_metoprolol mrt_metoprolol auc_metoprolol kel_metoprolol ae_metoprolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Plasma protein binding | fu | 32 | % |
@@ -38,6 +40,8 @@ Bortolotti A, Castelli D, Verotta D, Bonati M. Pharmacokinetic and pharmacodynam
 | AUC | AUC | 0.9 | mg h/l |
 | k10 | kel | 3.17 | h-1 |
 | amount excreted | Ae | 1.5 | % of the administered dose |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metoprolol/Metoprolol_Bortolotti1989_reference/Metoprolol_Bortolotti1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Kamath BL, Stampfli HF, Lai CM, Yacobi A. Pharmacokinetics of [14C]bretylium tos
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_bretylium t1_2_bretylium v1_f_bretylium cl_bretylium clr_bretylium kexcr_bretylium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent volume of distribution | V/F | 15 | liters/kg |
@@ -41,6 +43,8 @@ Kamath BL, Stampfli HF, Lai CM, Yacobi A. Pharmacokinetics of [14C]bretylium tos
 | plasma clearance | CL | 1.93 | liters/hr/kg |
 | renal clearance | CLR | 1.27 | liters/hr/kg |
 | excretion rate constants | kexcr | 1.24 | hr-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bretylium/Bretylium_Kamath1981_reference/Bretylium_Kamath1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

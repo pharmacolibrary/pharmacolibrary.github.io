@@ -31,12 +31,16 @@ Schneider BK, Benzekry S, Mochel JP. Optimizing First-Line Therapeutics in Non-S
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_carboplatin v1_carboplatin v2_carboplatin q_carboplatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl | CL | 0.216 | L/day |
 | V1 | V1 | 2.8 | L |
 | V2 | V2 | 77.0 | L |
 | Q1 | Q | 456.0 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carboplatin/Carboplatin_Schneider2025_reference/Carboplatin_Schneider2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

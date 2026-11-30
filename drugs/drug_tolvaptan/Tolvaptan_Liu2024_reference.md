@@ -31,10 +31,14 @@ Liu H, Wang Y, Liu T, Chen Y, Zheng X, Liu M et al. Pharmacokinetics, pharmacody
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tolvaptan v_f_tolvaptan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tolvaptan CL/F (L/h) | CL/F | 19.4 | L/h |
 | Tolvaptan Vz/F (L) | V/F | 193.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolvaptan/Tolvaptan_Liu2024_reference/Tolvaptan_Liu2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

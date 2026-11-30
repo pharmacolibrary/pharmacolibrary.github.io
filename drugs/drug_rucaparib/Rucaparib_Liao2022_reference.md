@@ -30,6 +30,8 @@ Liao M, Beltman J, Giordano H, Harding TC, Maloney L, Simmons AD et al. Clinical
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_rucaparib auct_rucaparib auc_rucaparib t1_2z_rucaparib auclast_rucaparib ct_rucaparib cl_rucaparib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Cmax (ng/mL) | Cmax | 3.17 | ng/mL | 30 |
@@ -39,6 +41,8 @@ Liao M, Beltman J, Giordano H, Harding TC, Maloney L, Simmons AD et al. Clinical
 | AUC0–last (ng·h/mL) | AUClast | 52.9 | ng·h/mL | 57.4 |
 | 480 mg BID | Ct | 1150 | ng/mL |  |
 | The mean (CV%) urinary clearance of total 14C-rucaparib was | CL | 11.4 | L/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rucaparib/Rucaparib_Liao2022_reference/Rucaparib_Liao2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Khalil F, Choi SL, Watson E, Tzschentke TM, Lefeber C, Eerdekens M et al. Popula
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tapentadol v_tapentadol kabs_tapentadol fab_tapentadol tlag_tapentadol kel_tapentadol theta_q325_weight_power_tapentadol theta_q319_wt_power_tapentadol theta_q319_wt_power_tapentadol_2"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 94.6 | L/h | 0.0961 (None% RSE) |
@@ -42,6 +44,8 @@ Khalil F, Choi SL, Watson E, Tzschentke TM, Lefeber C, Eerdekens M et al. Popula
 | theta_q325_weight_power | theta_q325_weight_power | 1 |  |  |
 | theta_q319_wt_power | theta_q319_wt_power | 0.75 |  |  |
 | theta_q319_wt_power | theta_q319_wt_power | 1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tapentadol/Tapentadol_Khalil2020_final_final_model_with_fixed_exponents/Tapentadol_Khalil2020_final_final_model_with_fixed_exponents_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Itami T, Saito Y, Ishizuka T, Tamura J, Umar MA, Inoue H et al. Comparison of ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tramadol v1_tramadol v2_tramadol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLtota) (ml·min−1·kg−1) | CL | 29.9 | ml·min−1·kg−1 |
 | V1 (l/kg) | V1 | 2.3 | l/kg |
 | V2 (l/kg) | V2 | 2.37 | l/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tramadol/Tramadol_Itami2016_reference/Tramadol_Itami2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

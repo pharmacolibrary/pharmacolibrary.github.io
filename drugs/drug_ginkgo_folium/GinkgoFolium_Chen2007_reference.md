@@ -35,10 +35,14 @@ Chen WD, Liang Y, Xie L, Lu T, Liu XD, Wang GJ. Pharmacokinetics of the ginkgo B
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ginkgo_folium v_ginkgo_folium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (l/min/kg), Dose 4 mg/kg | CL | 0.07 | l/min/kg |
 | V (l/kg), Dose 4 mg/kg | V | 2.27 | l/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ginkgo_folium/GinkgoFolium_Chen2007_reference/GinkgoFolium_Chen2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

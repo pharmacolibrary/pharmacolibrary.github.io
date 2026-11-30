@@ -31,11 +31,15 @@ Diris JH, Hermens WT, Hemker PW, Lagrand WK, Hack CE, van Dieijen-Visser MP. Pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_c1_inhibitor v_c1_inhibitor v1_c1_inhibitor"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 1 | equation variable | 2953 | mL |
 | 5‡ | V | 2500 | mL |
 | 17† | V1 | 2929 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_c1_inhibitor_plasma_derived/C1InhibitorPlasmaDerived_Diris2002_reference/C1InhibitorPlasmaDerived_Diris2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,11 +29,15 @@ Johno I, Ludwick BT, Levy RH. Pharmacokinetic profile of progabide, a new gamma-
 <figure class="pk-models-diagram"><img src="drugs/drug_progabide/Progabide_Johno1982_reference/Progabide_Johno1982_reference.svg" alt="Progabide_Johno1982_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_progabide t1_2z_progabide v_progabide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total body clearance | CL | 2.09 | liter/hr/kg |
 | half-life | t1/2z | 0.656 | hr |
 | distribution volume | V | 1.97 | liter/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_progabide/Progabide_Johno1982_reference/Progabide_Johno1982_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

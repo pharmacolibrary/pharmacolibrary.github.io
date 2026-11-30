@@ -33,11 +33,15 @@ Canini L, Koh C, Cotler SJ, Uprichard SL, Winters MA, Han MAT et al. Pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_lonafarnib v_f_lonafarnib kel_lonafarnib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | ka [hr–1] | kabs | 0.43 | 1/h | 83 |
 | Vd/F [L] | V/F | 223 | L | 49 |
 | ke [hr–1] | kel | 0.045 | 1/h | 39 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lonafarnib/Lonafarnib_Canini2017_reference/Lonafarnib_Canini2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

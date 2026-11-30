@@ -32,12 +32,16 @@ Michiels M, Monbaliu J, Meuldermans W, Hendriks R, Geerts R, Woestenborghs R et 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ketanserin v_ketanserin fab_ketanserin t1_2z_ketanserin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | plasma clearance (C1) | CL | 3.8 | ml/min/kg |
 | volume of distribution (Vdss) | V | 0.67 | l/kg |
 | absolute bioavailability of oral ketanserin | Fab | 80 | % |
 | apparent elimination half-life of ketanserin | t1/2z | 1.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketanserin/Ketanserin_Michiels1988_reference/Ketanserin_Michiels1988_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

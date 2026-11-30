@@ -33,12 +33,16 @@ Ailabouni AS, Halpin K, Boone EC, Gaedigk A, Nadai T, Irie K et al. Interindivid
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_metformin v_f_metformin kabs_metformin egfr_on_cl_f_metformin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h/70 kg) | CL/F | 6.2 | L/h/70 kg |
 | V/F (L) | V/F | 6.3 | L |
 | Ka (1/h) | kabs | 13.1 | 1/h |
 | egfr_on_cl_f | egfr_on_cl_f | 27.2 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Ailabouni2026_reference/Metformin_Ailabouni2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

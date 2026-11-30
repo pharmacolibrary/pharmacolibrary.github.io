@@ -33,9 +33,13 @@ Majid O, Laurenza A, Ferry J, Hussein Z. Impact of perampanel on pharmacokinetic
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_concomitant_antiepileptic_drugs"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | carbamazepine clearance | CL | 3.5 | l h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levetiracetam/Levetiracetam_Majid2016_variability/Levetiracetam_Majid2016_variability_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

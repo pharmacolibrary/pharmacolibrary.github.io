@@ -30,11 +30,15 @@ Tae YM, Kwak JG, Kim BH, Jang IJ, Kim WH. Population pharmacokinetic analysis an
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q2_aprotinin cl_aprotinin v_aprotinin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ₂ | Q2 | 363 | mL/h |
 | ηCLOIV | CL | 0.544 |  |
 | ηVcOIV | V | 0.761 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aprotinin/Aprotinin_Tae2011_median/Aprotinin_Tae2011_median_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

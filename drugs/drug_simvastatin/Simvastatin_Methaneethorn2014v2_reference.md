@@ -31,6 +31,8 @@ Methaneethorn J, Chamnansua M, Kaewdang N, Lohitnavy M. A pharmacokinetic drug-d
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_simvastatin kabs_simvastatin v_simvastatin v_simvastatin_hydroxy_acid vmax_simvastatin km_simvastatin kel_simvastatin kel_simvastatin_hydroxy_acid kic_verapamil ki0_norverapamil kabs_verapamil v_verapamil v_norverapamil v2_verapamil q_verapamil vmax_verapamil km_verapamil kel_verapamil kel_norverapamil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F | Fab | 0.17 |  |
@@ -52,6 +54,8 @@ Methaneethorn J, Chamnansua M, Kaewdang N, Lohitnavy M. A pharmacokinetic drug-d
 | Km(wall) (μM) | Km | 0.726 | μM |
 | Kₑ(V) (h⁻¹) | kel | 1.16 | h⁻¹ |
 | Kₑ(NV) (h⁻¹) | kel | 0.6 | h⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_simvastatin/Simvastatin_Methaneethorn2014v2_reference/Simvastatin_Methaneethorn2014v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

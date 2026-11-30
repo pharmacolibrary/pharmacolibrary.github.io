@@ -29,11 +29,15 @@ Landoni MF, Cunningham FM, Lees P. Pharmacokinetics and pharmacodynamics of tolf
 <figure class="pk-models-diagram"><img src="drugs/drug_tolfenamic_acid/TolfenamicAcid_Landoni1996_reference/TolfenamicAcid_Landoni1996_reference.svg" alt="TolfenamicAcid_Landoni1996_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2_tolfenamic_acid v_tolfenamic_acid clb_tolfenamic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life (T1/2 beta) | t1/2β | 2.5 | hours |
 | volume of distribution (Vdarea) | V | 0.98 | litre kg-1 |
 | body clearance | CLb | 0.3 | litre kg-1 h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolfenamic_acid/TolfenamicAcid_Landoni1996_reference/TolfenamicAcid_Landoni1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -31,6 +31,8 @@ Marçon F, Guittet C, Manso MA, Burton I, Granier LA, Jacqmin P et al. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="d1_midazolam kabs_midazolam cl_midazolam v1_midazolam km_midazolam q_midazolam v2_midazolam tlag_midazolam cl_hydoxymidazolam theta_cl_oh_hydoxymidazolam fr_hydoxymidazolam"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | DUR (h) | D1 | 0.134 | h |  |
@@ -44,6 +46,8 @@ Marçon F, Guittet C, Manso MA, Burton I, Granier LA, Jacqmin P et al. Populatio
 | CLOH (L•h-1) | CL | 40.6 | L/h |  |
 | theta_cl_oh | theta_cl_oh | 1.01 |  |  |
 | FR2 | FR | 0.391 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Maron2018_midazolam_and_hydroxymidazolam_model/Midazolam_Maron2018_midazolam_and_hydroxymidazolam_model_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

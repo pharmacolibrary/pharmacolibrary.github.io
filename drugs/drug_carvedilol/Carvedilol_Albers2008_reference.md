@@ -31,6 +31,8 @@ Albers S, Meibohm B, Mir TS, Läer S. Population pharmacokinetics and dose simul
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_carvedilol v2_f_carvedilol v3_f_carvedilol q_f_carvedilol kabs_carvedilol tlag_carvedilol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (l h -1 ) | CL/F | 37.6 | l h -1 |
@@ -39,6 +41,8 @@ Albers S, Meibohm B, Mir TS, Läer S. Population pharmacokinetics and dose simul
 | Q/F (l h -1 ) | Q/F | 13.6 | l h -1 |
 | KA (l h -1 ) | kabs | 0.62 | l h -1 |
 | TLAG (h) | tlag | 0.15 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carvedilol/Carvedilol_Albers2008_reference/Carvedilol_Albers2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

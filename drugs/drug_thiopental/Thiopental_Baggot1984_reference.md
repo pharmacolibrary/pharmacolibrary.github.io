@@ -31,10 +31,14 @@ Baggot JD, Toutain PL, Brandon RA, Alvinerie M. Effect of premedication with ace
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clb_thiopental kabs_thiopental"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Body clearance of thiopental | CLb | 1.96 | L/h |
 | KA | kabs | 1.68 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_thiopental/Thiopental_Baggot1984_reference/Thiopental_Baggot1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

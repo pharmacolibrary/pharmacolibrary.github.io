@@ -31,12 +31,16 @@ Drover DR, Hammer GB, Anderson BJ. The pharmacokinetics of ketorolac after singl
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ketorolac v_ketorolac t1_2ka_ketorolac tmax_ketorolac"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance (CL/F) | CL | 2.05 | L/h |
 | volume of distribution (V/F) | V | 15.2 | L |
 | absorption half-life (t(1/2)abs) | t1/2ka | 0.173 | hour |
 | Time to peak concentration (Tmax) | tmax | 52 | minutes |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketorolac/Ketorolac_Drover2012_reference/Ketorolac_Drover2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

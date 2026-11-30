@@ -29,6 +29,8 @@ Knebel W, Rao N, Uchimura T, Mori A, Fisher J, Gastonguay MR et al. Population p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_istradefylline v2_f_istradefylline q_istradefylline v3_f_istradefylline kabs_istradefylline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 5.76 | L/h |
@@ -36,6 +38,8 @@ Knebel W, Rao N, Uchimura T, Mori A, Fisher J, Gastonguay MR et al. Population p
 | Q | Q | 21.6 | L/h |
 | V3/F | V3/F | 307 | L |
 | Ka | kabs | 0.464 | h(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_istradefylline/Istradefylline_Knebel2011_reference/Istradefylline_Knebel2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

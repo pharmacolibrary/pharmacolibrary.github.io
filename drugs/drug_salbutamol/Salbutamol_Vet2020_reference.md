@@ -33,6 +33,8 @@ Vet NJ, de Winter BCM, Koninckx M, Boeschoten SA, Boehmer ALM, Verhallen JT et a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_r_salbutamol_and_s_salbutamol clnorm_r_salbutamol_and_s_salbutamol v1_r_salbutamol_and_s_salbutamol q_r_salbutamol_and_s_salbutamol v2_r_salbutamol_and_s_salbutamol kabs_r_salbutamol_and_s_salbutamol tlag_r_salbutamol_and_s_salbutamol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLR-salbutamol (L/h/70 kg) | CLR | 16.3 | L/h/70 kg |  |
@@ -42,6 +44,8 @@ Vet NJ, de Winter BCM, Koninckx M, Boeschoten SA, Boehmer ALM, Verhallen JT et a
 | Vp (L/70 kg) | V2 | 45.5 | L/70 kg | 9.6 |
 | Absorption constant gut (h −1 ) | kabs | 0.5 | h −1 |  |
 | Absorption lag gut (h) | tlag | 1.5 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_salbutamol/Salbutamol_Vet2020_reference/Salbutamol_Vet2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

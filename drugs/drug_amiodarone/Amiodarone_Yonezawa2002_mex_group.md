@@ -31,9 +31,13 @@ Yonezawa E, Matsumoto K, Ueno K, Tachibana M, Hashimoto H, Komamura K et al. Lac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_mexiletine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLMEX/F (L/h/kg) | CL/F | 0.302 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amiodarone/Amiodarone_Yonezawa2002_mex_group/Amiodarone_Yonezawa2002_mex_group_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

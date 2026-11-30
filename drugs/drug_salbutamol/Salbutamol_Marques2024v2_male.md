@@ -31,12 +31,16 @@ Marques L, Vale N. Toward Personalized Salbutamol Therapy: Validating Virtual Pa
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_salbutamol cl_salbutamol v2_salbutamol v_salbutamol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Parameters / ka (h−1) | kabs | 0.00890 | h−1 |
 | Parameters / Cl (mL/h) | CL | 7.37 | mL/h |
 | Parameters / V2 (mL) | V2 | 0.300 | mL |
 | Vd | V | 195.75 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_salbutamol/Salbutamol_Marques2024v2_male/Salbutamol_Marques2024v2_male_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

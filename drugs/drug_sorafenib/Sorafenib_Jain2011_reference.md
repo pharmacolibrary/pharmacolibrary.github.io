@@ -31,12 +31,16 @@ Jain L, Woo S, Gardner ER, Dahut WL, Kohn EC, Kummar S et al. Population pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sorafenib v_sorafenib mtt_sorafenib eh_sorafenib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 8.13 | l h(-1) |
 | volume | V | 213 | l |
 | mean absorption transit time | MTT | 1.98 | h |
 | fraction undergoing EHC | EH | 50 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sorafenib/Sorafenib_Jain2011_reference/Sorafenib_Jain2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

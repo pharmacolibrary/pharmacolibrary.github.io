@@ -27,6 +27,8 @@ Ward RM, Drover DR, Hammer GB, Stemland CJ, Kern S, Tristani-Firouzi M et al. Th
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_methadone v2_methadone v3_methadone cl_methadone q_methadone q2_methadone clfm_eddp clfm_emdp cl_eddp"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | central volume (V1) | V1 | 21.5 | l.70 kg(-1) |
@@ -38,6 +40,8 @@ Ward RM, Drover DR, Hammer GB, Stemland CJ, Kern S, Tristani-Firouzi M et al. Th
 | EDDP formation clearance | CLfm | 9.1 | l·h(-1) .70 kg(-1) |
 | formation clearance of EMDP from EDDP | CLfm | 7.4 | l·h(-1) .70 kg(-1) |
 | elimination clearance of EDDP | CL | 40.9 | l·h(-1) .70 kg(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methadone/Methadone_Ward2014_reference/Methadone_Ward2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

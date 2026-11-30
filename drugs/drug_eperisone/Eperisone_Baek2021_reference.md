@@ -29,6 +29,8 @@ Baek IH, Back HM, Chae JW, Ha ES, Park H, Choi DH et al. Pharmacokinetics of epe
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_eperisone cl_f_eperisone v_f_eperisone kabs_eperisone v1_f_eperisone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean eperisone elimination half-life | t1/2z | 3.81 | h |
@@ -36,6 +38,8 @@ Baek IH, Back HM, Chae JW, Ha ES, Park H, Choi DH et al. Pharmacokinetics of epe
 | apparent volume of distribution | V/F | 39.24 | L |
 | first-order absorption rate constant (typical population K a ) | kabs | 1.5 | h-1 |
 | apparent volume of distribution in the central compartment [V c /F] | V1/F | 86.2 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eperisone/Eperisone_Baek2021_reference/Eperisone_Baek2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

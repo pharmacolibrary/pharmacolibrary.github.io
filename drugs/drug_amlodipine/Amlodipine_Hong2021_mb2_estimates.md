@@ -33,6 +33,8 @@ Hong Y, Jeon S, Choi S, Han S, Park M, Han S. An experience on the model-based e
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_amlodipine cl_amlodipine v1_f_amlodipine v2_f_amlodipine q_f_amlodipine kabs_amlodipine tlag_amlodipine d1_amlodipine fab_amlodipine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (Period 1*) | CL/F | 25.5 | L/h | 6.00 |
@@ -44,6 +46,8 @@ Hong Y, Jeon S, Choi S, Han S, Park M, Han S. An experience on the model-based e
 | ALAG 1 | tlag | 3.86 | h | 1.70 |
 | D 2 | D1 | 3.42 | h | 5.10 |
 | F1 (Period 1*) | Fab | 0.405 | Period 1* | 14.3 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amlodipine/Amlodipine_Hong2021_mb2_estimates/Amlodipine_Hong2021_mb2_estimates_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Knorr B, Maganti L, Ramakrishnan R, Tozzi CA, Migoya E, Kearns G. Pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_montelukast tmax_montelukast t1_2z_montelukast cl_f_montelukast"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (ng/mL)a | Cmax | 582.3 | ng/mL |
 | tmax (h)a | tmax | 1.9 | h |
 | t½ (h)a | t1/2z | 0.75 | h |
 | CL/F (mL/min)a | CL/F | 18.4 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_montelukast/Montelukast_Knorr2006_3_to_24/Montelukast_Knorr2006_3_to_24_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

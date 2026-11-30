@@ -33,12 +33,16 @@ Sermsappasuk P, Baek M, Weiss M. Kinetic analysis of myocardial uptake and negat
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k12_amiodarone k21_amiodarone q2_amiodarone kabs_amiodarone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k₁₂ (1/min) | k12 | 519.0 | 1/min |
 | k₂₁ (1/min) | k21 | 0.0030 | 1/min |
 | τ (min) | Q2 | 11.1 | min |
 | K a (h−1) | kabs | 0.82 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amiodarone/Amiodarone_Sermsappasuk2006_estimate_mean_s_d/Amiodarone_Sermsappasuk2006_estimate_mean_s_d_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

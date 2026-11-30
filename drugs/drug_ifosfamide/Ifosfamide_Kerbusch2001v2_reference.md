@@ -27,11 +27,15 @@ Kerbusch T, de Kraker J, Mathĵt RA, Beijnen JH. Population pharmacokinetics of 
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ifosfamide v_ifosfamide kel_ifosfamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | initial clearance | CL | 2.36 | L/h |
 | volume of distribution | V | 20.6 | L |
 | elimination rate constant | kel | 3.64 | h(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ifosfamide/Ifosfamide_Kerbusch2001v2_reference/Ifosfamide_Kerbusch2001v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

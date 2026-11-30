@@ -30,11 +30,15 @@ Zhou XJ, Lim SG, Lloyd DM, Chao GC, Brown NA, Lai CL. Pharmacokinetics of telbiv
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_telbivudine auct_telbivudine aucss_telbivudine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax Day 1 | Cmax | 0.06 | g/ml |
 | AUC0-t Day 1 | AUCt | 0.13 | g • h/ml |
 | AUC0-t Steady state | AUCSS | 0.41 | g • h/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_telbivudine/Telbivudine_Zhou2006_epk50_estimate/Telbivudine_Zhou2006_epk50_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

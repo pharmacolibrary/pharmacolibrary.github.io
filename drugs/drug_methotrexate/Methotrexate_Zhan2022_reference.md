@@ -27,6 +27,8 @@ Zhan M, Sun Y, Zhou F, Wang H, Chen Z, Yan L et al. Population pharmacokinetics 
 <figure class="pk-models-diagram"><img src="drugs/drug_methotrexate/Methotrexate_Zhan2022_reference/Methotrexate_Zhan2022_reference.svg" alt="Methotrexate_Zhan2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_methotrexate v1_methotrexate q_methotrexate v2_methotrexate tlag_methotrexate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 9.33 | L/h |
@@ -34,6 +36,8 @@ Zhan M, Sun Y, Zhou F, Wang H, Chen Z, Yan L et al. Population pharmacokinetics 
 | Q | Q | 0.18 | L/h |
 | Vp | V2 | 4.7 | L |
 | t lag,oral | tlag | 0.36 | hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Zhan2022_reference/Methotrexate_Zhan2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

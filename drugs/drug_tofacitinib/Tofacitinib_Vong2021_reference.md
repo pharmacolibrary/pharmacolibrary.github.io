@@ -33,6 +33,8 @@ Vong C, Martin SW, Deng C, Xie R, Ito K, Su C et al. Population Pharmacokinetics
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tofacitinib v_f_tofacitinib kabs_tofacitinib tlag_tofacitinib allometric_exponent_tofacitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F, L/h | CL/F | 26.3 | L/h |
@@ -40,6 +42,8 @@ Vong C, Martin SW, Deng C, Xie R, Ito K, Su C et al. Population Pharmacokinetics
 | Ka, h−1 | kabs | 191.8 | h−1 |
 | Lag time, h | tlag | 0.236 | h |
 | Scaling parameter c | allometric_exponent | 0.392 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tofacitinib/Tofacitinib_Vong2021_reference/Tofacitinib_Vong2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,11 +29,15 @@ Zuppa AF, Nicolson SC, Barrett JS, Gastonguay MR. Population pharmacokinetics of
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pentobarbital v1_pentobarbital v2_pentobarbital"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A typical infant (two-ventricle physiology, 6.9 kg, 5.2 months, and bypass grafting time of 60 minutes) had a CL of | CL | 0.12 | L/hr/kg |
 | V1 of | V1 | 0.45 | L/kg |
 | peripheral volume of distributions of | V2 | 0.98 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pentobarbital/Pentobarbital_Zuppa2011_reference/Pentobarbital_Zuppa2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

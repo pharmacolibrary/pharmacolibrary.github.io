@@ -27,10 +27,14 @@ Pacifici GM. Clinical Pharmacokinetics of Penicillins, Cephalosporins and Aminog
 <figure class="pk-models-diagram"><img src="drugs/drug_azlocillin/Azlocillin_Pacifici2010_reference/Azlocillin_Pacifici2010_reference.svg" alt="Azlocillin_Pacifici2010_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_azlocillin v_azlocillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl | CL | 1.3 | mL/min/kg |
 | V (derived from CL·t½/ln2) | V | 25.2068 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azlocillin/Azlocillin_Pacifici2010_reference/Azlocillin_Pacifici2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

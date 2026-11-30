@@ -30,6 +30,8 @@ Krause A, Lott D, Brussee JM, Muehlan C, Dingemanse J. Population pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_daridorexant tlag_daridorexant kabs_daridorexant food_fasted_on_k_a_daridorexant v1_daridorexant lean_body_weight_on_v_c_daridorexant v2_daridorexant vss_daridorexant q_daridorexant fm_daridorexant vmax_daridorexant km_daridorexant t1_2ka_daridorexant theta_tlag_food_daridorexant theta_tlag_food_daridorexant_2 theta_kabs_food_daridorexant theta_km_body_weight_daridorexant"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | F | Fab | 0.41 |  | 1.53 |
@@ -49,6 +51,8 @@ Krause A, Lott D, Brussee JM, Muehlan C, Dingemanse J. Population pharmacokineti
 | theta_tlag_food | theta_tlag_food | 0.62 |  | 17.80 |
 | theta_kabs_food | theta_kabs_food | -1.19 |  | 16.90 |
 | theta_km_body_weight | theta_km_body_weight | -0.12 |  | 79.30 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_daridorexant/Daridorexant_Krause2023_all_phase_i_data_estimate/Daridorexant_Krause2023_all_phase_i_data_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

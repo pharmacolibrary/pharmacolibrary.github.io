@@ -31,10 +31,14 @@ Cuomo A, Pompili M, Vita A, Spina E, Caraci F, Fagiolini A. A narrative review o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_trazodone v_trazodone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total body clearance | CL | 5.3 | L/h |
 | Volume of distribution | V | 0.84 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trazodone/Trazodone_Cuomo2026v2_reference/Trazodone_Cuomo2026v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

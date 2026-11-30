@@ -28,6 +28,8 @@ Calvo MV, Dominguez-Gil A, Miralles JM, de Pablo F. Pharmacokinetics of naproxen
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_naproxen cmax_naproxen kabs_naproxen 1_naproxen kel_naproxen k12_naproxen k21_naproxen k13_naproxen v_naproxen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | tmax | tmax | 2 | hr |
@@ -39,6 +41,8 @@ Calvo MV, Dominguez-Gil A, Miralles JM, de Pablo F. Pharmacokinetics of naproxen
 | K21 | k21 | 0.198 | hr-1 |
 | K13 | k13 | 0.097 | hr-1 |
 | unbound volume of distribution | V | 4290.0 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_naproxen/Naproxen_Calvo1979_reference/Naproxen_Calvo1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

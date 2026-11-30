@@ -35,6 +35,8 @@ Ganesan H, Gupta VK, Safir MC, Bhavnani SM, Talley AK, Melnick D et al. Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnr_tebipenem cl_f_tebipenem v1_f_tebipenem q_f_tebipenem v2_f_tebipenem kabs_tebipenem theta_clnr_weight_power_tebipenem theta_v1_f_weight_power_tebipenem"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CLNR | CLNR | 15.6 | L/h |  |
@@ -45,6 +47,8 @@ Ganesan H, Gupta VK, Safir MC, Bhavnani SM, Talley AK, Melnick D et al. Populati
 | Ka (fasted) | kabs | 1.23 | 1/h | 8.46 (None% RSE) |
 | theta_clnr_weight_power | theta_clnr_weight_power | 0.722 |  |  |
 | theta_v1_f_weight_power | theta_v1_f_weight_power | 2.09 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tebipenem_pivoxil/TebipenemPivoxil_Ganesan2023_reference/TebipenemPivoxil_Ganesan2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

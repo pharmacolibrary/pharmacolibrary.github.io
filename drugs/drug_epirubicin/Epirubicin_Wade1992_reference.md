@@ -29,9 +29,13 @@ Wade JR, Kelman AW, Kerr DJ, Robert J, Whiting B. Variability in the pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_epirubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | average clearance | CL | 95 | l/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_epirubicin/Epirubicin_Wade1992_reference/Epirubicin_Wade1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Elfner R, Achtert G, Hausleiter HJ, Lentz A, Heene DL. Pharmacokinetics of n-pro
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_n_propyl_ajmaline t1_2_n_propyl_ajmaline_2 kabs_n_propyl_ajmaline tmax_n_propyl_ajmaline cmax_n_propyl_ajmaline vnorm_n_propyl_ajmaline kel_n_propyl_ajmaline cl_n_propyl_ajmaline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | α hr⁻¹ | t1/2α | 1.13 |  |
@@ -43,6 +45,8 @@ Elfner R, Achtert G, Hausleiter HJ, Lentz A, Heene DL. Pharmacokinetics of n-pro
 | V_d l/kg | Vnorm | 0.91 | L/kg |
 | t₁/₂k_e1 hr | kel | 6.3 | 1/h |
 | Clearance ml/min/kg | CL | 1.58 | mL/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ajmaline/Ajmaline_Elfner1987_reference/Ajmaline_Elfner1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

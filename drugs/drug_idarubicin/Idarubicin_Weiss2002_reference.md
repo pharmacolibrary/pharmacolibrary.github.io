@@ -31,10 +31,14 @@ Weiss M, Kang W. P-glycoprotein inhibitors enhance saturable uptake of idarubici
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_idarubicin v_idarubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K(m) | kel | 3.06 | microM |
 | V(max) | V | 46.0 | microM/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_idarubicin/Idarubicin_Weiss2002_reference/Idarubicin_Weiss2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -35,10 +35,14 @@ Cuffari C, Pierce D, Korczowski B, Fyderek K, Van Heusen H, Hossack S et al. Ran
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_5_asa v1_5_asa"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent metabolic clearance | CL | 85.6 | L/h |
 | central volume of distribution | V1 | 109 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mesalazine/Mesalazine_Cuffari2016_multimatrix_mesalamine/Mesalazine_Cuffari2016_multimatrix_mesalamine_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,12 +29,16 @@ Shippy S, Allgood H, Messenger K, Hernandez JA, Gatson B, Martin de Bustamante M
 <figure class="pk-models-diagram"><img src="drugs/drug_alfaxalone/Alfaxalone_Shippy2023_reference/Alfaxalone_Shippy2023_reference.svg" alt="Alfaxalone_Shippy2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v_f_alfaxalone cl_f_alfaxalone kabs_alfaxalone t1_2z_alfaxalone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution per fraction absorbed | V/F | 1.0 | L kg-1 |
 | clearance per fraction absorbed | CL/F | 9.6 | L/h |
 | absorption rate constant | kabs | 2.3 | minute-1 |
 | elimination half-life | t1/2z | 71.9 | minutes |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alfaxalone/Alfaxalone_Shippy2023_reference/Alfaxalone_Shippy2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

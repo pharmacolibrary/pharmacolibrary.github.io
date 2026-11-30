@@ -31,6 +31,8 @@ Boberg M, Na-Bangchang K, Ashton M, Jansson-Löfmark R. Pharmacokinetics of Race
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_nifurtimox v_f_nifurtimox v2_f_nifurtimox q_f_nifurtimox kabs_nifurtimox tlag_nifurtimox"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | L-eflornithine CL/F | CL/F | 17.2 | L/h |
@@ -39,6 +41,8 @@ Boberg M, Na-Bangchang K, Ashton M, Jansson-Löfmark R. Pharmacokinetics of Race
 | Q/F | Q/F | 8.01 | L/h |
 | K a | kabs | 1.16 | h -1 |
 | T lag | tlag | 0.447 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nifurtimox/Nifurtimox_Boberg2025_reference/Nifurtimox_Boberg2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Chan P, Yu J, Chinn L, Prohn M, Huisman J, Matzuka B et al. Population Pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_adalimumab v1_f_adalimumab v2_f_adalimumab q_f_adalimumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F: Apparent systemic clearance | CL/F | 19.5 | L∙h−1 |
 | V1/F: Apparent central volume of distribution | V1/F | 381.0 | L |
 | V2/F: Apparent peripheral volume of distribution | V2/F | 284.0 | L |
 | Q1/F: Apparent Intercompartmental clearance | Q/F | 52.8 | L∙h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_adalimumab/Adalimumab_Chan2020_reference/Adalimumab_Chan2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

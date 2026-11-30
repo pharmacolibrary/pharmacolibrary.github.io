@@ -29,11 +29,15 @@ Seng KY, Loke WK, Moochhala S, Zhao B, Lee JD. Retrospective population pharmaco
 <figure class="pk-models-diagram"><img src="drugs/drug_pyridostigmine/Pyridostigmine_Seng2009_reference/Pyridostigmine_Seng2009_reference.svg" alt="Pyridostigmine_Seng2009_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_pyridostigmine v_pyridostigmine kabs_pyridostigmine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The apparent clearance | CL/F | 136 | l/h |
 | volume of distribution | V | 130 | l |
 | absorption rate constant | kabs | 0.68 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pyridostigmine/Pyridostigmine_Seng2009_reference/Pyridostigmine_Seng2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

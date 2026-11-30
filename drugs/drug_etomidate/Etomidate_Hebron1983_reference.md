@@ -29,10 +29,14 @@ Hebron BS, Edbrooke DL, Newby DM, Mather SJ. Pharmacokinetics of etomidate assoc
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_etomidate cl_etomidate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | plasma terminal half-life | t1/2z | 5.5 | h |
 | clearance | CL | 0.025 | litre kg-1 min-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etomidate/Etomidate_Hebron1983_reference/Etomidate_Hebron1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

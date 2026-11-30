@@ -31,6 +31,8 @@ Tiley JB, Hartauer ME, Whigham TL, Mendes MS, Brouwer KLR, Hebert MF. Comparison
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_metformin tmax_metformin aucss_metformin cl_metformin v_metformin kabs_metformin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max (mg/L) | Cmax | 0.87 | mg/L |
@@ -39,6 +41,8 @@ Tiley JB, Hartauer ME, Whigham TL, Mendes MS, Brouwer KLR, Hebert MF. Comparison
 | clearance rate | CL | 9.2 | L/h |
 | V K | V | 0.15 | ml |
 | Ka (h -1 ) Absorption rate constant | kabs | 0.41 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Tiley2026_approach_4_permeability_limited_model_wi/Metformin_Tiley2026_approach_4_permeability_limited_model_wi_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

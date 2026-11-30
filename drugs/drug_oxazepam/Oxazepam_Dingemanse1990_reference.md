@@ -31,11 +31,15 @@ Dingemanse J, Voskuyl RA, Langemeijer MW, Postel-Westra I, Breimer DD, Meinardi 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_oxazepam v_oxazepam cmin_oxazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 28 | L/h |
 | volume of distribution | V | 2.6 | kg-1 |
 | minimal effective concentration (Cmin) | Cmin | 0.11 | mg l-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxazepam/Oxazepam_Dingemanse1990_reference/Oxazepam_Dingemanse1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

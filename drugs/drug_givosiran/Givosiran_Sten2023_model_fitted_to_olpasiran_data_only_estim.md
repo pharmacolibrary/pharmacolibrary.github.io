@@ -32,6 +32,8 @@ Sten S, Cardilin T, Antonsson M, Gennemark P. Plasma Pharmacokinetics of N-Acety
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_olpasiran v1_f_olpasiran v2_f_olpasiran v3_f_olpasiran cl_f_olpasiran q_f_olpasiran"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Ka (1/h) | kabs | 0.635 | 1/h | 0.21 |
@@ -40,6 +42,8 @@ Sten S, Cardilin T, Antonsson M, Gennemark P. Plasma Pharmacokinetics of N-Acety
 | V3/F (L) | V3/F | 296 | L | 39 |
 | CL1/F (L/h) | CL/F | 27.7 | L/h | 2.4 |
 | CL2/F (L/h) | Q/F | 2.62 | L/h | 1.4 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_givosiran/Givosiran_Sten2023_model_fitted_to_olpasiran_data_only_estim/Givosiran_Sten2023_model_fitted_to_olpasiran_data_only_estim_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

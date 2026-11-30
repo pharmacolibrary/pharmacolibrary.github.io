@@ -30,6 +30,8 @@ Xu C, Su Y, Paccaly A, Kanamaluru V. Population Pharmacokinetics of Sarilumab in
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_sarilumab ctrough_sarilumab cmax_sarilumab v1_f_sarilumab kabs_sarilumab q_f_sarilumab v2_f_sarilumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0–14d (day·mg/L) | AUCt | 395 | day·mg/L |
@@ -39,6 +41,8 @@ Xu C, Su Y, Paccaly A, Kanamaluru V. Population Pharmacokinetics of Sarilumab in
 | Ka (day) | kabs | 0.136 | day |
 | Q/F (L/day) | Q/F | 0.156 | L/day |
 | Vp/F (L) | V2/F | 5.23 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sarilumab/Sarilumab_Xu2019_sarilumab200_mg_q2w/Sarilumab_Xu2019_sarilumab200_mg_q2w_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

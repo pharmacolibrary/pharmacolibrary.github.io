@@ -27,11 +27,15 @@ Cascone S, Lamberti G, Titomanlio G, Piazza O. Pharmacokinetics of Remifentanil:
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_remifentanil v1_remifentanil v2_remifentanil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C l1 | CL | 2.08 | mL·min −1 |
 | V 1 | V1 | 7.88 | mL |
 | V 2 | V2 | 23.9 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_remifentanil/Remifentanil_Cascone2013_reference/Remifentanil_Cascone2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

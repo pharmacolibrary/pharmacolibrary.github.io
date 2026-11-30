@@ -31,6 +31,8 @@ Kim H, Jin BH, Yang S, Hahn J, Kang S, Kim D et al. Effect of Extracorporeal Mem
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_midazolam v2_midazolam cl_1_hydroxymidazolam v1_1_hydroxymidazolam v2_1_hydroxymidazolam q_midazolam q_1_hydroxymidazolam clfm_1_hydroxymidazolam kabs_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | VC, MDZ, l | V1 | 8.25 | l | 46.6 |
@@ -43,6 +45,8 @@ Kim H, Jin BH, Yang S, Hahn J, Kang S, Kim D et al. Effect of Extracorporeal Mem
 | CLMF, l/h | CLfm | 5.44 | l/h | 17.3 |
 | ka (h-1) | kabs | 0.52 | h-1 |  |
 | median onset time | tlag | 1.2 | min |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Kim2026_final/Midazolam_Kim2026_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

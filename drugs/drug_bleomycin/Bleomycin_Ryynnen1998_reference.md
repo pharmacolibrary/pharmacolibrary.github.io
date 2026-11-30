@@ -33,10 +33,14 @@ Ryynänen PM, Savolainen SE, Aronen HJ, Korppi-Tommola ET, Huhmar HM, Kallio ME 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clu_bleomycin v_f_bleomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The excretion rate | CLu | 5.0 | ml/min |
 | V/F (derived from CL·t½/ln2) | V/F | 1.5148 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bleomycin/Bleomycin_Ryynnen1998_reference/Bleomycin_Ryynnen1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

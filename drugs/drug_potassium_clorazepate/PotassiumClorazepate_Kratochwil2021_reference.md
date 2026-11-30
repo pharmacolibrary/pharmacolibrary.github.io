@@ -31,11 +31,15 @@ Kratochwil NA, Stillhart C, Diack C, Nagel S, Al Kotbi N, Frey N. Population pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_potassium_clorazepate v1_f_potassium_clorazepate kabs_potassium_clorazepate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 9.38 | L h−1 |
 | Vc/F | V1/F | 109.0 | L |
 | absorption rate (1 and 3 mg, fasted) | kabs | 2.95 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_potassium_clorazepate/PotassiumClorazepate_Kratochwil2021_reference/PotassiumClorazepate_Kratochwil2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Schoemaker R, Fidler M, Laveille C, Wilkins JJ, Hooijmaijers R, Post TM et al. P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ginkgo_folium v1_ginkgo_folium v2_ginkgo_folium q_ginkgo_folium kabs_ginkgo_folium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 4.0 | L/hour |
@@ -40,6 +42,8 @@ Schoemaker R, Fidler M, Laveille C, Wilkins JJ, Hooijmaijers R, Post TM et al. P
 | Vp | V2 | 40.0 | L |
 | intercompartmental clearance | Q | 4.0 | L/hour |
 | ka | kabs | 1.0 | hour−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ginkgo_folium/GinkgoFolium_Schoemaker2019_reference/GinkgoFolium_Schoemaker2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

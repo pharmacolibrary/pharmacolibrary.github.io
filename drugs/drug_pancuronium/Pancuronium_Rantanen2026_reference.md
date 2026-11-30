@@ -31,10 +31,14 @@ Rantanen M, Keski-Nisula J, Olkkola KT, Neuvonen PJ, Pesonen E, Suominen P et al
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pancuronium v_pancuronium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Typical CL (L/min) | CL | 0.0761 | L/min |
 | Typical V (L) | V | 27.1 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pancuronium/Pancuronium_Rantanen2026_reference/Pancuronium_Rantanen2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

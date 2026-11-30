@@ -30,6 +30,8 @@ Ruiz-Garcia A, Tan W, Li J, Haughey M, Masters J, Hibma J et al. Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dacomitinib v_dacomitinib q_dacomitinib vss_dacomitinib mtt_dacomitinib kabs_dacomitinib fab_dacomitinib tlag_dacomitinib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L/h) | CL | 29.2 | L/h | 4.212 |
@@ -40,6 +42,8 @@ Ruiz-Garcia A, Tan W, Li J, Haughey M, Masters J, Hibma J et al. Pharmacokinetic
 | ka (h−1) | kabs | 0.0246 | h−1 | 12.48 |
 | F | Fab | 1 |  |  |
 | tlag (h) | tlag | 0.749 | h | 8.278 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse/Dacomitinib_RuizGarcia2020_estimate_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

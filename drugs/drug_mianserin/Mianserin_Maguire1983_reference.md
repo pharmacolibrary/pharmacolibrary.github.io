@@ -29,6 +29,8 @@ Maguire K, McIntyre I, Norman T, Burrows GD. The pharmacokinetics of mianserin i
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_mianserin cmax_mianserin tmax_mianserin t1_2_mianserin t1_2z_mianserin v_f_mianserin cl_f_mianserin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption half-life | t1/2ka | 0.8 | h |
@@ -38,6 +40,8 @@ Maguire K, McIntyre I, Norman T, Burrows GD. The pharmacokinetics of mianserin i
 | elimination half-life | t1/2z | 33 | h |
 | apparent volume of distribution | V/F | 20.2 | 1/kg |
 | oral clearance | CL/F | 0.49 | l/kg/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mianserin/Mianserin_Maguire1983_reference/Mianserin_Maguire1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

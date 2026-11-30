@@ -31,6 +31,8 @@ Jiang XL, Samant S, Lewis JP, Horenstein RB, Shuldiner AR, Yerges-Armstrong LM e
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="qh_clopidogrel vh_clopidogrel fu_clopidogrel fu_clopidogrel_active_metabolite kabs_clopidogrel v1_clopidogrel vmax_clopidogrel_active_metabolite km_clopidogrel_active_metabolite cl_clopidogrel_active_metabolite v_clopidogrel_active_metabolite"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | QH (Harrison and Gibaldi, 1977) | QH | 50 | L/h | 0 |  |
@@ -43,6 +45,8 @@ Jiang XL, Samant S, Lewis JP, Horenstein RB, Shuldiner AR, Yerges-Armstrong LM e
 | Km-CYP | Km | 0.154 | μM | 34 |  |
 | CLint, CES1_AM | CL | 93.1 | L/h | 12.1 |  |
 | V5 (Frank and Gray, 1953) | V | 3 | L | 0 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clopidogrel/Clopidogrel_Jiang2016_reference/Clopidogrel_Jiang2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

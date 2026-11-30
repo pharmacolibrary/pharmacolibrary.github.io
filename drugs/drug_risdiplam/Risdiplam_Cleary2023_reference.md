@@ -33,6 +33,8 @@ Cleary Y, Kletzl H, Grimsey P, Heinig K, Ogungbenro K, Silber Baumann HE et al. 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_risdiplam ktr_risdiplam v1_f_risdiplam q_f_risdiplam v2_f_risdiplam effect_of_wt_on_cl_f_and_q_f_risdiplam theta_v1_f_wt_risdiplam"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F | CL/F | 2.64 | L/h | 2.13 |
@@ -42,6 +44,8 @@ Cleary Y, Kletzl H, Grimsey P, Heinig K, Ogungbenro K, Silber Baumann HE et al. 
 | Vp/F | V2/F | 92.9 | L | 25.8 |
 | effect_of_wt_on_cl_f_and_q_f | effect_of_wt_on_cl_f_and_q_f | 0.276 |  | 11.8 |
 | theta_v1_f_wt | theta_v1_f_wt | 0.860 |  | 3.34 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_risdiplam/Risdiplam_Cleary2023_reference/Risdiplam_Cleary2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

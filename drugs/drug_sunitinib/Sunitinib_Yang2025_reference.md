@@ -31,6 +31,8 @@ Yang G, Wang Y, Zhao H, Zheng Q, Wang X, Jia L et al. Translational Model-Inform
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_sunitinib v1_f_sunitinib v2_f_sunitinib q_f_sunitinib kabs_sunitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 33.7 | L/h |
@@ -38,6 +40,8 @@ Yang G, Wang Y, Zhao H, Zheng Q, Wang X, Jia L et al. Translational Model-Inform
 | V2/F | V2/F | 239.0 | L |
 | Q/F | Q/F | 134.0 | L/h |
 | K a | kabs | 0.341 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sunitinib/Sunitinib_Yang2025_reference/Sunitinib_Yang2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

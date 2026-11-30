@@ -27,6 +27,8 @@ Sinnappah KA, Kuan IHS, Thynne TRJ, Doogue MP, Wright DFB. The pharmacokinetics 
 **Availability:** No model was generated from this record.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="clnr_metformin clr_metformin q_f_metformin v1_f_metformin v2_f_metformin kabs_metformin fab_metformin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θCLNR/F (L h-1) | CLNR | 1.6 | L h-1 |
@@ -36,6 +38,8 @@ Sinnappah KA, Kuan IHS, Thynne TRJ, Doogue MP, Wright DFB. The pharmacokinetics 
 | θV3/F (L) | V2/F | 335 | L |
 | θka (h-1) | kabs | 0.51 | h-1 |
 | θF1 | Fab | 0.55 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Sinnappah2020_duong_et_al4/Metformin_Sinnappah2020_duong_et_al4_provenance.json" list="off"></dbs-provenance></details>
 
 ## Curated through the ground truth
 

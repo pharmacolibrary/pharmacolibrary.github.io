@@ -33,12 +33,16 @@ Crass RL, Prem K, Gauderault F, Ribeiro R, Baumal CR, Smith B et al. Population 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_pegcetacoplan v_f_pegcetacoplan kabs_pegcetacoplan theta_cl_f_sex_pegcetacoplan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F, L/day | CL/F | 0.325 | L/day |
 | VC/F, L | V/F | 1.83 | L |
 | KA, day À1 | kabs | 0.0528 | day À1 |
 | theta_cl_f_sex | theta_cl_f_sex | 0.751 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pegcetacoplan/Pegcetacoplan_Crass2025_transformed_estimate/Pegcetacoplan_Crass2025_transformed_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

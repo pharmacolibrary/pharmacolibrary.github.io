@@ -33,6 +33,8 @@ de Tonnerre DJ, Medina Torres CE, Stefanovski D, Robinson MA, Kemp KL, Bertin FR
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_sirolimus tmax_sirolimus v_sirolimus cl_sirolimus kel_sirolimus k12_sirolimus k21_sirolimus t1_2z_sirolimus fab_sirolimus"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (ng/mL) | Cmax | 277.0 | ng/mL |
@@ -44,6 +46,8 @@ de Tonnerre DJ, Medina Torres CE, Stefanovski D, Robinson MA, Kemp KL, Bertin FR
 | k21 (L/min) | k21 | 0.0011 | L/min |
 | T1/2 (min) | t1/2z | 677.1 | min |
 | F | Fab | 0.0954 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sirolimus/Sirolimus_de2023_reference/Sirolimus_de2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,6 +32,8 @@ Kir F, Sahin S, Jusko WJ. Minimal Physiologically-Based Pharmacokinetic Modeling
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_atenolol kabs_atenolol k13_atenolol vss_atenolol kp_atenolol clint_atenolol fm_atenolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (mL/min/kg) | CL | 16.04 | mL/min/kg |
@@ -41,6 +43,8 @@ Kir F, Sahin S, Jusko WJ. Minimal Physiologically-Based Pharmacokinetic Modeling
 | Kp1 | Kp | 4.033 |  |
 | CLint (mL/min/kg) | CLint | 148 | mL/min/kg |
 | F M | fm | 0.839 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atenolol/Atenolol_Kir2025_reference/Atenolol_Kir2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

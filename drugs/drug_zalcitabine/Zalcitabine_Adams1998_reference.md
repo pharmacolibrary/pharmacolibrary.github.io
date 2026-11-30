@@ -31,11 +31,15 @@ Adams JM, Shelton MJ, Hewitt RG, DeRemer M, DiFrancesco R, Grasela TH et al. Zal
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_zalcitabine cl_f_zalcitabine v_zalcitabine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | estimated creatinine clearance | CL | 89.1 | ml/min |
 | Oral clearance | CL/F | 14.8 | liters/h |
 | volume of distribution | V | 87.6 | liters |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zalcitabine/Zalcitabine_Adams1998_reference/Zalcitabine_Adams1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Wang B, Goodman J, Roskos LK. Mechanistic modeling of a human IgG&lt;sub&gt;4&lt
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_natalizumab v_natalizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean systemic clearance (CL) | CL | 0.188 | L/d |
 | V (derived from CL·t½/ln2) | V | 5.8043 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_natalizumab/Natalizumab_Wang2022_reference/Natalizumab_Wang2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

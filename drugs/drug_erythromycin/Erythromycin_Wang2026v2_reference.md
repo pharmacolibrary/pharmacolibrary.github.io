@@ -31,12 +31,16 @@ Wang Y, Wang X, Lei L, Sun W, Wu Z, Lan J et al. A Multi-Center Study of Populat
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_erythromycin v1_erythromycin v2_erythromycin q_erythromycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination CL | CL | 1.68 | L/h |
 | volume of the central compartment (V1) | V1 | 14.3 | L |
 | volume of the peripheral compartment (V2) | V2 | 48.84 | L |
 | intercompartmental clearance (Q) | Q | 4.67 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_erythromycin/Erythromycin_Wang2026v2_reference/Erythromycin_Wang2026v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,6 +29,8 @@ Stillemans G, Paquot A, Muccioli GG, Hoste E, Panin N, Åsberg A et al. Atorvast
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_atorvastatin q_atorvastatin v_atorvastatin v2_atorvastatin kabs_atorvastatin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θCL investigation (L h−1) | CL | 535 | L h−1 | 6.2 |
@@ -36,6 +38,8 @@ Stillemans G, Paquot A, Muccioli GG, Hoste E, Panin N, Åsberg A et al. Atorvast
 | θVc (L) | V | 1960 | L | 21.7 |
 | θVp (L) | V2 | 3900 | L | 15.7 |
 | θka (h−1) | kabs | 2.5 | h−1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atorvastatin/Atorvastatin_Stillemans2022_reference/Atorvastatin_Stillemans2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Hong Y, Rohatagi S, Habtemariam B, Walker JR, Schwartz SL, Mager DE. Population 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_metformin v_metformin cl_f_metformin v_f_metformin kabs_metformin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Population mean estimates (relative standard error [RSE]) of clearance (CL/F) | CL | 79.0 | L⋅h -1 |
@@ -38,6 +40,8 @@ Hong Y, Rohatagi S, Habtemariam B, Walker JR, Schwartz SL, Mager DE. Population 
 | CL/F | CL/F | 79.1 | L/h |
 | V/F | V/F | 643 | L |
 | k a | kabs | 2.15 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Hong2008_reference/Metformin_Hong2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

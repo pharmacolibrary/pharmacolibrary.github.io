@@ -35,6 +35,8 @@ Ivaturi V, Gopalakrishnan M, Gobburu JVS, Zhang W, Liu Y, Heidbreder C et al. Ex
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_risperidone kel_risperidone v_risperidone ktr_risperidone kel_9_oh_risperidone kfm_9_oh_risperidone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka1 | kabs | 0.0151 | h-1 |
@@ -43,6 +45,8 @@ Ivaturi V, Gopalakrishnan M, Gobburu JVS, Zhang W, Liu Y, Heidbreder C et al. Ex
 | ktr | ktr | 0.0283 | h-1 |
 | krrp | kel | 0.537 | h-1 |
 | krpr | kfm | 0.0226 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_risperidone/Risperidone_Ivaturi2017_pooled_sad_mad_estimate/Risperidone_Ivaturi2017_pooled_sad_mad_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

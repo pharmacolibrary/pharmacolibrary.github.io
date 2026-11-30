@@ -28,11 +28,15 @@ Uehlinger DE, Schaedeli F, Kinzig M, Sörgel F, Frey FJ. Pharmacokinetics of fle
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_hd_fleroxacin q_fleroxacin vss_fleroxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Dialysis clearances (mean +/- standard deviation) calculated from the amount of drug recovered in the dialysate | CL_HD | 126 | ml/min |
 | those calculated from rates of extraction from plasma | Q | 73 | ml/min |
 | calculated steady-state volume of distribution | Vss | 84 | liters |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fleroxacin/Fleroxacin_Uehlinger1996_reference/Fleroxacin_Uehlinger1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

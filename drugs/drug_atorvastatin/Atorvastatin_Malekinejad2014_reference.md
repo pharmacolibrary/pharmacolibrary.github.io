@@ -33,6 +33,8 @@ Malekinejad H, Rokhsartalab-Azar S, Hassani-Dizaj S, Alizadeh-Fanalou S, Rezabak
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_atorvastatin tmax_atorvastatin auc_atorvastatin t1_2z_atorvastatin cl_f_atorvastatin v_f_atorvastatin mrt_atorvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max (lg/ml) | Cmax | 0.52 | lg/ml |
@@ -42,6 +44,8 @@ Malekinejad H, Rokhsartalab-Azar S, Hassani-Dizaj S, Alizadeh-Fanalou S, Rezabak
 | CL/f (ml/h/kg) | CL/F | 767.7 | ml/h/kg |
 | V/f (ml/kg) | V/F | 22267.2 | ml/kg |
 | MRT (h) | MRT | 33.8 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atorvastatin/Atorvastatin_Malekinejad2014_reference/Atorvastatin_Malekinejad2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -35,6 +35,8 @@ Mueller-Schoell A, Klopp-Schulze L, Schroth W, Mürdter T, Michelet R, Brauch H 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_endoxifen tlag_endoxifen vm_f_endoxifen clm_f_endoxifen v1_f_endoxifen clm_f_endoxifen_2 equation_variable_endoxifen theta_cl_f_weight_cl20_f_body_a_endoxifen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k a (1/hour) | kabs | 1.08 | 1/hour |
@@ -45,6 +47,8 @@ Mueller-Schoell A, Klopp-Schulze L, Schroth W, Mürdter T, Michelet R, Brauch H 
 | CL20/F (L/hour) | CLm/F | 5.07 | L/hour |
 | CL23/F_AS: 2.5-3 b | equation variable | 0.302 |  |
 | theta_cl_f_weight_cl20_f_body_a | theta_cl_f_weight_cl20_f_body_a | 0.284 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tamoxifen/Tamoxifen_MuellerSchoell2020_reference/Tamoxifen_MuellerSchoell2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

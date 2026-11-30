@@ -29,6 +29,8 @@ Ihmsen H, Schüttler J, Jeleazcov C. Pharmacokinetics of Morphine and Morphine-6
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_morphine q_morphine q3_morphine v1_morphine v2_morphine v3_morphine fm_morphine km_morphine clm_f_morphine q2_morphine v_morphine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/min) | CL | 1.35 | L/min | 27 (None% RSE) |
@@ -42,6 +44,8 @@ Ihmsen H, Schüttler J, Jeleazcov C. Pharmacokinetics of Morphine and Morphine-6
 | CL_M (L/min) | CLm/F | 0.098 | L/min | 28 (None% RSE) |
 | Q_2M (L/min) | Q2 | 0.068 | L/min | 52 (None% RSE) |
 | V_1M (L) | V | 5.5 | L | 27 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_morphine/Morphine_Ihmsen2021_reference/Morphine_Ihmsen2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

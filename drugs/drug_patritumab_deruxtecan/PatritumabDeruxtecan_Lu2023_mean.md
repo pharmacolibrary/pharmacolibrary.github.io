@@ -30,6 +30,8 @@ Lu Y, Shimizu S, Sawamura R, Tajima N, He L, Lee M et al. Population Pharmacokin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_patritumab_deruxtecan v1_patritumab_deruxtecan vmax_patritumab_deruxtecan km_patritumab_deruxtecan q_patritumab_deruxtecan v2_patritumab_deruxtecan kfm_deruxtecan cl_deruxtecan kel_deruxtecan weight_krel_deruxtecan theta_q25_hepatic_impairment_mild_cldxd_deruxtecan theta_cl_hepatic_impairment_moderate_data_missing_cldxd_deruxtecan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLlin, L/d | CL | 0.342 | L/d |
@@ -44,6 +46,8 @@ Lu Y, Shimizu S, Sawamura R, Tajima N, He L, Lee M et al. Population Pharmacokin
 | weight_krel | weight_krel | -0.467 |  |
 | theta_q25_hepatic_impairment_mild_cldxd | theta_q25_hepatic_impairment_mild_cldxd | 0.706 |  |
 | theta_cl_hepatic_impairment_moderate_data_missing_cldxd | theta_cl_hepatic_impairment_moderate_data_missing_cldxd | 0.532 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_patritumab_deruxtecan/PatritumabDeruxtecan_Lu2023_mean/PatritumabDeruxtecan_Lu2023_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

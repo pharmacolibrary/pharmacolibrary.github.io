@@ -27,10 +27,14 @@ Grochow LB, Noe DA, Dole GB, Rowinsky EK, Ettinger DS, Graham ML et al. Phase I 
 <figure class="pk-models-diagram"><img src="drugs/drug_trimetrexate/Trimetrexate_Grochow1989_reference/Trimetrexate_Grochow1989_reference.svg" alt="Trimetrexate_Grochow1989_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_trimetrexate v_trimetrexate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean total body clearance (+/- SD) of trimetrexate | CL | 31 | mL/min per m2 |
 | volume of distribution | V | 13 | L/m2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trimetrexate/Trimetrexate_Grochow1989_reference/Trimetrexate_Grochow1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Keizer RJ, Gupta A, Mac Gillavry MR, Jansen M, Wanders J, Beijnen JH et al. A mo
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_epoprostenol v1_epoprostenol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLpop | CL | 6.07 | l h−1 |
 | V centr | V1 | 11.3 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_epoprostenol/Epoprostenol_Keizer2010_reference/Epoprostenol_Keizer2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

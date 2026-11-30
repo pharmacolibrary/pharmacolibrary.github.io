@@ -32,6 +32,8 @@ Lin KJ, Turner KC, Rosario M, Harnisch LO, Davis JD, DiCioccio AT. Population Ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_imdevimab v1_imdevimab q_imdevimab v2_imdevimab kabs_imdevimab fab_imdevimab theta_q319_weight_imdevimab theta_v1_weight_imdevimab theta_q900_sex_imdevimab theta_v1_sex_imdevimab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL: Clearance (L/day) | CL | 0.2359 | L/day | 1.533 |
@@ -44,6 +46,8 @@ Lin KJ, Turner KC, Rosario M, Harnisch LO, Davis JD, DiCioccio AT. Population Ph
 | theta_v1_weight | theta_v1_weight | 0.5392 |  | 4.457 |
 | theta_q900_sex | theta_q900_sex | -0.06919 |  | 13.30 |
 | theta_v1_sex | theta_v1_sex | -0.08783 |  | 16.13 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_imdevimab/Imdevimab_Lin2024_reference/Imdevimab_Lin2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

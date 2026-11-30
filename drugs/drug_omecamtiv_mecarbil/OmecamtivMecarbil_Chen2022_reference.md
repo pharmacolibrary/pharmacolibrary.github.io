@@ -31,11 +31,15 @@ Chen PW, Trivedi A, Lee E, Dutta S, Ahamadi M. Population Pharmacokinetic Proper
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_omecamtiv_mecarbil v_omecamtiv_mecarbil t1_2z_omecamtiv_mecarbil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 11.7 | L/h |
 | central volume distribution | V | 275 | L |
 | half-life | t1/2z | 33 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omecamtiv_mecarbil/OmecamtivMecarbil_Chen2022_reference/OmecamtivMecarbil_Chen2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

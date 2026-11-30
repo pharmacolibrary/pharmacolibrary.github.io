@@ -33,6 +33,8 @@ Courlet P, Decosterd LA, Alves Saldanha S, Cavassini M, Stader F, Stoeckle M et 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_atorvastatin fm_o_oh_atorvastatin cl_atorvastatin v_atorvastatin q_atorvastatin kel_atorvastatin cl_o_oh_atorvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka (h−1)b | kabs | 2.59 | 1/h |
@@ -42,6 +44,8 @@ Courlet P, Decosterd LA, Alves Saldanha S, Cavassini M, Stader F, Stoeckle M et 
 | Q (L/h) | Q | 98 | L/h |
 | k23 (h−1) | kel | 0.0072 | h−1 |
 | CLo-OH-ator (L/h) | CL | 116 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atorvastatin/Atorvastatin_Courlet2020_reference/Atorvastatin_Courlet2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

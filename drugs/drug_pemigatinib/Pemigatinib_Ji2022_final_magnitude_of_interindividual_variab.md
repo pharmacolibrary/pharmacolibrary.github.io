@@ -33,6 +33,8 @@ Ji T, Chen X, Liu X, Yeleswaram S. Population Pharmacokinetics Analysis of Pemig
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_pemigatinib v1_f_pemigatinib v2_f_pemigatinib q_f_pemigatinib kabs_pemigatinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 10.7 | L/h |
@@ -40,6 +42,8 @@ Ji T, Chen X, Liu X, Yeleswaram S. Population Pharmacokinetics Analysis of Pemig
 | Vp/F | V2/F | 87.0 | L |
 | Q/F | Q/F | 14.5 | L/h |
 | ka | kabs | 127 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pemigatinib/Pemigatinib_Ji2022_final_magnitude_of_interindividual_variab/Pemigatinib_Ji2022_final_magnitude_of_interindividual_variab_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Hughes JH, Phelps MA, Upton RN, Reuter SE, Gao Y, Byrd JC et al. Population phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_lenalidomide v_f_lenalidomide ktr_lenalidomide cl_lenalidomide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance | CL/F | 12 | L/h |
 | apparent volume of distribution | V/F | 68.8 | L |
 | transit rate constant | ktr | 13.5 | h-1 |
 | creatinine clearance | CL | 30 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lenalidomide/Lenalidomide_Hughes2019_reference/Lenalidomide_Hughes2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

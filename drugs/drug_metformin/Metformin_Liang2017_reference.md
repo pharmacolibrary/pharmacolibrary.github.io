@@ -31,10 +31,14 @@ Liang X, Giacomini KM. Transporters Involved in Metformin Pharmacokinetics and T
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_metformin v_f_metformin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Apparent total clearance (CL/F), oral (mL/min) | CL/F | 1140.0 | mL/min |
 | V d /F | V/F | 600.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Liang2017_reference/Metformin_Liang2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

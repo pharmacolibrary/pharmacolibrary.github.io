@@ -30,10 +30,14 @@ Beveridge T, Niederer W, Nüesch E, Petrin A. Pharmacokinetic study with synthet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_synthetic_salmon_calcitonin v_synthetic_salmon_calcitonin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 12 minutes after intravenous injection then an elimination half-life | t1/2z | 1.1 | hours |
 | The volume of distribution was | V | 11 | litres |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_calcitonin_salmon_synthetic/CalcitoninSalmonSynthetic_Beveridge1976_reference/CalcitoninSalmonSynthetic_Beveridge1976_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

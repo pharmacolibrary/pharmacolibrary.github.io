@@ -32,6 +32,8 @@ Nichols JW, Hoffman AD, Fitzsimmons PN, Lien GJ, Jenson CT. Use of online microd
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fm_phenyl_glucuronide cmax_ratio_phenyl_glucuronide cl_phenyl_glucuronide cl_ratio_phenyl_glucuronide kfm_phenyl_glucuronide equation_variable_phenol_and_phenyl_glucuronide kabs_phenol_and_phenyl_glucuronide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | fraction of infused PG eliminated in urine | fm | 93 | % |
@@ -41,6 +43,8 @@ Nichols JW, Hoffman AD, Fitzsimmons PN, Lien GJ, Jenson CT. Use of online microd
 | glucuronidation rate | kfm | 0.049 | /h |
 | fraction of total rate of PH elimination | equation variable | 7 | % |
 | Ka | kabs | 0.0069 | min-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_phenol/Phenol_Nichols2008_reference/Phenol_Nichols2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

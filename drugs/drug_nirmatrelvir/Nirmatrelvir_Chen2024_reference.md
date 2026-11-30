@@ -35,12 +35,16 @@ Chen N, Yu X, Li L, Yang P, Dong R, Huang Y et al. Target Attainment and Populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_nirmatrelvir v_nirmatrelvir cl_nirmatrelvir equation_variable_nirmatrelvir"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | tvKa, h−1 | kabs | 0.42 | h−1 |  |
 | tvV, L | V | 36.5 | L |  |
 | tvCL, L/h | CL | 3.6 | L/h | 0.12 (None% RSE) |
 | dCLdCrCL | equation variable | 0.53 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nirmatrelvir/Nirmatrelvir_Chen2024_reference/Nirmatrelvir_Chen2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

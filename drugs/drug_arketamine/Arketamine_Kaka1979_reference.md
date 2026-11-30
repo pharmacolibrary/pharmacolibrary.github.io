@@ -30,10 +30,14 @@ Kaka JS, Klavano PA, Hayton WL. Pharmacokinetics of ketamine in the horse. Ameri
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ketamine fab_ketamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total body clearance of ketamine | CL | 26.6 | ml/minute/kg |
 | Plasma protein binding of ketamine | Fab | 50 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_arketamine/Arketamine_Kaka1979_reference/Arketamine_Kaka1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

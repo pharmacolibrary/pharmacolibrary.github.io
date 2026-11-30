@@ -30,11 +30,15 @@ Klotz U, Antonin KH, Bieck PR. Pharmacokinetics and plasma binding of diazepam i
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_diazepam cl_diazepam v_diazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T1/2(beta) | t1/2z | 32.9 | hours |
 | rates of drug clearance | CL | 81.6 | ml/min/kg |
 | V. (L/kg) | V | 0.13 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diazepam/Diazepam_Klotz1976_reference/Diazepam_Klotz1976_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

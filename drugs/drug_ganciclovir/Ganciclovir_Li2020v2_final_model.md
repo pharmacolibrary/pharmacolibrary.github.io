@@ -33,12 +33,16 @@ Li S, Shu C, Wu S, Xu H, Wang Y. Population Pharmacokinetics and Dose Optimizati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_ganciclovir cl_ganciclovir equation_variable_ganciclovir allometric_exponent_ganciclovir"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | θVd (L) | V | 11.35 | L | 65.78 (None% RSE) |
 | θCL (L·h−1) | CL | 5.23 | L·h−1 | 12.90 (None% RSE) |
 | θ1 | equation variable | 0.80 |  |  |
 | θ2 | allometric_exponent | 0.92 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ganciclovir/Ganciclovir_Li2020v2_final_model/Ganciclovir_Li2020v2_final_model_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

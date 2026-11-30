@@ -30,6 +30,8 @@ Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_nicotine tlag_nicotine fab_nicotine ktr_nicotine allometric_exponent_nicotine d1_nicotine v_nicotine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Krel (h−1) | kel | 2.8 | h−1 |
@@ -39,6 +41,8 @@ Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine P
 | pow | allometric_exponent | 6.75 |  |
 | Dose on Kaf | D1 | 0.507 | h |
 | VTotal | V | 2.6 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nicotine/Nicotine_Olsson2021_chewing_gum/Nicotine_Olsson2021_chewing_gum_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

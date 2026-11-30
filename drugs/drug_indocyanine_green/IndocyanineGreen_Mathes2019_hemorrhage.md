@@ -33,6 +33,8 @@ Mathes A, Plata C, Rensing H, Kreuer S, Fink T, Raddatz A. Plasma Disappearance 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_indocyanine_green clnorm_indocyanine_green v1_indocyanine_green v2_indocyanine_green kel_indocyanine_green k12_indocyanine_green k21_indocyanine_green"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ICG Distribution Volume (mL) | V | 41.6 | mL |
@@ -42,6 +44,8 @@ Mathes A, Plata C, Rensing H, Kreuer S, Fink T, Raddatz A. Plasma Disappearance 
 | Micro-rate constant k10 | kel | 0.04 | 1/h |
 | Micro-rate constant k12 | k12 | 0.08 | 1/h |
 | Micro-rate constant k21 | k21 | 0.01 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_indocyanine_green/IndocyanineGreen_Mathes2019_hemorrhage/IndocyanineGreen_Mathes2019_hemorrhage_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

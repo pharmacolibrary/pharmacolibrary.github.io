@@ -31,6 +31,8 @@ Phelps DL, Ward RM, Williams RL, Watterberg KL, Laptook AR, Wrage LA et al. Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_inositol cl_inositol vm_f_inositol kel_inositol t1_2z_inositol e_inositol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V (volume) | V | 0.5115 | L/kg |
@@ -39,6 +41,8 @@ Phelps DL, Ward RM, Williams RL, Watterberg KL, Laptook AR, Wrage LA et al. Phar
 | k (elimination rate; Cl/V) | kel | 0.133 | 1/h |
 | t1/2 (half-life; 0.693/k) | t1/2z | 5.22 | h |
 | E (endogenous concentration; R/Cl) | E | 39.25 | endogenous concentration; R/Cl |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_inositol/Inositol_Phelps2013_estimate/Inositol_Phelps2013_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

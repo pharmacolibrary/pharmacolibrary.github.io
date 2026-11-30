@@ -31,11 +31,15 @@ Liu S, Xiao T, Huang S, Li X, Kong W, Yang Y et al. Population pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_venlafaxine v_f_venlafaxine kabs_venlafaxine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | oral clearance | CL/F | 0.48 | L/h/kg |
 | V/F | V/F | 815.0 | L |
 | Ka | kabs | 0.6 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_venlafaxine/Venlafaxine_Liu2022_reference/Venlafaxine_Liu2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

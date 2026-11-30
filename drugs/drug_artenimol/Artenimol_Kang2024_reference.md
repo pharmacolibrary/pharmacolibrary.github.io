@@ -35,6 +35,8 @@ Kang DW, Kim JH, Kim KM, Cho SJ, Choi GW, Cho HY. Inter-Species Pharmacokinetic 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_pyronaridine v_f_pyronaridine cl_f_pyronaridine v2_f_pyronaridine q_f_pyronaridine v_dihydroartemisinin clm_norm_f_dihydroartemisinin kfm_dihydroartemisinin kabs_dihydroartemisinin fab_dihydroartemisinin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | ka | kabs | 1.54 | 1/h | 24.85 | 0.02 (13.44% RSE) |
@@ -47,6 +49,8 @@ Kang DW, Kim JH, Kim KM, Cho SJ, Choi GW, Cho HY. Inter-Species Pharmacokinetic 
 | kenz | kfm | 1.04 | 1/h | 28.48 |  |
 | ε (artesunate) | kabs | 35.19 | artesunate | 18.81 |  |
 | ε (dihydroartemisinin) | Fab | 194.67 | dihydroartemisinin | 25.47 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_artenimol/Artenimol_Kang2024_reference/Artenimol_Kang2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

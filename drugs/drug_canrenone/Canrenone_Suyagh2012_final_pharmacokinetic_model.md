@@ -33,11 +33,15 @@ Suyagh M, Hawwa AF, Collier PS, Millership JS, Kole P, Millar M et al. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_canrenone v_f_canrenone kfm_canrenone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (l h -1 70 kg -1 ) | CLm/F | 11.4 | l h -1 70 kg -1 |
 | V/F (l 70 kg -1 ) | V/F | 374.2 | l 70 kg -1 |
 | kf (h -1 ) | kfm | 5.25 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_canrenone/Canrenone_Suyagh2012_final_pharmacokinetic_model/Canrenone_Suyagh2012_final_pharmacokinetic_model_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

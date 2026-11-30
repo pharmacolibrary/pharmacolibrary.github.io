@@ -30,6 +30,8 @@ Pant S, Rao GS, Sastry KV, Tripathi HC, Malik JK. Pharmacokinetics and tissue re
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_pefloxacin cmax_pefloxacin tmax_pefloxacin mrt_pefloxacin t1_2z_norfloxacin cmax_norfloxacin tmax_norfloxacin mrt_norfloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life of pefloxacin | t1/2z | 8.74 | h |
@@ -40,6 +42,8 @@ Pant S, Rao GS, Sastry KV, Tripathi HC, Malik JK. Pharmacokinetics and tissue re
 | maximum plasma drug concentration of norfloxacin | Cmax | 0.80 | microg/ml |
 | time to reach maximum plasma drug concentration of norfloxacin | tmax | 3.67 | h |
 | mean residence time of norfloxacin | MRT | 14.44 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pefloxacin/Pefloxacin_Pant2005_reference/Pefloxacin_Pant2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

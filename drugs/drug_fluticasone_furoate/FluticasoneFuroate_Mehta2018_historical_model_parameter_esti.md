@@ -32,6 +32,8 @@ Mehta R, Pefani E, Beerahee M, Brealey N, Barnacle H, Birk R et al. Population P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_fluticasone_furoate v2_f_fluticasone_furoate q_f_fluticasone_furoate v3_f_fluticasone_furoate kabs_fluticasone_furoate"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 40.9 | L/h | 2.3 |
@@ -39,6 +41,8 @@ Mehta R, Pefani E, Beerahee M, Brealey N, Barnacle H, Birk R et al. Population P
 | Q/F (L/h) | Q/F | 118 | L/h | 4.7 |
 | V3 /F (L) | V3/F | 1240 | L | 22.1 |
 | KA (h‐1) | kabs | 18.8 | 1/h | 43.7 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluticasone_furoate/FluticasoneFuroate_Mehta2018_historical_model_parameter_esti/FluticasoneFuroate_Mehta2018_historical_model_parameter_esti_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

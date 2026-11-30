@@ -28,10 +28,14 @@ Barbhaiya RH, Gerber AU, Craig WA, Welling PG. Influence of urinary pH on the ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_cinoxacin clr_cinoxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean elimination half-life of cinoxacin in plasma | t1/2z | 1.1 | h |
 | mean renal clearance of cinoxacin | CLR | 76 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cinoxacin/Cinoxacin_Barbhaiya1982_reference/Cinoxacin_Barbhaiya1982_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Heo YA, Holford N, Kim Y, Son M, Park K. Quantitative model for the blood pressu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_amlodipine css_ratio_amlodipine cl_f_amlodipine v_f_amlodipine kabs_amlodipine tlag_amlodipine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | ALPHA | λ1 | 0 |  |  |
@@ -39,6 +41,8 @@ Heo YA, Holford N, Kim Y, Son M, Park K. Quantitative model for the blood pressu
 | V/F (L) | V/F | 1000.0 | L |  |
 | ka (h−1) | kabs | 0.69 | h−1 |  |
 | ALAG (h) | tlag | 0.87 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amlodipine/Amlodipine_Heo2016_estimate_rse/Amlodipine_Heo2016_estimate_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

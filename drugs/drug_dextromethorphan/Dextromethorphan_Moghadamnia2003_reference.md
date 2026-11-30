@@ -29,9 +29,13 @@ Moghadamnia AA, Rostami-Hodjegan A, Abdul-Manap R, Wright CE, Morice AH, Tucker 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clint_dextromethorphan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | intrinsic clearance of DEX estimated from the model (lower) | CLint | 59 | l x h(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dextromethorphan/Dextromethorphan_Moghadamnia2003_reference/Dextromethorphan_Moghadamnia2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Meineke I, Feltkamp H, Högemann A, Gundert-Remy U. Pharmacokinetics and pharmac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_candesartan v1_candesartan v2_candesartan q_candesartan t1_2_candesartan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CLm/F | 14.1 | 1.h-1 |
@@ -38,6 +40,8 @@ Meineke I, Feltkamp H, Högemann A, Gundert-Remy U. Pharmacokinetics and pharmac
 | peripheral volume | V2 | 272 | 1 |
 | intercompartmental clearance | Q | 15.4 | 1.h-1 |
 | cumulation half-life (t1/2, beta) | t1/2β | 29 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_candesartan/Candesartan_Meineke1997_reference/Candesartan_Meineke1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,9 +29,13 @@ Smits A, Kulo A, de Hoon JN, Allegaert K. Pharmacokinetics of drugs in neonates:
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_amikacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | vancomycine | V | 0.65 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amikacin/Amikacin_Smits2012_late_preterm/Amikacin_Smits2012_late_preterm_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

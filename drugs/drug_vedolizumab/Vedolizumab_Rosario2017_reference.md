@@ -30,6 +30,8 @@ Rosario M, Dirks NL, Milch C, Parikh A, Bargfrede M, Wyant T et al. A Review of 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_vedolizumab auclast_vedolizumab auc_vedolizumab t1_2z_vedolizumab cl_vedolizumab v_vedolizumab vss_vedolizumab auct_vedolizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max (µg/mL) | Cmax | 48.2 | µg/mL |
@@ -40,6 +42,8 @@ Rosario M, Dirks NL, Milch C, Parikh A, Bargfrede M, Wyant T et al. A Review of 
 | V z (L) | V | 4.05 | L |
 | V ss (L) | Vss | 5.72 | L |
 | AUCday 0–14 (µg·day/mL) | AUCt | 375 | µg·day/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vedolizumab/Vedolizumab_Rosario2017_reference/Vedolizumab_Rosario2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

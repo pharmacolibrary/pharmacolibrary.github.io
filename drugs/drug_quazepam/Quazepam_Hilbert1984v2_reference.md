@@ -29,9 +29,13 @@ Hilbert JM, Chung M, Maier G, Gural R, Symchowicz S, Zampaglione N. Effect of sl
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_quazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent volume of distribution of the central compartment | V/F | 5.0 | l/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quazepam/Quazepam_Hilbert1984v2_reference/Quazepam_Hilbert1984v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

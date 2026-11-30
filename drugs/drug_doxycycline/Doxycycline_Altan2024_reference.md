@@ -29,10 +29,14 @@ Altan F, Corum O, Durna Corum D, Uney K, Terzi E, Bilen S et al. Pharmacokinetic
 <figure class="pk-models-diagram"><img src="drugs/drug_doxycycline/Doxycycline_Altan2024_reference/Doxycycline_Altan2024_reference.svg" alt="Doxycycline_Altan2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_doxycycline v_doxycycline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ClT | CL | 0.03 | L/h/kg |
 | volume of distribution | V | 0.79 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxycycline/Doxycycline_Altan2024_reference/Doxycycline_Altan2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

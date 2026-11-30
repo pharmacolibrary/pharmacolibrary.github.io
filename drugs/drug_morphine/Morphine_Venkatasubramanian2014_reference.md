@@ -31,6 +31,8 @@ Venkatasubramanian R, Fukuda T, Niu J, Mizuno T, Chidambaran V, Vinks AA et al. 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_morphine v1_morphine q_morphine v2_morphine clfm_morphine_3_glucuronide v_morphine_3_glucuronide cl_morphine_3_glucuronide clfm_morphine_6_glucuronide v_morphine_6_glucuronide cl_morphine_6_glucuronide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 1.3 | L/h |
@@ -43,6 +45,8 @@ Venkatasubramanian R, Fukuda T, Niu J, Mizuno T, Chidambaran V, Vinks AA et al. 
 | FCLM6G | CLfm | 0.045 | L/h |
 | VM6G § | V | 30 | L |
 | CLM6G § | CL | 0.097 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_morphine/Morphine_Venkatasubramanian2014_reference/Morphine_Venkatasubramanian2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

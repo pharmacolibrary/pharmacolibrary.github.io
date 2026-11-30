@@ -28,6 +28,8 @@ Diao L, Hang Y, Othman AA, Nestorov I, Tran JQ. Population Pharmacokinetics of D
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_daclizumab v1_daclizumab v2_daclizumab tlag_daclizumab mat_daclizumab fab_daclizumab t1_2z_daclizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.212 | L/day |
@@ -37,6 +39,8 @@ Diao L, Hang Y, Othman AA, Nestorov I, Tran JQ. Population Pharmacokinetics of D
 | mean absorption time | MAT | 7.2 | days |
 | absolute bioavailability (100-300 mg SC) | Fab | 88 | % |
 | daclizumab HYP terminal half-life | t1/2z | 21 | days |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_daclizumab/Daclizumab_Diao2016_reference/Daclizumab_Diao2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,6 +32,8 @@ Rupp SM, Shinohara Y, Fisher DM, Miller RD, Castagnoli N. Pharmacokinetics and p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_4_aminopyridine vss_4_aminopyridine t1_2z_4_aminopyridine cl_4_aminopyridine kabs_4_aminopyridine tlag_4_aminopyridine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of the central compartment | V | 412 | ml/kg |
@@ -40,6 +42,8 @@ Rupp SM, Shinohara Y, Fisher DM, Miller RD, Castagnoli N. Pharmacokinetics and p
 | total clearance | CL | 21 | ml/kg/min |
 | k a (h À1 ) | kabs | 0.17 | h À1 |
 | T P1 | tlag | 42.97 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fampridine/Fampridine_Rupp1983_reference/Fampridine_Rupp1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

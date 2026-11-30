@@ -30,6 +30,8 @@ Prohn M, Viberg A, Zhang D, Dykstra K, Davis C, Macha S et al. Population pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_letermovir v1_letermovir v_letermovir n_transit_letermovir mtt_letermovir v2_letermovir fab_letermovir fg_letermovir kabs_letermovir tlag_letermovir theta_q367_weight_letermovir theta_v_weight_letermovir q_letermovir"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Clearance Vmax, L/h | CL | 12.2 | L/h | 2.60 | 0.0641 (9.90% RSE) |
@@ -45,6 +47,8 @@ Prohn M, Viberg A, Zhang D, Dykstra K, Davis C, Macha S et al. Population pharma
 | theta_q367_weight | theta_q367_weight | 0.560 |  | 26.4 |  |
 | theta_v_weight | theta_v_weight | 0.656 |  | 10.9 |  |
 | Q | Q | 1.54 | L/h |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_letermovir/Letermovir_Prohn2021_reference/Letermovir_Prohn2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

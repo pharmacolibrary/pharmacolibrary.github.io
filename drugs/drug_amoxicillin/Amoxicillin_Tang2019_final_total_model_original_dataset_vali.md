@@ -29,6 +29,8 @@ Tang BH, Wu YE, Kou C, Qi YJ, Qi H, Xu HY et al. Population Pharmacokinetics and
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_amoxicillin allometric_exponent_amoxicillin cl_amoxicillin v_amoxicillin kabs_amoxicillin tlag_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ2 | equation variable | 2.18 |  |
@@ -37,6 +39,8 @@ Tang BH, Wu YE, Kou C, Qi YJ, Qi H, Xu HY et al. Population Pharmacokinetics and
 | Vd | V | 29.4 | L/70kg |
 | ka (h−1) | kabs | 0.17 | h−1 |
 | tlag [h] | tlag | 0.125 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Tang2019_final_total_model_original_dataset_vali/Amoxicillin_Tang2019_final_total_model_original_dataset_vali_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

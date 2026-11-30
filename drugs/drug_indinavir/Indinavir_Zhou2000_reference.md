@@ -29,6 +29,8 @@ Zhou XJ, Havlir DV, Richman DD, Acosta EP, Hirsch M, Collier AC et al. Plasma po
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ct_indinavir cmax_indinavir auct_indinavir t1_2z_indinavir cl_indinavir v_indinavir kabs_indinavir tlag_indinavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean model-predicted plasma IDV level at 8 h | Ct | 0.42 | micromol/l |
@@ -39,6 +41,8 @@ Zhou XJ, Havlir DV, Richman DD, Acosta EP, Hirsch M, Collier AC et al. Plasma po
 | volume of distribution | V | 96.6 | l |
 | absorption rate constant | kabs | 0.871 | h -1 |
 | absorption lag-time | tlag | 0.485 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_indinavir/Indinavir_Zhou2000_reference/Indinavir_Zhou2000_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

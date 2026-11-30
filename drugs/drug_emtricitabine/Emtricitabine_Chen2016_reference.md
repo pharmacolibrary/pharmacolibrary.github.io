@@ -33,6 +33,8 @@ Chen X, Seifert SM, Castillo-Mancilla JR, Bushman LR, Zheng JH, Kiser JJ et al. 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_emtricitabine v1_f_emtricitabine cl_f_emtricitabine v2_f_emtricitabine q_f_emtricitabine kfm_emtricitabine kel_emtricitabine kfm_ftc_triphosphate theta_v1_f_sex_emtricitabine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Ka (day-1) | kabs | 13.8 | day-1 |  |
@@ -44,6 +46,8 @@ Chen X, Seifert SM, Castillo-Mancilla JR, Bushman LR, Zheng JH, Kiser JJ et al. 
 | Kel (day-1) | kel | 4.89 | day-1 | 0.316 (None% RSE) |
 | HIV on Kf (Linear) | kfm | 26.9 | Linear |  |
 | theta_v1_f_sex | theta_v1_f_sex | 35.9 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_emtricitabine/Emtricitabine_Chen2016_reference/Emtricitabine_Chen2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

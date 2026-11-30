@@ -31,6 +31,8 @@ Hirai T, Kasai H, Takahashi M, Uchida S, Akai N, Hanada K et al. Population Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_amiodarone vnorm_amiodarone fab_amiodarone kabs_amiodarone v_n_desethylamiodarone ctrough_amiodarone ctrough_n_desethylamiodarone equation_variable_amiodarone"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL AMD , L/h | CL | 7.9 | L/h | 10.9 | 43.3 (23.3% RSE) |
@@ -41,6 +43,8 @@ Hirai T, Kasai H, Takahashi M, Uchida S, Akai N, Hanada K et al. Population Phar
 | Mean trough AMD µg/mL | Ctrough | 1.08 | µg/mL |  |  |
 | Mean trough DEA µg/mL | Ctrough | 0.90 | µg/mL |  |  |
 | Measurement points a) | equation variable | 34 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amiodarone/Amiodarone_Hirai2022_reference/Amiodarone_Hirai2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

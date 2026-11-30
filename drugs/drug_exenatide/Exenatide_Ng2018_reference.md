@@ -30,11 +30,15 @@ Ng CM, Tang F, Seeholzer SH, Zou Y, De León DD. Population pharmacokinetics of 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_exenatide v_f_exenatide v2_f_exenatide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean clearance | CL | 2.3 | ml kg À1 min À1 |
 | apparent volume of distribution | V/F | 111.0 | ml kg À1 |
 | V2 TV | V2/F | 8.89 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_exenatide/Exenatide_Ng2018_reference/Exenatide_Ng2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

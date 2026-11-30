@@ -28,6 +28,8 @@ Dowling J, Isbister GK, Kirkpatrick CM, Naidoo D, Graudins A. Population pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="frel_naloxone cl_naloxone v1_naloxone v2_naloxone v3_naloxone q_naloxone kabs_naloxone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Relative bioavailability of intramuscular and intranasal naloxone | Frel | 36 | % |
@@ -37,6 +39,8 @@ Dowling J, Isbister GK, Kirkpatrick CM, Naidoo D, Graudins A. Population pharmac
 | second peripheral compartment volume | V3 | 33.6 | L |
 | first intercompartmental clearance | Q | 5.66 | L/hr |
 | Ka (intramuscular) | kabs | 0.65 | 1/hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_naloxone/Naloxone_Dowling2008_reference/Naloxone_Dowling2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

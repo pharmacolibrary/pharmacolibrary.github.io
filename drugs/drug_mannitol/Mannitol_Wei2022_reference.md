@@ -31,10 +31,14 @@ Wei S, Zhang D, Zhao Z, Mei S. Population pharmacokinetic model of vancomycin in
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_mannitol v_mannitol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 7.98 | L/h |
 | V | V | 60.2 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mannitol/Mannitol_Wei2022_reference/Mannitol_Wei2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

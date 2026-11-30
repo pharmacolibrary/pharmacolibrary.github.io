@@ -30,6 +30,8 @@ Jia R, Zhang F, Wu N, Xu W, Gao H, Liu B et al. Accelerating Development of Benz
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_ilaprazole v2_ilaprazole kout_peripheral_ilaprazole equation_variable_ilaprazole sex_ilaprazole clp_ilaprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | VC | V1 | 8.80 | L |
@@ -38,6 +40,8 @@ Jia R, Zhang F, Wu N, Xu W, Gao H, Liu B et al. Accelerating Development of Benz
 | εCP | equation variable | 0.12 |  |
 | θsex | θsex | 1.3 |  |
 | CLp | CLp | 2.57 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ilaprazole/Ilaprazole_Jia2021_reference/Ilaprazole_Jia2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

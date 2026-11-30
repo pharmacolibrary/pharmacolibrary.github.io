@@ -30,6 +30,8 @@ Lo A, Borin MT, Bourdet DL. Population Pharmacokinetics of Revefenacin in Patien
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_revefenacin v1_f_revefenacin q_f_revefenacin v2_f_revefenacin kabs_revefenacin fab_revefenacin cl_thrx_195518 v1_f_thrx_195518 q_f_thrx_195518 v2_f_thrx_195518 fm_thrx_195518 theta_q_f_weight_revefenacin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Revefenacin | CL | 668 | L/h | 3.17 |
@@ -44,6 +46,8 @@ Lo A, Borin MT, Bourdet DL. Population Pharmacokinetics of Revefenacin in Patien
 | V4/F, L | V2/F | 35.8 | L |  |
 | Fmet | fm | 0.21 |  |  |
 | theta_q_f_weight | theta_q_f_weight | 0.485 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_revefenacin/Revefenacin_Lo2021_reference/Revefenacin_Lo2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

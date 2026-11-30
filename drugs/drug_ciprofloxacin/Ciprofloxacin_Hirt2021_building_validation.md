@@ -33,6 +33,8 @@ Hirt D, Oualha M, Pasquiers B, Blanot S, Rubinstazjn R, Glorion C et al. Populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_ciprofloxacin cl_ciprofloxacin v2_ciprofloxacin q_ciprofloxacin v3_ciprofloxacin fab_ciprofloxacin theta_cl_egfr_ciprofloxacin theta_cl_age_ciprofloxacin v_ciprofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K_a(h⁻¹) | kabs | 0.667 | h⁻¹ |
@@ -44,6 +46,8 @@ Hirt D, Oualha M, Pasquiers B, Blanot S, Rubinstazjn R, Glorion C et al. Populat
 | theta_cl_egfr | theta_cl_egfr | 0.337 |  |
 | theta_cl_age | theta_cl_age | 0.0828 |  |
 | total volume of distribution (V1 + V2) | V | 117.2 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Hirt2021_building_validation/Ciprofloxacin_Hirt2021_building_validation_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

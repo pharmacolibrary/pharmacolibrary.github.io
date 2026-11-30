@@ -33,10 +33,14 @@ Fux D, Metzner M, Brandl J, Feist M, Behrendt-Wippermann M, von Thaden A et al. 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_metamizole v_metamizole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl | CL | 0.1 | ml/min/kg |
 | V (derived from CL·t½/ln2) | V | 5.3746 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metamizole/Metamizole_Fux2022_reference/Metamizole_Fux2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,12 +29,16 @@ Ter Avest M, Bouwmeester RN, Duineveld C, Wijnsma KL, Volokhina EB, van den Heuv
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_eculizumab v_eculizumab vmax_eculizumab theta_q1_category_eculizumab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Clearance (L/day) | CL | 0.163 | L/day | 7.5 | 43.4 (11.4% RSE) |
 | Volume of distribution (L) | V | 6.42 | L | 5.9 | 37.1 (12.5% RSE) |
 | Maximum rate (Vmax) (mg/day) | Vmax | 29.6 | mg/day | 7.0 |  |
 | theta_q1_category | theta_q1_category | 37.9 |  | 18.7 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eculizumab/Eculizumab_Ter2023_reference/Eculizumab_Ter2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -27,11 +27,15 @@ Bastida C, Hernández-Tejero M, Cariqueo M, Aziz F, Fortuna V, Sanz M et al. Tig
 <figure class="pk-models-diagram"><img src="drugs/drug_tigecycline/Tigecycline_Bastida2022_reference/Tigecycline_Bastida2022_reference.svg" alt="Tigecycline_Bastida2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_tigecycline q_tigecycline v_tigecycline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance (CL) | CL | 14.8 | L/h |
 | intercompartmental clearance (Q) | Q | 38.4 | L/h |
 | central and peripheral volumes of distribution (V1 and V2) | V | 63.7 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tigecycline/Tigecycline_Bastida2022_reference/Tigecycline_Bastida2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Romano MJ, Kearns GL, Kaplan SL, Jacobs RF, Killian A, Bradley JS et al. Single-
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nebacumab vss_nebacumab t1_2z_nebacumab ct_nebacumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 6.1 | L/h |
 | apparent volume of distribution at steady state | Vss | 0.11 | L/kg |
 | Elimination half-life | t1/2z | 14.5 | hours |
 | plasma concentration after infusion | Ct | 30.7 | mg/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nebacumab/Nebacumab_Romano1993_reference/Nebacumab_Romano1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

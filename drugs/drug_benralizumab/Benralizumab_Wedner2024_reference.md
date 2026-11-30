@@ -29,11 +29,15 @@ Wedner HJ, Fujisawa T, Guilbert TW, Ikeda M, Mehta V, Tam JS et al. Benralizumab
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_benralizumab cl_benralizumab t1_2z_benralizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 1901.2 | ng/mL |
 | Clearance | CL | 0.257 | L/h |
 | t1/2 | t1/2z | 14.5 | days |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_benralizumab/Benralizumab_Wedner2024_reference/Benralizumab_Wedner2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

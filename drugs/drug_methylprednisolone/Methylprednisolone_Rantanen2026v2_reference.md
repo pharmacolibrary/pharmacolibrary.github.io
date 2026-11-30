@@ -31,6 +31,8 @@ Rantanen M, Keski-Nisula J, Olkkola KT, Neuvonen PJ, Pesonen E, Suominen P et al
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_methylprednisolone v1_methylprednisolone v2_methylprednisolone q_methylprednisolone kabs_methylprednisolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Elimination clearance (CL) | CL | 41 | CL |
@@ -38,6 +40,8 @@ Rantanen M, Keski-Nisula J, Olkkola KT, Neuvonen PJ, Pesonen E, Suominen P et al
 | Peripheral V d : | V2 | -0.21 | L |
 | Q | Q | 2590.0 | L/h |
 | fixed absorption rate constant (Ka) | kabs | 0.35 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methylprednisolone/Methylprednisolone_Rantanen2026v2_reference/Methylprednisolone_Rantanen2026v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

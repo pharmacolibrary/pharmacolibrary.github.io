@@ -33,11 +33,15 @@ Agyeman AA, Buggiotti L, Brown LK, Guerra-Assuncao JA, Kembou-Ringert JE, Mak WY
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_favipiravir cl_f_favipiravir v_f_favipiravir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k a | kabs | 1.5 | h À1 |
 | CL/F | CL/F | 1.73 | L/h |
 | V/F | V/F | 22.1 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_favipiravir/Favipiravir_Agyeman2026_reference/Favipiravir_Agyeman2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Béranger A, Oualha M, Urien S, Genuini M, Renolleau S, Aboura R et al. Populati
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cefotaxime cl_desacetylcefotaxime v_cefotaxime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | cefotaxime clearance | CL | 0.97 | L·h-1 |
 | desacetylcefotaxime clearance | CL | 3.2 | L·h-1 |
 | volume of distribution | V | 0.3 | L·kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefotaxime/Cefotaxime_Branger2018_reference/Cefotaxime_Branger2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

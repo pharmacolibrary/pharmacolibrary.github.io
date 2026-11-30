@@ -31,6 +31,8 @@ Ng CM, Dombrowsky E, Lin H, Erlich ME, Moody DE, Barrett JS et al. Population Ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_buprenorphine v2_buprenorphine q_buprenorphine v3_buprenorphine km_buprenorphine equation_variable_buprenorphine v_buprenorphine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | θCL (L/hr) | CL | 157 | L/hr | 0.446 (None% RSE) |
@@ -40,6 +42,8 @@ Ng CM, Dombrowsky E, Lin H, Erlich ME, Moody DE, Barrett JS et al. Population Ph
 | KM (days) | Km | 0.214 | days |  |
 | BASE | equation variable | 0.0258 |  |  |
 | mean volume of distribution | V | 2.8 | L/kg |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_buprenorphine/Buprenorphine_Ng2015_1000_bootstrap_replicates/Buprenorphine_Ng2015_1000_bootstrap_replicates_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

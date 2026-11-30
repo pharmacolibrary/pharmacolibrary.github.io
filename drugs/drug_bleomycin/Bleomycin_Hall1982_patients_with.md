@@ -30,10 +30,14 @@ StephenWHall Department of Medicine Reno School of Medicine Reno Veterans Admini
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_bleomycin v_bleomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 63.8 |  |
 | VD | V | 20.5 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bleomycin/Bleomycin_Hall1982_patients_with/Bleomycin_Hall1982_patients_with_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

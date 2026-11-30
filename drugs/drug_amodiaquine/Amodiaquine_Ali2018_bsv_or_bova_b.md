@@ -33,9 +33,13 @@ Ali AM, Penny MA, Smith TA, Workman L, Sasi P, Adjei GO et al. Population Pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_desethylamodiaquine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance reached at least 95% of the adult values at approximately | CLm/F | 21 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amodiaquine/Amodiaquine_Ali2018_bsv_or_bova_b/Amodiaquine_Ali2018_bsv_or_bova_b_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

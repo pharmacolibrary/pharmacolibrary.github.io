@@ -33,6 +33,8 @@ Moola KS, Challa BSR, Bannoth CK. Quantification of tolvaptan in rabbit plasma b
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_tolvaptan cmax_tolvaptan auc_tolvaptan kel_tolvaptan tmax_tolvaptan t1_2z_tolvaptan ct_tolvaptan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0−t (ng h/mL) | AUCt | 2819.70 | ng h/mL |
@@ -42,6 +44,8 @@ Moola KS, Challa BSR, Bannoth CK. Quantification of tolvaptan in rabbit plasma b
 | Tmax (h) | tmax | 3.33 | h |
 | t1/2 | t1/2z | 8.86 | h |
 | ct | Ct | 4.009 | ng/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolvaptan/Tolvaptan_Moola2015_reference/Tolvaptan_Moola2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

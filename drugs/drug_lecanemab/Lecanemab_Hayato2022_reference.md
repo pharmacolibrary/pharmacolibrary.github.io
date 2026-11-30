@@ -31,6 +31,8 @@ Hayato S, Takenaka O, Sreerama Reddy SH, Landry I, Reyderman L, Koyama A et al. 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_lecanemab v1_lecanemab q_lecanemab v2_lecanemab cl_ratio_lecanemab theta_q87_category_lecanemab theta_q319_weight_power_lecanemab theta_q319_albumin_power_lecanemab theta_cl_ratio_ada_power_lecanemab theta_q319_weight_power_lecanemab_2 theta_v2_race_power_lecanemab"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 0.0181 | L/h | 38.9 (None% RSE) |
@@ -44,6 +46,8 @@ Hayato S, Takenaka O, Sreerama Reddy SH, Landry I, Reyderman L, Koyama A et al. 
 | theta_cl_ratio_ada_power | theta_cl_ratio_ada_power | 1.09 |  |  |
 | theta_q319_weight_power | theta_q319_weight_power | 0.606 |  |  |
 | theta_v2_race_power | theta_v2_race_power | 0.455 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lecanemab/Lecanemab_Hayato2022_reference/Lecanemab_Hayato2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

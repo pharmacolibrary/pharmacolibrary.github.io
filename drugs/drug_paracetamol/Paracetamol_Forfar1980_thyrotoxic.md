@@ -29,6 +29,8 @@ Forfar JC, Pottage A, Toft AD, Irvine WJ, Clements JA, Prescott LF. Paracetamol 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_paracetamol tmax_paracetamol kabs_paracetamol kd_paracetamol kel_paracetamol t1_2z_paracetamol cl_paracetamol v_paracetamol v1_paracetamol v2_paracetamol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Max.Concentration ug.ml⁻¹) | Cmax | 28.3 |  |
@@ -41,6 +43,8 @@ Forfar JC, Pottage A, Toft AD, Irvine WJ, Clements JA, Prescott LF. Paracetamol 
 | Total VD (l.g⁻¹) | V | 0.94 | l.g⁻¹ |
 | VC (l.g⁻¹) | V1 | 0.50 | l.g⁻¹ |
 | VP (l.g⁻¹) | V2 | 0.45 | l.g⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paracetamol/Paracetamol_Forfar1980_thyrotoxic/Paracetamol_Forfar1980_thyrotoxic_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

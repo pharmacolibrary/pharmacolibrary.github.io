@@ -31,6 +31,8 @@ el-Yazigi A, Wahab FA. Pharmacokinetics of azathioprine after repeated oral and 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_azathioprine kel_azathioprine k12_azathioprine k21_azathioprine auc_azathioprine auc_azathioprine_2 clr_azathioprine v_azathioprine v1_azathioprine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | α | λ1 | 15.3 | 1/h |
@@ -42,6 +44,8 @@ el-Yazigi A, Wahab FA. Pharmacokinetics of azathioprine after repeated oral and 
 | TBC (L/hr·kg) | CLR | 8.12 | L/hr·kg |
 | Vb (L/kg) | V | 7.89 | L/kg |
 | Vc (L/kg) | V1 | 1.05 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azathioprine/Azathioprine_elYazigi1993_reference/Azathioprine_elYazigi1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

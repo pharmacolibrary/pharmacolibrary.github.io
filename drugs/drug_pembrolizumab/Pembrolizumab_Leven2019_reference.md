@@ -28,11 +28,15 @@ Leven C, Padelli M, Carré JL, Bellissant E, Misery L. Immune Checkpoint Inhibit
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pembrolizumab v1_pembrolizumab v2_pembrolizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 0.36 | L/day |
 | central compartment volumes (Vc) | V1 | 3.11 | L |
 | Peripheral (Vp) | V2 | 4.15 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pembrolizumab/Pembrolizumab_Leven2019_reference/Pembrolizumab_Leven2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

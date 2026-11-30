@@ -29,10 +29,14 @@ Jeon I, Oh J, Kwon YK, Yoon SH, Cho JY, Jang IJ et al. Comparison of Pharmacokin
 <figure class="pk-models-diagram"><img src="drugs/drug_darbepoetin_alfa/DarbepoetinAlfa_Jeon2021_reference/DarbepoetinAlfa_Jeon2021_reference.svg" alt="DarbepoetinAlfa_Jeon2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_darbepoetin_alfa v_darbepoetin_alfa"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 0.15 | L/h |
 | Vz (L) | V | 16.23 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_darbepoetin_alfa/DarbepoetinAlfa_Jeon2021_reference/DarbepoetinAlfa_Jeon2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

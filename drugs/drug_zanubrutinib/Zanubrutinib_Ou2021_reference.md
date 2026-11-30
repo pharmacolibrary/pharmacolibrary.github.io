@@ -33,6 +33,8 @@ Ou YC, Liu L, Tariq B, Wang K, Jindal A, Tang Z et al. Population Pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_zanubrutinib v1_f_zanubrutinib q_f_zanubrutinib v2_f_zanubrutinib kabs_zanubrutinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 170 | L/hour |
@@ -40,6 +42,8 @@ Ou YC, Liu L, Tariq B, Wang K, Jindal A, Tang Z et al. Population Pharmacokineti
 | Q/F | Q/F | 26.5 | L/hour |
 | V p /F | V2/F | 345 | L |
 | absorption rate constant | kabs | 0.526 | hour -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zanubrutinib/Zanubrutinib_Ou2021_reference/Zanubrutinib_Ou2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

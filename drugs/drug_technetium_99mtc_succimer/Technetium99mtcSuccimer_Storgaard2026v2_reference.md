@@ -31,12 +31,16 @@ Storgaard IK, Nielsen RL, Houlind MB, Bornæs O, Christensen LWS, Andersen AL et
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_technetium_99mtc_succimer v_f_technetium_99mtc_succimer v2_technetium_99mtc_succimer q_f_technetium_99mtc_succimer"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLO/F Apparent clearance of THC through other pathways | CL/F | 162.0 | L h−1 |
 | V/F Apparent distribution volume for THC | V/F | 1669.0 | L |
 | V2MET/F Apparent distribution volume of the peripheral THC‐OH compartment | V2 | 539.0 | L |
 | QMET/F Intercompartmental clearance for THC‐OH | Q/F | 183.0 | L h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_technetium_99mtc_succimer/Technetium99mtcSuccimer_Storgaard2026v2_reference/Technetium99mtcSuccimer_Storgaard2026v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

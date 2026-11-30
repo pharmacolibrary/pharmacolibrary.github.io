@@ -30,6 +30,8 @@ Zhao Y, Hu Z, Bathena SP, Keidel S, Miller-Moslin K, Statkevich P et al. Model-I
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmin_relatlimab cmax_relatlimab cavg_relatlimab cl_relatlimab v1_relatlimab v2_relatlimab vss_relatlimab vmax_relatlimab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Cmin1 | Cmin | 5.4 | μg/mL | 55.7 |
@@ -40,6 +42,8 @@ Zhao Y, Hu Z, Bathena SP, Keidel S, Miller-Moslin K, Statkevich P et al. Model-I
 | V P (L) | V2 | 2.84 | L | 28.3 |
 | V SS (L) | Vss | 6.58 | L | 19.9 |
 | V MAX (μg/h) | Vmax | 81.5 | μg/h | 42.9 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_relatlimab/Relatlimab_Zhao2024_prior_io_melanoma_geo_mean_cv/Relatlimab_Zhao2024_prior_io_melanoma_geo_mean_cv_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

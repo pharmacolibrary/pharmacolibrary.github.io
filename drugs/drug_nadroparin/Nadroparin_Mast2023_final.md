@@ -33,6 +33,8 @@ Mast L, Peeters MYM, Söhne M, Hackeng CM, Knibbe CAJ, van den Broek MPH. The ef
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_nadroparin v_f_nadroparin q_f_nadroparin ktr_nadroparin theta_q319_weight_power_nadroparin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F = CL/Fpop \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\times \left(\frac{\mathrm{TBW}}{70}\right)\times \left(\frac{\mathrm{CKD}-\mathrm{EPI}}{90}\right)$$\end{document}×TBW70×CKD-EPI90 p | CL/F | 21.0 | L/h | 4.3 |
@@ -40,6 +42,8 @@ Mast L, Peeters MYM, Söhne M, Hackeng CM, Knibbe CAJ, van den Broek MPH. The ef
 | Q/F (mL/min) | Q/F | 157 | mL/min | 7.8 |
 | Ka = Ktr (min−1) | ktr | 0.0157 | min−1 | 6.3 |
 | theta_q319_weight_power | theta_q319_weight_power | 0.46 |  | 1.8 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nadroparin/Nadroparin_Mast2023_final/Nadroparin_Mast2023_final_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

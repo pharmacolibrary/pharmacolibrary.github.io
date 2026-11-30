@@ -35,6 +35,8 @@ Roberts DM, Liu X, Parker SL, Burke A, Peek J, Carland JE et al. Population Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_gs_441524 v_gs_441524 clm_f_gs_441524 vm_f_gs_441524 age_effect_on_v_gs_441524 theta_cl_egfr_gs_441524"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/h) | CL | 105 | L/h | 17.8 | 53.1 (29.5% RSE) |
@@ -43,6 +45,8 @@ Roberts DM, Liu X, Parker SL, Burke A, Peek J, Carland JE et al. Population Phar
 | V/fm (L) | Vm/F | 429 | L | 11.4 | 46.0 (22.1% RSE) |
 | age_effect_on_v | age_effect_on_v | -1.15 |  | 33.7 |  |
 | theta_cl_egfr | theta_cl_egfr | 1.12 |  | 0.02 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_remdesivir/Remdesivir_Roberts2025_reference/Remdesivir_Roberts2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

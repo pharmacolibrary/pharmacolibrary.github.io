@@ -33,6 +33,8 @@ Rahal A, Kumar A, Ahmad AH, Malik JK. Pharmacokinetics of diclofenac and its int
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="c0_diclofenac kabs_diclofenac kel_diclofenac t1_2_diclofenac t1_2_diclofenac_2 auc_diclofenac aumc_diclofenac mrt_diclofenac v_f_diclofenac v1_diclofenac v2_diclofenac vss_diclofenac clb_diclofenac"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A | C0 | 9.68 | µg mL-1 |
@@ -48,6 +50,8 @@ Rahal A, Kumar A, Ahmad AH, Malik JK. Pharmacokinetics of diclofenac and its int
 | Vp | V2 | 0.06 | L kg-1 |
 | Vdss | Vss | 0.06 | L kg-1 |
 | CLβ | CLb | 0.10 | L kg-1 h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diclofenac/Diclofenac_Rahal2008_i_v_diclofenac/Diclofenac_Rahal2008_i_v_diclofenac_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

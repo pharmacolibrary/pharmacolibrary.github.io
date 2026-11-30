@@ -33,6 +33,8 @@ Chan P, Liu SN, Gosselin N, Sauve Z, Marchand M, Lin A et al. Population Pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_atezolizumab v1_atezolizumab v2_atezolizumab q_atezolizumab kabs_atezolizumab fab_atezolizumab theta_q61_sex_atezolizumab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L/d) | CL | 0.200 | L/d |  |
@@ -42,6 +44,8 @@ Chan P, Liu SN, Gosselin N, Sauve Z, Marchand M, Lin A et al. Population Pharmac
 | KA (1/d) | kabs | 0.304 | 1/d | 3.0 |
 | F1 | Fab | 0.718 |  | 1.8 |
 | theta_q61_sex | theta_q61_sex | -0.129 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atezolizumab/Atezolizumab_Chan2025_reference/Atezolizumab_Chan2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

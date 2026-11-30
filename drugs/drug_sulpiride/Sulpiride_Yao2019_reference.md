@@ -33,6 +33,8 @@ Yao QY, Li J, Chen R, Yao Y, Xue JS, Chen WJ et al. Preclinical PK/PD model for 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_sulpiride kabs_sulpiride fab_sulpiride v1_sulpiride v2_f_sulpiride cl_f_sulpiride q_f_sulpiride tlag_sulpiride"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | λ0 (h−1)a | λ1 | 0.0065 | h−1 | 8.9 | 0 (None% RSE) |
@@ -43,6 +45,8 @@ Yao QY, Li J, Chen R, Yao Y, Xue JS, Chen WJ et al. Preclinical PK/PD model for 
 | CLsul/F (L·kg−1·h−1) | CL/F | 12.1 | L·kg−1·h−1 | 1.5 | 0 (None% RSE) |
 | Qsul/F (L·kg−1·h−1) | Q/F | 29.4 | L·kg−1·h−1 | 3.6 | 0 (None% RSE) |
 | Tlag (h) | tlag | 1.50 | h |  | 0 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulpiride/Sulpiride_Yao2019_reference/Sulpiride_Yao2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

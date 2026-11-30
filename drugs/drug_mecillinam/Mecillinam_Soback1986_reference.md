@@ -33,6 +33,8 @@ Soback S, Bor A, Paz R, Ziv G. Clinical pharmacology of mecillinam in calves. Jo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_mecillinam t1_2_mecillinam_2 v_mecillinam t1_2z_mecillinam cl_mecillinam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 alpha | t1/2α | 11.7 | min |
@@ -40,6 +42,8 @@ Soback S, Bor A, Paz R, Ziv G. Clinical pharmacology of mecillinam in calves. Jo
 | Vd (area) | V | 0.568 | l/kg |
 | t1/2 | t1/2z | 65 | min |
 | CL (mL/min/kg) | CL | 3.45 | mL/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mecillinam/Mecillinam_Soback1986_reference/Mecillinam_Soback1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

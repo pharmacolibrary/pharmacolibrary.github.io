@@ -31,6 +31,8 @@ Beermann B, Groschinsky-Grind M. Pharmacokinetics of hydrochlorothiazide in man.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ae_hydrochlorothiazide fe_hydrochlorothiazide cl_hydrochlorothiazide kabs_hydrochlorothiazide tlag_hydrochlorothiazide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Urinary recovery of hct (mg) at 48 h - 12.5 mg | Ae | 68 | mg |
@@ -38,6 +40,8 @@ Beermann B, Groschinsky-Grind M. Pharmacokinetics of hydrochlorothiazide in man.
 | mean plasma clearance | CL | 10.6 | ml/kg/h |
 | Ka (1/h) | kabs | 0.35 | 1/h |
 | mean absorption lag time | tlag | 4.0 | minutes |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Beermann1977_per_cent_of_given_dose_mean/Hydrochlorothiazide_Beermann1977_per_cent_of_given_dose_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

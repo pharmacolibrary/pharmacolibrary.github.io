@@ -31,6 +31,8 @@ Zhao W, Leroux S, Biran V, Jacqz-Aigrain E. Developmental pharmacogenetics of CY
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_omeprazole fab_omeprazole v1_f_omeprazole v1_f_5_hydroxy_omeprazole v1_f_omeprazole_sulfone fcyp2c19_em_um_omeprazole fcyp2c19_im_omeprazole fcyp2c19_pm_omeprazole equation_variable_omeprazole clfm_omeprazole_sulfone cl_f_5_hydroxy_omeprazole cl_f_omeprazole_sulfone"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Ka = 01× FABCB1 | kabs | 0.0509 | h-1 | 29.4 | 130.0 (None% RSE) |
@@ -45,6 +47,8 @@ Zhao W, Leroux S, Biran V, Jacqz-Aigrain E. Developmental pharmacogenetics of CY
 | CLOMZ-M2 (l h-1) | CLfm | 0.142 | l h-1 | 8.4 |  |
 | CLM1/F (l h-1) | CL/F | 0.863 | l h-1 | 18.4 |  |
 | CLM2/F (l h-1) | CL/F | 0.135 | l h-1 | 27.3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omeprazole/Omeprazole_Zhao2018_reference/Omeprazole_Zhao2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

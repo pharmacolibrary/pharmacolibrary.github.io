@@ -31,6 +31,8 @@ Standing JF, Howard RF, Johnson A, Savage I, Wong IC. Population pharmacokinetic
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mtt_diclofenac fab_diclofenac t1_2z_diclofenac v2_f_diclofenac cl_f_diclofenac v_f_diclofenac kabs_diclofenac tlag_diclofenac"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | MTT1 (h) | MTT | 0.68 | h | 11.8 | 82 (149% RSE) |
@@ -41,6 +43,8 @@ Standing JF, Howard RF, Johnson A, Savage I, Wong IC. Population pharmacokinetic
 | V d /f | V/F | 40.7 | L |  |  |
 | k a (h À1 ) | kabs | 0.94 | h À1 |  |  |
 | Lag time 1 | tlag | 0.0 | h |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diclofenac/Diclofenac_Standing2008_reference/Diclofenac_Standing2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

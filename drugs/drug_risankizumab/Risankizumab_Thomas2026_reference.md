@@ -31,10 +31,14 @@ Thomas CM, Wei JR, Baudry D, Arkir Z, Coker B, Dasandi T et al. Pharmacokinetic-
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_risankizumab v_f_risankizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/day) | CL/F | 0.341 | L/day |
 | PK parameters CL/F and V/F were 0.34 mg/L and 12.9 L | V/F | 12.9 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_risankizumab/Risankizumab_Thomas2026_reference/Risankizumab_Thomas2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

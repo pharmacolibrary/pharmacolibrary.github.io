@@ -33,6 +33,8 @@ Wright DF, Doogue MP, Barclay ML, Chapman PT, Cross NB, Irvine JH et al. A popul
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_oxypurinol cl_hd_oxypurinol vnorm_oxypurinol kabs_oxypurinol rfp_oxypurinol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θCL (L/h/70 kg FFM/CLcr 6 L/h) | CL | 1.20 | L/h | 7.5 |
@@ -40,6 +42,8 @@ Wright DF, Doogue MP, Barclay ML, Chapman PT, Cross NB, Irvine JH et al. A popul
 | θV (L/70 kg TBW) | Vnorm | 48.7 | L | 5.7 |
 | θKa (h−1) | kabs | 0.941 | h−1 |  |
 | θRFP | θRFP | 0.54 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_allopurinol/Allopurinol_Wright2017_reference/Allopurinol_Wright2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

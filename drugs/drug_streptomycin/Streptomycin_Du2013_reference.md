@@ -30,6 +30,8 @@ Du B, Li H, Jin J, Wang T, Li Y, Shen G et al. Chemiluminescence determination o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_streptomycin t1_2_streptomycin_2 cl_f_streptomycin auc_streptomycin mrt_streptomycin tmax_streptomycin cmax_streptomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T1/2α | t1/2α | 18.83 | min |
@@ -39,6 +41,8 @@ Du B, Li H, Jin J, Wang T, Li Y, Shen G et al. Chemiluminescence determination o
 | MRT | MRT | 92.29 | min |
 | Tmax | tmax | 21.63 | min |
 | Cmax | Cmax | 375.61 | μgmL(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_streptomycin/Streptomycin_Du2013_reference/Streptomycin_Du2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

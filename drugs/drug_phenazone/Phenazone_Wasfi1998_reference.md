@@ -30,6 +30,8 @@ Wasfi IA, Zorob OM, Boni NS, Hadi AA, Agha BA, Elghazali M. The activity of mixe
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_antipyrine v_f_antipyrine vss_antipyrine v1_antipyrine clb_antipyrine auc_antipyrine kabs_antipyrine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-lives | t1/2z | 3.25 | hr |
@@ -39,6 +41,8 @@ Wasfi IA, Zorob OM, Boni NS, Hadi AA, Agha BA, Elghazali M. The activity of mixe
 | total body clearances | CLb | 0.148 | l/kg/hr |
 | areas under the curves to infinity | AUC∞ | 171.0 | micrograms.ml.hr |
 | ka | kabs | 5.54 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_phenazone/Phenazone_Wasfi1998_reference/Phenazone_Wasfi1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

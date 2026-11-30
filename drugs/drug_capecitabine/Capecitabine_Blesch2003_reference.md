@@ -31,6 +31,8 @@ Blesch KS, Gieschke R, Tsukamoto Y, Reigner BG, Burger HU, Steimer JL. Clinical 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_capecitabine tlag_capecitabine v_5_dfur cl_5_dfur v_5_fu cl_5_fu v_fbal cl_fbal clr_fbal"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | KA | kabs | 1.09 |  | 0.0788 |
@@ -42,6 +44,8 @@ Blesch KS, Gieschke R, Tsukamoto Y, Reigner BG, Burger HU, Steimer JL. Clinical 
 | V3 | V | 73.6 |  | 0.0213 |
 | CL3 | CL | 27.5 |  | 0.0276 |
 | CLRCL3 | CLR | 0.615 |  | 0.0769 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_capecitabine/Capecitabine_Blesch2003_reference/Capecitabine_Blesch2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Rubin P, Yee YG, Anderson M, Blaschke T. Prazosin first-pass metabolism and hepa
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_prazosin t1_2_prazosin t1_2z_prazosin vss_prazosin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability of prazosin | Fab | 0.38 |  |
 | fast half-life | t1/2α | 3.9 | min |
 | slow half-life | t1/2z | 153 | min |
 | volume of distribution at steady state | Vss | 48.6 | liters |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_prazosin/Prazosin_Rubin1979_reference/Prazosin_Rubin1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

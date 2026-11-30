@@ -30,12 +30,16 @@ Wu F, Zhou J, Zheng X, Masilamani M, Cheng Y, Caia A et al. Population Cellular 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_idecabtagene_vicleucel tmax_idecabtagene_vicleucel vmax_idecabtagene_vicleucel kmp_idecabtagene_vicleucel"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Tlagpop (day) | tlag | 1.94 | day | 0.0866 (None% RSE) |
 | Tmaxpop (day) | tmax | 8.65 | day | 0.255 (None% RSE) |
 | Vmaxpop (× 103 copies/μg/day) | Vmax | 86.5 |  | 0.298 (None% RSE) |
 | Kmpop (× 103 copies/μg) | kmp | 67.7 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_idecabtagene_vicleucel/IdecabtageneVicleucel_Wu2025_value/IdecabtageneVicleucel_Wu2025_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Papathanasiou T, Kaullen J, Polireddy K, Chen X, Ho YL, Taylor A et al. Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_cys_mcmmaf kfm_cys_mcmmaf kel_cys_mcmmaf equation_variable_cys_mcmmaf theta_q319_weight_cys_mcmmaf theta_v1_albumin_cys_mcmmaf theta_v1_weight_cys_mcmmaf theta_v1_race_cys_mcmmaf theta_v1_race_cys_mcmmaf_2 theta_v1_bmi_cys_mcmmaf clmmaf_cys_mcmmaf"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | cys-mcMMAF Vc (L) | V | 12.3 | L |
@@ -46,6 +48,8 @@ Papathanasiou T, Kaullen J, Polireddy K, Chen X, Ho YL, Taylor A et al. Populati
 | theta_v1_race | theta_v1_race | 0.746 |  |
 | theta_v1_bmi | theta_v1_bmi | 23.8 |  |
 | CLMMAF | CLMMAF | 642 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Papathanasiou2025_final_cys_mcmmaf_final/BelantamabMafodotin_Papathanasiou2025_final_cys_mcmmaf_final_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

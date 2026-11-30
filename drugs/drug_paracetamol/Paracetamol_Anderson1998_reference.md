@@ -33,6 +33,8 @@ Anderson BJ, Holford NH, Woollard GA, Chan PL. Paracetamol plasma and cerebrospi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_paracetamol cl_paracetamol v_paracetamol cl_ratio_paracetamol t1_2z_paracetamol equation_variable_paracetamol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka (h -1 ) | kabs | 0.77 | h -1 |
@@ -41,6 +43,8 @@ Anderson BJ, Holford NH, Woollard GA, Chan PL. Paracetamol plasma and cerebrospi
 | PC | CL_ratio | 1.21 |  |
 | teq (h) | t1/2z | 0.78 | h |
 | SF CCSF (mmol l-1) | equation variable | 0.99 | mmol l-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paracetamol/Paracetamol_Anderson1998_reference/Paracetamol_Anderson1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

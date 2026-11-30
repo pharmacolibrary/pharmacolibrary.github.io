@@ -32,6 +32,8 @@ Steingoetter A, Menne D, Braren RF. Assessing antiangiogenic therapy response by
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_gd_dtpa_gadopentetic_acid k12_gd_dtpa_gadopentetic_acid k21_gd_dtpa_gadopentetic_acid kcomp_gd_dtpa_gadopentetic_acid equation_variable_gd_dtpa_gadopentetic_acid cl_gd_dtpa_gadopentetic_acid v_gd_dtpa_gadopentetic_acid"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | k C0 = Cl / Vc | kel | 0.013 | 1/s | 4.3 |
@@ -41,6 +43,8 @@ Steingoetter A, Menne D, Braren RF. Assessing antiangiogenic therapy response by
 | k T2T3 | equation variable | 3.7 |  | 4.3 |
 | Cl | CL | 0.04 | ml s−1 |  |
 | V d per catheter | V | 0.5 | mL |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gadopentetic_acid/GadopenteticAcid_Steingoetter2011_reference/GadopenteticAcid_Steingoetter2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

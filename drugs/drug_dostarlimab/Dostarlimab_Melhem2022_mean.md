@@ -33,6 +33,8 @@ Melhem M, Hanze E, Lu S, Alskär O, Visser S, Gandhi Y. Population pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmin_dostarlimab cmax_dostarlimab auc_dostarlimab cl_dostarlimab v_dostarlimab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C min (mg L −1 ) | Cmin | 61.6 | mg L −1 |
@@ -40,6 +42,8 @@ Melhem M, Hanze E, Lu S, Alskär O, Visser S, Gandhi Y. Population pharmacokinet
 | AUC (mg*h L −1 ) | AUC | 83800.0 | mg*h L −1 |
 | CL | CL | 0.179 | L day−1 |
 | volume of distribution (Vss) | V | 5.3 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dostarlimab/Dostarlimab_Melhem2022_mean/Dostarlimab_Melhem2022_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,12 +29,16 @@ Ji X-w, Mak WY, Xue F, Yang W-y, Kuan IH-S, Xiang X-q et al. Population pharmaco
 <figure class="pk-models-diagram"><img src="drugs/drug_escherichia_coli/EscherichiaColi_Ji2025_reference/EscherichiaColi_Ji2025_reference.svg" alt="EscherichiaColi_Ji2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_escherichia_coli v1_escherichia_coli v2_escherichia_coli q_escherichia_coli"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 16.3 | L/h |
 | Vc (L) | V1 | 3.88 | L |
 | VP1 (L) | V2 | 39.0 | L |
 | Q1 (L/h) | Q | 33.9 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_escherichia_coli/EscherichiaColi_Ji2025_reference/EscherichiaColi_Ji2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -27,6 +27,8 @@ Gepts E, Sonck WA, Camu F, Vercruysse A. Pharmacokinetics of intravenously admin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_meptazinol t1_2_meptazinol_2 v_meptazinol vss_meptazinol cl_meptazinol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T1/2 pi | t1/2α | 1.24 | min |
@@ -34,6 +36,8 @@ Gepts E, Sonck WA, Camu F, Vercruysse A. Pharmacokinetics of intravenously admin
 | Vc | V | 0.557 | l kg-1 |
 | Vss | Vss | 2.52 | l kg-1 |
 | ClP | CL | 1547 | ml min-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_meptazinol/Meptazinol_Gepts1987_reference/Meptazinol_Gepts1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

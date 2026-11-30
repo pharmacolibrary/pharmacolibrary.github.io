@@ -31,6 +31,8 @@ Höffken G, Lode H, Prinzing C, Borner K, Koeppe P. Pharmacokinetics of ciproflo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_ciprofloxacin t1_2_ciprofloxacin t1_2_ciprofloxacin_2 t1_2_ciprofloxacin_3 auc_ciprofloxacin cl_ciprofloxacin clr_ciprofloxacin kabs_ciprofloxacin tlag_ciprofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Varea (liters/ 100 kg) | V | 210 | liters/ 100 kg |
@@ -42,6 +44,8 @@ Höffken G, Lode H, Prinzing C, Borner K, Koeppe P. Pharmacokinetics of ciproflo
 | CLR (ml/min per 1.73 m2) | CLR | 335 | mL/min/1.73 m² |
 | Ka (h−1) | kabs | 1.0 | h−1 |
 | t LAG | tlag | 0.33 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Hffken1985_100_mg_i_v/Ciprofloxacin_Hffken1985_100_mg_i_v_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

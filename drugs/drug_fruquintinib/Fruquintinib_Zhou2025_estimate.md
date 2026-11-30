@@ -33,6 +33,8 @@ Zhou X, Yang X, Grinshpun B, Taylor A, Strong L, Dasari A et al. Population Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_fruquintinib v_f_fruquintinib kabs_fruquintinib tlag_fruquintinib cl_f_m11 v1_f_m11 equation_variable_fruquintinib theta_q319_body_weight_power_fruquintinib theta_q319_body_weight_power_m11 theta_q319_body_weight_power_fruquintinib_2 theta_q319_body_weight_power_m11_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 0.808 | L/h |
@@ -46,6 +48,8 @@ Zhou X, Yang X, Grinshpun B, Taylor A, Strong L, Dasari A et al. Population Phar
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 1.06 |  |
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 0.924 |  |
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 1.28 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fruquintinib/Fruquintinib_Zhou2025_estimate/Fruquintinib_Zhou2025_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

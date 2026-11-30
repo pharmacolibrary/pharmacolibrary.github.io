@@ -31,6 +31,8 @@ Eshelman FN, Spyker DA. Pharmacokinetics of amoxicillin and ampicillin: crossove
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_amoxicillin tlag_amoxicillin cmax_amoxicillin auc_amoxicillin cl_amoxicillin v_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Absorption / Ka | kabs | 0.76 | 1/h |
@@ -39,6 +41,8 @@ Eshelman FN, Spyker DA. Pharmacokinetics of amoxicillin and ampicillin: crossove
 | AUC / Amax | AUC | 30.0 | h*ug/ml |
 | CL | CL | 11.8 | L/h |
 | Vd | V | 29.4 | L/70kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Eshelman1978_non_fasting/Amoxicillin_Eshelman1978_non_fasting_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

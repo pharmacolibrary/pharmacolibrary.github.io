@@ -31,6 +31,8 @@ Yang H, Huang Z, Chen Y, Zhu Y, Cao G, Wang J et al. Pharmacokinetics, Safety an
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_omadacycline v2_omadacycline cl_omadacycline q_omadacycline t1_2ka_omadacycline tlag_omadacycline auc_omadacycline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V 1 (L) | V1 | 110 | L |
@@ -40,6 +42,8 @@ Yang H, Huang Z, Chen Y, Zhu Y, Cao G, Wang J et al. Pharmacokinetics, Safety an
 | k a1 (h −1 ) | t1/2ka | 0.967 | h −1 |
 | T lag (h) | tlag | 0.678 | h |
 | AUC0-inf | AUC∞ | 5.70 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omadacycline/Omadacycline_Yang2022_oral_administration_a/Omadacycline_Yang2022_oral_administration_a_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -28,11 +28,15 @@ Mikamo H, Kawazoe K, Sato Y, Ito K, Tamaya T. Pharmacokinetics of miconazole in 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_miconazole t1_2z_miconazole auc_miconazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 6.26 | mg/l |
 | t1/2 | t1/2z | 8.86 | h |
 | AUC | AUC | 19.13 | mg/h per l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_miconazole/Miconazole_Mikamo1997_reference/Miconazole_Mikamo1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

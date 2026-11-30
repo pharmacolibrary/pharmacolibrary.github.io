@@ -31,10 +31,14 @@ Trischler J, Bottoli I, Janocha R, Heusser C, Jaumont X, Lowe P et al. Ligelizum
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_terbutaline v_f_terbutaline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance of ligelizumab (CL/F) | CL/F | 0.903 | L day−1 |
 | apparent volume of distribution (V/F) | V/F | 21.7 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_terbutaline/Terbutaline_Trischler2021_reference/Terbutaline_Trischler2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

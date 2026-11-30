@@ -31,6 +31,8 @@ Maharaj AR, Wu H, Zimmerman KO, Speicher DG, Sullivan JE, Watt K et al. Dosing o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnorm_fentanyl v_fentanyl vnorm_fentanyl kabs_fentanyl tlag_fentanyl"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL70kg [L/h] | CLnorm | 32.5 | L/h | 15 |
@@ -38,6 +40,8 @@ Maharaj AR, Wu H, Zimmerman KO, Speicher DG, Sullivan JE, Watt K et al. Dosing o
 | V270kg [L/70 kg] | Vnorm | 417 | L/70 kg | 23 |
 | Pt Number 1 keo Three Doses | kabs | 0.27 | minute -1 |  |
 | t1pp ranged from | tlag | 15.0 | min |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fentanyl/Fentanyl_Maharaj2020_reference/Fentanyl_Maharaj2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Chirehwa MT, Court R, de Kock M, Wiesner L, de Vries N, Harding J et al. Populat
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnr_cycloserine clr_cycloserine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | nonrenal | CLNR | 0.35 | liters/h |
 | renal | CLR | 0.43 | liters/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_terizidone/Terizidone_Chirehwa2020_reference/Terizidone_Chirehwa2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

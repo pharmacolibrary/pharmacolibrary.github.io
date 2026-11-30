@@ -31,11 +31,15 @@ Bailey RS, Sheldon JD, Allender MC, Papich MG, Chinnadurai SK. Pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_tramadol v_tramadol kabs_tramadol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Elimination half-life | t1/2z | 3.95 | hr |
 | distribution volume | V | 0.6 | l.kg-1 |
 | kₐ | kabs | 0.65 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tramadol/Tramadol_Bailey2019_reference/Tramadol_Bailey2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

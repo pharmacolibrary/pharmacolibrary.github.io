@@ -27,11 +27,15 @@ Panhard X, Legrand M, Taburet AM, Diquet B, Goujard C, Mentré F. Population pha
 <figure class="pk-models-diagram"><img src="drugs/drug_stavudine/Stavudine_Panhard2007_reference/Stavudine_Panhard2007_reference.svg" alt="Stavudine_Panhard2007_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v_f_stavudine cl_f_stavudine kabs_stavudine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | oral volume of distribution (V/F) 145 l (52%) | V/F | 145 | l |
 | oral clearance (Cl/F) 32 l/h | CL/F | 32 | l/h |
 | ka | kabs | 0.46 | h(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_stavudine/Stavudine_Panhard2007_reference/Stavudine_Panhard2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Abadia AR, Aramayona JJ, Muñoz MJ, Pla Delfina JM, Bregante MA. Ciprofloxacin p
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_dose_ciprofloxacin cl_ciprofloxacin v_ciprofloxacin kabs_ciprofloxacin tlag_ciprofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC&x/D | AUC/dose | 85.28 | mg/kg |
@@ -40,6 +42,8 @@ Abadia AR, Aramayona JJ, Muñoz MJ, Pla Delfina JM, Bregante MA. Ciprofloxacin p
 | total volume of distribution (V1 + V2) | V | 117.2 | L |
 | Ka (h−1) | kabs | 1.0 | h−1 |
 | t LAG | tlag | 0.33 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Abadia1995_reference/Ciprofloxacin_Abadia1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

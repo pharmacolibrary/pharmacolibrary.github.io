@@ -28,6 +28,8 @@ Jansen JA, Andersen J, Schou JS. Boric acid single dose pharmacokinetics after i
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fe_boric_acid cl_boric_acid t1_2_boric_acid v1_boric_acid v2_boric_acid v3_boric_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The 120 h urinary excretion | fe | 98.7 | % of dose |
@@ -36,6 +38,8 @@ Jansen JA, Andersen J, Schou JS. Boric acid single dose pharmacokinetics after i
 | V1 | V1 | 0.251 | l/kg |
 | V2 | V2 | 0.456 | l/kg |
 | V3 | V3 | 0.34 | l/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_boric_acid/BoricAcid_Jansen1984_reference/BoricAcid_Jansen1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

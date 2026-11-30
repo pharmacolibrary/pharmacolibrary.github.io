@@ -31,12 +31,16 @@ Bins S, Huitema ADR, Laven P, Bouazzaoui SE, Yu H, van Erp N et al. Impact of CY
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pazopanib v_pazopanib kabs_pazopanib tlag_pazopanib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance for variant carriers | CL | 0.18 | L/h |
 | volume of distribution in the current analysis | V | 5.05 | L |
 | k a | kabs | 1.8 | 1/h |
 | Tlag | tlag | 0.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pazopanib/Pazopanib_Bins2019_parameter_estimate_rse/Pazopanib_Bins2019_parameter_estimate_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

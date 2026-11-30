@@ -33,6 +33,8 @@ Brown SA, Jacobson JD, Hartsfield SM. Pharmacokinetics of midazolam administered
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="a1_midazolam c0_midazolam 1_midazolam kel_midazolam auc_midazolam mrt_midazolam v_midazolam clb_midazolam kabs_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A (ng/ml) | A1 | 5560 | ng/ml |
@@ -45,6 +47,8 @@ Brown SA, Jacobson JD, Hartsfield SM. Pharmacokinetics of midazolam administered
 | ClB (ml/min/kg) | CLb | 17.4 | ml/min/kg |
 | ka (h-1) | kabs | 0.52 | h-1 |
 | median onset time | tlag | 1.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Brown1993_i_v_infusion/Midazolam_Brown1993_i_v_infusion_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

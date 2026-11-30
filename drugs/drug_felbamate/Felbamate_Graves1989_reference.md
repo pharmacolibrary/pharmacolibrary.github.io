@@ -28,9 +28,13 @@ Graves NM, Ludden TM, Holmes GB, Fuerst RH, Leppik IE. Pharmacokinetics of felba
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_felbamate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vd (L) | V | 51 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_felbamate/Felbamate_Graves1989_reference/Felbamate_Graves1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

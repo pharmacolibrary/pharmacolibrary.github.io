@@ -29,12 +29,16 @@ van Rij CM, Huitema AD, Swart EL, Greuter HN, Lammertsma AA, van Loenen AC et al
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_11c_flumazenil v_11c_flumazenil q_11c_flumazenil auc_11c_flumazenil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 1530 | mL min(-1) |
 | V(1) | V | 24.8 | mL |
 | Q | Q | 2510 | mL min(-1) |
 | observed AUC | AUC | 296 | MBql(-1) min(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flumazenil/Flumazenil_van2005_reference/Flumazenil_van2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

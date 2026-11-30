@@ -31,6 +31,8 @@ Chen W, Jiang B, Ruan Z, Yang D, Hu Y, Lou H. Population pharmacokinetic analysi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_febuxostat fab_febuxostat tlag_febuxostat cl_f_febuxostat v1_f_febuxostat q_f_febuxostat v2_f_febuxostat t1_2ka_febuxostat v_febuxostat v_f_febuxostat"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | ka1 (h−1) | kabs | 4.02 | h−1 | 11.4 |  |
@@ -43,6 +45,8 @@ Chen W, Jiang B, Ruan Z, Yang D, Hu Y, Lou H. Population pharmacokinetic analysi
 | Food_ka1 | t1/2ka | -2.04 |  | 8 |  |
 | WT_Vc/F | V | 0.58 |  | 27.9 |  |
 | WT_Vp/F | V/F | 1.15 |  | 22.5 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_febuxostat/Febuxostat_Chen2024_reference/Febuxostat_Chen2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -27,12 +27,16 @@ Cohen MN, Christians U, Henthorn T, Vu Tran Z, Moll V, Zuk J et al. Pharmacokine
 <figure class="pk-models-diagram"><img src="drugs/drug_ketorolac/Ketorolac_Cohen2011_reference/Ketorolac_Cohen2011_reference.svg" alt="Ketorolac_Cohen2011_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_ketorolac vss_ketorolac t1_2z_ketorolac v_ketorolac"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 1.49 | mL/min/kg |
 | Vss (volume of distribution at steady state) | Vss | 0.31 | L/kg |
 | half-life | t1/2z | 236 | minutes |
 | fentanyl volume of distribution | V | 4.7 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketorolac/Ketorolac_Cohen2011_reference/Ketorolac_Cohen2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

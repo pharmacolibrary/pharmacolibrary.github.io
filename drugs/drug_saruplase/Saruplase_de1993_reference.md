@@ -27,9 +27,13 @@ de Boer A, Kluft C, Gerloff J, Dooijewaard G, Günzler WA, Beier H et al. Pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_saruplase"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent volume of distribution of the central compartment | V/F | 8 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_saruplase/Saruplase_de1993_reference/Saruplase_de1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

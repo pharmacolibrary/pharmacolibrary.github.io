@@ -27,6 +27,8 @@ Choi S, Jeon S, Yim DS, Han S. Contribution of Trough Concentration Data in the 
 <figure class="pk-models-diagram"><img src="drugs/drug_amlodipine/Amlodipine_Choi2020_reference/Amlodipine_Choi2020_reference.svg" alt="Amlodipine_Choi2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_amlodipine v1_f_amlodipine q_f_amlodipine v2_f_amlodipine kabs_amlodipine fab_amlodipine d1_amlodipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 36.4 | L/h |
@@ -36,6 +38,8 @@ Choi S, Jeon S, Yim DS, Han S. Contribution of Trough Concentration Data in the 
 | ka (/h) | kabs | 0.563 | /h |
 | F1 | Fab | 0.762 |  |
 | D2 (h) | D1 | 2.36 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amlodipine/Amlodipine_Choi2020_reference/Amlodipine_Choi2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

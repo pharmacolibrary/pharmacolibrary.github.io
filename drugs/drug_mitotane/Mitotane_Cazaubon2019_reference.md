@@ -33,6 +33,8 @@ Cazaubon Y, Talineau Y, Feliu C, Konecki C, Russello J, Mathieu O et al. Populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_mitotane fab_mitotane v_mitotane cl_mitotane equation_variable_mitotane"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Ka (day−1) | kabs | 24 | day−1 |  |  |
@@ -40,6 +42,8 @@ Cazaubon Y, Talineau Y, Feliu C, Konecki C, Russello J, Mathieu O et al. Populat
 | V (L) | V | 8900 | L | 18.2 |  |
 | Cl (L·day−1) | CL | 70 | L·day−1 | 6.64 | 29.3 (16.7% RSE) |
 | βlcat2 * | equation variable | 1.12 |  | 20.1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mitotane/Mitotane_Cazaubon2019_reference/Mitotane_Cazaubon2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

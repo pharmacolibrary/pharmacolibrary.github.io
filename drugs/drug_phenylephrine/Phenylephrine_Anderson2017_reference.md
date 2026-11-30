@@ -28,6 +28,8 @@ Anderson BJ, Christensen LK, Armstead VE, Bilyeu DP, Johnson KE, Friesen RH. The
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_phenylephrine v1_phenylephrine q_phenylephrine v2_phenylephrine t1_2ka_phenylephrine tlag_phenylephrine fab_phenylephrine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance (CL) | CL | 160 | L h-1 |
@@ -37,6 +39,8 @@ Anderson BJ, Christensen LK, Armstead VE, Bilyeu DP, Johnson KE, Friesen RH. The
 | absorption half-time (Tabs) | t1/2ka | 6.2 | minutes |
 | absorption lag time (Tlag) | tlag | 1.5 | minutes |
 | bioavailability (F) | Fab | 0.183 | Allometry, scaled to a 70-kg person, was used for PK size standardization. |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_phenylephrine/Phenylephrine_Anderson2017_reference/Phenylephrine_Anderson2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

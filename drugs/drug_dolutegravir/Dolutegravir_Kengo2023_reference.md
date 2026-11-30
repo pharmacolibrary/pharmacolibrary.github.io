@@ -31,6 +31,8 @@ Kengo A, Nabisere R, Gausi K, Musaazi J, Buzibye A, Omali D et al. Dolutegravir 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_dolutegravir cl_dolutegravir kabs_dolutegravir v_dolutegravir fab_dolutegravir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | rifampicin area under the curve (AUC) in the standard- ... arms | AUC | 32.3 | mg·h/L |
@@ -38,6 +40,8 @@ Kengo A, Nabisere R, Gausi K, Musaazi J, Buzibye A, Omali D et al. Dolutegravir 
 | absorption rate constant | kabs | 1.42 | h-1 |
 | volume of distribution | V | 12.4 | L |
 | decrease in dolutegravir bioavailability | Fab | 2.3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dolutegravir/Dolutegravir_Kengo2023_reference/Dolutegravir_Kengo2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

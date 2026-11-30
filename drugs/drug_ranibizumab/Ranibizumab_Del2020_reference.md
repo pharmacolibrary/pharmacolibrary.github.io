@@ -31,10 +31,14 @@ Del Amo EM, Griffiths JR, Klaska IP, Hoke J, White A, Aarons L et al. Intravitre
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ranibizumab v1_ranibizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | intravitreal clearance of | CL | 0.023 | mL/h |
 | HOS initial estimate for Vivt | V1 | 1.5 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ranibizumab/Ranibizumab_Del2020_reference/Ranibizumab_Del2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

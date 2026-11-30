@@ -30,10 +30,14 @@ Möllmann H, Hochhaus G, Rohatagi S, Barth J, Derendorf H. Pharmacokinetic/pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_21_desacetyldeflazacort t1_2z_21_desacetyldeflazacort"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | area under the curve | AUC | 280 | ng/ml.h |
 | terminal half-life | t1/2z | 1.3 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_deflazacort/Deflazacort_Mllmann1995_reference/Deflazacort_Mllmann1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

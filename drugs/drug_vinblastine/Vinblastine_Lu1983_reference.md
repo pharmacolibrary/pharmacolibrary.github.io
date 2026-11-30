@@ -26,12 +26,16 @@ Lu K, Yap HY, Loo TL. Clinical pharmacokinetics of vinblastine by continuous int
 <figure class="pk-models-diagram"><img src="drugs/drug_vinblastine/Vinblastine_Lu1983_reference/Vinblastine_Lu1983_reference.svg" alt="Vinblastine_Lu1983_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_vinblastine cl_vinblastine vss_vinblastine v_vinblastine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | average plasma half-life of VLB during the terminal phase | t1/2z | 29.4 | days |
 | total clearance | CL | 36 | ml/kg/hr |
 | steady-state apparent volume of distribution | Vss | 28.1 | liters/kg |
 | volume of distribution | V | 33.0 | liters/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vinblastine/Vinblastine_Lu1983_reference/Vinblastine_Lu1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

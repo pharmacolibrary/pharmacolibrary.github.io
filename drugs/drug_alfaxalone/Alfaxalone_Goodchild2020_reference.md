@@ -31,6 +31,8 @@ Goodchild CS, Serrao JM, Sear JW, Anderson BJ. Pharmacokinetic and Pharmacodynam
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_alfaxalone v1_alfaxalone q2_alfaxalone q3_alfaxalone v2_alfaxalone v3_alfaxalone tmax_alfaxalone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 1.08 | L/min |
@@ -40,6 +42,8 @@ Goodchild CS, Serrao JM, Sear JW, Anderson BJ. Pharmacokinetic and Pharmacodynam
 | peripheral volumes of distribution (V2) | V2 | 6.36 | L |
 | V3 | V3 | 19.1 | L |
 | time to a BIS 50 | tmax | 0.94 | minutes |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alfaxalone/Alfaxalone_Goodchild2020_reference/Alfaxalone_Goodchild2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

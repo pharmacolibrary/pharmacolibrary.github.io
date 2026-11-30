@@ -29,6 +29,8 @@ Chiesa R, Standing JF, Winter R, Nademi Z, Chu J, Pinner D et al. Proposed Thera
 <figure class="pk-models-diagram"><img src="drugs/drug_treosulfan/Treosulfan_Chiesa2020_reference/Treosulfan_Chiesa2020_reference.svg" alt="Treosulfan_Chiesa2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_treosulfan v1_treosulfan q_treosulfan v2_treosulfan theta_q900_age_treosulfan"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/hour) | CL | 17.31 | L/hour | 5.6 | 0.95 (25.1% RSE) |
@@ -36,6 +38,8 @@ Chiesa R, Standing JF, Winter R, Nademi Z, Chu J, Pinner D et al. Proposed Thera
 | Q (L/hour) | Q | 9.36 | L/hour | 12.7 |  |
 | V2 (L) | V2 | 9.89 | L | 8.4 |  |
 | theta_q900_age | theta_q900_age | 2.12 |  | 3.2 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_treosulfan/Treosulfan_Chiesa2020_reference/Treosulfan_Chiesa2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

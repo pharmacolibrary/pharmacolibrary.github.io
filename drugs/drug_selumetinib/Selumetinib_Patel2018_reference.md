@@ -31,10 +31,14 @@ Patel P, Howgate E, Martin P, Carlile DJ, Aarons L, Zhou D. Population pharmacok
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_selumetinib v1_selumetinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance (CL) | CL | 12.7 | l h-1 |
 | central volume of distribution (V2) | V1 | 35.6 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_selumetinib/Selumetinib_Patel2018_reference/Selumetinib_Patel2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

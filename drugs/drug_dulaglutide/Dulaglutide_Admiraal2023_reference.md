@@ -31,10 +31,14 @@ Admiraal MM, Velseboer DC, Tjabbes H, Vis P, Peeters-Scholte C, Horn J. Neuropro
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dulaglutide v_dulaglutide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 12.3 | L/h |
 | volume of distribution | V | 10.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dulaglutide/Dulaglutide_Admiraal2023_reference/Dulaglutide_Admiraal2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

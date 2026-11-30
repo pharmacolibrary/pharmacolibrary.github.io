@@ -29,10 +29,14 @@ Guay DR, Awni WM, Halstenson CE, Findlay JW, Opsahl JA, Abraham PA et al. Pharma
 <figure class="pk-models-diagram"><img src="drugs/drug_codeine/Codeine_Guay1987_reference/Codeine_Guay1987_reference.svg" alt="Codeine_Guay1987_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_codeine v_codeine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (mL/min/kg) | CL | 15.3 | mL/min/kg |
 | mean volume of distribution | V | 6.0 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_codeine/Codeine_Guay1987_reference/Codeine_Guay1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

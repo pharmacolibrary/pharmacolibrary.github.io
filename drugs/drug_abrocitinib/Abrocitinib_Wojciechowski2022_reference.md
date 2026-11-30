@@ -33,6 +33,8 @@ Wojciechowski J, Malhotra BK, Wang X, Fostvedt L, Valdez H, Nicholas T. Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_abrocitinib v1_abrocitinib q_abrocitinib v2_abrocitinib r1_abrocitinib kabs_abrocitinib fab_abrocitinib combined_effect_of_mild_and_moderate_hepatic_impairment_on_f_abrocitinib effect_of_female_sex_on_f_abrocitinib theta_q43_race_abrocitinib theta_q1_weight_abrocitinib theta_q61_weight_abrocitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL, L/h | CL | 21.7 | L/h |
@@ -47,6 +49,8 @@ Wojciechowski J, Malhotra BK, Wang X, Fostvedt L, Valdez H, Nicholas T. Populati
 | theta_q43_race | theta_q43_race | 0.737 |  |
 | theta_q1_weight | theta_q1_weight | 0.472 |  |
 | theta_q61_weight | theta_q61_weight | 0.524 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abrocitinib/Abrocitinib_Wojciechowski2022_reference/Abrocitinib_Wojciechowski2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

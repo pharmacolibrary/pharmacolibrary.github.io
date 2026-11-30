@@ -29,6 +29,8 @@ Thémans P, Belkhir L, Dauby N, Yombi JC, De Greef J, Delongie KA et al. Populat
 <figure class="pk-models-diagram"><img src="drugs/drug_hydroxychloroquine/Hydroxychloroquine_Thmans2020_estimate/Hydroxychloroquine_Thmans2020_estimate.svg" alt="Hydroxychloroquine_Thmans2020_estimate diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_hydroxychloroquine v_hydroxychloroquine cl_hydroxychloroquine fab_hydroxychloroquine theta_cl_wt_hydroxychloroquine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (/h) | kabs | 9.3 | /h |
@@ -36,6 +38,8 @@ Thémans P, Belkhir L, Dauby N, Yombi JC, De Greef J, Delongie KA et al. Populat
 | CL (L/h) | CL | 15.7 | L/h |
 | F | Fab | 0.746 |  |
 | theta_cl_wt | theta_cl_wt | 1.38 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydroxychloroquine/Hydroxychloroquine_Thmans2020_estimate/Hydroxychloroquine_Thmans2020_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

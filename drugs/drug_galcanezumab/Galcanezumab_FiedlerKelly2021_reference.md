@@ -31,6 +31,8 @@ Fiedler-Kelly J, Raddad E, de Hoon J, Ludwig EA, Passarell J, Kielbasa W et al. 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_galcanezumab v_galcanezumab kabs_galcanezumab tlag_galcanezumab t1_2z_galcanezumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 0.0106 | L/h |
@@ -38,6 +40,8 @@ Fiedler-Kelly J, Raddad E, de Hoon J, Ludwig EA, Passarell J, Kielbasa W et al. 
 | absorption rate constant | kabs | 0.0192 | h-1 |
 | lag time | tlag | 0.202 | hours |
 | elimination half-life | t1/2z | 30 | days |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_galcanezumab/Galcanezumab_FiedlerKelly2021_reference/Galcanezumab_FiedlerKelly2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

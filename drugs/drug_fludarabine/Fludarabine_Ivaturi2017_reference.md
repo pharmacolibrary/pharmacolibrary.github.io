@@ -29,6 +29,8 @@ Ivaturi V, Dvorak CC, Chan D, Liu T, Cowan MJ, Wahlstrom J et al. Pharmacokineti
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fludarabine v1_fludarabine q_fludarabine v2_fludarabine kfm_f_ara_atp kel_f_ara_atp theta_cl_creatinine_fludarabine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Typical value forf-ara-a CL, L/h/15 kg | CL | 3.1 | L/h |
@@ -38,6 +40,8 @@ Ivaturi V, Dvorak CC, Chan D, Liu T, Cowan MJ, Wahlstrom J et al. Pharmacokineti
 | Kin† | kfm | 0.005 | 1/h |
 | Kout‡ | kel | 0.09 | 1/h |
 | theta_cl_creatinine | theta_cl_creatinine | 0.006 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fludarabine/Fludarabine_Ivaturi2017_reference/Fludarabine_Ivaturi2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

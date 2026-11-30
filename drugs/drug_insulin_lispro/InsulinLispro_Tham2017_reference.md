@@ -33,6 +33,8 @@ Tham LS, Schneck K, Ertekin A, Reviriego J. Modeling Pharmacokinetic Profiles of
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_insulin_lispro kabs_insulin_lispro tlag_insulin_lispro v_f_insulin_lispro cl_f_insulin_lispro covariate_of_body_weight_on_baseline_endogenous_insulin_insulin_lispro theta_q61_body_weight_insulin_lispro"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Bioavailability, FGlar | Fab | 1 |  |
@@ -42,6 +44,8 @@ Tham LS, Schneck K, Ertekin A, Reviriego J. Modeling Pharmacokinetic Profiles of
 | Apparent clearance (L/h) | CL/F | 30.5 | L/h |
 | covariate_of_body_weight_on_baseline_endogenous_insulin | covariate_of_body_weight_on_baseline_endogenous_insulin | 0.739 |  |
 | theta_q61_body_weight | theta_q61_body_weight | 2.48 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_insulin_lispro/InsulinLispro_Tham2017_reference/InsulinLispro_Tham2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

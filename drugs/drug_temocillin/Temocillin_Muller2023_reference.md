@@ -33,11 +33,15 @@ Muller AE, Raaphorst M, van der Meijden A, de Winter BCM, Meletiadis J, van den 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_temocillin v_temocillin fu_temocillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance [CL] | CL | 1.03 | L/h/kg |
 | volume of distribution [V] | V | 0.457 | L/kg |
 | Protein binding | fu | 78.2 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_temocillin/Temocillin_Muller2023_reference/Temocillin_Muller2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

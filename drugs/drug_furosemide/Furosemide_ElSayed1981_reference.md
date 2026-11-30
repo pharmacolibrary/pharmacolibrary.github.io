@@ -30,6 +30,8 @@ El-Sayed MG, Atef M, El-Gendi AY, Youssef SA. Disposition kinetics of furosemide
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_furosemide fab_furosemide cmax_furosemide cl_f_furosemide kabs_furosemide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent volume of distribution | V/F | 69.64 | L |
@@ -37,6 +39,8 @@ El-Sayed MG, Atef M, El-Gendi AY, Youssef SA. Disposition kinetics of furosemide
 | maximum blood conc. (Cmax.) | Cmax | 22.73 | microgram/ml |
 | mean apparent clearance | CL/F | 9.1 | L/h |
 | Ka (h−1) | kabs | 4.51 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_furosemide/Furosemide_ElSayed1981_reference/Furosemide_ElSayed1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

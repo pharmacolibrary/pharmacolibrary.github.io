@@ -31,6 +31,8 @@ Chan PLS, Marshall SF, McFadyen L, Liu J. Pregabalin Population Pharmacokinetic 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="body_weight_on_cl_fd_pregabalin sex_on_cl_fe_pregabalin v_f_pregabalin body_weight_on_v_fd_pregabalin t1_2ka_pregabalin tlag_pregabalin kabs_pregabalin theta_q44_sex_pregabalin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | body_weight_on_cl_fd | body_weight_on_cl_fd | 0.48 |  |
@@ -41,6 +43,8 @@ Chan PLS, Marshall SF, McFadyen L, Liu J. Pregabalin Population Pharmacokinetic 
 | T lag | tlag | 0.31 | h |
 | k a | kabs | 103 | 1/h |
 | theta_q44_sex | theta_q44_sex | 0.79 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pregabalin/Pregabalin_Chan2021_reference/Pregabalin_Chan2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

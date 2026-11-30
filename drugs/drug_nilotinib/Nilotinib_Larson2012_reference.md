@@ -28,9 +28,13 @@ Larson RA, Yin OQ, Hochhaus A, Saglio G, Clark RE, Nakamae H et al. Population p
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="frel_nilotinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | relative bioavailability of nilotinib 400 mg twice daily | Frel | 0.84 | times that of 300 mg twice daily |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nilotinib/Nilotinib_Larson2012_reference/Nilotinib_Larson2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

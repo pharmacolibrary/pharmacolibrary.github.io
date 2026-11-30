@@ -31,10 +31,14 @@ White K, Aldurdunji M, Harris J, Ortori C, Paine S. Alfaxalone population pharma
 <figure class="pk-models-diagram"><img src="drugs/drug_alfaxalone/Alfaxalone_White2022_adjusted_typical_values/Alfaxalone_White2022_adjusted_typical_values.svg" alt="Alfaxalone_White2022_adjusted_typical_values diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_alfaxalone v_alfaxalone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 25.2 | ml/min |
 | volume of distribution | V | 0.57 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alfaxalone/Alfaxalone_White2022_adjusted_typical_values/Alfaxalone_White2022_adjusted_typical_values_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

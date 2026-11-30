@@ -28,10 +28,14 @@ Lalonde RL, O'Rear TL, Wainer IW, Drda KD, Herring VL, Bottorff MB. Labetalol ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_labetalol cl_labetalol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Oral clearance of labetalol | CL/F | 58.7 | ml/min/kg |
 | Labetalol systemic clearance | CL | 23.2 | ml/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_labetalol/Labetalol_Lalonde1990v2_reference/Labetalol_Lalonde1990v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

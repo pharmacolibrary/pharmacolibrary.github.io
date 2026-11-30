@@ -28,10 +28,14 @@ Vose CW, Ford GC, Grigson SJ, Haskins NJ, Prout M, Stevens PM et al. Pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_propantheline_bromide clr_propantheline_bromide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Total plasma clearance | CL | 79.2 | l h-1 |
 | renal clearance | CLR | 11.5 | l h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_propantheline/Propantheline_Vose1979_reference/Propantheline_Vose1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

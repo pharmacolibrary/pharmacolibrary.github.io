@@ -29,11 +29,15 @@ Friberg LE, Isbister GK, Duffull SB. Pharmacokinetic-pharmacodynamic modelling o
 <figure class="pk-models-diagram"><img src="drugs/drug_escitalopram/Escitalopram_Friberg2006_reference/Escitalopram_Friberg2006_reference.svg" alt="Escitalopram_Friberg2006_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_citalopram v_f_citalopram kabs_citalopram"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent (oral) clearance | CL | 22.1 | l h -1 |
 | apparent volume of distribution | V/F | 1280 | l |
 | absorption rate constant | kabs | 1.48 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_escitalopram/Escitalopram_Friberg2006_reference/Escitalopram_Friberg2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

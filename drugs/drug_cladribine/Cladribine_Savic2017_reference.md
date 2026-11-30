@@ -31,6 +31,8 @@ Savic RM, Novakovic AM, Ekblom M, Munafo A, Karlsson MO. Population Pharmacokine
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cladribine clnr_cladribine v1_cladribine q_cladribine q2_cladribine v2_cladribine v3_cladribine kabs_cladribine fab_cladribine mtt_cladribine n_transit_cladribine cl_2_chloroadenine cl_f_2_chloroadenine v1_f_2_chloroadenine theta_q83_category_cladribine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CLR coefficientb (typical patient with CLCR = 6.31), L/hc | CL | 3.52 | μg/h | 9.26 |  |
@@ -48,6 +50,8 @@ Savic RM, Novakovic AM, Ekblom M, Munafo A, Karlsson MO. Population Pharmacokine
 | Apparent hepatic CL, L/hf | CL/F | 653 | L/h | 10.64 |  |
 | Apparent central volume V, Lf | V1/F | 365 | L | 13.27 |  |
 | theta_q83_category | theta_q83_category | 0.319 |  | 12.41 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cladribine/Cladribine_Savic2017_reference/Cladribine_Savic2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

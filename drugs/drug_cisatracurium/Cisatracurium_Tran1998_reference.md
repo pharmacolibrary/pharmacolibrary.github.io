@@ -31,11 +31,15 @@ Tran TV, Fiset P, Varin F. Pharmacokinetics and pharmacodynamics of cisatracuriu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_cisatracurium cl_cisatracurium vss_cisatracurium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean terminal half-life | t1/2z | 23.9 | min |
 | total clearance | CL | 3.7 | L/h |
 | volume of distribution at steady state | Vss | 0.118 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cisatracurium/Cisatracurium_Tran1998_reference/Cisatracurium_Tran1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Tiraboschi G, Marchionni D, Tuffal G, Fabre D, Martinez JM, Haack KA et al. Popu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_avalglucosidase_alfa v1_avalglucosidase_alfa vmax_avalglucosidase_alfa km_avalglucosidase_alfa q_avalglucosidase_alfa v2_avalglucosidase_alfa q3_avalglucosidase_alfa v3_avalglucosidase_alfa effect_of_wt_on_vmc_avalglucosidase_alfa theta_cl_wt_avalglucosidase_alfa theta_v1_wt_avalglucosidase_alfa"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 0.808 | L/h |
@@ -43,6 +45,8 @@ Tiraboschi G, Marchionni D, Tuffal G, Fabre D, Martinez JM, Haack KA et al. Popu
 | effect_of_wt_on_vmc | effect_of_wt_on_vmc | 0.463 |  |
 | theta_cl_wt | theta_cl_wt | 0.896 |  |
 | theta_v1_wt | theta_v1_wt | 0.661 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_avalglucosidase_alfa/AvalglucosidaseAlfa_Tiraboschi2023_estimate_cv/AvalglucosidaseAlfa_Tiraboschi2023_estimate_cv_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

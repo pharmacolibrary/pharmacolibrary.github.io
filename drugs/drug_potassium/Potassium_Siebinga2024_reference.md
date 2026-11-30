@@ -33,10 +33,14 @@ Siebinga H, de Wit-van der Veen BJ, de Vries-Huizing DMV, Vogel WV, Hendrikx JJM
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_potassium v1_potassium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance for [177Lu]Lu-PSMA-617 | CL | 2.04 | L/h |
 | Central volume of distribution (V1) | V1 | 10.3 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_potassium/Potassium_Siebinga2024_reference/Potassium_Siebinga2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

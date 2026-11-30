@@ -30,10 +30,14 @@ Koroleva VG, Vasil'ev VK, Danilova VI, Firsov AA. [Cephalexin pharmacokinetics].
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_cephalexin cmax_cephalexin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | cephalexin half-absorption | t1/2ka | 0.2 | hour |
 | maximum concentration | Cmax | 1.1 | hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefalexin/Cefalexin_Koroleva1981_reference/Cefalexin_Koroleva1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

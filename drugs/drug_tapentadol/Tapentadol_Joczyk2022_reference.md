@@ -31,6 +31,8 @@ Jończyk R, Beuter C, Bulawa B, Buller S, Eibl C, Elling C et al. Multiple Dose 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_tapentadol cmin_tapentadol auct_tapentadol cl_tapentadol cl_f_tapentadol v_f_tapentadol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Cmax,sd (ng/mL) | Cmax | 159.3 | ng/mL | 51.6 |
@@ -39,6 +41,8 @@ Jończyk R, Beuter C, Bulawa B, Buller S, Eibl C, Elling C et al. Multiple Dose 
 | Tapentadol mature CL | CL | 93.7 | L/h |  |
 | CL/F | CL/F | 272 | L/h |  |
 | V/F | V/F | 1203 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tapentadol/Tapentadol_Joczyk2022_reference/Tapentadol_Joczyk2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

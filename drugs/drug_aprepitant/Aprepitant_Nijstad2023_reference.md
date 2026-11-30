@@ -27,12 +27,16 @@ Nijstad AL, de Vos-Kerkhof E, Enters-Weijnen CF, van de Wetering MD, Tissing WJE
 <figure class="pk-models-diagram"><img src="drugs/drug_aprepitant/Aprepitant_Nijstad2023_reference/Aprepitant_Nijstad2023_reference.svg" alt="Aprepitant_Nijstad2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_aprepitant v_aprepitant mat_aprepitant fab_aprepitant"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL 70kg (L/h) | CL | 5.83 | L/h | 25.1 (None% RSE) |
 | V 70kg (L) | V | 86.8 | L |  |
 | MAT (h) | MAT | 1.78 | h | 58.9 (None% RSE) |
 | F1 (%) | Fab | 83 |  | 33.0 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aprepitant/Aprepitant_Nijstad2023_reference/Aprepitant_Nijstad2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

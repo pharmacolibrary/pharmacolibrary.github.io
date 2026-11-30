@@ -30,6 +30,8 @@ Cui C, Wang J, Wang C, Xu T, Qin L, Xiao S et al. Model-informed drug developmen
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_envafolimab cl_envafolimab v_envafolimab kabs_envafolimab equation_variable_envafolimab theta_equation_variable_crcl_power_envafolimab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T 50 | t1/2z | 34.0 | days |
@@ -38,6 +40,8 @@ Cui C, Wang J, Wang C, Xu T, Qin L, Xiao S et al. Model-informed drug developmen
 | K a | kabs | 0.0147 | 1/h |
 | Epsilon | equation variable | 0.0501 |  |
 | theta_equation_variable_crcl_power | theta_equation_variable_crcl_power | 0.475 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_envafolimab/Envafolimab_Cui2024_reference/Envafolimab_Cui2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

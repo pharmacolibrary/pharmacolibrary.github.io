@@ -28,12 +28,16 @@ Luna BG, Scavone JM, Greenblatt DJ. Doxylamine and diphenhydramine pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_doxylamine tmax_doxylamine t1_2z_doxylamine cl_doxylamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | peak plasma concentration | Cmax | 103 | ng/ml |
 | time of peak | tmax | 2.4 | hours |
 | elimination half-life | t1/2z | 10.1 | hours |
 | total clearance | CL | 3.7 | ml/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxylamine/Doxylamine_Luna1989_reference/Doxylamine_Luna1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

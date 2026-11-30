@@ -29,6 +29,8 @@ Leucuta A, Vlase L, Farcau D, Nanulescu M. A pharmacokinetic interaction study b
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_omeprazole tmax_omeprazole auct_omeprazole cl_omeprazole v_omeprazole kabs_omeprazole tlag_omeprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 730.8 | ng/ml |
@@ -38,6 +40,8 @@ Leucuta A, Vlase L, Farcau D, Nanulescu M. A pharmacokinetic interaction study b
 | volume of distribution (Vd) | V | 7.47 | L |
 | k 01 | kabs | 0.05 | min À1 |
 | lag time (ALAG1, h) | tlag | 0.26 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omeprazole/Omeprazole_Leucuta2004_reference/Omeprazole_Leucuta2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

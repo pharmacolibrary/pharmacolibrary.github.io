@@ -29,12 +29,16 @@ Chelle P, Yeung CHT, Bonanad S, Morales Muñoz JC, Ozelo MC, Megías Vericat JE 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_von_willebrand_factor v1_von_willebrand_factor v2_von_willebrand_factor q_von_willebrand_factor"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLpop (L/h) | CL | 0.195 | L/h |
 | V1pop (L) | V1 | 2.3 | L |
 | V2pop (L) | V2 | 0.449 | L |
 | Qpop (L/h) | Q | 0.078 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_von_willebrand_factor/VonWillebrandFactor_Chelle2019_reference/VonWillebrandFactor_Chelle2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

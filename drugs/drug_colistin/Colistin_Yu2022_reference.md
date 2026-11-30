@@ -31,11 +31,15 @@ Yu XB, Zhang XS, Wang YX, Wang YZ, Zhou HM, Xu FM et al. Population Pharmacokine
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_colistin_sulfate theta_cl_crcl_colistin_sulfate tvcl_colistin_sulfate"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | TVV (L) | V | 20.7 | L | 10 |
 | theta_cl_crcl | theta_cl_crcl | 0.525 |  | 22 |
 | TVCL | TVCL | 0.994 | L/h | 16 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_colistin/Colistin_Yu2022_reference/Colistin_Yu2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

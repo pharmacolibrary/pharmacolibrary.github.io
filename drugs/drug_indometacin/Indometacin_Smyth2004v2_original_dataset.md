@@ -30,10 +30,14 @@ Smyth JM, Collier PS, Darwish M, Millership JS, Halliday HL, Petersen S et al. I
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_indometacin q3_indometacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | q 1 | Q | 0.00711 | L/h |
 | q 3 | Q3 | 0.0338 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_indometacin/Indometacin_Smyth2004v2_original_dataset/Indometacin_Smyth2004v2_original_dataset_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

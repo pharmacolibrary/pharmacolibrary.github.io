@@ -33,11 +33,15 @@ Zyryanov S, Bondareva I, Butranova O, Kazanova A. Population PK/PD modelling of 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_meropenem v_meropenem cl_meropenem"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | T1/2, h | t1/2z | 2.49 | h | 30.9 |
 | V, L/kg | V | 0.75 | L/kg | 35.1 |
 | CL, L/h | CL | 0.353 | L/h | 40.5 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_meropenem/Meropenem_Zyryanov2023_reference/Meropenem_Zyryanov2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

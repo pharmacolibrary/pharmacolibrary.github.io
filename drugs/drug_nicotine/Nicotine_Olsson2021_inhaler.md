@@ -30,6 +30,8 @@ Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_nicotine fab_nicotine ktr_nicotine allometric_exponent_nicotine frel_nicotine d1_nicotine v_nicotine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (h−1) | kabs | 0.753 | h−1 |
@@ -39,6 +41,8 @@ Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine P
 | F increase, Study 97NNIN024 (%) | Frel | 66.0 |  |
 | Pre-washout nicotine dose (mg) | D1 | 7.31 | mg |
 | VTotal | V | 2.6 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nicotine/Nicotine_Olsson2021_inhaler/Nicotine_Olsson2021_inhaler_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,10 +30,14 @@ Trujillo-de Santiago G, Patricio Sáenz-Collins C, García-Arellano L, Moisés �
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ethinylestradiol v_ethinylestradiol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl a | CL | 7.89 | L h-1 |
 | V d d | V | 323300.0 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ethinylestradiol/Ethinylestradiol_Trujillode2014_reference/Ethinylestradiol_Trujillode2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

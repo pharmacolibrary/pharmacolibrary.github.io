@@ -29,6 +29,8 @@ Mukherjee D, Zha J, Menon RM, Shebley M. Guiding dose adjustment of amlodipine a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_amlodipine cmax_amlodipine tmax_amlodipine fab_amlodipine auc_ratio_amlodipine cl_amlodipine v_amlodipine kabs_amlodipine tlag_amlodipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 (h) | t1/2z | 35.7 | h |
@@ -40,6 +42,8 @@ Mukherjee D, Zha J, Menon RM, Shebley M. Guiding dose adjustment of amlodipine a
 | reported estimates of Vc | V | 13.8 | l |
 | ka (h−1) | kabs | 0.69 | h−1 |
 | ALAG (h) | tlag | 0.87 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amlodipine/Amlodipine_Mukherjee2018_reference/Amlodipine_Mukherjee2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

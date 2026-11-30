@@ -28,6 +28,8 @@ Savic RM, Novakovic AM, Ekblom M, Munafo A, Karlsson MO. Population Pharmacokine
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_interferon_beta_1a v1_f_interferon_beta_1a q_interferon_beta_1a tlag_interferon_beta_1a kabs_interferon_beta_1a"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The previous population PK analysis of CdA reported a value for total clearance of 39.3 L/h [4]; however, that analysis was carried out in terminally ill cancer patients, who are likely to have decreased function of vital organs and therefore lower clearance values. | CL | 39.3 | L/h |
@@ -35,6 +37,8 @@ Savic RM, Novakovic AM, Ekblom M, Munafo A, Karlsson MO. Population Pharmacokine
 | Intercompartmental Q4, L/h | Q | 53.7 | L/h |
 | Lag time for phase III, h | tlag | 0.319 | h |
 | Absorption rate constant, h−1 | kabs | 1.08 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_interferon_beta_1a/InterferonBeta1a_Savic2017_reference/InterferonBeta1a_Savic2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

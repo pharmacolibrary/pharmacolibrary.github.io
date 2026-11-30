@@ -29,12 +29,16 @@ Khalil M, D'Honneur G, Duvaldestin P, Slavov V, De Hys C, Gomeni R. Pharmacokine
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vnorm_rocuronium t1_2z_rocuronium cl_rocuronium v_rocuronium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | and 78 +/- 24 ml.kg-1 in normal patients (P &lt; 0.05) | Vnorm | 78 | ml.kg-1 |
 | The elimination half-life was 87.5 +/- 17.5 min in normal patients | t1/2z | 87.5 | min |
 | CL (L∙min−1) | CL | 0.07 | L∙min−1 |
 | V z (L) | V | 9.9 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rocuronium_bromide/RocuroniumBromide_Khalil1994_reference/RocuroniumBromide_Khalil1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Chen K, Luo P, Zhu S, Lin Y, Yang N, Huang S et al. Effect of Laparoscopic Sleev
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mtt_ratio_for_visit_2_visit_1_1_omeprazole v_f_omeprazole theta_q81_category_omeprazole theta_q27_normal_metabolizer_omeprazole theta_q31_cyp2c19_omeprazole theta_q31_category_omeprazole cl_f_omeprazole kabs_omeprazole tlag_omeprazole"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | mtt_ratio_for_visit_2_visit_1_1 | mtt_ratio_for_visit_2_visit_1_1 | 0.27 |  | 11.4 |
@@ -42,6 +44,8 @@ Chen K, Luo P, Zhu S, Lin Y, Yang N, Huang S et al. Effect of Laparoscopic Sleev
 | apparent clearance (CL/F, L/h) | CL/F | 221.0 | L/h |  |
 | k 01 | kabs | 0.05 | min À1 |  |
 | lag time (ALAG1, h) | tlag | 0.26 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omeprazole/Omeprazole_Chen2022v2_reference/Omeprazole_Chen2022v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

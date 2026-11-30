@@ -30,12 +30,16 @@ Sy SKB, Tanaka C, Grosch K. Population Pharmacokinetics and Pharmacodynamics of 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_crizanlizumab kd_crizanlizumab cl_crizanlizumab v2_crizanlizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | WTonVc | V | 1 |  |
 | Kd | KD | 0.354 |  |
 | WTonCL | CL | 0.75 |  |
 | WTonV2 | V2 | 1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_crizanlizumab/Crizanlizumab_Sy2023_reference/Crizanlizumab_Sy2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

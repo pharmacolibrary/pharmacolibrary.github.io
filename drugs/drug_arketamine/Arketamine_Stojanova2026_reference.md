@@ -33,6 +33,8 @@ Stojanova J, Murnion B, Burrows F, Carlos L, Mizuno T, Nadai T et al. Continuous
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tacrolimus v1_tacrolimus ktr_tacrolimus kcomp_tacrolimus v2_tacrolimus kabs_tacrolimus q_tacrolimus tlag_tacrolimus"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h/70 kg) | CL | 8.39 | L/h/70 kg |
@@ -43,6 +45,8 @@ Stojanova J, Murnion B, Burrows F, Carlos L, Mizuno T, Nadai T et al. Continuous
 | Ka (1/h) | kabs | 2.18 |  |
 | Q (L/h/70 kg) | Q | 23.7 | L/h/70 kg |
 | Lag time (h) | tlag | 0.24 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_arketamine/Arketamine_Stojanova2026_reference/Arketamine_Stojanova2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

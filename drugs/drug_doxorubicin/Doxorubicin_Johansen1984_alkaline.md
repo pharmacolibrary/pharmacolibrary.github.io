@@ -33,6 +33,8 @@ Johansen PB, Jensen SE, Rasmussen SN, Dalmark M. Pharmacokinetics of doxorubicin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_doxorubicin ct_doxorubicin kel_doxorubicin auc_doxorubicin v_doxorubicin cl_doxorubicin k21_doxorubicin k12_doxorubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | α min⁻¹ | λ1 | 0.142 | min⁻¹ |
@@ -43,6 +45,8 @@ Johansen PB, Jensen SE, Rasmussen SN, Dalmark M. Pharmacokinetics of doxorubicin
 | Cl₈ ml · min⁻¹ · kg⁻¹ | CL | 136.6 | ml/min/kg |
 | k₂₁ min⁻¹ | k21 | 0.0172 | min⁻¹ |
 | k₁₂ min⁻¹ | k12 | 0.074 | min⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Johansen1984_alkaline/Doxorubicin_Johansen1984_alkaline_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

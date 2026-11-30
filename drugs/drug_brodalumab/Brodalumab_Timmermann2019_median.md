@@ -31,6 +31,8 @@ Timmermann S, Hall A. Population pharmacokinetics of brodalumab in patients with
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_brodalumab tmax_brodalumab aucss_brodalumab cl_brodalumab kabs_brodalumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max at week 1 dosing 210 mg Q2W+1 (µg/mL) | Cmax | 9.57 | µg/mL |
@@ -38,6 +40,8 @@ Timmermann S, Hall A. Population pharmacokinetics of brodalumab in patients with
 | AUCss dosing 210 mg Q2W+1 (µg d/mL) | AUCSS | 160 | µg d/mL |
 | CL | CL | 0.19 | L/day |
 | ka | kabs | 0.908 | day−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brodalumab/Brodalumab_Timmermann2019_median/Brodalumab_Timmermann2019_median_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Nguyen JH, Epling D, Dolphin N, Paccaly A, Conrado D, Davis JD et al. Population
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cemiplimab cl_ratio_cemiplimab t1_2z_cemiplimab auc_ratio_cemiplimab vss_cemiplimab auct_cemiplimab v_cemiplimab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Clearance at the first dose, L/day | CL | 0.246 | L/day | 40.9 |
@@ -40,6 +42,8 @@ Nguyen JH, Epling D, Dolphin N, Paccaly A, Conrado D, Davis JD et al. Population
 | Vss, L c | Vss | 5.89 | L | 28.8 |
 | AUC3wks after the fifth dose, % | AUCt | 92.1 |  | 11.6 |
 | volume of distribution (Vss) | V | 5.89 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cemiplimab/Cemiplimab_Nguyen2022_mean_cv/Cemiplimab_Nguyen2022_mean_cv_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

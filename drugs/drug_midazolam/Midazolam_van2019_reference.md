@@ -33,6 +33,8 @@ van Groen BD, Vaes WH, Park BK, Krekels EHJ, van Duijn E, Kõrgvee LT et al. Dos
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_midazolam q_midazolam v1_f_midazolam kout_peripheral_midazolam v2_midazolam kabs_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L h−1) | CL | 2.06 | L h−1 | 24 |
@@ -42,6 +44,8 @@ van Groen BD, Vaes WH, Park BK, Krekels EHJ, van Duijn E, Kõrgvee LT et al. Dos
 | V2 (L) | V2 | 3.19 | L | 18 |
 | ka (h-1) | kabs | 0.52 | h-1 |  |
 | median onset time | tlag | 1.2 | min |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_van2019_reference/Midazolam_van2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

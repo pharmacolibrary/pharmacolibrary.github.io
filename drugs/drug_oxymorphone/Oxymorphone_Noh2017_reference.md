@@ -31,12 +31,16 @@ Noh K, Kang ΨW. Calculation of a First-In-Man Dose of 7-&lt;i&gt;O&lt;/i&gt;-Su
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_oxymorphone v_oxymorphone q_oxymorphone kabs_oxymorphone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total CL | CL | 0.2 | L/min/kg |
 | the Vd | V | 5.0 | L/kg |
 | Q | Q | 1.57 | L/h/kg |
 | The estimated ka | kabs | 15.3 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxymorphone/Oxymorphone_Noh2017_reference/Oxymorphone_Noh2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

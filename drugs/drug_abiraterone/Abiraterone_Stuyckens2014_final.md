@@ -35,6 +35,8 @@ Stuyckens K, Saad F, Xu XS, Ryan CJ, Smith MR, Griffin TW et al. Population phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_abiraterone v1_f_abiraterone v2_f_abiraterone q_f_abiraterone kabs_abiraterone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Healthy subjects | CLm/F | 30.3 | L/h |
@@ -42,6 +44,8 @@ Stuyckens K, Saad F, Xu XS, Ryan CJ, Smith MR, Griffin TW et al. Population phar
 | V 3 /F (L) | V2/F | 17400 | L |
 | Q/F (L/h) | Q/F | 1360 | L/h |
 | Modified fast b | kabs | 57.1 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abiraterone/Abiraterone_Stuyckens2014_final/Abiraterone_Stuyckens2014_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

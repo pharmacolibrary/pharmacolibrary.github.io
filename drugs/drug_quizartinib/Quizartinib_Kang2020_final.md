@@ -30,6 +30,8 @@ Kang D, Ludwig E, Jaworowicz D, Huang H, Fiedler-Kelly J, Cortes J et al. Popula
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_quizartinib q2_quizartinib d1_quizartinib tlag_quizartinib fm_ac886 theta_q22_category_quizartinib theta_q63_category_quizartinib theta_q63_weight_power_quizartinib theta_q63_weight_power_quizartinib_2 theta_q_weight_power_quizartinib theta_q82_category_quizartinib theta_q64_weight_power_quizartinib theta_q64_age_power_quizartinib theta_q78_category_quizartinib theta_q49_category_quizartinib theta_q49_fed_quizartinib theta_q40_category_quizartinib theta_q40_fasted_quizartinib theta_q40_fed_quizartinib theta_q27_category_ac886 theta_q351_weight_power_ac886 theta_q351_race_ac886 theta_q351_category_ac886 theta_q290_category_ac886 theta_q61_category_ac886 theta_q82_category_ac886 theta_q30_category_ac886"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Q1 (intercompartmental clearance 1), L/h | Q | 27.9 | L/h | 3.14 |
@@ -59,6 +61,8 @@ Kang D, Ludwig E, Jaworowicz D, Huang H, Fiedler-Kelly J, Cortes J et al. Popula
 | theta_q61_category | theta_q61_category | 1.92 |  | 19.3 |
 | theta_q82_category | theta_q82_category | 70.6 |  | 1.06 |
 | theta_q30_category | theta_q30_category | 3.29 |  | 1.28 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quizartinib/Quizartinib_Kang2020_final/Quizartinib_Kang2020_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Trang M, Seroogy JD, Van Wart SA, Bhavnani SM, Kim A, Gibbons JA et al. Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnr_plazomicin clr_plazomicin equation_variable_plazomicin theta_q319_weight_power_plazomicin theta_q319_weight_power_plazomicin_2 theta_q319_weight_power_plazomicin_3 theta_q335_age_vp1_slope_plazomicin theta_q319_height_power_plazomicin v_plazomicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Nonrenal CL (liters/h) | CLNR | 0.491 | liters/h |
@@ -42,6 +44,8 @@ Trang M, Seroogy JD, Van Wart SA, Bhavnani SM, Kim A, Gibbons JA et al. Populati
 | theta_q335_age_vp1_slope | theta_q335_age_vp1_slope | 0.00954 |  |
 | theta_q319_height_power | theta_q319_height_power | 3.38 |  |
 | Tigecycline 4 Vc (L) | V | 100.2 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_plazomicin/Plazomicin_Trang2019v2_final_model/Plazomicin_Trang2019v2_final_model_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

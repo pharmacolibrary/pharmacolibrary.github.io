@@ -29,10 +29,14 @@ Niu J, Scheuerell C, Mehrotra S, Karan S, Puhalla S, Kiesel BF et al. Parent-Met
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_veliparib v2_veliparib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total clearance (CLR /F + CLNR /F) | CL | 17.3 | L/h |
 | central and peripheral volume of distribution | V2 | 98.7 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_veliparib/Veliparib_Niu2017_reference/Veliparib_Niu2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

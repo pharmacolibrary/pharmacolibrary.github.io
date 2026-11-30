@@ -29,11 +29,15 @@ Ozbey AC, Combarel D, Poinsignon V, Lovera C, Saada E, Mir O et al. Population P
 <figure class="pk-models-diagram"><img src="drugs/drug_pazopanib/Pazopanib_Ozbey2021_reference/Pazopanib_Ozbey2021_reference.svg" alt="Pazopanib_Ozbey2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_pazopanib v_f_pazopanib cl_f_pazopanib"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | ka (h−1) | kabs | 0.976 | h−1 | 12.3 | 0.211 (44.6% RSE) |
 | V/F (L) | V/F | 22.3 | L | 9.25 | 0.248 (46.9% RSE) |
 | Cl/F (L·h−1) | CL/F | 0.458 | L·h−1 | 9.73 | 0.714 (13.3% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pazopanib/Pazopanib_Ozbey2021_reference/Pazopanib_Ozbey2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

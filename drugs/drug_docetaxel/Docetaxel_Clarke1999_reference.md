@@ -27,6 +27,8 @@ Clarke SJ, Rivory LP. Clinical pharmacokinetics of docetaxel. Clinical pharmacok
 <figure class="pk-models-diagram"><img src="drugs/drug_docetaxel/Docetaxel_Clarke1999_reference/Docetaxel_Clarke1999_reference.svg" alt="Docetaxel_Clarke1999_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2_docetaxel t1_2_docetaxel_2 t1_2_docetaxel_3 v_docetaxel cl_docetaxel"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | alpha half-life | t1/2α | 4.5 | minutes |
@@ -34,6 +36,8 @@ Clarke SJ, Rivory LP. Clinical pharmacokinetics of docetaxel. Clinical pharmacok
 | gamma half-life | t1/2γ | 12.2 | hours |
 | mean volume of distribution | V | 74 | L |
 | mean total body clearance | CL | 22 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_docetaxel/Docetaxel_Clarke1999_reference/Docetaxel_Clarke1999_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

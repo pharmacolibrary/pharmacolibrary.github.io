@@ -33,6 +33,8 @@ Michels LR, Maciel TR, Nakama KA, Teixeira FEG, de Carvalho FB, Gundel A et al. 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_quinine auc_quinine aumc_quinine cl_quinine t1_2z_quinine kel_quinine mrt_quinine vss_quinine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0–t (µg.h/mL) | AUCt | 32.4 | µg.h/mL |
@@ -43,6 +45,8 @@ Michels LR, Maciel TR, Nakama KA, Teixeira FEG, de Carvalho FB, Gundel A et al. 
 | Ke (h−1) or β (h−1) | kel | 0.43 | h−1 |
 | MRT (h−1) | MRT | 2.10 | h−1 |
 | Vdss (mL/kg) | Vss | 0.198 | mL/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quinine/Quinine_Michels2019_non_compartmental/Quinine_Michels2019_non_compartmental_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

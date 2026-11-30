@@ -31,6 +31,8 @@ Zou HX, Zhang YF, Zhong DF, Jiang Y, Liu F, Zhao QY et al. Effect of autoinducti
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_furmonertinib v1_f_furmonertinib kabs_furmonertinib q_f_furmonertinib v2_f_furmonertinib cl_ast5902 v_ast5902 kcomp_ast5902 kel_ast5902 f_food_furmonertinib theta_q319_body_weight_power_furmonertinib theta_q45_food_fm_furmonertinib"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL base /F (L/h) | CL/F | 70.5 | L/h | 6.41 |  |
@@ -45,6 +47,8 @@ Zou HX, Zhang YF, Zhong DF, Jiang Y, Liu F, Zhao QY et al. Effect of autoinducti
 | f_food | f_food | 0.224 |  | 38.3 |  |
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 0.622 |  | 27.8 |  |
 | theta_q45_food_fm | theta_q45_food_fm | -0.335 |  | 7.87 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_firmonertinib/Firmonertinib_Zou2022_reference/Firmonertinib_Zou2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

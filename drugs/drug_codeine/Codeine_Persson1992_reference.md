@@ -31,6 +31,8 @@ Persson K, Hammarlund-Udenaes M, Mortimer O, Rane A. The postoperative pharmacok
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_codeine v2_codeine tlag_codeine fu_codeine tmax_codeine equation_variable_codeine v_codeine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL / (h) | CL | 10.8 | h |
@@ -40,6 +42,8 @@ Persson K, Hammarlund-Udenaes M, Mortimer O, Rane A. The postoperative pharmacok
 | tmax / (h) | tmax | 1.3 | h |
 | C~ / (nmol.l-') | equation variable | 342 | nmol.l-' |
 | mean volume of distribution | V | 6.0 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_codeine/Codeine_Persson1992_reference/Codeine_Persson1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Gieschke R, Reigner B, Blesch KS, Steimer JL. Population pharmacokinetic analysi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_5_deoxy_5_fluorouridine v_alpha_fluoro_beta_alanine clm_f_5_fluorouracil kabs_5_fluorouracil tlag_5_fluorouracil v_5_deoxy_5_fluorouridine v_5_fluorouracil cl_alpha_fluoro_beta_alanine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL1 | CL | 76.6 | L/hr |
@@ -43,6 +45,8 @@ Gieschke R, Reigner B, Blesch KS, Steimer JL. Population pharmacokinetic analysi
 | V1 | V | 88.7 | L |
 | V2 | V | 17.8 | L |
 | CL3 | CL | 21.6 | L/hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Gieschke2002_reference/Fluorouracil_Gieschke2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

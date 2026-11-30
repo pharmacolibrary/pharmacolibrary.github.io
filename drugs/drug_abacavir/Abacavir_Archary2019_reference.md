@@ -29,6 +29,8 @@ Archary M, Mcllleron H, Bobat R, LaRussa P, Sibaya T, Wiesner L et al. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_abacavir v1_f_abacavir kabs_abacavir q_abacavir v2_abacavir cl_abacavir v1_abacavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | typical population CL/F (L h -1 /7 kg) of abacavir increased from day 1 | CL/F | 3.33 | L h -1 /7 kg |
@@ -38,6 +40,8 @@ Archary M, Mcllleron H, Bobat R, LaRussa P, Sibaya T, Wiesner L et al. Populatio
 | peripheral volume of distribution (Vp/F, L) | V2 | 1.65 | L |
 | Clearance (CL/F) on day 14 | CL | 5.86 | L/h/7kg |
 | Central volume of distribution (Vc/F) | V1 | 4.63 | L/7kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abacavir/Abacavir_Archary2019_reference/Abacavir_Archary2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

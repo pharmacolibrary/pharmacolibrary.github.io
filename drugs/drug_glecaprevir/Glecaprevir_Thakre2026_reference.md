@@ -32,6 +32,8 @@ Thakre N, Beck D, Saeed AM, Eckert D, Chen MJ, Liu W et al. Population Pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_pibrentasvir v2_f_pibrentasvir q_f_pibrentasvir v3_f_pibrentasvir tlag_pibrentasvir fab_pibrentasvir kabs_pibrentasvir theta_q87_formulation_pibrentasvir theta_q319_body_weight_pibrentasvir theta_q319_body_weight_pibrentasvir_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/day)a | CL/F | 2170 | L/day |
@@ -44,6 +46,8 @@ Thakre N, Beck D, Saeed AM, Eckert D, Chen MJ, Liu W et al. Population Pharmacok
 | theta_q87_formulation | theta_q87_formulation | 1.20 |  |
 | theta_q319_body_weight | theta_q319_body_weight | 0.440 |  |
 | theta_q319_body_weight | theta_q319_body_weight | 0.757 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glecaprevir/Glecaprevir_Thakre2026_reference/Glecaprevir_Thakre2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

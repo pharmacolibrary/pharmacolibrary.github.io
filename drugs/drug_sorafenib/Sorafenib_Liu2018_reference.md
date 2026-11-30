@@ -33,6 +33,8 @@ Liu T, Ivaturi V, Sabato P, Gobburu JVS, Greer JM, Wright JJ et al. Sorafenib Do
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_sorafenib v_sorafenib v_sorafenib_n_oxide cl_sorafenib equation_variable_sorafenib cl_sorafenib_n_oxide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka | kabs | 2.63 | 1/h |
@@ -41,6 +43,8 @@ Liu T, Ivaturi V, Sabato P, Gobburu JVS, Greer JM, Wright JJ et al. Sorafenib Do
 | CL | CL | 10.0 | L/h |
 | K 64 | equation variable | 0.096 |  |
 | CLm | CL | 79.80 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sorafenib/Sorafenib_Liu2018_reference/Sorafenib_Liu2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

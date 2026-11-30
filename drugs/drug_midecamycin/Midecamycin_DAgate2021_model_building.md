@@ -31,10 +31,14 @@ D'Agate S, Musuamba FT, Jacqz-Aigrain E, Della Pasqua O. Simplified Dosing Regim
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_unknown v_unknown"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance (CL) | CL | 0.089 | L/h |
 | central volume of distribution (Vc) | V | 0.908 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midecamycin/Midecamycin_DAgate2021_model_building/Midecamycin_DAgate2021_model_building_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

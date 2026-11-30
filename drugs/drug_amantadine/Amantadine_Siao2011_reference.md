@@ -31,6 +31,8 @@ Siao KT, Pypendop BH, Stanley SD, Ilkiw JE. Pharmacokinetics of amantadine in ca
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_amantadine vss_amantadine cl_amantadine t1_2z_amantadine fab_amantadine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent volume of distribution of the central compartment | V/F | 1.5 | L/kg |
@@ -38,6 +40,8 @@ Siao KT, Pypendop BH, Stanley SD, Ilkiw JE. Pharmacokinetics of amantadine in ca
 | clearance | CL | 8.2 | mL·min/kg |
 | terminal half-life | t1/2z | 348 | min |
 | Systemic availability | Fab | 130 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amantadine/Amantadine_Siao2011_reference/Amantadine_Siao2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Shah J, Mason WD. Pharmacokinetics of codeine after parenteral and oral dosing i
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vnorm_codeine cl_codeine auc_ratio_codeine fab_codeine v_codeine tlag_codeine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The weight normalized volume of distribution of (Vdarea) | Vnorm | 5.1 | liters/kg |
@@ -38,6 +40,8 @@ Shah J, Mason WD. Pharmacokinetics of codeine after parenteral and oral dosing i
 | The absolute bioavailability of codeine | Fab | 8.3 |  |
 | mean volume of distribution | V | 6.0 | L/kg |
 | tlapo | tlag | 2.35 | (h) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_codeine/Codeine_Shah1990_reference/Codeine_Shah1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

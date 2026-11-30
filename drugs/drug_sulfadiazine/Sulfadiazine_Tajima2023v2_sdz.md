@@ -35,6 +35,8 @@ Tajima T, Saiga M, Yamamoto H, Elbadawy M, Abugomaa A, Miura R et al. Oral pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_sulfadiazine t1_2ka_sulfadiazine kel_sulfadiazine t1_2z_sulfadiazine cmax_sulfadiazine tmax_sulfadiazine fab_sulfadiazine mat_sulfadiazine auc_sulfadiazine cl_sulfadiazine vss_sulfadiazine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka | kabs | 0.158 | 1/hr |
@@ -48,6 +50,8 @@ Tajima T, Saiga M, Yamamoto H, Elbadawy M, Abugomaa A, Miura R et al. Oral pharm
 | AUCi.v. | AUC | 52.0 | µg·h/mL |
 | CLtot | CL | 0.0973 | L/hr/kg |
 | Vdss | Vss | 0.357 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulfadiazine/Sulfadiazine_Tajima2023v2_sdz/Sulfadiazine_Tajima2023v2_sdz_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

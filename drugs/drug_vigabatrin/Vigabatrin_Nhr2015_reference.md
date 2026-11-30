@@ -31,11 +31,15 @@ Nøhr MK, Juul RV, Thale ZI, Holm R, Kreilgaard M, Nielsen CU. Is oral absorptio
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="km_vigabatrin vmax_vigabatrin fab_vigabatrin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Michaelis constant | Km | 32.8 | mM |
 | maximal oral absorption rate (Vmax) | Vmax | 64.6 | mmol/min |
 | maximum of dose-dependent bioavailability | Fab | 60.9 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vigabatrin/Vigabatrin_Nhr2015_reference/Vigabatrin_Nhr2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

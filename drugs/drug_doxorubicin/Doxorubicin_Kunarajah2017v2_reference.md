@@ -31,6 +31,8 @@ Kunarajah K, Hennig S, Norris RLG, Lobb M, Charles BG, Pinkerton R et al. Popula
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_doxorubicin v1_doxorubicin q_doxorubicin q2_doxorubicin cl_doxorubicinol v_doxorubicinol clfm_doxorubicinol theta_q64_category_doxorubicin theta_q77_category_doxorubicin theta_q319_age_power_doxorubicin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Clearance of doxorubicin from central compartment (CL) | CL | 58.7 | L/h/1.8 m² | 18.6 (None% RSE) |
@@ -43,6 +45,8 @@ Kunarajah K, Hennig S, Norris RLG, Lobb M, Charles BG, Pinkerton R et al. Popula
 | theta_q64_category | theta_q64_category | 3810 |  |  |
 | theta_q77_category | theta_q77_category | 705 |  |  |
 | theta_q319_age_power | theta_q319_age_power | 0.736 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Kunarajah2017v2_reference/Doxorubicin_Kunarajah2017v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

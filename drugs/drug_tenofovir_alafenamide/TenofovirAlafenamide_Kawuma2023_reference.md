@@ -32,9 +32,13 @@ Kawuma AN, Wasmann RE, Sinxadi P, Sokhela SM, Chandiwana N, Venter WDF et al. Po
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_tenofovir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | creatinine clearance (at screening) estimated by Cockcroft and Gault | CLm/F | 120 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Kawuma2023_reference/TenofovirAlafenamide_Kawuma2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

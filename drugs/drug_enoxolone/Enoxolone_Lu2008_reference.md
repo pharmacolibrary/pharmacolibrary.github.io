@@ -29,6 +29,8 @@ Lu Y, Li J, Du SY. [Study on pharmacokinetics of glycyrrhetic acid in rats by RP
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_glycyrrhetic_acid_ga_enoxolone t1_2_glycyrrhetic_acid_ga_enoxolone_2 cmax_glycyrrhetic_acid_ga_enoxolone cl_glycyrrhetic_acid_ga_enoxolone v_glycyrrhetic_acid_ga_enoxolone auc_glycyrrhetic_acid_ga_enoxolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2alpha | t1/2α | 0.153 | h |
@@ -37,6 +39,8 @@ Lu Y, Li J, Du SY. [Study on pharmacokinetics of glycyrrhetic acid in rats by RP
 | CL | CL | 0.715 | L/h |
 | V(d) | V | 2.427 | L x kg(-1) |
 | AUC(0-6 h) | AUC | 1.302 | mg x h(-1) x L(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_enoxolone/Enoxolone_Lu2008_reference/Enoxolone_Lu2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

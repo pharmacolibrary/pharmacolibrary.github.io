@@ -33,11 +33,15 @@ Ling SF, Ogungbenro K, Darwich AS, Ariff ABM, Nair N, Bluett J et al. Population
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_etanercept_biosimilar cl_etanercept_biosimilar kabs_etanercept_biosimilar"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | VD (L) | V | 9.19 | L | 12.7 | 15.60 (141.0% RSE) |
 | CL (L/h) | CL | 0.00283 | L/h | 23.3 | 68.90 (24.8% RSE) |
 | ka (/h) | kabs | 0.1167 | /h |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etanercept/Etanercept_Ling2024_reference/Etanercept_Ling2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

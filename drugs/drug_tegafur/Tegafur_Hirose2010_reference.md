@@ -33,12 +33,16 @@ Hirose T, Fujita K, Nishimura K, Ishida H, Yamashita K, Sunakawa Y et al. Pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_tegafur cl_tegafur kabs_tegafur v_f_tegafur"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | FT | Fab | 20.3 |  |
 | Creatinine clearance a (ml/min) | CL | 80.5 | (39-174) |
 | CDHP Ka (h -1 ) | kabs | 1.2 | 174.6 |
 | V/F (l) | V/F | 38.8 | 24.6 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tegafur/Tegafur_Hirose2010_reference/Tegafur_Hirose2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

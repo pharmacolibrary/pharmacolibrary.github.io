@@ -30,6 +30,8 @@ Lees P, Taylor JB, Maitho TE, Millar JD, Higgins AJ. Metabolism, excretion, phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_phenylbutazone t1_2_phenylbutazone v_phenylbutazone kabs_phenylbutazone tlag_phenylbutazone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | beta | kel | 0.13 | h-1 |
@@ -37,6 +39,8 @@ Lees P, Taylor JB, Maitho TE, Millar JD, Higgins AJ. Metabolism, excretion, phar
 | Volume of distribution (reported by Welsh) | V | 117.3 | ml/kg |
 | k a | kabs | 1.32 | 1/h |
 | t lag | tlag | 0.45 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_phenylbutazone/Phenylbutazone_Lees1987_reference/Phenylbutazone_Lees1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

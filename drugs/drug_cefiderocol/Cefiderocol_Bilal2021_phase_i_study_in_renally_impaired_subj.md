@@ -31,6 +31,8 @@ Bilal M, El Tabei L, Büsker S, Krauss C, Fuhr U, Taubert M. Clinical Pharmacoki
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_cefiderocol auclast_cefiderocol auc_cefiderocol t1_2z_cefiderocol cl_cefiderocol vss_cefiderocol clr_cefiderocol fe_cefiderocol fu_cefiderocol v_cefiderocol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (mg/L) | Cmax | 81.0 | mg/L |
@@ -43,6 +45,8 @@ Bilal M, El Tabei L, Büsker S, Krauss C, Fuhr U, Taubert M. Clinical Pharmacoki
 | fe (%) | fe | 68.6 | h |
 | fu (8 h) | fu | 0.44 | h |
 | Vz | V | 19.4 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefiderocol/Cefiderocol_Bilal2021_phase_i_study_in_renally_impaired_subj/Cefiderocol_Bilal2021_phase_i_study_in_renally_impaired_subj_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

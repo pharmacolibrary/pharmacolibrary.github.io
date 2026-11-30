@@ -31,6 +31,8 @@ Marques L, Vale N. Improving Individualized Salbutamol Treatment: A Population P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mtt_salbutamol ktr_salbutamol kabs_salbutamol cl_salbutamol v1_salbutamol q_salbutamol v2_salbutamol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Mtt (h) | MTT | 9.50 | h | 7.14 |
@@ -40,6 +42,8 @@ Marques L, Vale N. Improving Individualized Salbutamol Treatment: A Population P
 | V1 (L) | V1 | 77.5 | L | 97.2 |
 | Q (L/h) | Q | 48.9 | L/h | 24.9 |
 | V2 (L) | V2 | 130 | L | 21.4 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_salbutamol/Salbutamol_Marques2024_reference/Salbutamol_Marques2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

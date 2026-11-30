@@ -29,6 +29,8 @@ Kim C, Lo Re V, Rodriguez M, Lukas JC, Leal N, Campo C et al. Application of a d
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_f_bilastine v2_f_bilastine cl_f_bilastine q_f_bilastine kabs_bilastine cl_bilastine v1_bilastine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc/F (L) | V1/F | 66.88 | L |
@@ -38,6 +40,8 @@ Kim C, Lo Re V, Rodriguez M, Lukas JC, Leal N, Campo C et al. Application of a d
 | Ka (1/h) | kabs | 1.28 | 1/h |
 | CV (%) CL | CL | 8.91 |  |
 | CV (%) Vc | V1 | 10.33 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bilastine/Bilastine_Kim2021_reference/Bilastine_Kim2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

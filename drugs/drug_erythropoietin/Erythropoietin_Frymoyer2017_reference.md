@@ -30,12 +30,16 @@ Frymoyer A, Juul SE, Massaro AN, Bammler TK, Wu YW. High-dose erythropoietin pop
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_erythropoietin v1_erythropoietin v2_erythropoietin q_erythropoietin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h)1 | CL | 0.0289 | L/h |
 | V1 (L)2 | V1 | 0.250 | L |
 | V2 (L)3 | V2 | 0.326 | L |
 | Q (L/h)4 | Q | 0.0308 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_erythropoietin/Erythropoietin_Frymoyer2017_reference/Erythropoietin_Frymoyer2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

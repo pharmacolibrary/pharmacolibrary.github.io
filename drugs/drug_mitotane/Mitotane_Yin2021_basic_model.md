@@ -29,6 +29,8 @@ Yin A, Ettaieb MHT, Swen JJ, van Deun L, Kerkhofs TMA, van der Straaten RJHM et 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_mitotane cl_f_mitotane v1_f_mitotane v2_f_mitotane q_f_mitotane"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | KA (/day) | kabs | 15.0 | /day |
@@ -36,6 +38,8 @@ Yin A, Ettaieb MHT, Swen JJ, van Deun L, Kerkhofs TMA, van der Straaten RJHM et 
 | Vc/F (L)b | V1/F | 4790 | L |
 | Vp/F (L) | V2/F | 19300 | L |
 | Q/F (/day) | Q/F | 1100 | /day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mitotane/Mitotane_Yin2021_basic_model/Mitotane_Yin2021_basic_model_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

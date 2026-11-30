@@ -31,6 +31,8 @@ Muangkasem A, Nosoongnoen W, Sririttha S, Aramruang T, Montakantikul P. Dosage R
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_ertapenem cl_ertapenem v1_ertapenem v2_ertapenem q_ertapenem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 0.25 | equation variable | 46.1 | g/L |
@@ -38,6 +40,8 @@ Muangkasem A, Nosoongnoen W, Sririttha S, Aramruang T, Montakantikul P. Dosage R
 | central volume of distribution | V1 | 10.6 | L |
 | peripheral volume of distribution | V2 | 4.24 | L |
 | Intercompartmental clearance | Q | 0.315 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ertapenem/Ertapenem_Muangkasem2025_reference/Ertapenem_Muangkasem2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

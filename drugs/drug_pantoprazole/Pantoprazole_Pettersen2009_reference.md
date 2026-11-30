@@ -33,6 +33,8 @@ Pettersen G, Mouksassi MS, Théorêt Y, Labbé L, Faure C, Nguyen B et al. Popul
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pantoprazole v1_pantoprazole q_pantoprazole v2_pantoprazole age_covariate_effect_pantoprazole cyp2c19_inhibitor_covariate_effect_pantoprazole hepatic_dysfunction_covariate_effect_pantoprazole kabs_pantoprazole tlag_pantoprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (l h -1 ) | CL | 5.08 | l h -1 |
@@ -44,6 +46,8 @@ Pettersen G, Mouksassi MS, Théorêt Y, Labbé L, Faure C, Nguyen B et al. Popul
 | hepatic_dysfunction_covariate_effect | hepatic_dysfunction_covariate_effect | 0.501 |  |
 | first-order absorption rate constants (K a ) ... for OS | kabs | 0.325 | h -1 |
 | lag time ... for the DRT formulation | tlag | 2.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pantoprazole/Pantoprazole_Pettersen2009_reference/Pantoprazole_Pettersen2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

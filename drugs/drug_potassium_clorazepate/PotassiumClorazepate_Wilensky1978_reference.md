@@ -31,12 +31,16 @@ Wilensky AJ, Levy RH, Troupin AS, Moretti-Ojemann L. Clorazepate kinetics in tre
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_desmethyldiazepam t1_2z_desmethyldiazepam vm_norm_f_desmethyldiazepam clm_f_desmethyldiazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The apparent t1/2 of the distribution phase | t1/2α | 1.28 | hr |
 | t1/2 of the disposition phase | t1/2z | 40.8 | hr |
 | Whole body apparent volume of distribution (VB/F) | Vm,norm/F | 1.63 | L/kg |
 | Total plasma clearance | CLm/F | 34.4 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_potassium_clorazepate/PotassiumClorazepate_Wilensky1978_reference/PotassiumClorazepate_Wilensky1978_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

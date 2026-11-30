@@ -33,6 +33,8 @@ Cammarata AP, Safir MC, Trang M, Larson KB, O'Donnell JP, Bhavnani SM et al. Pop
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_durlobactam v1_durlobactam q_durlobactam v2_durlobactam fe_durlobactam v_durlobactam clr_durlobactam equation_variable_durlobactam v3_f_durlobactam v3_durlobactam theta_clr_weight_power_durlobactam"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L/h) | CL | 9.33 | L/h | 3.24 |
@@ -46,6 +48,8 @@ Cammarata AP, Safir MC, Trang M, Larson KB, O'Donnell JP, Bhavnani SM et al. Pop
 | V3INFTYPN2 (VABP) | V3/F | 1.43 | L | 19.5 |
 | V3INFTYPN4 (bacteremia) | V3 | 1.85 | L | 44.7 |
 | theta_clr_weight_power | theta_clr_weight_power | 0.875 |  | 12 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_durlobactam/Durlobactam_Cammarata2025_final/Durlobactam_Cammarata2025_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

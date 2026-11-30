@@ -31,6 +31,8 @@ Kim JR, Seo HB, Cho JY, Kang DH, Kim YK, Bahk WM et al. Population pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_aripiprazole v_f_aripiprazole kabs_aripiprazole cl_f_dehydroaripiprazole v1_f_dehydroaripiprazole km_dehydroaripiprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (l h -1 ) | CL/F | 2.37 | l h -1 |
@@ -39,6 +41,8 @@ Kim JR, Seo HB, Cho JY, Kang DH, Kim YK, Bahk WM et al. Population pharmacokinet
 | CL(m)/fm (l h -1 ) | CL/F | 7.90 | l h -1 |
 | V(m)/fm (l) | V1/F | 950 | l |
 | s 2 m | Km | 0.00490 | m |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aripiprazole/Aripiprazole_Kim2008_base/Aripiprazole_Kim2008_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

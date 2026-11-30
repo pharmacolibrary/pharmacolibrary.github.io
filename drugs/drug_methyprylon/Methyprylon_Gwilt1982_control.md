@@ -33,6 +33,8 @@ Gwilt PR, Pankaskie MC, Mitala JJ. The effect of oral castor oil on the disposit
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_methyprylon kel_methyprylon k12_methyprylon k21_methyprylon v1_methyprylon v2_methyprylon vss_methyprylon cl_methyprylon auc_methyprylon"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | α (hr-1) | λ1 | 7.43 | hr-1 |
@@ -44,6 +46,8 @@ Gwilt PR, Pankaskie MC, Mitala JJ. The effect of oral castor oil on the disposit
 | Vdss (liter) | Vss | 8.37 | liter |
 | Total clearance (liter/hr) | CL | 2.09 | liter/hr |
 | Total area under plasma-time curve, (mg hr/liter) | AUC | 1105.61 | mg hr/liter |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methyprylon/Methyprylon_Gwilt1982_control/Methyprylon_Gwilt1982_control_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

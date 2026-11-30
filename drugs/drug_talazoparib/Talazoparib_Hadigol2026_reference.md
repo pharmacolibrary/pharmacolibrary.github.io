@@ -30,6 +30,8 @@ Hadigol M, Williams JH, Shi H, Yang DZ, Hoffman J, Wang DD. Population Pharmacok
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_talazoparib v1_f_talazoparib v_talazoparib q_talazoparib kabs_talazoparib cl_f_enzalutamide v_f_enzalutamide q_f_enzalutamide kabs_enzalutamide fe_enzalutamide cl_n_desmethyl_enzalutamide v1_n_desmethyl_enzalutamide q_n_desmethyl_enzalutamide v2_n_desmethyl_enzalutamide fm_n_desmethyl_enzalutamide theta_cl_f_age_enzalutamide theta_cl_f_body_weight_enzalutamide theta_q319_body_weight_enzalutamide theta_q354_body_weight_n_desmethyl_enzalutamide theta_q1_body_weight_n_desmethyl_enzalutamide"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | (L/h) | CL | 5.078 | L/h | 3.887 |
@@ -52,6 +54,8 @@ Hadigol M, Williams JH, Shi H, Yang DZ, Hoffman J, Wang DD. Population Pharmacok
 | theta_q319_body_weight | theta_q319_body_weight | 3.495 |  | 7.99 |
 | theta_q354_body_weight | theta_q354_body_weight | 0.006 |  | 9.42 |
 | theta_q1_body_weight | theta_q1_body_weight | 0.027 |  | 2.52 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_talazoparib/Talazoparib_Hadigol2026_reference/Talazoparib_Hadigol2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

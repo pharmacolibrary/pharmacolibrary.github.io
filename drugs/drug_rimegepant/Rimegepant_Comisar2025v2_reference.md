@@ -31,6 +31,8 @@ Comisar CM, Hughes JH, Francis J, Chinda Y, Sano Y, Muto C et al. Population Pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_rimegepant v1_f_rimegepant v2_f_rimegepant q_f_rimegepant ktr_rimegepant kabs_rimegepant frel_rimegepant theta_cl_f_hepatic_rimegepant theta_cl_f_hepatic_rimegepant_2 theta_q338_fed_rimegepant theta_ktr_formulation_rimegepant"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Apparent clearance, CL/F (L/h) | CL/F | 24.1 | L/h |
@@ -44,6 +46,8 @@ Comisar CM, Hughes JH, Francis J, Chinda Y, Sano Y, Muto C et al. Population Pha
 | theta_cl_f_hepatic | theta_cl_f_hepatic | -0.423 |  |
 | theta_q338_fed | theta_q338_fed | -0.706 |  |
 | theta_ktr_formulation | theta_ktr_formulation | 2.03 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rimegepant/Rimegepant_Comisar2025v2_reference/Rimegepant_Comisar2025v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Kruizinga MD, Zuiker RGJA, Bergmann KR, Egas AC, Cohen AF, Santen GWE et al. Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_clonazepam cl_clonazepam v2_clonazepam q_clonazepam kel_clonazepam km_clonazepam"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θ V D central (L) | V1 | 11.5 | L | 10.4 |
@@ -41,6 +43,8 @@ Kruizinga MD, Zuiker RGJA, Bergmann KR, Egas AC, Cohen AF, Santen GWE et al. Pop
 | θ Q (L h−1) | Q | 11.2 | L h−1 | 18.3 |
 | θ K el saliva (h−1) | kel | 0.12 | h−1 | 6.0 |
 | θ RatioKM (μg/L) | Km | 0.74 | μg/L | 28.5 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clonazepam/Clonazepam_Kruizinga2022_reference/Clonazepam_Kruizinga2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

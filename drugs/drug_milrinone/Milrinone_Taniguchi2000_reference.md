@@ -29,12 +29,16 @@ Taniguchi T, Shibata K, Saito S, Matsumoto H, Okeie K. Pharmacokinetics of milri
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="css_milrinone t1_2z_milrinone cl_milrinone v_milrinone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Css | Css | 845 | ng/ml |
 | t1/2 | t1/2z | 20.1 | h |
 | Nimodipine clearance (L/h) | CL | 54.8 | L/h |
 | Volume of distribution (L) | V | 314.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_milrinone/Milrinone_Taniguchi2000_reference/Milrinone_Taniguchi2000_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

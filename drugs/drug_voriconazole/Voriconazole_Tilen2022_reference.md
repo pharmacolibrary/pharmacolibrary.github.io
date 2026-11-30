@@ -29,6 +29,8 @@ Tilen R, Paioni P, Goetschi AN, Goers R, Seibert I, Müller D et al. Pharmacogen
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ctrough_voriconazole equation_variable_voriconazole allometric_exponent_voriconazole 8_abcc2_rs2273697_voriconazole 9_abcc2_rs717620_voriconazole 10_abcg2_rs2231142_voriconazole 11_cyp2c19_rs4244285_voriconazole 13_cyp3a4_rs35599367_voriconazole 14_metamizole_cyp2c19_rs4244285_voriconazole theta_equation_variable_cyp2c19_voriconazole cl_voriconazole"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θ1, Intercept (log(Ctrough)) | Ctrough | -2.0763 |  | 0.4637 |
@@ -42,6 +44,8 @@ Tilen R, Paioni P, Goetschi AN, Goers R, Seibert I, Müller D et al. Pharmacogen
 | 14_metamizole_cyp2c19_rs4244285 | 14_metamizole_cyp2c19_rs4244285 | -0.4911 | mg/kg | 0.2231 |
 | theta_equation_variable_cyp2c19 | theta_equation_variable_cyp2c19 | 1.6289 |  | 0.4302 |
 | CL | CL | 9.16 | L/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_voriconazole/Voriconazole_Tilen2022_reference/Voriconazole_Tilen2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

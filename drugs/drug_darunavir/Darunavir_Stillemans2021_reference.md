@@ -33,12 +33,16 @@ Stillemans G, Belkhir L, Vandercam B, Vincent A, Haufroid V, Elens L. Exploratio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_darunavir v_f_darunavir kabs_darunavir slco3a1_g_gt_t_on_v_darunavir"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (L·h−1) | CL/F | 12.9 | L·h−1 | 5.3 |
 | V/F (L) | V/F | 152 | L | 21.1 |
 | ka (h−1) | kabs | 0.68 | h−1 | 73.5 |
 | slco3a1_g_gt_t_on_v | slco3a1_g_gt_t_on_v | 0.81 |  | 59.5 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_darunavir/Darunavir_Stillemans2021_reference/Darunavir_Stillemans2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

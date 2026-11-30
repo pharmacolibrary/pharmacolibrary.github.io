@@ -33,12 +33,16 @@ Li DZ, Fu GM, Zuo MD, Zhou MY, Zhao XL, Wang GP et al. Pharmacokinetic studies o
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_norethisterone_3_oxime_acetate t1_2_norethisterone_3_oxime_acetate kel_norethisterone_3_oxime_acetate v_norethisterone_norethisterone_3_oxime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t 1/2 ka | kabs | 0.21 | h |
 | t 1/2 alpha | t1/2α | 1.28 | h |
 | t 1/2 beta | kel | 10.01 | h |
 | V | V | 0.0636 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_norethisterone/Norethisterone_Li1991_reference/Norethisterone_Li1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

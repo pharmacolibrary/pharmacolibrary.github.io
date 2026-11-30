@@ -35,6 +35,8 @@ Elazab ST, Elshater NS, Hashem YH, Al-Atfeehy NM, Lee EB, Park SC et al. Pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_spiramycin t1_2z_spiramycin auclast_spiramycin auc_spiramycin v_spiramycin cl_spiramycin mrt_spiramycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | λz (1/h) | kel | 0.22 | 1/h |
@@ -44,6 +46,8 @@ Elazab ST, Elshater NS, Hashem YH, Al-Atfeehy NM, Lee EB, Park SC et al. Pharmac
 | Vz_obs (L/kg) | V | 3.30 | L/kg |
 | Cl_obs (L/h/kg) | CL | 0.68 | L/h/kg |
 | MRT (h) | MRT | 5.04 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_spiramycin/Spiramycin_Elazab2021_iv/Spiramycin_Elazab2021_iv_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

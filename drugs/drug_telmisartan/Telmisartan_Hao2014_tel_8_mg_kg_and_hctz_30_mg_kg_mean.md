@@ -33,11 +33,15 @@ Hao K, Chen Y, Zhao X, Liu X. Pharmacokinetic-pharmacodynamic model of the antih
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_telmisartan kel_telmisartan v_f_telmisartan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (1/h) | kabs | 1.11 | 1/h |
 | Ke (1/h) | kel | 0.26 | 1/h |
 | V/F (l/kg) | V/F | 7.18 | l/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_telmisartan/Telmisartan_Hao2014_tel_8_mg_kg_and_hctz_30_mg_kg_mean/Telmisartan_Hao2014_tel_8_mg_kg_and_hctz_30_mg_kg_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

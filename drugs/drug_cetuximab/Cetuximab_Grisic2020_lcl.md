@@ -31,10 +31,14 @@ Grisic AM, Khandelwal A, Bertolino M, Huisinga W, Girard P, Kloft C. Semimechani
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cetuximab v_cetuximab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | nonlinear CL at C max (197 µg/mL) | CL | 0.00409 | L/h |
 | Vz | V | 6.313 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cetuximab/Cetuximab_Grisic2020_lcl/Cetuximab_Grisic2020_lcl_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

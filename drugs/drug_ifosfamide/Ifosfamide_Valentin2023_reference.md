@@ -29,6 +29,8 @@ Valentin T, Lambert M, Chaltiel L, Allal B, Mseddi M, Yakoubi M et al. Populatio
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ifosfamide v_ifosfamide allometric_exponent_ifosfamide fm_2_dechloroifosfamide fm_3_dechloroifosfamide kel_2_dechloroifosfamide kel_3_dechloroifosfamide"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL | CL | 4.0 | L/h | 4.5 |
@@ -38,6 +40,8 @@ Valentin T, Lambert M, Chaltiel L, Allal B, Mseddi M, Yakoubi M et al. Populatio
 | Fm2 | fm | 0.34 |  | 2.4 |
 | K20 | kel | 0.14 | 1/h | 7.1 |
 | K30 | kel | 0.13 | 1/h | 5.8 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ifosfamide/Ifosfamide_Valentin2023_reference/Ifosfamide_Valentin2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

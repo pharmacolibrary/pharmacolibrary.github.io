@@ -33,6 +33,8 @@ Heinig R, Eissing T. The Pharmacokinetics of the Nonsteroidal Mineralocorticoid 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_finerenone cl_f_finerenone v_f_finerenone q_f_finerenone tlag_finerenone frel_finerenone effect_of_egfr_epi_time_varying_on_cl_f_and_f_finerenone effect_of_body_height_on_cl_f_and_f_finerenone effect_of_creatinine_on_cl_f_and_f_finerenone effect_of_smoking_current_or_former_smokers_on_cl_f_and_f_finerenone effect_of_cyp3a4_inhibitor_use_weak_moderate_or_strong_ge_50_of_on_treatment_period_on_cl_f_and_f_finerenone effect_of_cyp3a4_inhibitor_use_other_categories_on_cl_f_and_f_finerenone theta_v1_f_body_weight_finerenone theta_v1_f_category_finerenone"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Ka (1/h) | kabs | 22.5 | 1/h | 16.2 |  |
@@ -49,6 +51,8 @@ Heinig R, Eissing T. The Pharmacokinetics of the Nonsteroidal Mineralocorticoid 
 | effect_of_cyp3a4_inhibitor_use_other_categories_on_cl_f_and_f | effect_of_cyp3a4_inhibitor_use_other_categories_on_cl_f_and_f | 0.996 |  | 2.17 |  |
 | theta_v1_f_body_weight | theta_v1_f_body_weight | 0.501 |  | 9.87 |  |
 | theta_v1_f_category | theta_v1_f_category | 1.29 | L | 6.79 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_finerenone/Finerenone_Heinig2023_reference/Finerenone_Heinig2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

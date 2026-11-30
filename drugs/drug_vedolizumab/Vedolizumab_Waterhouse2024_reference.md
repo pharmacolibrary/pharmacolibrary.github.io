@@ -30,9 +30,13 @@ Waterhouse T, Baron K, Eure W, Chen C, Dirks NL, Jansson J et al. Population pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_vedolizumab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Q | Q | 0.500 | L/day | 10.4 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vedolizumab/Vedolizumab_Waterhouse2024_reference/Vedolizumab_Waterhouse2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

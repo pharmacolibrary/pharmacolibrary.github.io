@@ -29,12 +29,16 @@ Tatsunami S, Ito A, Kawata K, Kuwabara R, Yamada K. Determination of pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_stavudine cmax_stavudine auc_stavudine t1_2z_stavudine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tmax | tmax | 0.96 | hr |
 | Cmax | Cmax | 478 | ng/mL |
 | AUC0-infinity | AUC∞ | 1112 | ng x hr/mL |
 | t 1/2 | t1/2z | 1.26 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_stavudine/Stavudine_Tatsunami2001_reference/Stavudine_Tatsunami2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

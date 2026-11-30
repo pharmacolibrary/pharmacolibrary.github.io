@@ -31,6 +31,8 @@ Goot BH, Kaufman J, Pan Z, Bourne DWA, Hickey F, Twite M et al. Morphine Pharmac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_morphine kel_morphine v_morphine k12_morphine k21_morphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Morphine (ng.hr/mL) AUC0-t | AUCt | 19.1 | ng.hr/mL |
@@ -38,6 +40,8 @@ Goot BH, Kaufman J, Pan Z, Bourne DWA, Hickey F, Twite M et al. Morphine Pharmac
 | Volume (L) | V | 0.001 | L |
 | kCP (/hr) | k12 | 0.55 | /hr |
 | kPC (/hr) | k21 | 2.14 | /hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_morphine/Morphine_Goot2018_reference/Morphine_Goot2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

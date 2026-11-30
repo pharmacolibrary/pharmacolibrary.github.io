@@ -35,6 +35,8 @@ Papathanasiou T, Juul RV, Gabel-Jensen C, Kreilgaard M, Lund TM. Population Phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_morphine v_f_morphine q_f_morphine v2_f_morphine q2_f_morphine v3_f_morphine kabs_morphine cl_morphine_3_glucuronide v_morphine_3_glucuronide equation_variable_morphine_3_glucuronide km_morphine_3_glucuronide equation_variable_morphine ktr_morphine_3_glucuronide kabs_gabapentin theta_q22_wt_power_gabapentin theta_q63_wt_power_gabapentin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CLMor / F (L/min) | CL/F | 0.0148 | L/min | 2.9 | 19.8 (9.6% RSE) |
@@ -53,6 +55,8 @@ Papathanasiou T, Juul RV, Gabel-Jensen C, Kreilgaard M, Lund TM. Population Phar
 | ka,Gab (min⁻¹) | kabs | 0.0805 | min⁻¹ | 5.6 | 39.1 (16% RSE) |
 | theta_q22_wt_power | theta_q22_wt_power | 0.00125 |  | 3.3 |  |
 | theta_q63_wt_power | theta_q63_wt_power | 0.25 |  | 1.9 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_morphine/Morphine_Papathanasiou2016_reference/Morphine_Papathanasiou2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

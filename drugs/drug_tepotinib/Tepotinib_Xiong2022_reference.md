@@ -30,6 +30,8 @@ Xiong W, Papasouliotis O, Jonsson EN, Strotmann R, Girard P. Population pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tepotinib v1_f_tepotinib kabs_tepotinib q2_f_tepotinib v2_f_tepotinib d1_tepotinib equation_variable_tepotinib fab_tepotinib frel_tepotinib egfr_at_baseline_covariate_on_clpar_f_tepotinib body_weight_at_baseline_covariate_on_fpar_tepotinib q_f_tepotinib serum_albumin_at_baseline_covariate_on_qpar_f_tepotinib cl_msc2571109a v1_msc2571109a q_msc2571109a v2_msc2571109a egfr_at_baseline_covariate_on_clmet_msc2571109a body_weight_at_baseline_covariate_on_clmet_msc2571109a cl_msc2571109a_2 fm_msc2571109a theta_v1_f_age_tepotinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLpar/Fa (L/h) | CL/F | 20.4 | L/h |
@@ -54,6 +56,8 @@ Xiong W, Papasouliotis O, Jonsson EN, Strotmann R, Girard P. Population pharmaco
 | Non-small cell lung cancer covariate on CLmet | CL | 0.498 |  |
 | Hepatocellular carcinoma covariate on FM | fm | -0.398 |  |
 | theta_v1_f_age | theta_v1_f_age | 0.219 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tepotinib/Tepotinib_Xiong2022_reference/Tepotinib_Xiong2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -27,11 +27,15 @@ Chen P, Narayanan A, Wu B, Gisleskog PO, Gibbs JP, Chow AT et al. Population Pha
 <figure class="pk-models-diagram"><img src="drugs/drug_etelcalcetide/Etelcalcetide_Chen2018_reference/Etelcalcetide_Chen2018_reference.svg" alt="Etelcalcetide_Chen2018_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_etelcalcetide v_etelcalcetide t1_2z_etelcalcetide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 0.472 | L/h |
 | central volume of distribution (Vc) | V | 49.9 | L |
 | turnover half-lives of PTH | t1/2z | 0.36 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etelcalcetide/Etelcalcetide_Chen2018_reference/Etelcalcetide_Chen2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

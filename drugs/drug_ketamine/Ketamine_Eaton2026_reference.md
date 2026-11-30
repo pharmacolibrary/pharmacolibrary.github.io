@@ -33,10 +33,14 @@ Eaton MP, Nadtochiy SM, Stefanos T, Anderson BJ. Dabigatran-idarucizumab pharmac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ketamine v_ketamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (idarucizumab) | CL | 0.0394 | L/min |
 | V (idarucizumab) | V | 6.47 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketamine/Ketamine_Eaton2026_reference/Ketamine_Eaton2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

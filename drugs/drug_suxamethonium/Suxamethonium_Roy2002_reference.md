@@ -28,9 +28,13 @@ Roy JJ, Donati F, Boismenu D, Varin F. Concentration-effect relation of succinyl
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_succinylcholine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Total body clearance | CL | 37 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_suxamethonium/Suxamethonium_Roy2002_reference/Suxamethonium_Roy2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Ma Y, Wang Y, Wu X, Wang J, Pang Y, Jia Y et al. Optimizing Colistin Sulfate Dos
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fibrinogen_human v_fibrinogen_human"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The clearance (CL) value for colistin | CL | 1.66 | L/h |
 | V (L) | V | 10.1 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fibrinogen_human/FibrinogenHuman_Ma2026_reference/FibrinogenHuman_Ma2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

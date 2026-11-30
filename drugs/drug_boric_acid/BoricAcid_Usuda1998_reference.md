@@ -32,6 +32,8 @@ Usuda K, Kono K, Orita Y, Dote T, Iguchi K, Nishiura H et al. Serum and urinary 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_boric_acid t1_2z_boric_acid v_boric_acid cl_boric_acid cmax_boric_acid tmax_boric_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption half-life | t1/2ka | 0.608 | h |
@@ -40,6 +42,8 @@ Usuda K, Kono K, Orita Y, Dote T, Iguchi K, Nishiura H et al. Serum and urinary 
 | total clearance | CL | 0.359 | ml/min per 100 g body wt. |
 | Cmax | Cmax | 2.13 | mg/l |
 | Tmax | tmax | 1.76 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_boric_acid/BoricAcid_Usuda1998_reference/BoricAcid_Usuda1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

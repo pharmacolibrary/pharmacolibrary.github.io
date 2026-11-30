@@ -31,6 +31,8 @@ Chan PL, Jacqmin P, Lavielle M, McFadyen L, Weatherley B. The use of the SAEM al
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_maraviroc v1_maraviroc q_maraviroc v2_maraviroc kabs_maraviroc frel_maraviroc tlag_maraviroc theta_kabs_food_maraviroc theta_q40_food_maraviroc"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Total clearance | CL | 5180 | L/h | 46.9 (None% RSE) |
@@ -42,6 +44,8 @@ Chan PL, Jacqmin P, Lavielle M, McFadyen L, Weatherley B. The use of the SAEM al
 | Absorption lag time | tlag | 0.0178 | h |  |
 | theta_kabs_food | theta_kabs_food | 222 |  |  |
 | theta_q40_food | theta_q40_food | 14 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_maraviroc/Maraviroc_Chan2011_simultaneous_pkpd/Maraviroc_Chan2011_simultaneous_pkpd_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

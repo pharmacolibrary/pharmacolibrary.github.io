@@ -28,11 +28,15 @@ Lim S, Lee HW, Yoon S, Han JW, Chung JY, Yoon S. Sex differences in efficacy/saf
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_donanemab v1_donanemab v2_donanemab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.0159 | L/h |
 | V1 | V1 | 3.59 | L |
 | V2 | V2 | 6.04 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_donanemab/Donanemab_Lim2025_reference/Donanemab_Lim2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

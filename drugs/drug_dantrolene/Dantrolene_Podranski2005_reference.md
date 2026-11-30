@@ -28,11 +28,15 @@ Podranski T, Bouillon T, Schumacher PM, Taguchi A, Sessler DI, Kurz A. Compartme
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_dantrolene v2_dantrolene cl_dantrolene"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volumes of distribution V1 | V1 | 3.24 | L |
 | V2 | V2 | 22.9 | L |
 | plasma clearance CL el | CL | 0.03 | L/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dantrolene/Dantrolene_Podranski2005_reference/Dantrolene_Podranski2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

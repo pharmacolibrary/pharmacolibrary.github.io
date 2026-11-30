@@ -29,6 +29,8 @@ Fediuk DJ, Sweeney K, Sahasrabudhe V, McRae T, Byon W. Population pharmacokineti
 <figure class="pk-models-diagram"><img src="drugs/drug_varenicline/Varenicline_Fediuk2021_reference/Varenicline_Fediuk2021_reference.svg" alt="Varenicline_Fediuk2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_varenicline body_weight_varenicline black_race_varenicline other_race_varenicline female_sex_varenicline v_f_varenicline kabs_varenicline t1_2ka_varenicline equation_variable_varenicline"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 12.5 | L/h | 0.102 (None% RSE) |
@@ -40,6 +42,8 @@ Fediuk DJ, Sweeney K, Sahasrabudhe V, McRae T, Byon W. Population pharmacokineti
 | ka (h−1) | kabs | 0.860 | h−1 | 0.174 (None% RSE) |
 | COVV/F,ka | t1/2ka | 0.0307 | ka |  |
 | Phase 4 proportional | equation variable | 0.187 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_varenicline/Varenicline_Fediuk2021_reference/Varenicline_Fediuk2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

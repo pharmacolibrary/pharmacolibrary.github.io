@@ -33,9 +33,13 @@ Garrett ER, Green JR, Bialer M. Bretylium pharmacokinetics and bioavailabilities
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_bretylium_tosylate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl,,,/p | CL | 589 | 1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bretylium_tosilate/BretyliumTosilate_Garrett1982_reference/BretyliumTosilate_Garrett1982_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

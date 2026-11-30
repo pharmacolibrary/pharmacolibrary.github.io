@@ -31,6 +31,8 @@ Grisic AM, Xiong W, Tanneau L, Jönsson S, Friberg LE, Karlsson MO et al. Model-
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kd_avelumab k12_avelumab kel_avelumab cl_avelumab v1_avelumab q_avelumab v2_avelumab box_cox_for_baseline_ts_avelumab box_cox_for_effect_decay_avelumab theta_cl_albumin_avelumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | KD, month−1 | KD | 0.105 | month−1 |
@@ -43,6 +45,8 @@ Grisic AM, Xiong W, Tanneau L, Jönsson S, Friberg LE, Karlsson MO et al. Model-
 | box_cox_for_baseline_ts | box_cox_for_baseline_ts | -0.391 |  |
 | box_cox_for_effect_decay | box_cox_for_effect_decay | -2.97 |  |
 | theta_cl_albumin | theta_cl_albumin | -0.0193 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_avelumab/Avelumab_Grisic2022_reference/Avelumab_Grisic2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,6 +29,8 @@ Nikolaidis S, Kosmidis I, Papadopoulos S, Lioupi A, Gandanidou M, Gika H et al. 
 <figure class="pk-models-diagram"><img src="drugs/drug_metformin/Metformin_Nikolaidis2026_final/Metformin_Nikolaidis2026_final.svg" alt="Metformin_Nikolaidis2026_final diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_metformin v_f_metformin vnorm_f_metformin theta_v_f_exercise_session_a_metformin cl_f_metformin clnorm_f_metformin theta_cl_f_exercise_session_a_metformin theta_cl_f_exercise_session_b_metformin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | θka (h−1) | kabs | 0.35 | h−1 | 16.79 | 0.48 (30.36% RSE) |
@@ -39,6 +41,8 @@ Nikolaidis S, Kosmidis I, Papadopoulos S, Lioupi A, Gandanidou M, Gika H et al. 
 | CL/Fn (l h−1) | CLnorm/F | 71.1 | l h−1 |  |  |
 | theta_cl_f_exercise_session_a | theta_cl_f_exercise_session_a | -0.29 |  | 21.14 |  |
 | theta_cl_f_exercise_session_b | theta_cl_f_exercise_session_b | -0.19 |  | 32.04 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Nikolaidis2026_final/Metformin_Nikolaidis2026_final_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

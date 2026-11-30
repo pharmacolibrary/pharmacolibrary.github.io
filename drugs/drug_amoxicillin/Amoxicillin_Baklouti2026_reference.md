@@ -29,6 +29,8 @@ Baklouti S, Rigourd V, Panchaud A, Nordeng H, Allegaert K, Annaert P et al. Popu
 <figure class="pk-models-diagram"><img src="drugs/drug_amoxicillin/Amoxicillin_Baklouti2026_reference/Amoxicillin_Baklouti2026_reference.svg" alt="Amoxicillin_Baklouti2026_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_amoxicillin v_f_amoxicillin kel_amoxicillin k12_amoxicillin kout_peripheral_amoxicillin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | ka (h−1) | kabs | 0.17 | h−1 | 39.9 |
@@ -36,6 +38,8 @@ Baklouti S, Rigourd V, Panchaud A, Nordeng H, Allegaert K, Annaert P et al. Popu
 | Ke (h−1) | kel | 0.31 | h−1 | 23.1 |
 | Kmilk (h−1) | k12 | 0.028 | h−1 | 12.5 |
 | Kmilk_e (h−1) | kout_peripheral | 0.33 | h−1 | 19.4 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Baklouti2026_reference/Amoxicillin_Baklouti2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Curated through the ground truth
 

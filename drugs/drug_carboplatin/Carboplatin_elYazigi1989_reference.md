@@ -31,11 +31,15 @@ el-Yazigi A, Amer M, Martin CR. Pharmacokinetics of platinum in cancer patients 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_platinum_total_and_ultrafilterable cl_platinum_total_and_ultrafilterable t1_2z_platinum_total_and_ultrafilterable"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | beta | kel | 0.0827 | hr-1 |
 | TBC | CL | 2.355 | liters/hr |
 | t 1/2 | t1/2z | 1.844 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carboplatin/Carboplatin_elYazigi1989_reference/Carboplatin_elYazigi1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

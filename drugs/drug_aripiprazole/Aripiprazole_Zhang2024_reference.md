@@ -29,10 +29,14 @@ Zhang C, Jiang L, Hu K, Chen L, Zhang YJ, Shi HZ et al. Effects of Aripiprazole 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_olanzapine v_f_olanzapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | -1.09 | L/h |
 | V/F (L) | V/F | 0.47 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aripiprazole/Aripiprazole_Zhang2024_reference/Aripiprazole_Zhang2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

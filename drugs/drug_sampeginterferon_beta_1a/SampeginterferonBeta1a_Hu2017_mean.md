@@ -30,11 +30,15 @@ Hu X, Hang Y, Cui Y, Zhang J, Liu S, Seddighzadeh A et al. Population-Based Phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_peginterferon_beta_1a q2_peginterferon_beta_1a equation_variable_peginterferon_beta_1a"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ1 (L/h) | CL | 3.25 | L/h |
 | θ2 (L) | Q2 | 437 | L |
 | θ4 | equation variable | 0.0329 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sampeginterferon_beta_1a/SampeginterferonBeta1a_Hu2017_mean/SampeginterferonBeta1a_Hu2017_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

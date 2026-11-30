@@ -33,10 +33,14 @@ Fernández J, Lligoña L, Puigdemont A, Guitart R, Riu JL, Arboix M. Tissue dist
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_propafenone cl_propafenone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The apparent volume of distribution of the central compartment (Vc) | V/F | 0.6 | 1 |
 | the total clearance | CL | 62.8 | mL/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_propafenone/Propafenone_Fernndez1991_liver/Propafenone_Fernndez1991_liver_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

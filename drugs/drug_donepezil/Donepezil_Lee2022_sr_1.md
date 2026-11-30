@@ -35,6 +35,8 @@ Lee DY, Shin S, Kim TH, Shin BS. Establishment of Level a In Vitro-In Vivo Corre
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_donepezil cmax_donepezil auclast_donepezil auc_donepezil v_f_donepezil cl_f_donepezil mrt_donepezil kabs_donepezil tlag_donepezil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 (h) | t1/2z | 4.12 | h |
@@ -46,6 +48,8 @@ Lee DY, Shin S, Kim TH, Shin BS. Establishment of Level a In Vitro-In Vivo Corre
 | MRT (h) b | MRT | 6.95 | h |
 | Absorption rate constant, /hour | kabs | 2.73 | /hour |
 | Lag time, hours | tlag | 0.54 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_donepezil/Donepezil_Lee2022_sr_1/Donepezil_Lee2022_sr_1_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

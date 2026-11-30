@@ -31,6 +31,8 @@ Tikiso T, McIlleron H, Burger D, Gibb D, Rabie H, Lee J et al. Abacavir pharmaco
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_abacavir v1_abacavir kabs_abacavir frel_abacavir v2_abacavir q_abacavir allometric_exponent_abacavir mrt_abacavir n_transit_abacavir cl_ratio_abacavir t1_2z_abacavir theta_cl_category_abacavir theta_kabs_category_abacavir theta_q83_category_abacavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance (L/h) [CL]a | CL | 10.7 | L/h |
@@ -47,6 +49,8 @@ Tikiso T, McIlleron H, Burger D, Gibb D, Rabie H, Lee J et al. Abacavir pharmaco
 | theta_cl_category | theta_cl_category | -18.4 | L/h |
 | theta_kabs_category | theta_kabs_category | -24.9 | 1/h |
 | theta_q83_category | theta_q83_category | 2.52 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abacavir/Abacavir_Tikiso2022_reference/Abacavir_Tikiso2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,11 +29,15 @@ van der Vossen AC, Cransberg K, de Winter BCM, Schreuder MF, van Rooij-Kouwenhov
 <figure class="pk-models-diagram"><img src="drugs/drug_amlodipine/Amlodipine_van2020_point_estimate/Amlodipine_van2020_point_estimate.svg" alt="Amlodipine_van2020_point_estimate diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_amlodipine v_f_amlodipine cl_f_amlodipine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Ka (h -1 ) | kabs | 0.582 | h -1 | 72 |
 | Vd/F (L) | V/F | 345 | L | 27 |
 | CL/F (L/h) | CL/F | 10.9 | L/h | 8 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amlodipine/Amlodipine_van2020_point_estimate/Amlodipine_van2020_point_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

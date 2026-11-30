@@ -31,11 +31,15 @@ Casoni D, Spadavecchia C, Wampfler B, Thormann W, Levionnois OL. Clinical and ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_levomethadone v1_levomethadone v2_levomethadone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl 1 (mL/kg/min) S-ketamine | CL | 36.3 | mL/kg/min |
 | V 1 (mL/kg) S-ketamine | V1 | 132.7 | mL/kg |
 | V 2 (mL/kg) S-ketamine | V2 | 376.3 | mL/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levomethadone/Levomethadone_Casoni2015_reference/Levomethadone_Casoni2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

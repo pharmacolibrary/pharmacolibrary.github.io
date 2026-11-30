@@ -31,11 +31,15 @@ Kramer WG, Feldman S, Broughton A, Strong JE, Hall SW, Holoye PY. The pharmacoki
 <figure class="pk-models-diagram"><img src="drugs/drug_bleomycin/Bleomycin_Kramer1978_iii/Bleomycin_Kramer1978_iii.svg" alt="Bleomycin_Kramer1978_iii diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kel_bleomycin t1_2z_bleomycin v_bleomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | β (hr-1) | kel | .0532 | hr-1 |
 | t₁/₂ (hr) | t1/2z | 9.53 | hr |
 | Vdβ (liters/kg) | V | 1.74 | liters/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bleomycin/Bleomycin_Kramer1978_iii/Bleomycin_Kramer1978_iii_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

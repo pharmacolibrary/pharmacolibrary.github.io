@@ -31,6 +31,8 @@ Alli A, Paruk F, Roger C, Lipman J, Calleemalay D, Wallis SC et al. Peri-operati
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_cefazolin v2_cefazolin k12_cefazolin k21_cefazolin kel_cefazolin kfm_cefazolin bmax_cefazolin cl_cefazolin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc (L) | V1 | 3.41 | L |
@@ -41,6 +43,8 @@ Alli A, Paruk F, Roger C, Lipman J, Calleemalay D, Wallis SC et al. Peri-operati
 | ktc (h-1) | kfm | 188.90 | h-1 |
 | Bmax (g/L) | Bmax | 0.87 | g/L |
 | Cl | Cl | 3.00 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefazolin/Cefazolin_Alli2023_median/Cefazolin_Alli2023_median_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

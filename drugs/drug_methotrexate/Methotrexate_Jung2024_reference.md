@@ -29,6 +29,8 @@ Jung YS, Son M, Lee SG, Chong JW, Kim SJ, Jang JE et al. A population pharmacoki
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_methotrexate v2_methotrexate cl_methotrexate q_methotrexate tlag_methotrexate"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θV1 (L) | V1 | 25.09 | L | 3.6 |
@@ -36,6 +38,8 @@ Jung YS, Son M, Lee SG, Chong JW, Kim SJ, Jang JE et al. A population pharmacoki
 | θCL | θCL | 12.89 | L/h | 5.0 |
 | θQ | θQ | 0.655 | L/h | 10.2 |
 | t lag,oral | tlag | 0.36 | hour |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Jung2024_reference/Methotrexate_Jung2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

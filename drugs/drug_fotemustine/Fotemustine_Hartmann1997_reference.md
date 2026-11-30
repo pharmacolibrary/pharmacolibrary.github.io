@@ -28,10 +28,14 @@ Hartmann J, Schmoll E, Bokemeyer C, Fety R, Lucas C, Dagay L et al. Hepatic arte
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_fotemustine cl_fotemustine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t(1/2) | t1/2z | 25.8 | min |
 | C-L | CL | 2.193 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fotemustine/Fotemustine_Hartmann1997_reference/Fotemustine_Hartmann1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

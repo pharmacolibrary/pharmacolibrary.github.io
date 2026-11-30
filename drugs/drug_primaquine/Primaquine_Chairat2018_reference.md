@@ -31,6 +31,8 @@ Chairat K, Jittamala P, Hanboonkunupakarn B, Pukrittayakamee S, Hanpithakpong W,
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_primaquine mtt_primaquine n_transit_primaquine cl_f_primaquine v3_f_primaquine fm_carboxyprimaquine cl_carboxyprimaquine v_carboxyprimaquine v_f_primaquine tlag_primaquine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | F (%) | Fab | 100 |  | 13.8 (None% RSE) |
@@ -43,6 +45,8 @@ Chairat K, Jittamala P, Hanboonkunupakarn B, Pukrittayakamee S, Hanpithakpong W,
 | V/FCPRQ (L) | V | 10.5 | L |  |
 | V/FPRQ | V/F | 22.3 | L |  |
 | Lag time (h) | tlag | 0.0 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_primaquine/Primaquine_Chairat2018_reference/Primaquine_Chairat2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

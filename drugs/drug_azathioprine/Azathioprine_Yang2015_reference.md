@@ -31,12 +31,16 @@ Yang X, Sherwin CM, Yu T, Yellepeddi VK, Brunner HI, Vinks AA. Pharmacokinetic m
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_unknown v_f_unknown tlag_unknown kabs_unknown"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | initial volume of distribution | V | 0.18 | l/kg |
 | apparent volume of distribution following oral administration (Vd/F) | V/F | 0.78 | 1/kg |
 | absorption lag time | tlag | 0.349 | h |
 | absorption rate constant (Ka) | kabs | 0.869 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azathioprine/Azathioprine_Yang2015_reference/Azathioprine_Yang2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

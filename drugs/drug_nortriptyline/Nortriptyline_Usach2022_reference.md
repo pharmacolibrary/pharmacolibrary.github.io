@@ -30,6 +30,8 @@ Usach I, Di Marco S, Díez O, Alós M, Peris JE. The Usefulness of In Vitro Perc
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nortriptyline v1_nortriptyline v_nortriptyline kabs_nortriptyline tlag_nortriptyline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (mL/h) | CL | 1580 | mL/h |
@@ -37,6 +39,8 @@ Usach I, Di Marco S, Díez O, Alós M, Peris JE. The Usefulness of In Vitro Perc
 | VT (mL) | V | 1568 | mL |
 | ka | kabs | 0.24 | h−1 |
 | tlag | tlag | 1.33 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nortriptyline/Nortriptyline_Usach2022_reference/Nortriptyline_Usach2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Baek IH, Yun MH, Yun HY, Kwon KI. Pharmacokinetic/pharmacodynamic modeling of th
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_carvedilol cmax_carvedilol tmax_carvedilol v_f_carvedilol cl_carvedilol kel_carvedilol t1_2ka_carvedilol kp_carvedilol t1_2_carvedilol t1_2_carvedilol_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC$_{0-30hr}$ (ng h/mL) | AUCt | 282.55 | ng*h/mL |
@@ -43,6 +45,8 @@ Baek IH, Yun MH, Yun HY, Kwon KI. Pharmacokinetic/pharmacodynamic modeling of th
 | K$_{cp}$ (h$^{-1}$) | Kp | 4.52 | h$^{-1}$ |
 | T$_{1/α}$ (h) | t1/2α | 0.68 | h |
 | T$_{1/β}$ (h) | t1/2β | 15.84 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carvedilol/Carvedilol_Baek2008_carvedilol_25_mg/Carvedilol_Baek2008_carvedilol_25_mg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

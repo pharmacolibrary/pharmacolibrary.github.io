@@ -31,12 +31,16 @@ Varela-González-Aller J, Sánchez-Salinas MA, Troconiz I, Iacoboni G, Alonso-Ma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_carboplatin v1_carboplatin v2_carboplatin q_carboplatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLD3 | CL | 3.6 | L/h |
 | θV1 | V1 | 41.2 | L |
 | θV2 | V2 | 14.5 | L |
 | CLD2 | Q | 4.8 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carboplatin/Carboplatin_VarelaGonzlezAller2025_reference/Carboplatin_VarelaGonzlezAller2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

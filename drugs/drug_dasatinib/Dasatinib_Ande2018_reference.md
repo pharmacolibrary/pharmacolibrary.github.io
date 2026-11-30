@@ -33,12 +33,16 @@ Ande A, Vaidya TR, Tran BN, Vicchiarelli M, Brown AN, Ait-Oudhia S. Utility of a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dasatinib v_dasatinib v2_dasatinib q_dasatinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.541 | L/h |
 | Vt | V | 25.0 | L |
 | Vp | V2 | 9.8 | L |
 | Q | Q | 0.998 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dasatinib/Dasatinib_Ande2018_reference/Dasatinib_Ande2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

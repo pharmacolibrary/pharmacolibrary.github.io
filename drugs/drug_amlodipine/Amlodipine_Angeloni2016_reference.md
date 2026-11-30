@@ -29,10 +29,14 @@ Angeloni E. Azilsartan medoxomil in the management of hypertension: an evidence-
 <figure class="pk-models-diagram"><img src="drugs/drug_amlodipine/Amlodipine_Angeloni2016_reference/Amlodipine_Angeloni2016_reference.svg" alt="Amlodipine_Angeloni2016_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_amlodipine v_amlodipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 2.3 | mL/min |
 | V (derived from CL·t½/ln2) | V | 2.19 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amlodipine/Amlodipine_Angeloni2016_reference/Amlodipine_Angeloni2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

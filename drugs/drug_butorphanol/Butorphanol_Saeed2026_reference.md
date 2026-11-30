@@ -30,6 +30,8 @@ Saeed AM, Jusko WJ. Butorphanol Pharmacokinetics Across Species: Meta-Analysis I
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_butorphanol kp_butorphanol d1_butorphanol kabs_butorphanol theta_kabs_im_butorphanol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | f t1 | equation variable | 0.708 | units | 4.1 |
@@ -37,6 +39,8 @@ Saeed AM, Jusko WJ. Butorphanol Pharmacokinetics Across Species: Meta-Analysis I
 | f d1, horse | D1 | 0.0191 | units | 18.5 |
 | k a, SC (h -1 ) | kabs | 1.96 | h -1 |  |
 | theta_kabs_im | theta_kabs_im | 3.48 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_butorphanol/Butorphanol_Saeed2026_reference/Butorphanol_Saeed2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

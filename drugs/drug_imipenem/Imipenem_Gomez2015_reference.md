@@ -31,10 +31,14 @@ Gomez DS, Sanches-Giraud C, Silva CV, Oliveira AM, da Silva JM, Gemperli R et al
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_imipenem v_f_imipenem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | plasma clearance | CL | 17.8 | l h -1 |
 | apparent volume of distribution | V/F | 1.01 | l kg -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_imipenem/Imipenem_Gomez2015_reference/Imipenem_Gomez2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

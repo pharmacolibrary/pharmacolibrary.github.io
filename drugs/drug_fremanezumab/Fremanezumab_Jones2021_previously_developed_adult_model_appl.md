@@ -29,6 +29,8 @@ Jones A, Cohen-Barak O, Radivojevic A, Fiedler-Kelly J. Scaling Approaches for P
 <figure class="pk-models-diagram"><img src="drugs/drug_fremanezumab/Fremanezumab_Jones2021_previously_developed_adult_model_appl/Fremanezumab_Jones2021_previously_developed_adult_model_appl.svg" alt="Fremanezumab_Jones2021_previously_developed_adult_model_appl diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_fremanezumab v1_fremanezumab kabs_fremanezumab q_fremanezumab v2_fremanezumab tlag_fremanezumab theta_q319_weight_power_fremanezumab theta_q319_weight_power_fremanezumab_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL: central clearance (L/day) | CL | 0.0902 | L/day |
@@ -39,6 +41,8 @@ Jones A, Cohen-Barak O, Radivojevic A, Fiedler-Kelly J. Scaling Approaches for P
 | ALAG1: lag time (day) | tlag | 0.0803 | day |
 | theta_q319_weight_power | theta_q319_weight_power | 1.05 |  |
 | theta_q319_weight_power | theta_q319_weight_power | 1.53 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fremanezumab/Fremanezumab_Jones2021_previously_developed_adult_model_appl/Fremanezumab_Jones2021_previously_developed_adult_model_appl_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

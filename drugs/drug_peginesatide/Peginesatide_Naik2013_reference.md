@@ -30,6 +30,8 @@ Naik H, Tsai MC, Fiedler-Kelly J, Qiu P, Vakilynejad M. A Population Pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vmax_peginesatide km_peginesatide v1_peginesatide kabs_peginesatide fab_peginesatide q_peginesatide v2_peginesatide theta_q319_bmi_power_peginesatide theta_q335_age_peginesatide theta_km_weight_power_peginesatide theta_q335_category_peginesatide theta_kabs_category_peginesatide"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Maximum rate of elimination (Vmax), in ng/mL/hr | Vmax | 44.7 |  | 10.0 |  |
@@ -44,6 +46,8 @@ Naik H, Tsai MC, Fiedler-Kelly J, Qiu P, Vakilynejad M. A Population Pharmacokin
 | theta_km_weight_power | theta_km_weight_power | -0.190 |  | 25.5 |  |
 | theta_q335_category | theta_q335_category | 0.482 |  | 22.4 |  |
 | theta_kabs_category | theta_kabs_category | 0.00815 |  | 20.3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_peginesatide/Peginesatide_Naik2013_reference/Peginesatide_Naik2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

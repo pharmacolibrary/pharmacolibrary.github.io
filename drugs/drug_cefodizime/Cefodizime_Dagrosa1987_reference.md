@@ -28,6 +28,8 @@ Dagrosa EE, Hajdú P, Malerczyk V, de Looze S, Seeger K, Grötsch H. Dose linear
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_cefodizime auc_cefodizime auc_ext_cefodizime vss_cefodizime t1_2z_cefodizime fe_cefodizime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | coefficient of correlation | equation variable | 0.89 | r |
@@ -36,6 +38,8 @@ Dagrosa EE, Hajdú P, Malerczyk V, de Looze S, Seeger K, Grötsch H. Dose linear
 | apparent steady-state volume of distribution | Vss | 40 | L |
 | terminal elimination half-life | t1/2z | 2.5 | hours |
 | urinary recovery | fe | 80 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefodizime/Cefodizime_Dagrosa1987_reference/Cefodizime_Dagrosa1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Nafziger AN, Bertino JS. Desirudin dosing and monitoring in moderate renal impai
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_desirudin kel_desirudin v_desirudin kabs_desirudin k12_desirudin k21_desirudin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Alpha, h-1 | λ1 | 0.25 | h-1 |
@@ -38,6 +40,8 @@ Nafziger AN, Bertino JS. Desirudin dosing and monitoring in moderate renal impai
 | Ka, h-1 | kabs | 0.63 | h-1 |
 | K12, h-1 | k12 | 0.014 | h-1 |
 | K21, h-1 | k21 | 0.03 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_desirudin/Desirudin_Nafziger2010_moderate_renal_impairment/Desirudin_Nafziger2010_moderate_renal_impairment_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Bhagunde P, Patel P, Lala M, Watson K, Copalu W, Xu M et al. Population Pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_relebactam v1_relebactam v2_relebactam q_relebactam theta_q1_crcl_power_relebactam theta_q900_wt_power_relebactam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/hour) | CL | 7.02 | L/hour |
@@ -41,6 +43,8 @@ Bhagunde P, Patel P, Lala M, Watson K, Copalu W, Xu M et al. Population Pharmaco
 | Q (L/hour) | Q | 10.45 | L/hour |
 | theta_q1_crcl_power | theta_q1_crcl_power | 0.75 |  |
 | theta_q900_wt_power | theta_q900_wt_power | 0.70 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_relebactam/Relebactam_Bhagunde2019_reference/Relebactam_Bhagunde2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

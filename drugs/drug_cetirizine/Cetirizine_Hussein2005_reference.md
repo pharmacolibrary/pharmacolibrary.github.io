@@ -31,12 +31,16 @@ Hussein Z, Pitsiu M, Majid O, Aarons L, de Longueville M, Stockis A. Retrospecti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_norm_f_levocetirizine vm_f_levocetirizine frel_levocetirizine aucss_levocetirizine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F increased linearly with weight by | CLm,norm/F | 0.044 | L/h/kg |
 | V/F increased linearly with weight by | Vm/F | 0.639 | l kg(-1) |
 | The estimated relative bioavailability was 0.28 in 12% of instances of suspected noncompliance. | Frel | 0.28 | 12% of instances of suspected noncompliance |
 | AUC(ss), calculated in compliant subjects using posterior estimates of the final model, was 1952 (1227-3319) microg l(-1) h (mean, min-max), a value similar to that in adults after intake of 5 mg oral solution (2036 (1414-2827) microg l(-1) h. | AUCSS | 1952 | microg l(-1) h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cetirizine/Cetirizine_Hussein2005_reference/Cetirizine_Hussein2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

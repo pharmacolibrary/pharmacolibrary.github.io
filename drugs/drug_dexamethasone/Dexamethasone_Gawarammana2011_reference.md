@@ -29,10 +29,14 @@ Gawarammana IB, Buckley NA. Medical management of paraquat ingestion. British jo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dexamethasone v_dexamethasone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearances | CL | 150.0 | ml min -1 |
 | V (derived from CL·t½/ln2) | V | 1246.4885 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexamethasone/Dexamethasone_Gawarammana2011_reference/Dexamethasone_Gawarammana2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

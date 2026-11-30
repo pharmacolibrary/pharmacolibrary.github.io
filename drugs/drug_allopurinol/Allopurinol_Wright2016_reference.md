@@ -31,9 +31,13 @@ Wright DF, Duffull SB, Merriman TR, Dalbeth N, Barclay ML, Stamp LK. Predicting 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_oxypurinol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL cr STD | CL | 6 | l h À1 /70 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_allopurinol/Allopurinol_Wright2016_reference/Allopurinol_Wright2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

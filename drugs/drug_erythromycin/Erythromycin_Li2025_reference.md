@@ -31,12 +31,16 @@ Li X, Zhou L, Wang D, Wu Q, Huang X, Zhang H et al. Population pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_erythromycin v1_erythromycin v2_erythromycin q_erythromycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (ELF, central compartment) | CL | 0.186 | L/h |
 | V1 (plasma compartment, central) | V1 | 27.6 | L |
 | V2 (plasma compartment, peripheral) | V2 | 17.1 | L |
 | CL2 (plasma compartment, peripheral) | Q | 13.11 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_erythromycin/Erythromycin_Li2025_reference/Erythromycin_Li2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

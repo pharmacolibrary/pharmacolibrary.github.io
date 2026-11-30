@@ -33,6 +33,8 @@ Mohmaed Ali MI, van der Heijden LT, Tibben M, Rosing H, Kalicharan R, Ruiter G e
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_2h6_alectinib v_f_2h6_alectinib mtt_2h6_alectinib fab_2h6_alectinib tlag_2h6_alectinib theta_mtt_fed_mttfasted_fraction_of_state_2h6_alectinib"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 84.2 | L/h | 41.9 (None% RSE) |
@@ -41,6 +43,8 @@ Mohmaed Ali MI, van der Heijden LT, Tibben M, Rosing H, Kalicharan R, Ruiter G e
 | Ffed | Fab | 1 |  | 73.7 (None% RSE) |
 | Lag time (hours)c | tlag | 1.51 | hours |  |
 | theta_mtt_fed_mttfasted_fraction_of_state | theta_mtt_fed_mttfasted_fraction_of_state | 0.72 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alectinib/Alectinib_Mohmaed2026_estimate/Alectinib_Mohmaed2026_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

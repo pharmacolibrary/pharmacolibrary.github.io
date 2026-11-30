@@ -31,6 +31,8 @@ Thoueille P, Danion A, Hostrup M, Petrou M, Deventer K, Buclin T et al. Pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_f_salmeterol q_f_salmeterol v2_f_salmeterol cl_f_salmeterol kfm_hydroxysalmeterol cl_f_hydroxysalmeterol kel_salmeterol kel_hydroxysalmeterol athletes_salmeterol kabs_salmeterol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1/F (L) | V1/F | 446 | L |
@@ -43,6 +45,8 @@ Thoueille P, Danion A, Hostrup M, Petrou M, Deventer K, Buclin T et al. Pharmaco
 | k35 (h −1 ) | kel | 0.015 | h −1 |
 | θAthletes | θAthletes | 2.91 |  |
 | KA | kabs | -0.89 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_salmeterol/Salmeterol_Thoueille2026_reference/Salmeterol_Thoueille2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

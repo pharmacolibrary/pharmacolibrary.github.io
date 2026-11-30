@@ -33,6 +33,8 @@ Gieschke R, Burger HU, Reigner B, Blesch KS, Steimer JL. Population pharmacokine
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_5_fluorouracil tlag_5_fluorouracil v_5_deoxy_5_fluorouridine cl_5_deoxy_5_fluorouridine v_5_fluorouracil clm_f_5_fluorouracil v_fluorobeta_alanine cl_fluorobeta_alanine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | KA (l h -1 ) | kabs | 70 | l h -1 | 0.166 |
@@ -43,6 +45,8 @@ Gieschke R, Burger HU, Reigner B, Blesch KS, Steimer JL. Population pharmacokine
 | CL2 (l h -1 ) | CLm/F | 33 | l h -1 | 0.0337 |
 | V3 (l) | V | 26 | l | 0.0213 |
 | CL3 (l h -1 ) | CL | 32 | l h -1 | 0.0276 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_capecitabine/Capecitabine_Gieschke2003_reference/Capecitabine_Gieschke2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

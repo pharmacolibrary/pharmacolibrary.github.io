@@ -35,6 +35,8 @@ Mehta R, Pefani E, Beerahee M, Brealey N, Barnacle H, Birk R et al. Population P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_umeclidinium v2_f_umeclidinium q_f_umeclidinium v3_f_umeclidinium kabs_umeclidinium"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 41.6 | L/h | 2.9 |
@@ -42,6 +44,8 @@ Mehta R, Pefani E, Beerahee M, Brealey N, Barnacle H, Birk R et al. Population P
 | Q/F (L/h) | Q/F | 116 | L/h | 5.4 |
 | V3 /F (L) | V3/F | 1280 | L | 7.28 |
 | KA (h‐1) | kabs | 19.6 | 1/h | 300 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_umeclidinium/Umeclidinium_Mehta2018_model_parameter_estimates_with_combin/Umeclidinium_Mehta2018_model_parameter_estimates_with_combin_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

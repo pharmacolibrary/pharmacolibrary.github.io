@@ -33,10 +33,14 @@ Deshpande D, Srivastava S, Bendet P, Martin KR, Cirrincione KN, Lee PS et al. An
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_isoniazid v1_isoniazid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Total clearance (liters/h/kg) | CL | 0.1 | liters/h/kg |
 | Central vol (liters/kg) | V1 | 0.36 | liters/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_isoniazid/Isoniazid_Deshpande2018_reference/Isoniazid_Deshpande2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

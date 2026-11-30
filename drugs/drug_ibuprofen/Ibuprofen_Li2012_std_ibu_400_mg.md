@@ -33,6 +33,8 @@ Li H, Mandema J, Wada R, Jayawardena S, Desjardins P, Doyle G et al. Modeling th
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_ibuprofen tmax_ibuprofen kabs_ibuprofen tlag_ibuprofen v_f_ibuprofen cl_f_ibuprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (µg·mL⁻¹)ᶜ | Cmax | 30.7 | µg·mL⁻¹ |
@@ -41,6 +43,8 @@ Li H, Mandema J, Wada R, Jayawardena S, Desjardins P, Doyle G et al. Modeling th
 | Tlag (h) | tlag | 0.33 | h |
 | V/F (L) | V/F | 8.12 | L |
 | CL/F (L·h⁻¹) | CL/F | 3.66 | L·h⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibuprofen/Ibuprofen_Li2012_std_ibu_400_mg/Ibuprofen_Li2012_std_ibu_400_mg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

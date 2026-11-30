@@ -31,6 +31,8 @@ Gao X, Zhao K, Zhao Y, Zhang Y, Zhao J, Zhao C et al. Population Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_trastuzumab_rezetecan v1_trastuzumab_rezetecan q_trastuzumab_rezetecan v2_trastuzumab_rezetecan kfm_rezetecan 1_rezetecan cl_rezetecan v1_rezetecan v2_rezetecan"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | θ CL (L/day) | CL | 0.360 | L/day | 0.0591 (None% RSE) |
@@ -42,6 +44,8 @@ Gao X, Zhao K, Zhao Y, Zhang Y, Zhao J, Zhao C et al. Population Pharmacokinetic
 | θ CL3 (L/day) | CL | 392 | L/day |  |
 | θ V3 (L) | V1 | 30.0 | L |  |
 | θ V3_AGE | V2 | 0.420 |  | 0.146 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trastuzumab/Trastuzumab_Gao2026_reference/Trastuzumab_Gao2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

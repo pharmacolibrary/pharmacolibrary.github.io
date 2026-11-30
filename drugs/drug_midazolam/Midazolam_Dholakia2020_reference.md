@@ -35,6 +35,8 @@ Dholakia U, Seddighi R, Cox SK, Sun X, Pypendop BH. Pharmacokinetics of midazola
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_midazolam v2_midazolam v3_midazolam cl_midazolam q_midazolam kabs_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Volume of the central midazolam compartment (mL kg -1 ) | V1 | 117 | mL kg -1 |
@@ -44,6 +46,8 @@ Dholakia U, Seddighi R, Cox SK, Sun X, Pypendop BH. Pharmacokinetics of midazola
 | First midazolam distribution clearance (mL minute -1 kg -1 ) | Q | 63.5 | mL minute -1 kg -1 |
 | ka (h-1) | kabs | 0.52 | h-1 |
 | median onset time | tlag | 1.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Dholakia2020_reference/Midazolam_Dholakia2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

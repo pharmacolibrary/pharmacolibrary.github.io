@@ -31,6 +31,8 @@ Andersson T, Cederberg C, Regårdh CG, Skånberg I. Pharmacokinetics of various 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_omeprazole v1_omeprazole v_omeprazole auc_omeprazole cl_omeprazole t1_2ka_omeprazole ct_omeprazole q_omeprazole kabs_omeprazole tlag_omeprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | iv t~/2~ (min) | t1/2z | 5.3 | min |
@@ -43,6 +45,8 @@ Andersson T, Cederberg C, Regårdh CG, Skånberg I. Pharmacokinetics of various 
 | flow rate | Q | 1.0 | ml min -1 |
 | k 01 | kabs | 0.05 | min À1 |
 | lag time (ALAG1, h) | tlag | 0.26 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omeprazole/Omeprazole_Andersson1990_10_mg_mean/Omeprazole_Andersson1990_10_mg_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

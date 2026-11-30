@@ -27,6 +27,8 @@ Franken LG, Masman AD, de Winter BC, Koch BC, Baar FP, Tibboel D et al. Pharmaco
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_morphine cl_morphine v1_morphine q_morphine v2_morphine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | F | Fab | 0.30 |  | 37.8 (None% RSE) |
@@ -34,6 +36,8 @@ Franken LG, Masman AD, de Winter BC, Koch BC, Baar FP, Tibboel D et al. Pharmaco
 | V1 (L) | V1 | 8.24 | L | 151.7 (None% RSE) |
 | Q (L/h) | Q | 76.1 | L/h |  |
 | V2 (L) | V2 | 243 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_morphine/Morphine_Franken2016_final/Morphine_Franken2016_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

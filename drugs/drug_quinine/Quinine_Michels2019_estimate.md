@@ -33,6 +33,8 @@ Michels LR, Maciel TR, Nakama KA, Teixeira FEG, de Carvalho FB, Gundel A et al. 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_quinine cl_quinine equation_variable_quinine v2_quinine k12_quinine k21_quinine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1 (L) | V1 | 0.611 | L |
@@ -41,6 +43,8 @@ Michels LR, Maciel TR, Nakama KA, Teixeira FEG, de Carvalho FB, Gundel A et al. 
 | V2 pop | V2 | 0.956 | L/kg |
 | K12_pop (h−1) * | k12 | 3.24 | 1/h |
 | K21_pop (h−1) * | k21 | 2.07 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quinine/Quinine_Michels2019_estimate/Quinine_Michels2019_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

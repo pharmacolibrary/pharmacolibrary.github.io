@@ -31,9 +31,13 @@ Mehta R, Farrell C, Hayes S, Birk R, Okour M, Lipson DA. Population Pharmacokine
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_fluticasone_furoate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | typical value of FF CL/F | CL/F | 513 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluticasone/Fluticasone_Mehta2020_reference/Fluticasone_Mehta2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

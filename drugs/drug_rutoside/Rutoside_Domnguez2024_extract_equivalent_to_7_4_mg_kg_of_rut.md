@@ -35,6 +35,8 @@ Domínguez Moré GP, Rey DP, Valderrama IH, Ospina LF, Aragón DM. Rutin and Phy
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_quercetin cmax_quercetin kel_rutin mrt_rutin frel_quercetin v_rutin cl_rutin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0–∞ (ng ·h/mL) | AUC∞ | 8273.24 | ng ·h/mL |
@@ -44,6 +46,8 @@ Domínguez Moré GP, Rey DP, Valderrama IH, Ospina LF, Aragón DM. Rutin and Phy
 | Frel | Frel | 12.0 | Equivalent to 7.4 mg/kg of Rutin |
 | Vz | V | 0.084 | L/kg |
 | Cl | CL | 0.079 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rutoside/Rutoside_Domnguez2024_extract_equivalent_to_7_4_mg_kg_of_rut/Rutoside_Domnguez2024_extract_equivalent_to_7_4_mg_kg_of_rut_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

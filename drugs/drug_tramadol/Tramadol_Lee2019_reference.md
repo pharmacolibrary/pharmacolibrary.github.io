@@ -31,6 +31,8 @@ Lee J, Yoo HD, Bae JW, Lee S, Shin KH. Population pharmacokinetic analysis of tr
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tramadol v2_f_tramadol kabs_tramadol v1_f_o_desmethyltramadol cl_f_o_desmethyltramadol clpm_f_cyp2d6_10_10_o_desmethyltramadol d1_o_desmethyltramadol tlag_o_desmethyltramadol fr_tramadol theta_cl_f_cyp2d6_tramadol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (L/hr) | CL/F | 16.9 | L/hr | 20.7 |
@@ -43,6 +45,8 @@ Lee J, Yoo HD, Bae JW, Lee S, Shin KH. Population pharmacokinetic analysis of tr
 | ALAG2(hr) | tlag | 1.63 | hr | 47.1 |
 | Fr | FR | 0.88 |  | 7.2 |
 | theta_cl_f_cyp2d6 | theta_cl_f_cyp2d6 | 0.351 |  | 81.4 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tramadol/Tramadol_Lee2019_reference/Tramadol_Lee2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

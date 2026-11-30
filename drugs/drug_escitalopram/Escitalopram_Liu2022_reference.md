@@ -31,6 +31,8 @@ Liu S, Xiao T, Huang S, Li X, Kong W, Yang Y et al. Population pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_escitalopram v_f_escitalopram theta_q49_im_escitalopram theta_q47_pm_escitalopram age_escitalopram kabs_escitalopram"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 16.3 | L/h |
@@ -39,6 +41,8 @@ Liu S, Xiao T, Huang S, Li X, Kong W, Yang Y et al. Population pharmacokinetics 
 | theta_q47_pm | theta_q47_pm | 0.479 |  |
 | θ Age | θ Age | 0.0077 |  |
 | absorption rate constant | kabs | 1.48 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_escitalopram/Escitalopram_Liu2022_reference/Escitalopram_Liu2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

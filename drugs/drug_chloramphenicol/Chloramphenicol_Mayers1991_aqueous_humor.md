@@ -33,6 +33,8 @@ Mayers M, Rush D, Madu A, Motyl M, Miller MH. Pharmacokinetics of amikacin and c
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_chloramphenicol t1_2_chloramphenicol auc_chloramphenicol cmax_chloramphenicol tmax_chloramphenicol tlag_chloramphenicol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | β (h⁻¹) | kel | 0.6733 | h⁻¹ |
@@ -41,6 +43,8 @@ Mayers M, Rush D, Madu A, Motyl M, Miller MH. Pharmacokinetics of amikacin and c
 | Cmax (µg/ml) | Cmax | 8.1645 | µg/ml |
 | Tmax (h) | tmax | 1.548 | h |
 | t lag (h) | tlag | 0.0427 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_chloramphenicol/Chloramphenicol_Mayers1991_aqueous_humor/Chloramphenicol_Mayers1991_aqueous_humor_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

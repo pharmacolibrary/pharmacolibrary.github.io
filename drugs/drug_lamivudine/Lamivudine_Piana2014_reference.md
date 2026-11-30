@@ -29,6 +29,8 @@ Piana C, Zhao W, Adkison K, Burger D, Jacqz-Aigrain E, Danhof M et al. Covariate
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_lamivudine v_lamivudine auc_lamivudine kabs_lamivudine tlag_lamivudine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 16.5 | l h⁻¹ |
@@ -36,6 +38,8 @@ Piana C, Zhao W, Adkison K, Burger D, Jacqz-Aigrain E, Danhof M et al. Covariate
 | AUC(0,12 h) children &lt;14 kg | AUC | 4.44 | mg l⁻¹ h |
 | Ka,AM | kabs | 0.397 | h−1 |
 | LAGAM | tlag | 0.825 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lamivudine/Lamivudine_Piana2014_reference/Lamivudine_Piana2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

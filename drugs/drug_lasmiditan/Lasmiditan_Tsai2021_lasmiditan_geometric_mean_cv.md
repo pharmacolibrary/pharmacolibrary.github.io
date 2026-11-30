@@ -33,6 +33,8 @@ Tsai M, Nery ESM, Kerr L, Khanna R, Komori M, Dennehy EB et al. Pharmacokinetics
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_lasmiditan auclast_lasmiditan auc_lasmiditan cl_f_lasmiditan v_f_lasmiditan kabs_lasmiditan"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Cmax, ng/mL | Cmax | 426 | ng/mL | 46.7 |
@@ -41,6 +43,8 @@ Tsai M, Nery ESM, Kerr L, Khanna R, Komori M, Dennehy EB et al. Pharmacokinetics
 | CL/F, L/h | CL/F | 48.9 | L/h | 38.4 |
 | Vz/F, L | V/F | 261 | L | 35.5 |
 | Ka, 1/h | kabs | 0.295 | 1/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv/Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

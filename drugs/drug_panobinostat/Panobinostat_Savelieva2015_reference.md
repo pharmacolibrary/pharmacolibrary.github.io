@@ -30,6 +30,8 @@ Savelieva M, Woo MM, Schran H, Mu S, Nedelman J, Capdeville R. Population pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_panobinostat 1_final_1_add_dependence_on_bsa_age_and_race_to_cl_and_v2_add_dependence_on_formulation_to_k_a_panobinostat theta_q83_formulation_2_add_dependent_absorption_lag_panobinostat theta_q77_age_panobinostat cl_panobinostat"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 1.9 | equation variable | 116.3 |  |
@@ -37,6 +39,8 @@ Savelieva M, Woo MM, Schran H, Mu S, Nedelman J, Capdeville R. Population pharma
 | theta_q83_formulation_2._add_dependent_absorption_lag | theta_q83_formulation_2._add_dependent_absorption_lag | 33799 |  |
 | theta_q77_age | theta_q77_age | 32723 |  |
 | median CL | CL | 33.1 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_panobinostat/Panobinostat_Savelieva2015_reference/Panobinostat_Savelieva2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Mertens MJ, Olofsen E, Burm AG, Bovill JG, Vuyk J. Mixed-effects modeling of the
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_alfentanil v1_alfentanil v2_alfentanil q_alfentanil tlag_alfentanil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl 1 , l/min | CL | 2.0 | l/min |
@@ -38,6 +40,8 @@ Mertens MJ, Olofsen E, Burm AG, Bovill JG, Vuyk J. Mixed-effects modeling of the
 | V 2 , l | V2 | 158.2 | l |
 | Cl 2 , l/min | Q | 2.3 | l/min |
 | t lag , min | tlag | 0.96 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alfentanil/Alfentanil_Mertens2004_reference/Alfentanil_Mertens2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

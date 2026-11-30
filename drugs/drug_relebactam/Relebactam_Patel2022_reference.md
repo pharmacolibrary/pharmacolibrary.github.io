@@ -31,12 +31,16 @@ Patel M, Bellanti F, Daryani NM, Noormohamed N, Hilbert DW, Young K et al. Popul
 <figure class="pk-models-diagram"><img src="drugs/drug_relebactam/Relebactam_Patel2022_reference/Relebactam_Patel2022_reference.svg" alt="Relebactam_Patel2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_relebactam v1_relebactam v2_relebactam q_relebactam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 7.23 | L/h |
 | V1 (L) | V1 | 11.2 | L |
 | V2 (L) | V2 | 6.15 | L |
 | Q (L/h) | Q | 10.9 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_relebactam/Relebactam_Patel2022_reference/Relebactam_Patel2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

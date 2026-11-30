@@ -31,11 +31,15 @@
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_dexamethasone kabs_dexamethasone tlag_dexamethasone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent weight‐normalized total apparent clearance (CL/F) value ... in patients with COVID‐19 | CL/F | 0.077 | L/h/kg |
 | K a | kabs | 0.773 | day -1 |
 | t lag (h) | tlag | 0.29 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexamethasone/Dexamethasone_wierczek2023_reference/Dexamethasone_wierczek2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

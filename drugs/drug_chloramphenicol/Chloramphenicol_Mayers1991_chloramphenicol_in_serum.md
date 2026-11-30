@@ -33,6 +33,8 @@ Mayers M, Rush D, Madu A, Motyl M, Miller MH. Pharmacokinetics of amikacin and c
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_chloramphenicol t1_2_chloramphenicol auc_chloramphenicol cmax_chloramphenicol tmax_chloramphenicol tlag_chloramphenicol k12_chloramphenicol k21_chloramphenicol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | β (h⁻¹) | kel | 0.6020 | h⁻¹ |
@@ -43,6 +45,8 @@ Mayers M, Rush D, Madu A, Motyl M, Miller MH. Pharmacokinetics of amikacin and c
 | t lag (h) | tlag | 0 | h |
 | K₁₂ (h⁻¹) | k12 | 1.6352 | h⁻¹ |
 | K₂₁ (h⁻¹) | k21 | 0.9696 | h⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_chloramphenicol/Chloramphenicol_Mayers1991_chloramphenicol_in_serum/Chloramphenicol_Mayers1991_chloramphenicol_in_serum_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

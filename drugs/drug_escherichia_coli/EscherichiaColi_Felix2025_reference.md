@@ -33,6 +33,8 @@ Felix LA, Egito BM, David DD, Zangeronimo MG, Wosiacki SR, Ferrante M. Pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_escherichia_coli v1_escherichia_coli v2_escherichia_coli q_escherichia_coli kabs_escherichia_coli"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (ml/kg/h) | CL | 209.5 | ml/kg/h |
@@ -40,6 +42,8 @@ Felix LA, Egito BM, David DD, Zangeronimo MG, Wosiacki SR, Ferrante M. Pharmacok
 | V2 (ml/kg) | V2 | 3234.73 | ml/kg |
 | Q (ml/kg/h) | Q | 1647.54 | ml/kg/h |
 | Ka (/h) | kabs | 0.42 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_escherichia_coli/EscherichiaColi_Felix2025_reference/EscherichiaColi_Felix2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

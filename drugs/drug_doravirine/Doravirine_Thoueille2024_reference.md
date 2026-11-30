@@ -33,12 +33,16 @@ Thoueille P, Delarive L, Cavassini M, Buclin T, Decosterd LA, Marzolini C et al.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_doravirine v_doravirine cl_doravirine theta_q31_cyp3a4_doravirine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | ka (h⁻¹) | kabs | 1.9 | h⁻¹ |  |
 | V (L) | V | 82.2 | L | 13 |
 | TVCL (L/h) | CL | 3.98 | L/h | 4 |
 | theta_q31_cyp3a4 | theta_q31_cyp3a4 | -0.502 |  | 6 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doravirine/Doravirine_Thoueille2024_reference/Doravirine_Thoueille2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

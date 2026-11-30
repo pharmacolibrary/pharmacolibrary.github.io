@@ -31,11 +31,15 @@ Ansari JR, Conti DJ, Michel G, Yarmosh A, Cole NM, Shafer SL. Bioequivalence and
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ionized_calcium v1_ionized_calcium v2_ionized_calcium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | systemic clearance | CL | 0.18 | l/min |
 | central volume | V1 | 10.9 | l |
 | peripheral volume | V2 | 16.5 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_calcium_chloride/CalciumChloride_Ansari2025_reference/CalciumChloride_Ansari2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ van Kuilenburg AB, Häusler P, Schalhorn A, Tanck MW, Proost JH, Terborg C et al
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_5_fluorouracil v2_5_fluorouracil cl_5_fluorouracil q_5_fluorouracil kabs_5_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V 1 (L) | V1 | 20.2 | L |
@@ -38,6 +40,8 @@ van Kuilenburg AB, Häusler P, Schalhorn A, Tanck MW, Proost JH, Terborg C et al
 | CL 12 (L h) | CL | 66.9 | L h |
 | Q (L/h) | Q | 17.3 | L/h |
 | absorption rate | kabs | 0.13 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_van2012_reference/Fluorouracil_van2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

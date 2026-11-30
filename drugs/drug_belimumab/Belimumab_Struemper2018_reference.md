@@ -30,6 +30,8 @@ Struemper H, Thapar M, Roth D. Population Pharmacokinetic and Pharmacodynamic An
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_belimumab cl_belimumab v1_belimumab v2_belimumab v_belimumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | lag time | tlag | 0.18 | days |
@@ -37,6 +39,8 @@ Struemper H, Thapar M, Roth D. Population Pharmacokinetic and Pharmacodynamic An
 | V c | V1 | 2300 | mL |
 | volume of distribution of the peripheral compartment | V2 | 2650 | mL |
 | steady-state volume of distribution | V | 4950 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_belimumab/Belimumab_Struemper2018_reference/Belimumab_Struemper2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

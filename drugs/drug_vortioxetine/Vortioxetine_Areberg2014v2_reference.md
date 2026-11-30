@@ -31,12 +31,16 @@ Areberg J, Petersen KB, Chen G, Naik H. Population pharmacokinetic meta-analysis
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_vortioxetine q_vortioxetine theta_q82_height_vortioxetine theta_q27_age_vortioxetine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Estimate (1/hr) | kabs | 0.142 | ka |
 | Estimate (L/hr) | Q | 22.5 | L/hr |
 | theta_q82_height | theta_q82_height | 17.4 |  |
 | theta_q27_age | theta_q27_age | 0.277 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vortioxetine/Vortioxetine_Areberg2014v2_reference/Vortioxetine_Areberg2014v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

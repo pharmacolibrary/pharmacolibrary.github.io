@@ -29,6 +29,8 @@ Zhou Y, Zhang J, Chen Y, Wu J, Guo B, Wu X et al. Combined PK/PD Index May Be a 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sulbactam v1_sulbactam q_sulbactam v2_sulbactam kabs_cefoperazone_sulbactam"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 15.8 | L/h | 0.272 (None% RSE) |
@@ -36,6 +38,8 @@ Zhou Y, Zhang J, Chen Y, Wu J, Guo B, Wu X et al. Combined PK/PD Index May Be a 
 | Q (L/h) | Q | 2.91 | L/h |  |
 | V2 (L) | V2 | 5.39 | L | 0.327 (None% RSE) |
 | K a | kabs | 8.28 | 1/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulbactam/Sulbactam_Zhou2022_reference/Sulbactam_Zhou2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

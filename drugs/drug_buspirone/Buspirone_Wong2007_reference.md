@@ -31,6 +31,8 @@ Wong H, Dockens RC, Pajor L, Yeola S, Grace JE, Stark AD et al. 6-Hydroxybuspiro
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_buspirone v_buspirone t1_2z_buspirone fab_buspirone auc_6_hydroxybuspirone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | plasma clearance | CL | 47.3 | ml/min/kg |
@@ -38,6 +40,8 @@ Wong H, Dockens RC, Pajor L, Yeola S, Grace JE, Stark AD et al. 6-Hydroxybuspiro
 | half-life | t1/2z | 1.2 | h |
 | Bioavailability | Fab | 19 |  |
 | exposures (area under the concentration-time profile) | AUC | 12 | fold |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_buspirone/Buspirone_Wong2007_reference/Buspirone_Wong2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

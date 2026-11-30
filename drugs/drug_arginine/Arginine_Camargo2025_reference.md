@@ -33,11 +33,15 @@ Camargo S, Medeiros C, Silva L, Jesus RL, Araujo F, Brito D et al. Complexed Lin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_arginine v_arginine kabs_arginine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 5.06 | L/h/kg |
 | V | V | 22.4 | L |
 | ka | kabs | 0.226 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_arginine/Arginine_Camargo2025_reference/Arginine_Camargo2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

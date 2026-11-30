@@ -33,10 +33,14 @@ Boulanger M, Taillandier JF, Henri J, Devreese M, De Baere S, Ferran AA et al. P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sulfadiazine v_sulfadiazine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance of SMX and SDZ | CL | 0.15 | L/h/kg |
 | volume of distribution of TMP | V | 3.14 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulfadiazine/Sulfadiazine_Boulanger2024_reference/Sulfadiazine_Boulanger2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

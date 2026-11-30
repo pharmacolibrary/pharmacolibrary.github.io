@@ -31,9 +31,13 @@ Kielbasa W, Quinlan T. Population Pharmacokinetics of Galcanezumab, an Anti-CGRP
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="theta_q49_category_galcanezumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | theta_q49_category | theta_q49_category | 0.0188 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_galcanezumab/Galcanezumab_Kielbasa2020_base/Galcanezumab_Kielbasa2020_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,6 +29,8 @@ García-Martínez T, Bellés-Medall MD, García-Cremades M, Ferrando-Piqueres R,
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_daptomycin v1_daptomycin q_daptomycin v2_daptomycin bmax_daptomycin kd_daptomycin crcl_on_cl_daptomycin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 6.98 | L/h | 32 (None% RSE) |
@@ -38,6 +40,8 @@ García-Martínez T, Bellés-Medall MD, García-Cremades M, Ferrando-Piqueres R,
 | Bmax (mg/L) | Bmax | 160 | mg/L |  |
 | KD (mg/L) | KD | 3.56 | mg/L |  |
 | crcl_on_cl | crcl_on_cl | 0.19 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_daptomycin/Daptomycin_GarcaMartnez2022_reference/Daptomycin_GarcaMartnez2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

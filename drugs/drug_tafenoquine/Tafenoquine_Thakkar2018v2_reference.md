@@ -31,6 +31,8 @@ Thakkar N, Green JA, Koh GCKW, Duparc S, Tenero D, Goyal N. Population Pharmacok
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tafenoquine v2_f_tafenoquine q_f_tafenoquine v3_f_tafenoquine tlag_tafenoquine kabs_tafenoquine frel_tafenoquine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (liters/h) | CL/F | 2.87 | liters/h | 30.0 (None% RSE) |
@@ -40,6 +42,8 @@ Thakkar N, Green JA, Koh GCKW, Duparc S, Tenero D, Goyal N. Population Pharmacok
 | Absorption lag time (h) | tlag | 0.904 | h |  |
 | Ka (h−1) | kabs | 0.226 | h−1 | 31.7 (None% RSE) |
 | Relative bioavailability (capsule) | Frel | 0.833 | capsule |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tafenoquine/Tafenoquine_Thakkar2018v2_reference/Tafenoquine_Thakkar2018v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

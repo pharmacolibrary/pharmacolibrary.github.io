@@ -33,10 +33,14 @@ Russo FM, Mian P, Krekels EH, Van Calsteren K, Tibboel D, Deprest J et al. Pregn
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_sildenafil v1_f_desmethylsildenafil"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Ka (h-1) | kabs | 25 | h-1 |  |
 | VDMS/fm (L) | V1/F | 226.0 | L | 12.7 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sildenafil/Sildenafil_Russo2019_final_final_model_pregnant_rabbits_rse/Sildenafil_Russo2019_final_final_model_pregnant_rabbits_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

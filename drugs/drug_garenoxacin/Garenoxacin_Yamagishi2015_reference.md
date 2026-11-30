@@ -27,11 +27,15 @@ Yamagishi Y, Hagihara M, Hamada Y, Kimura Y, Imai H, Mikamo H. Pharmacokinetic s
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_garenoxacin auc_garenoxacin t1_2z_garenoxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C(max) | Cmax | 2.9 | μg/mL |
 | AUC | AUC | 62.3 | μg x hr/mL |
 | T½ | t1/2z | 13.9 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_garenoxacin/Garenoxacin_Yamagishi2015_reference/Garenoxacin_Yamagishi2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

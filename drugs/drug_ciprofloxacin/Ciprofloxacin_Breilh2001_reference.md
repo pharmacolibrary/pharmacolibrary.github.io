@@ -33,6 +33,8 @@ Breilh D, Saux MC, Maire P, Vergnaud JM, Jelliffe RW. Mixed pharmacokinetic popu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_ciprofloxacin kel_ciprofloxacin k12_ciprofloxacin k21_ciprofloxacin v_ciprofloxacin vss_ciprofloxacin cl_ciprofloxacin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Ka (h⁻¹) | kabs | 1.29 | h⁻¹ | 250 (None% RSE) |
@@ -42,6 +44,8 @@ Breilh D, Saux MC, Maire P, Vergnaud JM, Jelliffe RW. Mixed pharmacokinetic popu
 | Vc (l) | V | 39.45 | l | 133 (None% RSE) |
 | Vss (l) | Vss | 145.86 | l | 60 (None% RSE) |
 | CL (l/h) | CL | 35.83 | l/h | 63 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Breilh2001_reference/Ciprofloxacin_Breilh2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

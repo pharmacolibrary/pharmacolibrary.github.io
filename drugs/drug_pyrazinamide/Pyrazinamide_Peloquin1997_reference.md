@@ -28,11 +28,15 @@ Peloquin CA, Jaresko GS, Yong CL, Keung AC, Bulpitt AE, Jelliffe RW. Population 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_pyrazinamide tmax_pyrazinamide t1_2z_pyrazinamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | median peak concentrations in plasma (C[max]) | Cmax | 2.44 | microg/ml |
 | time of maximum concentrations of drugs in plasma [T(max)] | tmax | 1.0 | h |
 | median elimination half-lives (t1/2) | t1/2z | 1.2 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pyrazinamide/Pyrazinamide_Peloquin1997_reference/Pyrazinamide_Peloquin1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

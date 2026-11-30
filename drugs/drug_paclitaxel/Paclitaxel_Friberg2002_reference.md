@@ -31,10 +31,14 @@ Friberg LE, Henningsson A, Maas H, Nguyen L, Karlsson MO. Model of chemotherapy-
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="c0_leukocytes_neutrophils mtt_leukocytes_neutrophils"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Circ0 (cid:6) Circ0 | C0 | 7.1 | ((cid:1)109/L) |
 | MTT (cid:6) MTT | MTT | 35 | (hours) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paclitaxel/Paclitaxel_Friberg2002_reference/Paclitaxel_Friberg2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

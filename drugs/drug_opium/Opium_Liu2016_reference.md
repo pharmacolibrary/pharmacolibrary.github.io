@@ -30,10 +30,14 @@ Liu T, Lewis T, Gauda E, Gobburu J, Ivaturi V. Mechanistic Population Pharmacoki
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_morphine fab_morphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | first-order absorption rate constant | kabs | 0.751 | hour(-1) |
 | bioavailability | Fab | 48.5 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_opium/Opium_Liu2016_reference/Opium_Liu2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

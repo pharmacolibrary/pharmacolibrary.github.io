@@ -27,11 +27,15 @@ Mulubwa M, Mugabo P. Amount of Cycloserine Emanating from Terizidone Metabolism 
 <figure class="pk-models-diagram"><img src="drugs/drug_terizidone/Terizidone_Mulubwa2019v2_reference/Terizidone_Mulubwa2019v2_reference.svg" alt="Terizidone_Mulubwa2019v2_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_terizidone v_f_terizidone kabs_terizidone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cycloserine apparent clearance | CL/F | 1.38 | L/h |
 | V/F (derived from CL·t½/ln2) | V/F | 10.4921 | L |
 | absorption rate constant | kabs | 0.135 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_terizidone/Terizidone_Mulubwa2019v2_reference/Terizidone_Mulubwa2019v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Ho PC, Bourne DW, Triggs EJ, Heazlewood V. Pharmacokinetics of canrenone and met
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_canrenone t1_2_canrenone_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | harmonic mean of the distributive half-life (t1/2 alpha) of canrenone | t1/2α | 1.66 | h |
 | harmonic mean of the terminal elimination half-life (t1/2 beta) | t1/2β | 22.6 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_canrenone/Canrenone_Ho1984_reference/Canrenone_Ho1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

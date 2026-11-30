@@ -29,11 +29,15 @@ Xue FS, An G, Liao X, Zou Q, Luo LK. The pharmacokinetics of vecuronium in male 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_vecuronium vss_vecuronium cl_vecuronium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of the central compartment | V | 39.6 | mL/kg |
 | volume of distribution at steady state | Vss | 164.8 | mL/kg |
 | CL | CL | 3.02 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vecuronium/Vecuronium_Xue1998_reference/Vecuronium_Xue1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

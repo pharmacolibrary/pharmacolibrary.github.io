@@ -31,6 +31,8 @@ Juul RV, Nyberg J, Lund TM, Rasmussen S, Kreilgaard M, Christrup LL et al. A Pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_morphine v_morphine q_morphine v2_morphine kabs_morphine tlag_morphine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CI | CL | 65.7 | L/h | 3.5 |
@@ -39,6 +41,8 @@ Juul RV, Nyberg J, Lund TM, Rasmussen S, Kreilgaard M, Christrup LL et al. A Pha
 | V2 | V2 | 71.9 | L | 14 |
 | ka,IR | kabs | 1.32 | h⁻¹ | 7.2 |
 | tlag,IR | tlag | 0.235 | h | 0.3 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_morphine/Morphine_Juul2016_reference/Morphine_Juul2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

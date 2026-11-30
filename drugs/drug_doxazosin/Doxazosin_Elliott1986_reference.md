@@ -31,6 +31,8 @@ Elliott HL, Meredith PA, Vincent J, Reid JL. Clinical pharmacological studies wi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_doxazosin t1_2z_doxazosin v_f_doxazosin cl_doxazosin v_doxazosin kabs_doxazosin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean bioavailability | Fab | 65 |  |
@@ -39,6 +41,8 @@ Elliott HL, Meredith PA, Vincent J, Reid JL. Clinical pharmacological studies wi
 | clearance | CL | 140 | mL/min |
 | Volume of distribution (1 kg-') | V | 0.97 | L/kg |
 | ka | kabs | 0.077 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxazosin/Doxazosin_Elliott1986_reference/Doxazosin_Elliott1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

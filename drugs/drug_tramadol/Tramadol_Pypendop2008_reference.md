@@ -33,6 +33,8 @@ Pypendop BH, Ilkiw JE. Pharmacokinetics of tramadol, and its metabolite O-desmet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_f_tramadol vss_tramadol cl_tramadol t1_2z_tramadol fab_tramadol t1_2z_o_desmethyl_tramadol kfm_o_desmethyl_tramadol kabs_tramadol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | the apparent volume of distribution of the central compartment | V1/F | 1553 | mL/kg |
@@ -43,6 +45,8 @@ Pypendop BH, Ilkiw JE. Pharmacokinetics of tramadol, and its metabolite O-desmet
 | terminal half-lives of O-desmethyl-tramadol after i.v. | t1/2z | 261 | min |
 | The rate of formation of O-desmethyl-tramadol estimated from a model including both tramadol and O-desmethyl-tramadol after i.v. | kfm | 0.014 | /min |
 | kₐ | kabs | 0.65 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tramadol/Tramadol_Pypendop2008_reference/Tramadol_Pypendop2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

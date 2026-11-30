@@ -31,10 +31,14 @@ Sánchez-Pearson Y, Moore J, Daniluk J, Bhangu S, Parra S, El Zailik A et al. Sa
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sotrovimab v_sotrovimab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL, mL/day | CL | 81.0 | mL/day |
 | Vz, L | V | 6.06 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sotrovimab/Sotrovimab_SnchezPearson2025_reference/Sotrovimab_SnchezPearson2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

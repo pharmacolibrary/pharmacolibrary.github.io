@@ -27,11 +27,15 @@ Quesada S, Puszkiel A, Jouinot A, Thomas R, Kalbacher E, Follana P et al. Exposu
 <figure class="pk-models-diagram"><img src="drugs/drug_niraparib/Niraparib_Quesada2025_reference/Niraparib_Quesada2025_reference.svg" alt="Niraparib_Quesada2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_niraparib v_f_niraparib kabs_niraparib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean estimate of CL/F | CL/F | 11.4 | l/h |
 | mean estimate of V/F | V/F | 1014.0 | l |
 | absorption rate constant (ka) | kabs | 0.85 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_niraparib/Niraparib_Quesada2025_reference/Niraparib_Quesada2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

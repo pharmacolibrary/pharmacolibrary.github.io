@@ -33,6 +33,8 @@ Pescador R, Mantovani M, Prino G, Madonna M. Pharmacokinetics of Defibrotide and
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_defibrotide kel_defibrotide k12_defibrotide k21_defibrotide auc_defibrotide t1_2z_defibrotide v_defibrotide v2_defibrotide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | α | λ1 | 0.60 |  |
@@ -43,6 +45,8 @@ Pescador R, Mantovani M, Prino G, Madonna M. Pharmacokinetics of Defibrotide and
 | T½ | t1/2z | 12.83 | h |
 | Vol | V | 106.7 | L |
 | 64 | V2 | 13.86 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_defibrotide/Defibrotide_Pescador1983_reference/Defibrotide_Pescador1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

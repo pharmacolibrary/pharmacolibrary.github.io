@@ -33,6 +33,8 @@ Parkinson J, Ploeger B, Appelkvist P, Bogstedt A, Dillner Bergstedt K, Eketjäll
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tafamidis v_tafamidis v2_tafamidis q_tafamidis kabs_tafamidis"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.12 | l/h/kg |
@@ -40,6 +42,8 @@ Parkinson J, Ploeger B, Appelkvist P, Bogstedt A, Dillner Bergstedt K, Eketjäll
 | V 2 | V2 | 0.28 | l/kg |
 | Q | Q | 7.6 | l/h/kg |
 | K A (oral) | kabs | 0.41 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tafamidis/Tafamidis_Parkinson2013_reference/Tafamidis_Parkinson2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

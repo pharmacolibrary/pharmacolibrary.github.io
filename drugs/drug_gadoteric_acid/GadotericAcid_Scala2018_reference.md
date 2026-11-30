@@ -32,6 +32,8 @@ Scala M, Koob M, de Buttet S, Bourrinet P, Felices M, Jurkiewicz E. A Pharmacoki
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_gadoteric_acid clnorm_gadoteric_acid vnorm_gadoteric_acid t1_2_gadoteric_acid cl_gadoteric_acid v1_gadoteric_acid q_gadoteric_acid v_gadoteric_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC, h µmol/L | AUC | 1591.1 | h µmol/L |
@@ -42,6 +44,8 @@ Scala M, Koob M, de Buttet S, Bourrinet P, Felices M, Jurkiewicz E. A Pharmacoki
 | V1 | V1 | 0.161 | L |
 | Q | Q | 0.335 | L/h |
 | volume of distribution Vdss estimated in the study | V | 0.0473 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gadoteric_acid/GadotericAcid_Scala2018_reference/GadotericAcid_Scala2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,12 +29,16 @@ Wang B, Ludden TM, Cheung EN, Schwab GG, Roskos LK. Population pharmacokinetic-p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_filgrastim cl_filgrastim v_filgrastim kabs_filgrastim"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absolute bioavailability | Fab | 0.619 |  |
 | CL (L/h) | CL | 1.23 | L/h |
 | V (L) | V | 4.19 | L |
 | ka (h−1) | kabs | 0.56 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_filgrastim/Filgrastim_Wang2001_reference/Filgrastim_Wang2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

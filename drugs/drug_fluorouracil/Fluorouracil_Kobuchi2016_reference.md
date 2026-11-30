@@ -33,6 +33,8 @@ Kobuchi S, Ito Y, Nakano Y, Sakaeda T. Population pharmacokinetic modelling and 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_5_fluorouracil v1_5_fluorouracil v2_5_fluorouracil q_5_fluorouracil cl_5_fluorouracil kabs_5_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | tac | equation variable | 2.02 | h |
@@ -41,6 +43,8 @@ Kobuchi S, Ito Y, Nakano Y, Sakaeda T. Population pharmacokinetic modelling and 
 | CLD | Q | 0.14 | L/h/kg |
 | CL5FU (L/h) | CL | 256.0 | L/h |
 | absorption rate | kabs | 0.13 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Kobuchi2016_reference/Fluorouracil_Kobuchi2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Song JH, Hong SN, Kim MG, Kim M, Kim SK, Kim ER et al. Population Pharmacokineti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_infliximab v1_infliximab v2_infliximab q_infliximab fab_infliximab kabs_infliximab cl_f_infliximab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L/day) | CL | 0.248 | L/day | 20 |
@@ -40,6 +42,8 @@ Song JH, Hong SN, Kim MG, Kim M, Kim SK, Kim ER et al. Population Pharmacokineti
 | F | Fab | 0.667 |  | 19 |
 | ka (day-1) | kabs | 0.083 | day-1 | 26 |
 | CovCL-F | CL/F | 0.017 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_infliximab/Infliximab_Song2025_reference/Infliximab_Song2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

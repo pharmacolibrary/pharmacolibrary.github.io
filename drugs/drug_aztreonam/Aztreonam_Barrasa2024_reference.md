@@ -28,11 +28,15 @@ Barrasa H, Morán MA, Fernández-Ciriza L, Isla A, Solinís MÁ, Canut-Blasco A 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_aztreonam v1_aztreonam v2_aztreonam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cotrimoxazole (trimethoprim/sulfamethoxazole) a CL (L/h) | CL | 1.88 | L/h |
 | Cefiderocol V1 | V1 | 7.78 | L |
 | Cefiderocol V2 | V2 | 5.77 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aztreonam/Aztreonam_Barrasa2024_reference/Aztreonam_Barrasa2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

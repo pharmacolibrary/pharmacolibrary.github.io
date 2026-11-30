@@ -27,10 +27,14 @@ Shi H, Guo J, Fan W, Li Y, Huang R, Dong Q et al. A phase II study evaluating ph
 <figure class="pk-models-diagram"><img src="drugs/drug_lutetium_177lu_vipivotide_tetraxetan/Lutetium177luVipivotideTetraxetan_Shi2026_reference/Lutetium177luVipivotideTetraxetan_Shi2026_reference.svg" alt="Lutetium177luVipivotideTetraxetan_Shi2026_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_lutetium_177lu_vipivotide_tetraxetan v_lutetium_177lu_vipivotide_tetraxetan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL, L/h (%) | CL | 1.62 | L/h |
 | Vz, L (%) | V | 123.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lutetium_177lu_vipivotide_tetraxetan/Lutetium177luVipivotideTetraxetan_Shi2026_reference/Lutetium177luVipivotideTetraxetan_Shi2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

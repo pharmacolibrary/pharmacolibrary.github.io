@@ -31,6 +31,8 @@ Aguiar Zdovc J, Hanžel J, Kurent T, Sever N, Koželj M, Smrekar N et al. Usteki
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_ustekinumab cl_ustekinumab fg_ustekinumab v1_ustekinumab q_ustekinumab v2_ustekinumab v_ustekinumab kd_ustekinumab theta_q46_albumin_ustekinumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (day−1) | kabs | 0.381 | day−1 |
@@ -42,6 +44,8 @@ Aguiar Zdovc J, Hanžel J, Kurent T, Sever N, Koželj M, Smrekar N et al. Usteki
 | FFM on Vp | V | 0.586 |  |
 | Kd (nmol/L) | KD | 0.168 | nmol/L |
 | theta_q46_albumin | theta_q46_albumin | -0.0165 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ustekinumab/Ustekinumab_Aguiar2021_final/Ustekinumab_Aguiar2021_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

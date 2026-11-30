@@ -31,6 +31,8 @@ Guo C, Liao KH, Li M, Wang IM, Shaik N, Yin D. PK/PD model-informed dose selecti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_arginine v1_f_arginine v2_f_arginine q_f_arginine kabs_arginine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 9.53 | L/h |
@@ -38,6 +40,8 @@ Guo C, Liao KH, Li M, Wang IM, Shaik N, Yin D. PK/PD model-informed dose selecti
 | V2/F (L) | V2/F | 285.0 | L |
 | Q/F (L/h) | Q/F | 26.2 | L/h |
 | Ka (h−1) | kabs | 2.31 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_arginine/Arginine_Guo2023_reference/Arginine_Guo2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

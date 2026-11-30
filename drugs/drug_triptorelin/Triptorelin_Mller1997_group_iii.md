@@ -32,6 +32,8 @@ Müller FO, Terblanchè J, Schall R, van Zyl Smit R, Tucker T, Marais K et al. P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_triptorelin t1_2_triptorelin cmax_triptorelin mrt_triptorelin vss_triptorelin ae_triptorelin clnorm_triptorelin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t 1/2, z (h) | t1/2z | 220 | h |
@@ -41,6 +43,8 @@ Müller FO, Terblanchè J, Schall R, van Zyl Smit R, Tucker T, Marais K et al. P
 | Vss (l) | Vss | 47.1 | l |
 | Ae ur (0-4 h) (mg ) | Ae | 11.7 | mg |
 | CL creat (0-24 h) ## (ml min-1 ) | CLnorm | 9.8 | ml min-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_triptorelin/Triptorelin_Mller1997_group_iii/Triptorelin_Mller1997_group_iii_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

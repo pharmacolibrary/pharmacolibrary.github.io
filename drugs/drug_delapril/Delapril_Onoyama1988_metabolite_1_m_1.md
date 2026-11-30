@@ -32,12 +32,16 @@ Onoyama K, Nanishi F, Okuda S, Oh Y, Fujishima M, Tateno M et al. Pharmacokineti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_m_1_cv_3317_cooh tmax_m_1_cv_3317_cooh t1_2z_m_1_cv_3317_cooh auc_m_1_cv_3317_cooh"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (ng/ml) | Cmax | 1215 | ng/ml |
 | tmax (hr) | tmax | 1.41 | hr |
 | t1/2 (hr) | t1/2z | 1.22 | hr |
 | AUC (0-24) (ng · hr/ml) | AUC | 3150 | ng · hr/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_delapril/Delapril_Onoyama1988_metabolite_1_m_1/Delapril_Onoyama1988_metabolite_1_m_1_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

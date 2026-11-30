@@ -31,6 +31,8 @@ Zhang L, Wicha WW, Bhavnani SM, Rubino CM. Prediction of lefamulin epithelial li
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_lefamulin v1_lefamulin v2_lefamulin q_lefamulin v3_lefamulin kabs_lefamulin t1_2ka_lefamulin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 159 | L/h | 16.1 (None% RSE) |
@@ -40,6 +42,8 @@ Zhang L, Wicha WW, Bhavnani SM, Rubino CM. Prediction of lefamulin epithelial li
 | Vp2 (L) | V3 | 259 | L |  |
 | Ka (1/h) | kabs | 1.20 |  | 108.2 (None% RSE) |
 | proportion of Ka when fed | t1/2ka | 0.04 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lefamulin/Lefamulin_Zhang2019_reference/Lefamulin_Zhang2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Krause A, Lott D, Brussee JM, Muehlan C, Dingemanse J. Population pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_daridorexant tlag_daridorexant kabs_daridorexant v1_daridorexant v2_daridorexant q_daridorexant vmax_daridorexant km_daridorexant t1_2ka_daridorexant"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | F | Fab | 0.53 |  | 3.43 |
@@ -41,6 +43,8 @@ Krause A, Lott D, Brussee JM, Muehlan C, Dingemanse J. Population pharmacokineti
 | V_m (mg/h) | Vmax | 4.81 | mg/h | 6.91 |
 | K_m (μg/ml) | Km | 0.96 | μg/ml | 0.00 |
 | SD(k_a) | t1/2ka | 1.35 | k_a | 7.92 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_daridorexant/Daridorexant_Krause2023_phase_i_data_intense_pk_estimate/Daridorexant_Krause2023_phase_i_data_intense_pk_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

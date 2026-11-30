@@ -31,6 +31,8 @@ Kobylinski KC, Ubalee R, Ponlawat A, Nitatsukprasert C, Phasomkulsolsil S, Watta
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_ivermectin kabs_ivermectin mtt_ivermectin cl_f_ivermectin v1_f_ivermectin q_f_ivermectin v2_f_ivermectin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | F | Fab | 1 |  |  | 10.7 (42.9% RSE) |
@@ -40,6 +42,8 @@ Kobylinski KC, Ubalee R, Ponlawat A, Nitatsukprasert C, Phasomkulsolsil S, Watta
 | VC/F (l) | V1/F | 115 | l | 4.38 |  |
 | Q/F (l/h) | Q/F | 16.2 | l/h | 5.34 |  |
 | VP/F (l) | V2/F | 157 | l | 6.59 | 22.8 (36.0% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ivermectin/Ivermectin_Kobylinski2017_reference/Ivermectin_Kobylinski2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Royer B, Kaderbhaï C, Fumet JD, Hennequin A, Desmoulins I, Ladoire S et al. Pop
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_palbociclib v_f_palbociclib kabs_palbociclib tlag_palbociclib theta_cl_f_crcl_palbociclib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 58.3 | L/h |
@@ -37,6 +39,8 @@ Royer B, Kaderbhaï C, Fumet JD, Hennequin A, Desmoulins I, Ladoire S et al. Pop
 | Ka (h−1) | kabs | 0.187 | h−1 |
 | Tlag (L) | tlag | 0.658 | L |
 | theta_cl_f_crcl | theta_cl_f_crcl | 0.419 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_palbociclib/Palbociclib_Royer2021_reference/Palbociclib_Royer2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

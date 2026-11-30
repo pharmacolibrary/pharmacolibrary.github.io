@@ -31,6 +31,8 @@ Hu Z, Liu S, Zhao Y, Du S, Hamuro L, Shen J et al. Nivolumab and ipilimumab popu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ipilimumab v1_ipilimumab q_f_ipilimumab v_ipilimumab cl_sex_ipilimumab vc_sex_ipilimumab t1_2z_ipilimumab theta_cl_egfr_power_ipilimumab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL REF (mL/h) | CL | 13.5 | mL/h |  | 0.108 (0.329% RSE) |
@@ -41,6 +43,8 @@ Hu Z, Liu S, Zhao Y, Du S, Hamuro L, Shen J et al. Nivolumab and ipilimumab popu
 | vc_sex | vc_sex | 0.0195 |  | 0.0186 |  |
 | T50 (h) | t1/2z | 2670 | h | 442 |  |
 | theta_cl_egfr_power | theta_cl_egfr_power | 0.0982 |  | 0.0357 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ipilimumab/Ipilimumab_Hu2024_reference/Ipilimumab_Hu2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

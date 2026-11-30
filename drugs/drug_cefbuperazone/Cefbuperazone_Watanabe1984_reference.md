@@ -26,11 +26,15 @@ Watanabe Y, Gonda A, Kidokoro T. [Penetration of cefbuperazone, a new cephamycin
 <figure class="pk-models-diagram"><img src="drugs/drug_cefbuperazone/Cefbuperazone_Watanabe1984_reference/Cefbuperazone_Watanabe1984_reference.svg" alt="Cefbuperazone_Watanabe1984_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_cefbuperazone v_cefbuperazone cl_cefbuperazone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T1/2 | t1/2z | 101 | min. |
 | Vd | V | 4.06 | L |
 | Cl | CL | 76 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefbuperazone/Cefbuperazone_Watanabe1984_reference/Cefbuperazone_Watanabe1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

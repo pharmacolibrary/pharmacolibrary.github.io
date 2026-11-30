@@ -29,6 +29,8 @@ Severino N, Urzúa S, Ibacache M, Paulos C, Cortínez L, Toso A et al. Populatio
 <figure class="pk-models-diagram"><img src="drugs/drug_amikacin/Amikacin_Severino2023_reference/Amikacin_Severino2023_reference.svg" alt="Amikacin_Severino2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v1_amikacin cl_amikacin v2_amikacin q_amikacin theta_cl_creatinine_power_amikacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Central volume of distribution, (L per 70 kg) | V1 | 25.1 | L |
@@ -36,6 +38,8 @@ Severino N, Urzúa S, Ibacache M, Paulos C, Cortínez L, Toso A et al. Populatio
 | Peripheral volume of distribution, (L per 70 kg) | V2 | 33.5 | L |
 | Inter-compartmental clearance, (L/h per 70 kg) | Q | 1.83 | L/h per 70 kg |
 | theta_cl_creatinine_power | theta_cl_creatinine_power | 0.21 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amikacin/Amikacin_Severino2023_reference/Amikacin_Severino2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

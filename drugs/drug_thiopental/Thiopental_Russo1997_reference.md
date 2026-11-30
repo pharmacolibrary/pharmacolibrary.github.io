@@ -29,11 +29,15 @@ Russo H, Simon N, Duboin MP, Urien S. Population pharmacokinetics of high-dose t
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_thiopental equation_variable_thiopental kabs_thiopental"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc mean population estimates | V | 145 | L |
 | adequation | equation variable | 0.939 |  |
 | KA | kabs | 1.68 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_thiopental/Thiopental_Russo1997_reference/Thiopental_Russo1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

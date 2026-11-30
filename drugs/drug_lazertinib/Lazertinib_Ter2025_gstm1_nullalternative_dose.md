@@ -28,10 +28,14 @@ Ter Heine R, van den Bosch BJC, van Geel RM, van Geffen WH, Hendriks LEL, van de
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="geometric_mean_ratio_for_ctrough_compared_to_approved_dosing_regimen_in_gstm1_non_null_genotype_lazertinib cavg_lazertinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | geometric_mean_ratio_for_ctrough_compared_to_approved_dosing_regimen_in_gstm1_non_null_genotype | geometric_mean_ratio_for_ctrough_compared_to_approved_dosing_regimen_in_gstm1_non_null_genotype | 1.43 |  |
 | Geometric mean ratio Caverage compared to approved dosing regimen in GSTM1 non-null genotype | Cavg | 1.19 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lazertinib/Lazertinib_Ter2025_gstm1_nullalternative_dose/Lazertinib_Ter2025_gstm1_nullalternative_dose_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

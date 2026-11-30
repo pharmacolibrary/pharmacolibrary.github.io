@@ -33,6 +33,8 @@ Kim B, Kim JE, Lee S, Oh J, Cho JY, Jang IJ et al. Population pharmacokinetic an
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_evogliptin v1_f_evogliptin kabs_evogliptin q_f_evogliptin v2_f_evogliptin frel_evogliptin theta_cl_f_wt_power_evogliptin theta_q76_wt_power_evogliptin theta_q_f_wt_power_evogliptin theta_q76_wt_power_evogliptin_2"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 22.1 | L/h | 20.2 (None% RSE) |
@@ -45,6 +47,8 @@ Kim B, Kim JE, Lee S, Oh J, Cho JY, Jang IJ et al. Population pharmacokinetic an
 | theta_q76_wt_power | theta_q76_wt_power | 1 |  |  |
 | theta_q_f_wt_power | theta_q_f_wt_power | 0.75 |  |  |
 | theta_q76_wt_power | theta_q76_wt_power | 1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_evogliptin/Evogliptin_Kim2025_reference/Evogliptin_Kim2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

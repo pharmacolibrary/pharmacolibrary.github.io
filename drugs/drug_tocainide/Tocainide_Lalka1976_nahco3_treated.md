@@ -31,6 +31,8 @@ Lalka D, Meyer MB, Duce BR, Elvin AT. Kinetics of the oral antiarrhythmic lidoca
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_tocainide 1_tocainide kel_tocainide k12_tocainide k21_tocainide v_tocainide vss_tocainide clb_tocainide clr_tocainide clnr_tocainide auc_tocainide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A (mcg/ml) | equation variable | 1.64 | mcg/ml |
@@ -44,6 +46,8 @@ Lalka D, Meyer MB, Duce BR, Elvin AT. Kinetics of the oral antiarrhythmic lidoca
 | Clr (ml/min) | CLR | 64 | ml/min |
 | ClNR (ml/min) | CLNR | 102 | ml/min |
 | AUC (min mcg/ml) | AUC | 1530 | min mcg/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tocainide/Tocainide_Lalka1976_nahco3_treated/Tocainide_Lalka1976_nahco3_treated_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

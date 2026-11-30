@@ -29,11 +29,15 @@ Caulet M, Lecomte T, Bouché O, Rollin J, Gouilleux-Gruart V, Azzopardi N et al.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_bevacizumab v2_bevacizumab q_bevacizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.19 | L/h |
 | V P | V2 | 7.7 | L |
 | Q | Q | 0.69 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bevacizumab/Bevacizumab_Caulet2016_p_value_a/Bevacizumab_Caulet2016_p_value_a_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

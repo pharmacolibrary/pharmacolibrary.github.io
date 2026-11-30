@@ -33,12 +33,16 @@ Villa R, Ravasio G, Ferraresi C, Zonca A, Carli S, Borghi L et al. Pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ketorolac vss_ketorolac mrt_ketorolac v_ketorolac"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The body clearance | CL | 56.8 | mL/h/kg |
 | The volume of distribution at steady-state | Vss | 323.9 | mL/kg |
 | the mean residence time | MRT | 6.47 | hours |
 | fentanyl volume of distribution | V | 4.7 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketorolac/Ketorolac_Villa2015_reference/Ketorolac_Villa2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

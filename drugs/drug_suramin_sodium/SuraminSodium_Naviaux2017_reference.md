@@ -31,9 +31,13 @@ Naviaux RK, Curtis B, Li K, Naviaux JC, Bright AT, Reiner GE et al. Low-dose sur
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="d1_suramin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | d1 | D1 | 2.9 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_suramin_sodium/SuraminSodium_Naviaux2017_reference/SuraminSodium_Naviaux2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

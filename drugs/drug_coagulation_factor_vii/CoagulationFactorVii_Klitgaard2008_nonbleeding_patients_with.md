@@ -29,11 +29,15 @@ Klitgaard T, Nielsen TG. Overview of the human pharmacokinetics of recombinant a
 <figure class="pk-models-diagram"><img src="drugs/drug_coagulation_factor_vii/CoagulationFactorVii_Klitgaard2008_nonbleeding_patients_with/CoagulationFactorVii_Klitgaard2008_nonbleeding_patients_with.svg" alt="CoagulationFactorVii_Klitgaard2008_nonbleeding_patients_with diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_recombinant_activated_factor_vii vss_recombinant_activated_factor_vii t1_2z_recombinant_activated_factor_vii"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (ml kg−1 h−1)† | CL | 33 | ml kg−1 h−1 |
 | Vss(ml kg−1) | Vss | 174.5 | ml kg−1 |
 | t1/2(h) ( t1/2β[h])‡ | t1/2z | 2.37 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_coagulation_factor_vii/CoagulationFactorVii_Klitgaard2008_nonbleeding_patients_with/CoagulationFactorVii_Klitgaard2008_nonbleeding_patients_with_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

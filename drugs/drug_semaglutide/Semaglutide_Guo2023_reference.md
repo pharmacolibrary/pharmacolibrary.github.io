@@ -35,10 +35,14 @@ Guo W, Xu Z, Zou H, Li F, Li Y, Feng J et al. Discovery of ecnoglutide - A novel
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_semaglutide v_f_semaglutide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F,ss (L/hr) | CL/F | 0.0575 | L/hr |
 | Vz/F,ss (L) | V/F | 13.2773 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_semaglutide/Semaglutide_Guo2023_reference/Semaglutide_Guo2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

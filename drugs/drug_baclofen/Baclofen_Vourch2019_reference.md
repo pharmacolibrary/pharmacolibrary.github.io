@@ -31,12 +31,16 @@ Vourc'h M, Dailly E, Hourmant Y, Bellouard R, Mahe PJ, Deslandes G et al. Pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_baclofen kabs_baclofen v_f_baclofen cl_f_baclofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption latency time | tlag | 0.37 | h |
 | absorption constant rate | kabs | 2.2 | h-1 |
 | apparent volume of distribution | V/F | 105 | L |
 | apparent clearance | CL/F | 13.5 | l/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_baclofen/Baclofen_Vourch2019_reference/Baclofen_Vourch2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

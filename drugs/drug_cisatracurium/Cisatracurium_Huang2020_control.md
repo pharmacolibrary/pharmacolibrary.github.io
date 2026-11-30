@@ -31,6 +31,8 @@ Huang X, Chen L, Cai Y, Wei J, Lin L, Sun J et al. Abnormal cisatracurium pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_cisatracurium ki0_cisatracurium k12_cisatracurium k21_cisatracurium v1_cisatracurium v2_cisatracurium t1_2_cisatracurium t1_2_cisatracurium_2 cl_cisatracurium auc_cisatracurium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K10 (1/min) | kel | 0.06 | 1/min |
@@ -43,6 +45,8 @@ Huang X, Chen L, Cai Y, Wei J, Lin L, Sun J et al. Abnormal cisatracurium pharma
 | T1/2β (min) | t1/2β | 21.82 | min |
 | CL (ml/min/kg) | CL | 6.76 | ml/min/kg |
 | AUC (min*μg/ml) | AUC | 23.81 | min*μg/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cisatracurium/Cisatracurium_Huang2020_control/Cisatracurium_Huang2020_control_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,6 +29,8 @@ Kawuma AN, Walimbwa SI, Pillai GC, Khoo S, Lamorde M, Wasmann RE et al. Dolutegr
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dolutegravir kabs_dolutegravir v1_dolutegravir v2_dolutegravir mat_dolutegravir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 0.713 | L/h |
@@ -36,6 +38,8 @@ Kawuma AN, Walimbwa SI, Pillai GC, Khoo S, Lamorde M, Wasmann RE et al. Dolutegr
 | central volume | V1 | 13.2 | L |
 | peripheral volume | V2 | 5.73 | L |
 | mean absorption transit time | MAT | 1.18 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dolutegravir/Dolutegravir_Kawuma2021_reference/Dolutegravir_Kawuma2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

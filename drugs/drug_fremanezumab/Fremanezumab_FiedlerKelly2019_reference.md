@@ -29,6 +29,8 @@ Fiedler-Kelly JB, Cohen-Barak O, Morris DN, Ludwig E, Rasamoelisolo M, Shen H et
 <figure class="pk-models-diagram"><img src="drugs/drug_fremanezumab/Fremanezumab_FiedlerKelly2019_reference/Fremanezumab_FiedlerKelly2019_reference.svg" alt="Fremanezumab_FiedlerKelly2019_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_fremanezumab v1_fremanezumab kabs_fremanezumab q_fremanezumab v2_fremanezumab tlag_fremanezumab theta_q319_weight_power_fremanezumab theta_q319_weight_power_fremanezumab_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL: Central clearance (L/d) | CL | 4.60 | L/d |
@@ -39,6 +41,8 @@ Fiedler-Kelly JB, Cohen-Barak O, Morris DN, Ludwig E, Rasamoelisolo M, Shen H et
 | ALAG1: Lag time (d) | tlag | 0.0803 | d |
 | theta_q319_weight_power | theta_q319_weight_power | 4.33 |  |
 | theta_q319_weight_power | theta_q319_weight_power | 10.3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fremanezumab/Fremanezumab_FiedlerKelly2019_reference/Fremanezumab_FiedlerKelly2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

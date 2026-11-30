@@ -31,6 +31,8 @@ Li A, Ji S, Yue W, Yan H, Dong F, Ruan C et al. Development of a population phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ziprasidone v_f_ziprasidone v2_f_ziprasidone q_f_ziprasidone kabs_ziprasidone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L h–1) | CL/F | 25.4 | L h–1 |
@@ -38,6 +40,8 @@ Li A, Ji S, Yue W, Yan H, Dong F, Ruan C et al. Development of a population phar
 | Vp/F (L) | V2/F | 168.0 | L |
 | Q/F (L h-1) | Q/F | 8.41 | L h-1 |
 | Ka (h–1) | kabs | 2.85 | h–1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ziprasidone/Ziprasidone_Li2018_reference/Ziprasidone_Li2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

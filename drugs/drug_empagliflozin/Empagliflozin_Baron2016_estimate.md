@@ -31,6 +31,8 @@ Baron KT, Macha S, Broedl UC, Nock V, Retlich S, Riggs M. Population Pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_empagliflozin v2_empagliflozin q_f_empagliflozin v3_empagliflozin kabs_empagliflozin equation_variable_empagliflozin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.0110 | L/h |
@@ -39,6 +41,8 @@ Baron KT, Macha S, Broedl UC, Nock V, Retlich S, Riggs M. Population Pharmacokin
 | V3 | V3 | 0.959 | L |
 | ka | kabs | 1.23 | 1/h |
 | ALAG1 | equation variable | 0.500 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_empagliflozin/Empagliflozin_Baron2016_estimate/Empagliflozin_Baron2016_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

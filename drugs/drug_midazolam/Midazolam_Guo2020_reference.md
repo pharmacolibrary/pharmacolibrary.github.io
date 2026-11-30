@@ -31,6 +31,8 @@ Guo Y, Lucksiri A, Dickinson GL, Vuppalanchi RK, Hilligoss JK, Hall SD. Quantita
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ratio_midazolam cl_midazolam v_midazolam kabs_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL ratio of Exp to Non-exp | CL_ratio | 1.3 | L/hr |
@@ -38,6 +40,8 @@ Guo Y, Lucksiri A, Dickinson GL, Vuppalanchi RK, Hilligoss JK, Hall SD. Quantita
 | V~s (L. min -1 9 kg -1) | V | 0.068 | L. min -1 9 kg -1 |
 | ka (h-1) | kabs | 0.52 | h-1 |
 | median onset time | tlag | 1.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Guo2020_reference/Midazolam_Guo2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

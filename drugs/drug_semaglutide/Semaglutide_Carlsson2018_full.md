@@ -27,6 +27,8 @@ Carlsson Petri KC, Ingwersen SH, Flint A, Zacho J, Overgaard RV. Semaglutide s.c
 **Availability:** No model was generated from this record.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="clr_semaglutide kabs_semaglutide cl_f_semaglutide v_f_semaglutide body_weight_semaglutide sex_male_semaglutide age_65_74_years_semaglutide age_gt_74_years_semaglutide maintenance_dose_0_5_mg_semaglutide race_black_semaglutide race_asian_semaglutide ethnicity_hispanic_or_latino_semaglutide injection_site_thigh_semaglutide injection_site_upper_arm_semaglutide renal_mild_impairment_semaglutide renal_moderate_impairment_semaglutide renal_severe_impairment_semaglutide"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Renal function b | CLR | 997 |  |  |  |
@@ -46,6 +48,8 @@ Carlsson Petri KC, Ingwersen SH, Flint A, Zacho J, Overgaard RV. Semaglutide s.c
 | renal_mild_impairment | renal_mild_impairment | 0.948 |  | 0.963 |  |
 | renal_moderate_impairment | renal_moderate_impairment | 0.955 |  | 2.95 |  |
 | renal_severe_impairment | renal_severe_impairment | 0.920 |  | 4.15 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_semaglutide/Semaglutide_Carlsson2018_full/Semaglutide_Carlsson2018_full_provenance.json" list="off"></dbs-provenance></details>
 
 ## Curated through the ground truth
 

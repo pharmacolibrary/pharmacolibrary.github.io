@@ -31,6 +31,8 @@ Giesy JP, Bowling JW, Kania HJ. Cadmium and zinc accumulation and elimination by
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="css_zinc cl_zinc v_zinc kabs_zinc tlag_zinc"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | steady state concentration | Css | 12.5 | micrograms Cd |
@@ -38,6 +40,8 @@ Giesy JP, Bowling JW, Kania HJ. Cadmium and zinc accumulation and elimination by
 | Vz (L/kg) | V | 0.065 | L/kg |
 | absorption rate | kabs | 2.6 | h−1 |
 | lag time | tlag | 0.235 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zinc/Zinc_Giesy1980_reference/Zinc_Giesy1980_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

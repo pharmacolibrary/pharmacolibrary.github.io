@@ -31,6 +31,8 @@ Liu X, Guan Y, Liu Y, Yu T, Abdrashitov R, Niu Z et al. Model-Informed Developme
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tislelizumab v1_f_tislelizumab v2_f_tislelizumab v3_f_tislelizumab q_f_tislelizumab q3_f_tislelizumab effect_of_baseline_albumin_on_cl_f_tislelizumab effect_of_baseline_body_weight_on_vc_f_tislelizumab kabs_tislelizumab theta_cl_f_weight_tislelizumab theta_cl_f_ada_tislelizumab theta_v1_f_sex_tislelizumab theta_v1_f_age_tislelizumab"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F, L/d | CL/F | 0.153 | L/d | 26.3 (None% RSE) |
@@ -46,6 +48,8 @@ Liu X, Guan Y, Liu Y, Yu T, Abdrashitov R, Niu Z et al. Model-Informed Developme
 | theta_cl_f_ada | theta_cl_f_ada | 0.111 |  |  |
 | theta_v1_f_sex | theta_v1_f_sex | -0.116 |  |  |
 | theta_v1_f_age | theta_v1_f_age | 0.0966 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tislelizumab/Tislelizumab_Liu2026_reference/Tislelizumab_Liu2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

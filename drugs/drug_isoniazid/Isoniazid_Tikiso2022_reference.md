@@ -31,11 +31,15 @@ Tikiso T, McIlleron H, Abdelwahab MT, Bekker A, Hesseling A, Chabala C et al. Po
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clb_isoniazid v1_isoniazid kabs_isoniazid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h)b | CLb | 15.9 | L/h |
 | Central Vd (L)b | V1 | 44.3 | L |
 | First-order absorption rate constant (ka, h−1) | kabs | 1.4 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_isoniazid/Isoniazid_Tikiso2022_reference/Isoniazid_Tikiso2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

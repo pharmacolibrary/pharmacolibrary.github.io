@@ -27,12 +27,16 @@ Doi T, Hamaguchi T, Shitara K, Iwasa S, Shimada Y, Harada M et al. NC-6004 Phase
 <figure class="pk-models-diagram"><img src="drugs/drug_gemcitabine/Gemcitabine_Doi2017_reference/Gemcitabine_Doi2017_reference.svg" alt="Gemcitabine_Doi2017_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_gemcitabine v1_gemcitabine v2_gemcitabine q_gemcitabine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 0.0687 | L/h |
 | TV1a (L) | V1 | 2.69 | L |
 | V2† (L) | V2 | 3.91 | L |
 | Q (L/h) | Q | 0.0117 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gemcitabine/Gemcitabine_Doi2017_reference/Gemcitabine_Doi2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -27,10 +27,14 @@ Kabasakal L, Atay S, Vural VA, Ozker K, Sönmezoglu K, Demir M et al. Evaluation
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_technetium_99mtc_ethylenedicysteine fu_technetium_99mtc_ethylenedicysteine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance half-lives of 99mTc-EC | t1/2z | 98 | min |
 | Protein binding of OIH | fu | 62 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_technetium_99mtc_ethylenedicysteine/Technetium99mtcEthylenedicysteine_Kabasakal1995_reference/Technetium99mtcEthylenedicysteine_Kabasakal1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

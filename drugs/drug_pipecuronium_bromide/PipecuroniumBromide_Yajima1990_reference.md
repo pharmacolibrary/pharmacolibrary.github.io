@@ -30,6 +30,8 @@ Yajima C, Sugai N, Hanaoka K, Numata K, Yamamoto K, Kushida Y et al. [Comparativ
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_pipecuronium_bromide t1_2_pipecuronium_bromide_2 v_pipecuronium_bromide vss_pipecuronium_bromide cl_pipecuronium_bromide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | distribution half-life; T1/2 alpha | t1/2α | 3.9 | min |
@@ -37,6 +39,8 @@ Yajima C, Sugai N, Hanaoka K, Numata K, Yamamoto K, Kushida Y et al. [Comparativ
 | volume of the central compartment; V1 | V | 95 | ml.kg-1 |
 | volume of distribution at steady state; Vdss | Vss | 264 | ml.kg-1 |
 | clearance; Cl | CL | 1.8 | ml.min-1.kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pipecuronium_bromide/PipecuroniumBromide_Yajima1990_reference/PipecuroniumBromide_Yajima1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

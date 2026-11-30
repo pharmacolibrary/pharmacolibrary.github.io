@@ -35,6 +35,8 @@ Schmulenson E, Bovet C, Theurillat R, Decosterd LA, Largiadèr CR, Prost JC et a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_capecitabine v1_f_capecitabine mat_capecitabine v2_f_capecitabine q_f_capecitabine clm_f_capecitabine kmet_capecitabine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CLRegorafenib/F [L/h] | CL/F | 1.94 | L/h | 12.1 |  |
@@ -44,6 +46,8 @@ Schmulenson E, Bovet C, Theurillat R, Decosterd LA, Largiadèr CR, Prost JC et a
 | Q/F [L/h] | Q/F | 13.5 | L/h | 10.8 |  |
 | CLM-2/F [L/h] | CLm/F | 0.936 | L/h | 10.8 | 25.2 (33.6% RSE) |
 | k8,met [1/h] | kmet | 0.265 | 1/h | 12.8 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_capecitabine/Capecitabine_Schmulenson2022_reference/Capecitabine_Schmulenson2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

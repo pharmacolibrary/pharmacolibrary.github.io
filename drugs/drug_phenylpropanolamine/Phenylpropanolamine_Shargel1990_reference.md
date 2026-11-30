@@ -28,6 +28,8 @@ Shargel L, Silverman HI, Cohen P, Brisson J, Dennis S. Bioavailability and cardi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_phenylpropanolamine tmax_phenylpropanolamine cmax_phenylpropanolamine kabs_phenylpropanolamine t1_2z_phenylpropanolamine tlag_phenylpropanolamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC | AUC | 1651 | ng x h ml-1 |
@@ -36,6 +38,8 @@ Shargel L, Silverman HI, Cohen P, Brisson J, Dennis S. Bioavailability and cardi
 | kA | kabs | 0.488 | ng h ml-1 |
 | elimination half-life | t1/2z | 5.84 | h |
 | lag time | tlag | 0.394 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_phenylpropanolamine/Phenylpropanolamine_Shargel1990_reference/Phenylpropanolamine_Shargel1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,10 +33,14 @@ McCarthy JS, Rückle T, Elliott SL, Ballard E, Collins KA, Marquart L et al. A S
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_artefenomel v_f_artefenomel"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 65.0 | liters/h |
 | Vz/F | V/F | 8897.0 | liters |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_artefenomel/Artefenomel_McCarthy2019_reference/Artefenomel_McCarthy2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,6 +29,8 @@ Koopmans R, Dingemanse J, Danhof M, Horsten GP, van Boxtel CJ. Pharmacokinetic-p
 <figure class="pk-models-diagram"><img src="drugs/drug_midazolam/Midazolam_Koopmans1988_reference/Midazolam_Koopmans1988_reference.svg" alt="Midazolam_Koopmans1988_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="tlag_midazolam kabs_midazolam equation_variable_midazolam v_f_midazolam t1_2z_midazolam cl_midazolam auc_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t_lag (hr) | tlag | 0.00 | hr |
@@ -38,6 +40,8 @@ Koopmans R, Dingemanse J, Danhof M, Horsten GP, van Boxtel CJ. Pharmacokinetic-p
 | t_1/2 (hr) | t1/2z | 1.22 | hr |
 | CL (L . hr-1) | CL | 68.7 | L . hr-1 |
 | AUC (ng . hr . ml-1) | AUC | 218.1 | ng . hr . ml-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Koopmans1988_reference/Midazolam_Koopmans1988_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

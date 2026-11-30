@@ -30,6 +30,8 @@ Liao MZ, Prenen H, Dutta S, Upreti VV. The impact of hepatic and renal function 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_panitumumab ctrough_panitumumab cl_panitumumab v1_panitumumab v2_panitumumab q_panitumumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 4 | µg/mL |
@@ -38,6 +40,8 @@ Liao MZ, Prenen H, Dutta S, Upreti VV. The impact of hepatic and renal function 
 | panitumumab V1 | V1 | 3.22 | L |
 | peripheral volume of distribution | V2 | 2.49 | L |
 | inter-compartmental clearance | Q | 0.38 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_panitumumab/Panitumumab_Liao2021_moderate_impairment/Panitumumab_Liao2021_moderate_impairment_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

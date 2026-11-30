@@ -31,6 +31,8 @@ Zhang S, Jeong S, Jiang B, Ho H. Pharmacokinetic simulations for remdesivir and 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_remdesivir q_intermediate_metabolites_im q_nucleoside_monophosphate_nuc clfm_nucleoside_monophosphate_nuc kic_remdesivir cmax_ratio_remdesivir theta_q370_im_intermediate_metabolites_im theta_q370_im_intermediate_metabolites_im_2 cl_remdesivir v_remdesivir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | QRDV | Q | 0.19 | /h |
@@ -43,6 +45,8 @@ Zhang S, Jeong S, Jiang B, Ho H. Pharmacokinetic simulations for remdesivir and 
 | theta_q370_im | theta_q370_im | 0.22 |  |
 | Total body clearance (L/h) Remdesivir | CL | 18.1 | L/h |
 | V | V | 90.3 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_remdesivir/Remdesivir_Zhang2025_parameters_for_healthy_control_zhang_et/Remdesivir_Zhang2025_parameters_for_healthy_control_zhang_et_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

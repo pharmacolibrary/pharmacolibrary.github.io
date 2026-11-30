@@ -35,6 +35,8 @@ Baek IH, Lee BY, Lee ES, Kwon KI. Pharmacokinetics of angiotensin II receptor bl
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_telmisartan v_f_telmisartan kabs_telmisartan v1_f_telmisartan v2_f_telmisartan q_f_telmisartan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl t /F | CL | 3.65 | L/h |
@@ -43,6 +45,8 @@ Baek IH, Lee BY, Lee ES, Kwon KI. Pharmacokinetics of angiotensin II receptor bl
 | V c /F | V1/F | 2.19 | L |
 | V 2 /F (L) | V2/F | 360.0 | L |
 | Q/F (L/h) | Q/F | 12.7 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_telmisartan/Telmisartan_Baek2013_reference/Telmisartan_Baek2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

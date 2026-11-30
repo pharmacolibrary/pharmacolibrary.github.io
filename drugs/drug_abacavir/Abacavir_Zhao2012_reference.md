@@ -29,6 +29,8 @@ Zhao W, Cella M, Della Pasqua O, Burger D, Jacqz-Aigrain E. Population pharmacok
 <figure class="pk-models-diagram"><img src="drugs/drug_abacavir/Abacavir_Zhao2012_reference/Abacavir_Zhao2012_reference.svg" alt="Abacavir_Zhao2012_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_abacavir v1_f_abacavir v2_f_abacavir q_f_abacavir cl_f_abacavir"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Absorption rate constant (h⁻¹) Kₐ | kabs | 0.757 | h⁻¹ | 5.8 |  |
@@ -36,6 +38,8 @@ Zhao W, Cella M, Della Pasqua O, Burger D, Jacqz-Aigrain E. Population pharmacok
 | Apparent peripheral volume of distribution (l) V₂/F | V2/F | 8.04 | l | 14.2 | 40.2 (None% RSE) |
 | Apparent inter-compartment clearance (l h⁻¹) Q/F | Q/F | 1.25 | l h⁻¹ | 16.9 | 30.9 (None% RSE) |
 | CL/F | CL/F | 21.8 | L/h | 30.8 | 19.9 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abacavir/Abacavir_Zhao2012_reference/Abacavir_Zhao2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

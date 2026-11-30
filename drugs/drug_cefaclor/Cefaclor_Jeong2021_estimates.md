@@ -33,6 +33,8 @@ Jeong SH, Jang JH, Cho HY, Lee YB. Population Pharmacokinetic Analysis of Cefacl
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_cefaclor auc_cefaclor cl_f_cefaclor cmax_cefaclor t1_2z_cefaclor tmax_cefaclor v_f_cefaclor"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0–t | AUCt | 9.64 | µg·h/mL |
@@ -42,6 +44,8 @@ Jeong SH, Jang JH, Cho HY, Lee YB. Population Pharmacokinetic Analysis of Cefacl
 | T1/2 | t1/2z | 0.68 | h |
 | Tmax | tmax | 0.80 | h |
 | V/F | V/F | 26116.39 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefaclor/Cefaclor_Jeong2021_estimates/Cefaclor_Jeong2021_estimates_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

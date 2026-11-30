@@ -35,6 +35,8 @@ Wei Y, Wu D, Chen Y, Dong C, Qi J, Wu Y et al. Population pharmacokinetics of my
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_mycophenolic_acid kabs_mycophenolic_acid v1_f_mycophenolic_acid v2_f_mycophenolic_acid q_f_mycophenolic_acid dose_mycophenolic_acid"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CLm/F | 14.8 | L/h | 24.5 (None% RSE) |
@@ -43,6 +45,8 @@ Wei Y, Wu D, Chen Y, Dong C, Qi J, Wu Y et al. Population pharmacokinetics of my
 | Vp/F (L) | V2/F | 269 | L |  |
 | Q/F (L/h) | Q/F | 15.4 | L/h | 117.9 (None% RSE) |
 | θDOSE | θDOSE | 0.452 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mycophenolic_acid/MycophenolicAcid_Wei2022_reference/MycophenolicAcid_Wei2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

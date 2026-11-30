@@ -33,6 +33,8 @@ Steichert M, Cawello W, Laeer S. Population Pharmacokinetic Analysis of Enalapri
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_enalapril cl_f_enalapril cl_f_enalaprilat v_f_enalapril v1_f_enalaprilat tlag_enalapril age_on_cl_enaat_f_enalaprilat serum_creatinine_on_cl_enaat_f_enalaprilat theta_q319_weight_enalapril theta_q319_weight_enalaprilat"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka | kabs | 0.6 | 1/h |
@@ -45,6 +47,8 @@ Steichert M, Cawello W, Laeer S. Population Pharmacokinetic Analysis of Enalapri
 | serum_creatinine_on_cl_enaat_f | serum_creatinine_on_cl_enaat_f | 33.3 |  |
 | theta_q319_weight | theta_q319_weight | 1 |  |
 | theta_q319_weight | theta_q319_weight | 1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_enalapril/Enalapril_Steichert2025_reference/Enalapril_Steichert2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -31,6 +31,8 @@ Velasque LS, Estrela RC, Suarez-Kurtz G, Struchiner CJ. A new model for the popu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_didanosine v2_didanosine q_didanosine q3_didanosine kabs_didanosine t1_2_didanosine v3_didanosine auc_didanosine v_didanosine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | θ CL (L/h) | CL | 91.12 | L/h | 0.02 (None% RSE) |
@@ -42,6 +44,8 @@ Velasque LS, Estrela RC, Suarez-Kurtz G, Struchiner CJ. A new model for the popu
 | θ Sex-V 3 (L) | V3 | 22.90 | L |  |
 | AIC | AUC | 5109.87 |  |  |
 | volume of distribution | V | 1.7 | L/kg |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_didanosine/Didanosine_Velasque2007_final/Didanosine_Velasque2007_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

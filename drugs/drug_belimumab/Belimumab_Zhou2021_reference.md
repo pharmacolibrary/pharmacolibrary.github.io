@@ -30,12 +30,16 @@ Zhou X, Lee TI, Zhu M, Ma P. Prediction of Belimumab Pharmacokinetics in Chinese
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_belimumab v1_belimumab q_belimumab v2_belimumab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (ml/day) | CL | 238 | ml/day | 26.1 |
 | V1 (ml) | V1 | 2597 | ml | 8.9 |
 | Q (ml/day) | Q | 591 | ml/day | 6.5 |
 | V2 (ml) | V2 | 2318 | ml | 28.5 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_belimumab/Belimumab_Zhou2021_reference/Belimumab_Zhou2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

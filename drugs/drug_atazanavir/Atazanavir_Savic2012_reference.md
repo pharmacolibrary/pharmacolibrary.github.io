@@ -33,12 +33,16 @@ Savic RM, Barrail-Tran A, Duval X, Nembot G, Panhard X, Descamps D et al. Effect
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_atazanavir cl_f_atazanavir v_f_atazanavir kabs_atazanavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | unboosted ATV CL | CL | 16 | l/h |
 | CL/F (l/h) | CL/F | 7.2 | l/h |
 | V/F (l) | V/F | 79.2 | l |
 | ka (h -1 ) | kabs | 2.7 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atazanavir/Atazanavir_Savic2012_reference/Atazanavir_Savic2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

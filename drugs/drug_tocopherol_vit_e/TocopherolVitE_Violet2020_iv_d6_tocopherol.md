@@ -32,6 +32,8 @@ Violet PC, Ebenuwa IC, Wang Y, Niyyati M, Padayatty SJ, Head B et al. Vitamin E 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_d6_tocopherol t1_2z_d6_tocopherol cmax_d6_tocopherol tmax_d6_tocopherol auct_d6_tocopherol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Elimination rate (Ke) | kel | 0.024 | Ke |
@@ -39,6 +41,8 @@ Violet PC, Ebenuwa IC, Wang Y, Niyyati M, Padayatty SJ, Head B et al. Vitamin E 
 | Cmax (µM)A | Cmax | 0.48 |  |
 | Tmax (h)B | tmax | 7.7 | h |
 | AUC0–72h (µM × h)C | AUCt | 17.5 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tocopherol_vit_e/TocopherolVitE_Violet2020_iv_d6_tocopherol/TocopherolVitE_Violet2020_iv_d6_tocopherol_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

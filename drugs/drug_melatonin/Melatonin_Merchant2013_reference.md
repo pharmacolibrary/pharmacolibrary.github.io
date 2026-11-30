@@ -27,12 +27,16 @@ Merchant NM, Azzopardi DV, Hawwa AF, McElnay JC, Middleton B, Arendt J et al. Ph
 <figure class="pk-models-diagram"><img src="drugs/drug_melatonin/Melatonin_Merchant2013_reference/Melatonin_Merchant2013_reference.svg" alt="Melatonin_Merchant2013_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_melatonin cmax_melatonin cl_melatonin v_melatonin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | median half-life | t1/2z | 15.82 | h |
 | median maximum plasma concentration | Cmax | 203.3 | pg ml(-1) |
 | clearance | CL | 0.045 | l h(-1) |
 | volume of distribution | V | 1.098 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_melatonin/Melatonin_Merchant2013_reference/Melatonin_Merchant2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,6 +29,8 @@ Gibiansky L, Sutjandra L, Doshi S, Zheng J, Sohn W, Peterson MC et al. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_denosumab t1_2ka_denosumab v_denosumab clnorm_denosumab equation_variable_denosumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability | Fab | 61 | % |
@@ -36,6 +38,8 @@ Gibiansky L, Sutjandra L, Doshi S, Zheng J, Sohn W, Peterson MC et al. Populatio
 | central volume of distribution | V | 2.62 | L/66 kg |
 | linear clearance | CLnorm | 3.25 | mL/h/66 kg |
 | RANKL occupancy | equation variable | 97 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_denosumab/Denosumab_Gibiansky2012_reference/Denosumab_Gibiansky2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

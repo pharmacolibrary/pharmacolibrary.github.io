@@ -29,6 +29,8 @@ Papini O, da Cunha SP, da Silva Mathes Ado C, Bertucci C, Moisés EC, de Barros 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_lorazepam kel_lorazepam t1_2z_lorazepam auc_lorazepam cl_f_lorazepam v_f_lorazepam cl_lorazepam cmax_ratio_lorazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t(1/2a) | t1/2α | 3.2 | h |
@@ -39,6 +41,8 @@ Papini O, da Cunha SP, da Silva Mathes Ado C, Bertucci C, Moisés EC, de Barros 
 | Vd/F | V/F | 178.8 | l |
 | Cl(R) | CL | 0.01 | L/h |
 | ratio of vein umbilical/maternal vein plasma concentrations | Cmax_ratio | 0.73 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lorazepam/Lorazepam_Papini2006_reference/Lorazepam_Papini2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

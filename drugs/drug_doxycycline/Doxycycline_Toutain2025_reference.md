@@ -31,6 +31,8 @@ Toutain PL, Bousquet-Melou A, Ferran AA, Roques BB, Del Castillo JRE, Lees P et 
 <figure class="pk-models-diagram"><img src="drugs/drug_doxycycline/Doxycycline_Toutain2025_reference/Doxycycline_Toutain2025_reference.svg" alt="Doxycycline_Toutain2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v1_doxycycline v2_doxycycline v3_doxycycline cl_doxycycline q_doxycycline mat_doxycycline theta_q88_category_doxycycline"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Vc | V1 | 0.192 | L/kg |  | 107.8 (None% RSE) |
@@ -40,6 +42,8 @@ Toutain PL, Bousquet-Melou A, Ferran AA, Roques BB, Del Castillo JRE, Lees P et 
 | Cld2 | Q | 1.179 | L/kg/h |  | 80.0 (None% RSE) |
 | MAT_FEED_TLS | MAT | 13.89 | h | 6.54 |  |
 | theta_q88_category | theta_q88_category | 38.6 |  | 3.81 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxycycline/Doxycycline_Toutain2025_reference/Doxycycline_Toutain2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -30,6 +30,8 @@ Rich B, Srinivasan M, Ho YL, Visser SAG, Ferron-Brady G, Vlasakakis G. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_momelotinib q_f_momelotinib v_f_momelotinib kabs_momelotinib frel_momelotinib cl_f_m21 v1_f_m21 v2_f_m21 q_f_m21 clm_f_m21 theta_cl_f_hepatic_momelotinib theta_cl_f_hepatic_momelotinib_2 theta_cl_f_hepatic_momelotinib_3 theta_cl_f_cyp3a4_momelotinib theta_cl_f_cyp3a4_momelotinib_2 theta_q900_crcl_m21 theta_q45_hepatic_m21 theta_q45_hepatic_m21_2 theta_q45_hepatic_m21_3"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F, L/h | CL/F | 64.7 | L/h | 3.48 | 0.650 (None% RSE) |
@@ -51,6 +53,8 @@ Rich B, Srinivasan M, Ho YL, Visser SAG, Ferron-Brady G, Vlasakakis G. Populatio
 | theta_q45_hepatic | theta_q45_hepatic | -0.359 |  | 38.0 |  |
 | theta_q45_hepatic | theta_q45_hepatic | -0.679 |  | 49.2 |  |
 | theta_q45_hepatic | theta_q45_hepatic | -1.84 |  | 10.2 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_momelotinib/Momelotinib_Rich2026_reference/Momelotinib_Rich2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

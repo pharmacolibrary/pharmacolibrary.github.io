@@ -35,6 +35,8 @@ Alshehri A, Chhonker YS, Bala V, Edi C, Bjerum CM, Koudou BG et al. Population p
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_blood_plasma v1_f_blood_plasma v2_f_blood_plasma q_f_blood_plasma kabs_blood_plasma tlag_blood_plasma"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 7.02 | L/h |
@@ -43,6 +45,8 @@ Alshehri A, Chhonker YS, Bala V, Edi C, Bjerum CM, Koudou BG et al. Population p
 | Q/F (L/h) | Q/F | 9.11 | L/h |
 | Ka (1/h) | kabs | 0.71 | 1/h |
 | Tlag (h) | tlag | 0.75 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_blood_plasma/BloodPlasma_Alshehri2023_reference/BloodPlasma_Alshehri2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

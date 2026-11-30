@@ -35,6 +35,8 @@ Ekstrand C, Löwgren M, Erkas M, Devreese M, De Baere S, Vo-Thanh J et al. Compa
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_trimethoprim v1_trimethoprim v2_trimethoprim q_trimethoprim kabs_trimethoprim fab_trimethoprim equation_variable_trimethoprim v_trimethoprim"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Cl | CL | 0.43 | L/h/kg | 0.37 | 28.47 (None% RSE) |
@@ -45,6 +47,8 @@ Ekstrand C, Löwgren M, Erkas M, Devreese M, De Baere S, Vo-Thanh J et al. Compa
 | F | Fab | 0.94 |  | 0.76 | 36.10 (None% RSE) |
 | b | equation variable | 0.41 |  | 0.29 |  |
 | V | V | 2.62 | L/kg | 2.22 | 22.69 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trimethoprim/Trimethoprim_Ekstrand2026_reference/Trimethoprim_Ekstrand2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

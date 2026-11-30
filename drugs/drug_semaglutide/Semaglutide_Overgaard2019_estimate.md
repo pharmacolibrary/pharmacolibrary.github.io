@@ -31,6 +31,8 @@ Overgaard RV, Delff PH, Petri KCC, Anderson TW, Flint A, Ingwersen SH. Populatio
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_semaglutide v1_semaglutide q_semaglutide v2_semaglutide fab_semaglutide body_weight_effect_on_cl_and_q_semaglutide injection_site_effect_on_f_semaglutide theta_q31_body_weight_semaglutide clearance_cl_l_h_semaglutide"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Absorption rate constant (ka), h−1 | kabs | 0.0253 | ka | 3.42 |
@@ -42,6 +44,8 @@ Overgaard RV, Delff PH, Petri KCC, Anderson TW, Flint A, Ingwersen SH. Populatio
 | injection_site_effect_on_f | injection_site_effect_on_f | 0.883 |  | 2.24 |
 | theta_q31_body_weight | theta_q31_body_weight | 0.923 |  | 4.96 |
 | Clearance (CL), L/h | Clearance (CL), L/h | 0.0348 | L/h | 3.06 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_semaglutide/Semaglutide_Overgaard2019_estimate/Semaglutide_Overgaard2019_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Berkhout J, Fairman D, van Noort M, van Steeg TJ. A model-based approach using G
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_salmeterol v1_salmeterol v2_salmeterol q_salmeterol kabs_salmeterol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/day) | CL | 0.179 | L/day |
@@ -38,6 +40,8 @@ Berkhout J, Fairman D, van Noort M, van Steeg TJ. A model-based approach using G
 | V2 (L) | V2 | 1.83 | L |
 | Q (L/day) | Q | 0.48 | L/day |
 | Ka (/day) | kabs | 0.237 | /day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_salmeterol/Salmeterol_Berkhout2025_reference/Salmeterol_Berkhout2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

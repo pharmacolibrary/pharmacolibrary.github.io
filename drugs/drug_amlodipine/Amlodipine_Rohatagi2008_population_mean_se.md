@@ -33,6 +33,8 @@ Rohatagi S, Carrothers TJ, Kshirsagar S, Khariton T, Lee J, Salazar D. Evaluatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_amlodipine v_amlodipine kabs_amlodipine tlag_amlodipine v2_amlodipine theta_q352_hepatic_function_cl_alt_amlodipine q_amlodipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL₁,₁, L/h | CL | 1.7 | L/h |
@@ -42,6 +44,8 @@ Rohatagi S, Carrothers TJ, Kshirsagar S, Khariton T, Lee J, Salazar D. Evaluatio
 | V2, L | V2 | 2.5 | L |
 | theta_q352_hepatic_function_cl_alt | theta_q352_hepatic_function_cl_alt | 32 |  |
 | reported estimates of Q | Q | 2.02 | l h À1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amlodipine/Amlodipine_Rohatagi2008_population_mean_se/Amlodipine_Rohatagi2008_population_mean_se_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

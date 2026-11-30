@@ -31,10 +31,14 @@ Algorta J, Krolewiecki A, Pinto F, Gold S, Muñoz J. Pharmacokinetic Characteriz
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_albendazole v_f_albendazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ivermectin H2B1a Cl/F (L/h) | CL/F | 14.27 | L/h |
 | Ivermectin H2B1a V/F (L) | V/F | 881.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_albendazole/Albendazole_Algorta2022_reference/Albendazole_Algorta2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

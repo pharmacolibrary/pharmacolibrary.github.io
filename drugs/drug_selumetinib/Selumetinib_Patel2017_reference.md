@@ -31,6 +31,8 @@ Patel YT, Daryani VM, Patel P, Zhou D, Fangusaro J, Carlile DJ et al. Population
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_selumetinib tlag_selumetinib cl_selumetinib v1_selumetinib v2_selumetinib q_selumetinib equation_variable_selumetinib v1_n_desmethyl_selumetinib q_n_desmethyl_selumetinib cl_n_desmethyl_selumetinib v2_n_desmethyl_selumetinib clfm_n_desmethyl_selumetinib fm_n_desmethyl_selumetinib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θ1 (nmol/hr) | kabs | 0.622 | nmol/hr | 0.062 |
@@ -46,6 +48,8 @@ Patel YT, Daryani VM, Patel P, Zhou D, Fangusaro J, Carlile DJ et al. Population
 | θ18 (L) | V2 | 413 | L | 54.2 |
 | θ19 (L/hr) | CLfm | 0.274 | L/hr | 0.0449 |
 | θ20 | fm | 0.908 |  | 0.163 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_selumetinib/Selumetinib_Patel2017_reference/Selumetinib_Patel2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

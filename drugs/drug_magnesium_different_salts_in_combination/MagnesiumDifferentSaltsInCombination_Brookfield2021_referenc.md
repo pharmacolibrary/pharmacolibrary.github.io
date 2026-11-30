@@ -31,10 +31,14 @@ Brookfield K, Galadanci H, Du L, Wenning L, Mohammed I, Suleiman M et al. Magnes
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_magnesium fab_magnesium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption rate constant | kabs | 0.32 | 1/h |
 | absolute bioavailability | Fab | 0.86 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_magnesium_different_salts_in_combination/MagnesiumDifferentSaltsInCombination_Brookfield2021_referenc/MagnesiumDifferentSaltsInCombination_Brookfield2021_referenc_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

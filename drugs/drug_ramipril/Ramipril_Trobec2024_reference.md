@@ -30,6 +30,8 @@ Trobec KČ, Grabnar I, Trontelj J, Lainščak M, Kos MK. Population pharmacokine
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_ramipril cl_ramipril v1_ramipril v2_ramipril q_ramipril cl_ramiprilat v_ramiprilat clm_f_ramiprilat theta_cl_age_ramipril"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Ka (h⁻¹) | kabs | 1.80 | h⁻¹ | 6 |
@@ -41,6 +43,8 @@ Trobec KČ, Grabnar I, Trontelj J, Lainščak M, Kos MK. Population pharmacokine
 | Vm (L) | V | 91.0 | L | 10 |
 | b Effect of MDRD4 on CLm | CLm/F | 0.00988 |  | 20 |
 | theta_cl_age | theta_cl_age | -1.46 |  | 39 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ramipril/Ramipril_Trobec2024_reference/Ramipril_Trobec2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

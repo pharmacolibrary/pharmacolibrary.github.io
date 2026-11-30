@@ -35,11 +35,15 @@ Nikravesh FY, Shirkhani S, Bayat E, Talebkhan Y, Mirabzadeh E, Sabzalinejad M et
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_filgrastim v_f_filgrastim kabs_filgrastim"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Filgrastim CL/F (ml/h/kg) | CL/F | 43.3 | ml/h/kg |
 | V/F (derived from CL·t½/ln2) | V/F | 7.4338 | L |
 | Filgrastim Ka (h−1) | kabs | 1.22 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_filgrastim/Filgrastim_Nikravesh2022_reference/Filgrastim_Nikravesh2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

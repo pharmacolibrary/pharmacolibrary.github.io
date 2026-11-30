@@ -33,6 +33,8 @@ Drevin G, Briet M, Bazzoli C, Gyan E, Schmidt A, Dombret H et al. Daunorubicin a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_daunorubicin_and_daunorubicinol v2_daunorubicin_and_daunorubicinol v3_daunorubicin_and_daunorubicinol q_daunorubicin_and_daunorubicinol q2_daunorubicin_and_daunorubicinol q_daunorubicinol v2_daunorubicinol kfm_daunorubicinol cl_daunorubicinol equation_variable_daunorubicinol theta_q335_creatinine_daunorubicinol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1 (L) | V1 | 21.1 | L |
@@ -46,6 +48,8 @@ Drevin G, Briet M, Bazzoli C, Gyan E, Schmidt A, Dombret H et al. Daunorubicin a
 | Clm (L/h) | CL | 41.3 | L/h |
 | β BSA (m2) on Clm | equation variable | 1.04 |  |
 | theta_q335_creatinine | theta_q335_creatinine | -0.027 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_daunorubicin/Daunorubicin_Drevin2022_reference/Daunorubicin_Drevin2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

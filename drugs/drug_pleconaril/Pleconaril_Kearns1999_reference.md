@@ -31,6 +31,8 @@ Kearns GL, Abdel-Rahman SM, James LP, Blowey DL, Marshall JD, Wells TG et al. Si
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_pleconaril tmax_pleconaril tlag_pleconaril kabs_pleconaril kel_pleconaril cl_f_pleconaril vss_pleconaril t1_2z_pleconaril"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 1272.5 | ng/ml |
@@ -41,6 +43,8 @@ Kearns GL, Abdel-Rahman SM, James LP, Blowey DL, Marshall JD, Wells TG et al. Si
 | apparent total plasma clearance | CL/F | 0.81 | liters/h/kg |
 | apparent steady-state volume of distribution | Vss | 4.68 | liters/kg |
 | mean elimination half-life of pleconaril | t1/2z | 5.7 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pleconaril/Pleconaril_Kearns1999_reference/Pleconaril_Kearns1999_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

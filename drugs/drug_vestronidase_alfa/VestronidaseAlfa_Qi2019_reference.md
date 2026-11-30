@@ -33,12 +33,16 @@ Qi Y, McKeever K, Taylor J, Haller C, Song W, Jones SA et al. Pharmacokinetic an
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_vestronidase_alfa v1_vestronidase_alfa q_vestronidase_alfa v2_vestronidase_alfa"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h)a | CL | 1.99 | L/h | 0.170 (None% RSE) |
 | Vc (L)a | V1 | 1.49 | L | 0.0944 (None% RSE) |
 | Q (L/h)a | Q | 0.940 | L/h |  |
 | Vp (L)a | V2 | 3.03 | L | 0.0236 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vestronidase_alfa/VestronidaseAlfa_Qi2019_reference/VestronidaseAlfa_Qi2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

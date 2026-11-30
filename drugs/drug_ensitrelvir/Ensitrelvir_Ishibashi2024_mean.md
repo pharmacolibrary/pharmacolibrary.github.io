@@ -33,6 +33,8 @@ Ishibashi T, Shimizu R, Kubota R. Population Pharmacokinetics of Ensitrelvir in 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ensitrelvir v_f_ensitrelvir cmax_ensitrelvir auct_ensitrelvir ct_ensitrelvir auc_ensitrelvir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 0.201 | L/h |
@@ -41,6 +43,8 @@ Ishibashi T, Shimizu R, Kubota R. Population Pharmacokinetics of Ensitrelvir in 
 | AUC_d1 (μg*h/mL) | AUCt | 909.5 | μg*h/mL |
 | C24_d1 (μg/mL) | Ct | 34.8 | μg/mL |
 | AUC_d5 (μg*h/mL) | AUC | 1233 | μg*h/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ensitrelvir/Ensitrelvir_Ishibashi2024_mean/Ensitrelvir_Ishibashi2024_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

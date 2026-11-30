@@ -33,11 +33,15 @@ Tan QY, Hu NN, Liu GD, Yin HF, Zhang L, Wang H et al. Role of a novel pyridostig
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_pyridostigmine cmax_pyridostigmine auc_pyridostigmine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | peak time (T(max)) | tmax | 2 | h |
 | maximum concentration (C(max)) | Cmax | 22.79 | μg/mL |
 | the value of the area under the concentration vs time curve (AUC(0-∞)) | AUC∞ | 7128.21 | μg·min/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pyridostigmine/Pyridostigmine_Tan2012_reference/Pyridostigmine_Tan2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,12 +33,16 @@ Weisskopf E, Guidi M, Fischer CJ, Bickle Graz M, Beaufils E, Nguyen KA et al. A 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_escitalopram v_escitalopram kabs_escitalopram equation_variable_demethylescitalopram"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL(SCIT) (L/h) | CL | 29.6 | L/h |
 | V(SCIT) (L) | V | 900 | L |
 | k12 (h⁻¹) | kabs | 0.57 | h⁻¹ |
 | VMR | equation variable | 2.6 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_citalopram/Citalopram_Weisskopf2020_model_for_scit_sdcit_in_plasma/Citalopram_Weisskopf2020_model_for_scit_sdcit_in_plasma_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

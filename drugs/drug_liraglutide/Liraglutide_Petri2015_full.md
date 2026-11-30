@@ -31,6 +31,8 @@ Petri KC, Jacobsen LV, Klein DJ. Comparable liraglutide pharmacokinetics in pedi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_liraglutide cl_f_liraglutide v_f_liraglutide fab_liraglutide cl_liraglutide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K A | kabs | 0.0657 | L/h |
@@ -38,6 +40,8 @@ Petri KC, Jacobsen LV, Klein DJ. Comparable liraglutide pharmacokinetics in pedi
 | V/F | V/F | 15.3 | L |
 | F | Fab | 1 | 1 |
 | Cov CL-BWT | CL | 0.929 | N/A |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_liraglutide/Liraglutide_Petri2015_full/Liraglutide_Petri2015_full_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

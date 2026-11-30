@@ -32,6 +32,8 @@ Vásquez-Bahena DA, Salazar-Morales UE, Ortiz MI, Castañeda-Hernández G, Troc�
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_lumiracoxib kd_lumiracoxib ktr_lumiracoxib v_lumiracoxib kabs_lumiracoxib frel_lumiracoxib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | b (h -1 ) | equation variable | 0.27 | h -1 |
@@ -40,6 +42,8 @@ Vásquez-Bahena DA, Salazar-Morales UE, Ortiz MI, Castañeda-Hernández G, Troc�
 | Vc (L) | V | 39 | L |
 | kA (h -1 ) | kabs | 92 | h -1 |
 | F rel | Frel | 18 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lumiracoxib/Lumiracoxib_VsquezBahena20102_experiment_i/Lumiracoxib_VsquezBahena20102_experiment_i_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

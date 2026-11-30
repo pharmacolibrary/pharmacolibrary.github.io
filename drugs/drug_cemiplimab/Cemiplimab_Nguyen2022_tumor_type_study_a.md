@@ -33,10 +33,14 @@ Nguyen JH, Epling D, Dolphin N, Paccaly A, Conrado D, Davis JD et al. Population
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_cemiplimab cl_cemiplimab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution (Vss) | V | 5.89 | L |
 | baseline CL at first dose | CL | 0.246 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cemiplimab/Cemiplimab_Nguyen2022_tumor_type_study_a/Cemiplimab_Nguyen2022_tumor_type_study_a_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

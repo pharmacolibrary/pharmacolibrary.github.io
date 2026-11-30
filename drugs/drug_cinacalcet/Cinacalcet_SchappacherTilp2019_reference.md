@@ -31,10 +31,14 @@ Schappacher-Tilp G, Fuertinger DH, Kotanko P. A Multi-Compartment Model Capturin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_cinacalcet v_cinacalcet"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | / CL F | CL/F | 314.0 | L/h |
 | D V | V | 1000.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cinacalcet/Cinacalcet_SchappacherTilp2019_reference/Cinacalcet_SchappacherTilp2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

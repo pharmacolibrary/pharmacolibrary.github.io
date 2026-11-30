@@ -33,11 +33,15 @@ Dimaio Knych HK, Steffey EP, Deuel JL, Shepard RA, Stanley SD. Pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_yohimbine vss_yohimbine t1_2z_yohimbine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean ± SD systemic clearance (Cls) | CL | 13.5 | mL/min/kg |
 | Mean ± SD steady-state volume of distribution (Vdss) | Vss | 3.3 | L/kg |
 | Mean ± SD terminal elimination half-life | t1/2z | 4.4 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_yohimbine/Yohimbine_Dimaio2011v2_reference/Yohimbine_Dimaio2011v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

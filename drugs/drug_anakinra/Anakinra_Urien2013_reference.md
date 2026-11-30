@@ -29,6 +29,8 @@ Urien S, Bardin C, Bader-Meunier B, Mouy R, Compeyrot-Lacassagne S, Foissac F et
 <figure class="pk-models-diagram"><img src="drugs/drug_anakinra/Anakinra_Urien2013_reference/Anakinra_Urien2013_reference.svg" alt="Anakinra_Urien2013_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_anakinra cl_tv_cl_bw_70_cl_anakinra v_f_anakinra v_tv_v_bw_70_v_anakinra kabs_anakinra"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (L h-1 70 kg-1) | CL/F | 6.24 | L h-1 70 kg-1 | 8 |
@@ -36,6 +38,8 @@ Urien S, Bardin C, Bader-Meunier B, Mouy R, Compeyrot-Lacassagne S, Foissac F et
 | V/F (L) | V/F | 65.2 | L | 12 |
 | v_tv_v_bw_70_v | v_tv_v_bw_70_v | 0.76 |  | 16 |
 | Ka (h-1) | kabs | 0.38 | h-1 | 19 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_anakinra/Anakinra_Urien2013_reference/Anakinra_Urien2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

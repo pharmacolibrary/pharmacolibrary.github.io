@@ -33,11 +33,15 @@ Gittel C, Schulz-Kornas E, Sandbaumhüter FA, Theurillat R, Vervuert I, Larenza 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_l_methadone v_l_methadone cl_l_methadone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal half-life | t1/2z | 44.3 | minutes |
 | volume of distribution | V | 0.43 | L kg-1 |
 | plasma clearance | CL | 7.77 | mL minute-1 kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levomethadone/Levomethadone_Gittel2021v2_reference/Levomethadone_Gittel2021v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

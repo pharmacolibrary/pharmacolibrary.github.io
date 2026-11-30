@@ -29,6 +29,8 @@ Nielsen-Kudsk F, Jensen TS, Magnussen I, Jakobsen P, Jensen PB, Mondrup K et al.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_lorazepam t1_2_lorazepam v_f_lorazepam cl_lorazepam v1_f_lorazepam v_lorazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean terminal (biological) half-life | t1/2z | 14.1 | hrs |
@@ -37,6 +39,8 @@ Nielsen-Kudsk F, Jensen TS, Magnussen I, Jakobsen P, Jensen PB, Mondrup K et al.
 | Mean plasma clearance of the drug | CL | 62.17 | ml kg-1 hr-1 |
 | apparent central volume of distribution characterizing the open two-compartment pharmacokinetic model | V1/F | 0.59 | 1 kg-1 |
 | Vd-area | V | 1.24 | l kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lorazepam/Lorazepam_NielsenKudsk1983_reference/Lorazepam_NielsenKudsk1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

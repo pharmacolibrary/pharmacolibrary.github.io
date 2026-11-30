@@ -31,6 +31,8 @@ Haefeli WE, Vozeh S, Ha HR, Taeschner W, Follath F. Concentration-effect relatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_s_hydroxypropafenone cmax_s_hydroxypropafenone t1_2_s_hydroxypropafenone t1_2_s_hydroxypropafenone_2 auct_s_hydroxypropafenone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Lag Time (min) | tlag | 5.0 | min |
@@ -38,6 +40,8 @@ Haefeli WE, Vozeh S, Ha HR, Taeschner W, Follath F. Concentration-effect relatio
 | t1/2α (min) | t1/2α | 29.1 | min |
 | t1/2β (min) | t1/2β | 615 | min |
 | AUC0-12h (ng·min/liter) | AUCt | 28.6 | ng·min/liter |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_propafenone/Propafenone_Haefeli1991_reference/Propafenone_Haefeli1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

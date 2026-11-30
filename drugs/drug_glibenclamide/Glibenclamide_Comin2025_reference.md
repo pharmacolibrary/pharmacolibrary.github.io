@@ -31,6 +31,8 @@ Comin L, Marie S, Ursino M, Zohar S, Tournier N, Comets E. Modeling Whole-Body D
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_glibenclamide kel_glibenclamide k12_glibenclamide k21_glibenclamide q_glibenclamide kuptake_glibenclamide kout_peripheral_glibenclamide"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | V_Bpop (L) | V | 0.062 | L |  |
@@ -40,6 +42,8 @@ Comin L, Marie S, Ursino M, Zohar S, Tournier N, Comets E. Modeling Whole-Body D
 | k_K1B_pop (h⁻¹) | Q | 179 | h⁻¹ | 10 |
 | k_BS_pop (h⁻¹) | kuptake | 0.24 | h⁻¹ |  |
 | k_BF_pop (h⁻¹) | kout_peripheral | 0.19 | h⁻¹ |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glibenclamide/Glibenclamide_Comin2025_reference/Glibenclamide_Comin2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

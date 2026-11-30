@@ -31,6 +31,8 @@ Schlachter L, Stodtmann S, Voelkner A, Jonsson F, Lagraauw HM, Boinpally RR. Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_atogepant v1_f_atogepant q_f_atogepant v2_atogepant q2_f_atogepant v3_f_atogepant tlag_atogepant frel_atogepant food_effect_on_alag_atogepant exponential_dose_effect_on_frel_atogepant v2_f_atogepant theta_cl_f_hepatic_atogepant theta_q95_formulation_atogepant theta_v1_f_weight_power_atogepant theta_q49_weight_power_atogepant"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Apparent clearance patients [CL/F (L/h)] | CL/F | 17.4 | L/h |
@@ -48,6 +50,8 @@ Schlachter L, Stodtmann S, Voelkner A, Jonsson F, Lagraauw HM, Boinpally RR. Pop
 | theta_q95_formulation | theta_q95_formulation | -0.353 |  |
 | theta_v1_f_weight_power | theta_v1_f_weight_power | 0.411 |  |
 | theta_q49_weight_power | theta_q49_weight_power | 0.199 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atogepant/Atogepant_Schlachter2026_phase_3_modela/Atogepant_Schlachter2026_phase_3_modela_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

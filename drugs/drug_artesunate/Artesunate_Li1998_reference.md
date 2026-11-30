@@ -33,6 +33,8 @@ Li QG, Peggins JO, Fleckenstein LL, Masonic K, Heiffer MH, Brewer TG. The pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_artelinic_acid vss_dihydroartemisinin vss_artemether vss_arteether vss_dihydroartemisinin_2 t1_2z_artelinic_acid t1_2z_dihydroartemisinin t1_2z_artemether t1_2z_arteether t1_2z_dihydroartemisinin_2 fab_dihydroartemisinin fab_artelinic_acid fab_dihydroartemisinin_2 fab_artemether fab_arteether"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | steady-state volume of distribution (AL) | Vss | 0.39 | L |
@@ -50,6 +52,8 @@ Li QG, Peggins JO, Fleckenstein LL, Masonic K, Heiffer MH, Brewer TG. The pharma
 | Bioavailability after intramuscular injection (DQHS) | Fab | 85 | % |
 | Bioavailability after intramuscular injection (AM) | Fab | 54 | % |
 | Bioavailability after intramuscular injection (AE) | Fab | 34 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_artesunate/Artesunate_Li1998_reference/Artesunate_Li1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

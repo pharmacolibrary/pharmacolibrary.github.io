@@ -33,6 +33,8 @@ Bouazza N, Treluyer JM, Foissac F, Urien S, Aikio O, Roze JC et al. Pharmacokine
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_paracetamol theta_cl_bw_paracetamol v_paracetamol theta_v_bw_paracetamol equation_variable_paracetamol imax_ga_paracetamol kabs_paracetamol tlag_paracetamol"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Cl (L/h) | CL | 0.346 | L/h | 32 | 0.34 (23% RSE) |
@@ -43,6 +45,8 @@ Bouazza N, Treluyer JM, Foissac F, Urien S, Aikio O, Roze JC et al. Pharmacokine
 | imax_ga | imax_ga | 2.48 | h | 44 |  |
 | ka | kabs | 9.76 | h -1 |  |  |
 | Tlag | tlag | 4.2 | min |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paracetamol/Paracetamol_Bouazza2021_reference/Paracetamol_Bouazza2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

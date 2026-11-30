@@ -29,6 +29,8 @@ Fattinger K, Vozeh S, Ha HR, Borner M, Follath F. Population pharmacokinetics of
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_quinidine v1_quinidine q_quinidine v2_quinidine tmax_quinidine fab_quinidine theta_q79_category_quinidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLrenalc (1 h-1) | CLR | 0.0566 |  |
@@ -38,6 +40,8 @@ Fattinger K, Vozeh S, Ha HR, Borner M, Follath F. Population pharmacokinetics of
 | tmax, QSf (h) | tmax | 1.37 | h |
 | F | Fab | 1.36 |  |
 | theta_q79_category | theta_q79_category | 12.6 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quinidine/Quinidine_Fattinger1991_population_mean_estimate/Quinidine_Fattinger1991_population_mean_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

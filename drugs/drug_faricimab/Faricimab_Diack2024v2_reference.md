@@ -28,6 +28,8 @@ Diack C, Gibiansky L, Jaminion F, Gibiansky E, Gaudreault J, Bogman K et al. Ocu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_faricimab clint_faricimab cl_faricimab vh_faricimab clnorm_faricimab theta_v1_wt_power_faricimab theta_q369_ada_kvh_l_day_faricimab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | VA (mL) | V | 0.253 | mL |
@@ -37,6 +39,8 @@ Diack C, Gibiansky L, Jaminion F, Gibiansky E, Gaudreault J, Bogman K et al. Ocu
 | RωkAHωCL | CLnorm | 0.0311 |  |
 | theta_v1_wt_power | theta_v1_wt_power | 1.00 |  |
 | theta_q369_ada_kvh_l_day | theta_q369_ada_kvh_l_day | 1.30 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_faricimab/Faricimab_Diack2024v2_reference/Faricimab_Diack2024v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

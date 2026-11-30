@@ -33,12 +33,16 @@ Maciel TR, Funguetto-Ribeiro AC, Olivo LB, Teixeira FEG, Pacheco CO, Araujo BV e
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_quinine v1_quinine q_quinine v2_quinine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL_pop (mL/h) | CL | 0.156 | mL/h | 9.0 |
 | V1_pop (mL) | V1 | 0.261 | mL | 10.2 |
 | Q_pop (mL/h) | Q | 0.025 | mL/h | 25.3 |
 | V2_pop (mL) | V2 | 0.066 | mL | 49.9 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quinine/Quinine_Maciel2024_estimate_rse/Quinine_Maciel2024_estimate_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Retlich S, Duval V, Graefe-Mody U, Friedrich C, Patel S, Jaehde U et al. Populat
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_linagliptin t1_2ka_linagliptin k13_linagliptin v1_f_linagliptin q_f_linagliptin v_linagliptin cl_f_linagliptin bmax_linagliptin cmax_linagliptin kd_linagliptin cl_linagliptin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K a,1 (1/h) | kabs | 0.933 | 1/h |
@@ -43,6 +45,8 @@ Retlich S, Duval V, Graefe-Mody U, Friedrich C, Patel S, Jaehde U et al. Populat
 | DPP_B max,C g | Cmax | 0.00332 |  |
 | K d (nmol/L)d | KD | 0.0652 |  |
 | Corr F_CL | CL | -0.765 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_linagliptin/Linagliptin_Retlich2015_reference/Linagliptin_Retlich2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

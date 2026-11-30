@@ -31,6 +31,8 @@ Zhang J, Hayes S, Sadler BM, Minto I, Brandt J, Piscitelli S et al. Population p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_dolutegravir v_f_dolutegravir kabs_dolutegravir tlag_dolutegravir cl_dolutegravir"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (l h–1)† | CL/F | 0.901 | l h–1 | 2.11 |
@@ -38,6 +40,8 @@ Zhang J, Hayes S, Sadler BM, Minto I, Brandt J, Piscitelli S et al. Population p
 | ka (h–1) | kabs | 2.24 | h–1 | 15.4 |
 | ALAG (h) | tlag | 0.263 | h | 32.7 |
 | CL ∼ SMOKING | CL | 1.16 |  | 2.45 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dolutegravir/Dolutegravir_Zhang2015_reference/Dolutegravir_Zhang2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

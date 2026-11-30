@@ -31,11 +31,15 @@ Modr Z, Dvorácek K, Janků I, Krebs V. [Pharmacokinetics and dosage of mezlocil
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_mezlocillin cl_mezlocillin v_mezlocillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | biological half-life (beta) | t1/2β | 72.7 | minutes |
 | total plasma clearance | CL | 2.447 | ml/s |
 | distribution volume (Vd area) | V | 15.3 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mezlocillin/Mezlocillin_Modr1982_reference/Mezlocillin_Modr1982_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

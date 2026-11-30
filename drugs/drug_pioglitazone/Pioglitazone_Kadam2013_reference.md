@@ -30,9 +30,13 @@ Kadam R, Bourne D, Kompella U, Aquilante C. Effect of Cytochrome P450 2C8*3 on t
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v2_f_pioglitazone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V c /F (L)=θ 2 | V2/F | 22.1 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pioglitazone/Pioglitazone_Kadam2013_reference/Pioglitazone_Kadam2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

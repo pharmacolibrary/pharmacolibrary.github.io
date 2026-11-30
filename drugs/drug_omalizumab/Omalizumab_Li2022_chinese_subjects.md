@@ -30,6 +30,8 @@ Li J, Yang J, Kong L, Huang Y, Chen P, Yan X et al. Efficacy and safety of omali
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_omalizumab auclast_omalizumab auc_omalizumab t1_2z_omalizumab cmin_omalizumab cl_omalizumab kabs_omalizumab tlag_omalizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max (µg/mL) | Cmax | 22.0 | µg/mL |
@@ -40,6 +42,8 @@ Li J, Yang J, Kong L, Huang Y, Chen P, Yan X et al. Efficacy and safety of omali
 | faster clearance of free omalizumab | CL | 29 | % |
 | Absorption rate, 1/day | kabs | 0.92 | 1/day |
 | Lag time, day | tlag | 0.06 | day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omalizumab/Omalizumab_Li2022_chinese_subjects/Omalizumab_Li2022_chinese_subjects_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

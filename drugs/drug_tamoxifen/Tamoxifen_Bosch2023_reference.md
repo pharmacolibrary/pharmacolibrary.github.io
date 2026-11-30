@@ -31,10 +31,14 @@ Bosch F, Mulder F, Franken L, Willemsen A, Rentinck M, van den Berg P et al. Eff
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tamoxifen v_tamoxifen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | the average edoxaban clearance was | CL | 32.0 | l/h |
 | V (derived from CL·t½/ln2) | V | 553.9949 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tamoxifen/Tamoxifen_Bosch2023_reference/Tamoxifen_Bosch2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

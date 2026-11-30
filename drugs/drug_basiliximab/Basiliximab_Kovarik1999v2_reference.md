@@ -31,11 +31,15 @@ Kovarik JM, Moore R, Wolf P, Abendroth D, Landsberg D, Soulillou JP et al. Scree
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_basiliximab t1_2z_basiliximab cl_basiliximab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The basiliximab distribution volume was | V | 7.5 | L |
 | the half-life | t1/2z | 7.5 | d |
 | and the clearance | CL | 33 | mL/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_basiliximab/Basiliximab_Kovarik1999v2_reference/Basiliximab_Kovarik1999v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

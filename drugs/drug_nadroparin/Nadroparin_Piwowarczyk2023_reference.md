@@ -29,12 +29,16 @@ Piwowarczyk P, Szczukocka M, Cios W, Okuńska P, Raszewski G, Borys M et al. Pop
 <figure class="pk-models-diagram"><img src="drugs/drug_nadroparin/Nadroparin_Piwowarczyk2023_reference/Nadroparin_Piwowarczyk2023_reference.svg" alt="Nadroparin_Piwowarczyk2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v_f_nadroparin cl_f_nadroparin kabs_nadroparin equation_variable_nadroparin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Apparent volume of distribution in group 1, L | V/F | 6.62 | L | 9.6 |
 | Apparent clearance in group 1, L/h | CL/F | 1.14 | L/h | 4.2 |
 | Absorption rate constant in group 1, 1/h | kabs | 0.325 | 1/h | 10.5 |
 | Proportionality constant in group 1, I.U./µg | equation variable | 0.0835 |  | 16.8 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nadroparin/Nadroparin_Piwowarczyk2023_reference/Nadroparin_Piwowarczyk2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

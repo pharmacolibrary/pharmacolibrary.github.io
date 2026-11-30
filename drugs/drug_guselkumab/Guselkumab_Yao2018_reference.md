@@ -31,12 +31,16 @@ Yao Z, Hu C, Zhu Y, Xu Z, Randazzo B, Wasfi Y et al. Population Pharmacokinetic 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_guselkumab v_f_guselkumab kabs_guselkumab t1_2z_guselkumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance | CL/F | 0.516 | L/day |
 | apparent volume of distribution | V/F | 13.5 | L |
 | absorption rate constant | kabs | 1.11 | day-1 |
 | elimination half-life | t1/2z | 18.1 | days |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_guselkumab/Guselkumab_Yao2018_reference/Guselkumab_Yao2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

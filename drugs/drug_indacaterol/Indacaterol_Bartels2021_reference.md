@@ -33,12 +33,16 @@ Bartels C, Jain M, Yu J, Tillmann HC, Vaidya S. Population Pharmacokinetic Analy
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_indacaterol theta_q69_body_weight_indacaterol theta_q82_body_weight_indacaterol v_indacaterol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (1/h) | kabs | 50 | L/h |
 | theta_q69_body_weight | theta_q69_body_weight | 0.75 |  |
 | theta_q82_body_weight | theta_q82_body_weight | 1 |  |
 | Arformoterol Effref (95%CI) [mL] | V | 81.0 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_indacaterol/Indacaterol_Bartels2021_reference/Indacaterol_Bartels2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

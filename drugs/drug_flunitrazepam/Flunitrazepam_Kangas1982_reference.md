@@ -28,10 +28,14 @@ Kangas L, Kanto J, Pakkanen A. A pharmacokinetic and pharmacodynamic study of fl
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_flunitrazepam cl_flunitrazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life | t1/2z | 25 | h |
 | serum clearance | CL | 94 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flunitrazepam/Flunitrazepam_Kangas1982_reference/Flunitrazepam_Kangas1982_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

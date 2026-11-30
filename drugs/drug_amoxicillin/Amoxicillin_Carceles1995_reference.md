@@ -33,6 +33,8 @@ Carceles CM, Vicente MS, Escudero E. Pharmacokinetics of amoxicillin-clavulanic 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_amoxicillin 1_amoxicillin 2_amoxicillin t1_2ka_amoxicillin t1_2_amoxicillin t1_2z_amoxicillin tmax_amoxicillin cmax_amoxicillin v_amoxicillin vss_amoxicillin auc_amoxicillin mrt_amoxicillin mat_amoxicillin cl_f_amoxicillin fab_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka (h⁻¹) | kabs | 7.35 | h⁻¹ |
@@ -50,6 +52,8 @@ Carceles CM, Vicente MS, Escudero E. Pharmacokinetics of amoxicillin-clavulanic 
 | MAT (h) | MAT | 0.34 | h |
 | CL/F (l/h/kg) | CL/F | 1.19 | l/h/kg |
 | F (%) | Fab | 100 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Carceles1995_reference/Amoxicillin_Carceles1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

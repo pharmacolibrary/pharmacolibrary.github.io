@@ -33,6 +33,8 @@ Phatruengdet T, Khuemjun P, Intakhad J, Krunchanuchat S, Chariyakornkul A, Wongp
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clb_iron_tannic_nanoparticles cl_iron_tannic_nanoparticles v_iron_tannic_nanoparticles kabs_iron_tannic_nanoparticles tlag_iron_tannic_nanoparticles"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Blood clearance rate constant | CLb | 0.96 | hr-1 |
@@ -40,6 +42,8 @@ Phatruengdet T, Khuemjun P, Intakhad J, Krunchanuchat S, Chariyakornkul A, Wongp
 | apparent distribution volume | V | 11.6 | L |
 | absorption rate | kabs | 2.6 | h−1 |
 | lag time | tlag | 0.235 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_iron/Iron_Phatruengdet2022_reference/Iron_Phatruengdet2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

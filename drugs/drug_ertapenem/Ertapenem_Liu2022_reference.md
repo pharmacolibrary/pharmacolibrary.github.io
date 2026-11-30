@@ -29,10 +29,14 @@ Liu L, Wang J, Zhang H, Chen M, Cai Y. Model-Informed Precision Dosing of Antibi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_unknown cl_unknown"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cloxacillin36 | Q | 16.2 | L/h |
 | Clindamycin44 | CL | 66.2 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ertapenem/Ertapenem_Liu2022_reference/Ertapenem_Liu2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

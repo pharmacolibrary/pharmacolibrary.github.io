@@ -31,12 +31,16 @@ Liu F, Yi H, Wang L, Cheng Z, Zhang G. A novel method to estimate the absorption
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_telmisartan v_telmisartan kabs_telmisartan tlag_telmisartan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 1.098 | kel | 1.09 | h−1 |
 | volume of distribution | V | 500.0 | L |
 | Ka | kabs | 4.53 | /h |
 | Tlag | tlag | 0.25 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_telmisartan/Telmisartan_Liu2023_reference/Telmisartan_Liu2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

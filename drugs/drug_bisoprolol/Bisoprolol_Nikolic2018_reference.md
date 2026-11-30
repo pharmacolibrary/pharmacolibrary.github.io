@@ -33,12 +33,16 @@ ValentinaNNikolic valentina@medfak.ni.ac.rs Ó Springer International Publishing
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_bisoprolol v_bisoprolol cl_bisoprolol iiv_bisoprolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Individual oral clearance of bisoprolol-CL/F (l/h) | CL/F | 2.54 | l/h |
 | Volume of distribution-Vd (l) | V | 214.08 | l |
 | Creatinine clearance (ml/min) | CL | 0.0341 | ml/min |
 | Interindividual variability of clearance-w 2 CL | IIV | 0.0803 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bisoprolol/Bisoprolol_Nikolic2018_reference/Bisoprolol_Nikolic2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

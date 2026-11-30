@@ -33,6 +33,8 @@ Ekstrand C, Michanek P, Hernlund E, Gehring R, Spjut K, Salomonsson M. Differenc
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_cannabinoids v_f_cannabinoids v2_f_cannabinoids tlag_cannabinoids kabs_cannabinoids"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CBD Cl/F | CL/F | 35.41 | L/h/kg |
@@ -40,6 +42,8 @@ Ekstrand C, Michanek P, Hernlund E, Gehring R, Spjut K, Salomonsson M. Differenc
 | CBDA V2/F | V2/F | 13.53 | L/kg |
 | CBD t lag | tlag | 0.45 | h |
 | Horse 1 CBD k | kabs | 0.091 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cannabinoids/Cannabinoids_Ekstrand2026_reference/Cannabinoids_Ekstrand2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

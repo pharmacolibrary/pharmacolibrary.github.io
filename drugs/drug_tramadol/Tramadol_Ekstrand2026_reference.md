@@ -33,11 +33,15 @@ Ekstrand C, Löwgren M, Erkas M, Devreese M, De Baere S, Vo-Thanh J et al. Compa
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tramadol v_tramadol kabs_tramadol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Systemic clearance of SDZ | CL | 0.05 | L/h/kg |
 | V | V | 2.62 | L/kg |
 | kₐ | kabs | 0.65 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tramadol/Tramadol_Ekstrand2026_reference/Tramadol_Ekstrand2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

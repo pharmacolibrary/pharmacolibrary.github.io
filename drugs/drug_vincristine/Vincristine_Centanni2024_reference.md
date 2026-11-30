@@ -33,6 +33,8 @@ Centanni M, van de Velde ME, Uittenboogaard A, Kaspers GJL, Karlsson MO, Friberg
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_vincristine v1_vincristine q_vincristine v2_vincristine tlag_vincristine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/h)a | CL | 45.2 | L/h | 21 |  |
@@ -40,6 +42,8 @@ Centanni M, van de Velde ME, Uittenboogaard A, Kaspers GJL, Karlsson MO, Friberg
 | Q (L/h)a | Q | 114 | L/h | 14 |  |
 | Vp (L)a | V2 | 576 | L | 20 |  |
 | LAGT (h) | tlag | 0.058 | h | 18 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vincristine/Vincristine_Centanni2024_reference/Vincristine_Centanni2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

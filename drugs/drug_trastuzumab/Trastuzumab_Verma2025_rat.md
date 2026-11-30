@@ -31,6 +31,8 @@ Verma A, Wu S, Shah DK. Oral Bioavailability of Monoclonal Antibody. Pharmaceuti
 <figure class="pk-models-diagram"><img src="drugs/drug_trastuzumab/Trastuzumab_Verma2025_rat/Trastuzumab_Verma2025_rat.svg" alt="Trastuzumab_Verma2025_rat diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_trastuzumab q_trastuzumab v1_trastuzumab v2_trastuzumab fab_trastuzumab kabs_trastuzumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.33 | L/h |
@@ -39,6 +41,8 @@ Verma A, Wu S, Shah DK. Oral Bioavailability of Monoclonal Antibody. Pharmaceuti
 | V2 | V2 | 48.79 | L |
 | F | Fab | 0.025 |  |
 | ka | kabs | 0.78 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trastuzumab/Trastuzumab_Verma2025_rat/Trastuzumab_Verma2025_rat_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

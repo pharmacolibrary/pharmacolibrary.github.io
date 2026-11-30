@@ -31,10 +31,14 @@ Mathurkar S, Singh P, Kongara K, Chambers P. Pharmacokinetics of Salicylic Acid 
 <figure class="pk-models-diagram"><img src="drugs/drug_salicylic_acid/SalicylicAcid_Mathurkar2018_reference/SalicylicAcid_Mathurkar2018_reference.svg" alt="SalicylicAcid_Mathurkar2018_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_salicylic_acid v_salicylic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 0.04 | L/h/kg |
 | volume of distribution | V | 1.2 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_salicylic_acid/SalicylicAcid_Mathurkar2018_reference/SalicylicAcid_Mathurkar2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

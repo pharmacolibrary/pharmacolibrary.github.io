@@ -32,6 +32,8 @@ Krekels EH, van Ham S, Allegaert K, de Hoon J, Tibboel D, Danhof M et al. Develo
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_paracetamol clfm_paracetamol_glucuronide clfm_paracetamol_sulphate cl_paracetamol equation_variable_paracetamol_sulphate fm_paracetamol"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | V1 (L/kg) | V | 1.06 | L/kg | 1.05 | 0.0925 (29.5% RSE) |
@@ -40,6 +42,8 @@ Krekels EH, van Ham S, Allegaert K, de Hoon J, Tibboel D, Danhof M et al. Develo
 | CL4 (mL/min/kg) | CL | 0.285 | mL/min/kg | 0.282 |  |
 | n | equation variable | 1.40 |  | 1.41 |  |
 | mf | fm | 11.3 |  | 11.3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_propacetamol/Propacetamol_Krekels2015_reference/Propacetamol_Krekels2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

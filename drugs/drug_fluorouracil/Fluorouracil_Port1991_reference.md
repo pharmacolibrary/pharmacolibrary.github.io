@@ -31,6 +31,8 @@ Port RE, Bachert P, Semmler W. Kinetic modeling of in vivo--nuclear magnetic res
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_fluorouracil kel_fluorouracil vmax_fluorouracil v_fupa_and_fbal cl_fupa_and_fbal t1_2z_fluorouracil km_fluorouracil kabs_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc/VSS | Vss | 0.22 |  |
@@ -41,6 +43,8 @@ Port RE, Bachert P, Semmler W. Kinetic modeling of in vivo--nuclear magnetic res
 | t1/2 (min) | t1/2z | 15 | min |
 | km ⋅ VSS (µmol) | Km | 520 | µmol |
 | absorption rate | kabs | 0.13 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Port1991_reference/Fluorouracil_Port1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

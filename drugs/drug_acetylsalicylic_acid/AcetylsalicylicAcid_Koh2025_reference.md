@@ -33,6 +33,8 @@ Koh J, Khwarg J, Yu KS, Lee S, Jang IJ, Lee S. Population Pharmacokinetic and Ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fr_acetylsalicylic_acid kabs_acetylsalicylic_acid tlag_acetylsalicylic_acid kcomp_acetylsalicylic_acid clm_f_acetylsalicylic_acid q_f_acetylsalicylic_acid v3_f_acetylsalicylic_acid v1_f_acetylsalicylic_acid cl_f_acetylsalicylic_acid"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | fr | FR | 0.69 |  | 4.99 | 0.29 (16.5% RSE) |
@@ -44,6 +46,8 @@ Koh J, Khwarg J, Yu KS, Lee S, Jang IJ, Lee S. Population Pharmacokinetic and Ph
 | V3/F (L) | V3/F | 23.51 | L | 12.3 |  |
 | V5/F (L) | V1/F | 1.98 | L |  |  |
 | CL/F [L/h/kg] | CL/F | 36.5 | L/h/kg |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Koh2025_reference/AcetylsalicylicAcid_Koh2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

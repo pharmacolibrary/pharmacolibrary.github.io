@@ -33,6 +33,8 @@ Courlet P, Buclin T, Biollaz J, Mazzoni I, Rabin O, Guidi M. Model-based meta-an
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_salbutamol kabs_salbutamol v3_salbutamol kcomp_salbutamol cl_salbutamol q_salbutamol v_salbutamol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | F 1 | Fab | 0.2 |  |  |
@@ -42,6 +44,8 @@ Courlet P, Buclin T, Biollaz J, Mazzoni I, Rabin O, Guidi M. Model-based meta-an
 | CL (L h−1) | CL | 28 | L h−1 | 8 |
 | UR_PROD (L h−1) | Q | 0.0467 | L h−1 |  |
 | Vd | V | 195.75 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_salbutamol/Salbutamol_Courlet2022_reference/Salbutamol_Courlet2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

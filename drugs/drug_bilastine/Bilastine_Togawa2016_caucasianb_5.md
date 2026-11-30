@@ -33,6 +33,8 @@ Togawa M, Yamaya H, Rodríguez M, Nagashima H. Pharmacokinetics, Pharmacodynamic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_bilastine v1_bilastine q_bilastine v2_bilastine kabs_bilastine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 18.1 | L/h | 29.0 (8.7% RSE) |
@@ -40,6 +42,8 @@ Togawa M, Yamaya H, Rodríguez M, Nagashima H. Pharmacokinetics, Pharmacodynamic
 | Q (L/h) | Q | 1.59 | L/h |  |
 | Vp (L) | V2 | 30.2 | L | 73.1 (9.6% RSE) |
 | ka (h−1) | kabs | 1.5 | h−1 | 35.4 (16.9% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bilastine/Bilastine_Togawa2016_caucasianb_5/Bilastine_Togawa2016_caucasianb_5_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

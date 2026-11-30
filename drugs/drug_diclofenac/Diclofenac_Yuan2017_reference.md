@@ -35,10 +35,14 @@ Yuan J, Ma H, Cen N, Zhou A, Tao H. A pharmacokinetic study of diclofenac sodium
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_diclofenac v_diclofenac"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.81 | l/h |
 | V z | V | 1.29 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diclofenac/Diclofenac_Yuan2017_reference/Diclofenac_Yuan2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

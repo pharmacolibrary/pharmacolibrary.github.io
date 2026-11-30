@@ -33,6 +33,8 @@ Paalzow LK, Edlund PO. Pharmacokinetics of clonidine in the rat and cat. Journal
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_clonidine 1_clonidine kel_clonidine auc_clonidine auc_dose_clonidine v_clonidine v1_clonidine vss_clonidine cl_clonidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A (ng/ml) | equation variable | 109.0 | ng/ml |
@@ -44,6 +46,8 @@ Paalzow LK, Edlund PO. Pharmacokinetics of clonidine in the rat and cat. Journal
 | Vcᶜ (ml/kg) | V1 | 945.25 | ml/kg |
 | Vdsᵈ (ml/kg) | Vss | 4349.29 | ml/kg |
 | Clearanceᵉ (ml/min/kg) | CL | 68.77 | ml/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clonidine/Clonidine_Paalzow1979_reference/Clonidine_Paalzow1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

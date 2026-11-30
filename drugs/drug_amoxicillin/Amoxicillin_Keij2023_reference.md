@@ -29,6 +29,8 @@ Keij FM, Schouwenburg S, Kornelisse RF, Preijers T, Mir F, Degraeuwe P et al. Or
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_amoxicillin fab_amoxicillin pna_amoxicillin ga_amoxicillin tvcl_amoxicillin tvv1_amoxicillin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Ka (h−1) | kabs | 0.085 | h−1 | 25 |
@@ -37,6 +39,8 @@ Keij FM, Schouwenburg S, Kornelisse RF, Preijers T, Mir F, Degraeuwe P et al. Or
 | θGA | θGA | 2.37 |  |  |
 | TVCL | TVCL | 3.22 | L/h | 3 |
 | TVV1 | TVV1 | 43 | L | 2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Keij2023_reference/Amoxicillin_Keij2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

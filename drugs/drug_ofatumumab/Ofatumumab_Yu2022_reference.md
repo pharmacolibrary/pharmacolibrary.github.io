@@ -31,6 +31,8 @@ Yu H, Graham G, David OJ, Kahn JM, Savelieva M, Pigeolet E et al. Population Pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_ofatumumab fab_ofatumumab v1_ofatumumab kel_ofatumumab cl_ofatumumab q_ofatumumab v2_ofatumumab kd_ofatumumab koff_ofatumumab qb_ofatumumab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | ka (day−1) | kabs | 0.157 | day−1 | 5.80 | 0.652 (None% RSE) |
@@ -43,6 +45,8 @@ Yu H, Graham G, David OJ, Kahn JM, Savelieva M, Pigeolet E et al. Population Pha
 | KD (nmol/L) | KD | 0.167 | nmol/L |  |  |
 | koff (day−1) | koff | 5.53 | day−1 |  |  |
 | QB (L/day) | Qb | 0.78 | L/day |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ofatumumab/Ofatumumab_Yu2022_reference/Ofatumumab_Yu2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

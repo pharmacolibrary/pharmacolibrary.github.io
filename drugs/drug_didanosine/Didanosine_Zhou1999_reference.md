@@ -31,6 +31,8 @@ Zhou XJ, Sheiner LB, D'Aquila RT, Hughes MD, Hirsch MS, Fischl MA et al. Populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_didanosine v_didanosine vss_didanosine clnorm_didanosine frel_didanosine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Individual oral clearance (CL) | CL | 0.0533 | L/h |
@@ -38,6 +40,8 @@ Zhou XJ, Sheiner LB, D'Aquila RT, Hughes MD, Hirsch MS, Fischl MA et al. Populat
 | VSS (volume of distribution at steady state) | Vss | 6.68 | liters/kg |
 | average individual oral CL | CLnorm | 1.64 | liters/h/kg |
 | FTRIPLE | Frel | 1.05 | relative bioavailability (F) of ddI |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_didanosine/Didanosine_Zhou1999_reference/Didanosine_Zhou1999_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

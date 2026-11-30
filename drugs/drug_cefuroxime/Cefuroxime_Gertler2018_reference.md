@@ -31,6 +31,8 @@ Gertler R, Gruber M, Wiesner G, Grassin-Delyle S, Urien S, Tassani-Prell P et al
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_cefuroxime cl_cefuroxime v1_cefuroxime q_cefuroxime v2_cefuroxime kabs_cefuroxime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | peak plasma concentrations of unbound CXM after the first bolus | Cmax | 229 | μg ml-1 |
@@ -39,6 +41,8 @@ Gertler R, Gruber M, Wiesner G, Grassin-Delyle S, Urien S, Tassani-Prell P et al
 | intercompartmental clearance | Q | 18.19 | l h-1 |
 | peripheral volume | V2 | 17.07 | L |
 | Ka (h−1) | kabs | 9.78 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference/Cefuroxime_Gertler2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

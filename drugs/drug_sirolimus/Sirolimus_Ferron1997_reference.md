@@ -29,12 +29,16 @@ Ferron GM, Mishina EV, Zimmerman JJ, Jusko WJ. Population pharmacokinetics of si
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_sirolimus clb_sirolimus tlag_sirolimus kabs_sirolimus"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal half-life | t1/2z | 63 | hours |
 | apparent oral blood clearance | CLb | 8.9 | L/hr |
 | absorption lag-time | tlag | 0.27 | hour |
 | ka | kabs | 2.77 | hr-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sirolimus/Sirolimus_Ferron1997_reference/Sirolimus_Ferron1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

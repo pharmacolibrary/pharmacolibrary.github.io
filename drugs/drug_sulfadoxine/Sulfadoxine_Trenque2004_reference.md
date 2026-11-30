@@ -27,10 +27,14 @@ Trenque T, Simon N, Villena I, Chemla C, Quereux C, Leroux B et al. Population p
 <figure class="pk-models-diagram"><img src="drugs/drug_sulfadoxine/Sulfadoxine_Trenque2004_reference/Sulfadoxine_Trenque2004_reference.svg" alt="Sulfadoxine_Trenque2004_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_pyrimethamine_and_sulfadoxine v_pyrimethamine_and_sulfadoxine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 5.5 | l day(-1) |
 | V | V | 36 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulfadoxine/Sulfadoxine_Trenque2004_reference/Sulfadoxine_Trenque2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

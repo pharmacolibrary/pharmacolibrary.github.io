@@ -27,11 +27,15 @@ Almela-Ferrer MDR, Nieto-Toboso MC, Montoya-Azpeitia E, López-de Munain J, Hern
 <figure class="pk-models-diagram"><img src="drugs/drug_cefixime/Cefixime_AlmelaFerrer2026_reference/Cefixime_AlmelaFerrer2026_reference.svg" alt="Cefixime_AlmelaFerrer2026_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_cefixime v_cefixime kabs_cefixime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 144.0 | L/h |
 | Vd | V | 14.7 | L |
 | Ka | kabs | 1.0 | h⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefixime/Cefixime_AlmelaFerrer2026_reference/Cefixime_AlmelaFerrer2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

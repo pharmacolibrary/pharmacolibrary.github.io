@@ -33,12 +33,16 @@ Roberts JK, Cook SF, Stockmann C, Rollins DE, Wilkins DG, Sherwin CM. A Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k12_dextroamphetamine v_f_dextroamphetamine allometric_exponent_dextroamphetamine cl_f_dextroamphetamine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | K12 (h−1) | k12 | 0.533 | h−1 | 0.0394 (None% RSE) |
 | V1/F (L) | V/F | 377 | L | 0.0407 (None% RSE) |
 | θ1 | allometric_exponent | 0.800 |  |  |
 | CL/F (L/h) | CL/F | 28.3 | L/h | 0.0394 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexamfetamine/Dexamfetamine_Roberts2015_final_final_plasma_model_mean_para/Dexamfetamine_Roberts2015_final_final_plasma_model_mean_para_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

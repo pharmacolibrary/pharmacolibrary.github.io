@@ -31,10 +31,14 @@ Netterberg I, Li CC, Molinero L, Budha N, Sukumaran S, Stroh M et al. A PK/PD An
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_atezolizumab kel_atezolizumab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θ KShr,Drug‐Non‐Smoking | equation variable | 0 |  |  |
 | h 0 (week−1) | kel | 0.0306 | week−1 | 1.8 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atezolizumab/Atezolizumab_Netterberg2019_reference/Atezolizumab_Netterberg2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

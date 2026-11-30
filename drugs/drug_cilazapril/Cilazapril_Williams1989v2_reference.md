@@ -31,10 +31,14 @@ Williams PE, Brown AN, Rajaguru S, Walters GE, McEwen J, Durnin C. A pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cilazapril v_cilazapril"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The mean clearance in the elderly | CL | 89.0 | ml min-1 |
 | V (derived from CL·t½/ln2) | V | 322.0268 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cilazapril/Cilazapril_Williams1989v2_reference/Cilazapril_Williams1989v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

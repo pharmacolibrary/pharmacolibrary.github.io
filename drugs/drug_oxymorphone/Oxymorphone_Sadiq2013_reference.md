@@ -33,6 +33,8 @@ Sadiq MW, Boström E, Keizer R, Björkman S, Hammarlund-Udenaes M. Oxymorphone a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_oxymorphone v_oxymorphone q_oxymorphone fu_oxymorphone kp_oxymorphone kabs_oxymorphone"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (mL/min) | CL | 54.5 | mL/min | 0.024 (None% RSE) |
@@ -41,6 +43,8 @@ Sadiq MW, Boström E, Keizer R, Björkman S, Hammarlund-Udenaes M. Oxymorphone a
 | Fu (%) | fu | 0.49 |  | 0.37 (None% RSE) |
 | K p,uu | Kp | 1.87 |  |  |
 | The estimated ka | kabs | 15.3 | h−1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxymorphone/Oxymorphone_Sadiq2013_reference/Oxymorphone_Sadiq2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

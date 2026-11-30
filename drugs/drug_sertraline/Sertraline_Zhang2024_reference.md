@@ -33,11 +33,15 @@ Zhang Z, Guo Z, Tan Y, Li L, Wang Z, Wen Y et al. Population pharmacokinetic app
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_sertraline v_f_sertraline kel_sertraline"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F | CL/F | 76.1 | L/h | 7 |
 | V/F | V/F | 803 | L | 26 |
 | K | kel | 0.098 | 1/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sertraline/Sertraline_Zhang2024_reference/Sertraline_Zhang2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

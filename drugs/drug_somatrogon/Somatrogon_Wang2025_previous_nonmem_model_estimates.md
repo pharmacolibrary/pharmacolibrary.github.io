@@ -30,6 +30,8 @@ Wang Y, Pei X, Niu T, Korth-Bradley J, Fostvedt L. Implementing a Bayesian appro
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_somatrogon q_f_somatrogon v1_f_somatrogon v_f_somatrogon kabs_somatrogon tlag_somatrogon weight_effect_on_cl_f_and_q_f_somatrogon weight_effect_on_vc_f_and_vp_f_somatrogon theta_cl_f_ada_somatrogon"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 0.472 | L/h |
@@ -41,6 +43,8 @@ Wang Y, Pei X, Niu T, Korth-Bradley J, Fostvedt L. Implementing a Bayesian appro
 | weight_effect_on_cl_f_and_q_f | weight_effect_on_cl_f_and_q_f | 1.26 |  |
 | weight_effect_on_vc_f_and_vp_f | weight_effect_on_vc_f_and_vp_f | 1.74 |  |
 | theta_cl_f_ada | theta_cl_f_ada | -0.258 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_somatrogon/Somatrogon_Wang2025_previous_nonmem_model_estimates/Somatrogon_Wang2025_previous_nonmem_model_estimates_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

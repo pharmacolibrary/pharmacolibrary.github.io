@@ -31,10 +31,14 @@ Ryan RL, Jackson D, Hopkins G, Eley V, Christensen R, Van Zundert AAJ et al. Pla
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_cefazolin cl_cefazolin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean central volume of distribution | V | 18.2 | L |
 | mean clearance | CL | 32.4 | L · h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefazolin/Cefazolin_Ryan2022_reference/Cefazolin_Ryan2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

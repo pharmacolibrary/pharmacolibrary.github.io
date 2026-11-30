@@ -29,6 +29,8 @@ Zhu L, Li H, Chan P, Eley T, Gandhi Y, Bifano M et al. Population Pharmacokineti
 <figure class="pk-models-diagram"><img src="drugs/drug_asunaprevir/Asunaprevir_Zhu2018_reference/Asunaprevir_Zhu2018_reference.svg" alt="Asunaprevir_Zhu2018_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_asunaprevir v1_f_asunaprevir kabs_asunaprevir q_f_asunaprevir v2_f_asunaprevir d1_asunaprevir frel_asunaprevir theta_q64_weight_power_asunaprevir theta_q22_race_power_asunaprevir"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 50.8 | L/h | 4.1 |
@@ -40,6 +42,8 @@ Zhu L, Li H, Chan P, Eley T, Gandhi Y, Bifano M et al. Population Pharmacokineti
 | Relative F1 ~ 600 mg | Frel | 0.65 |  | 0.09 |
 | theta_q64_weight_power | theta_q64_weight_power | 1.42 |  | 0.416 |
 | theta_q22_race_power | theta_q22_race_power | 0.0386 |  | 0.071 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_asunaprevir/Asunaprevir_Zhu2018_reference/Asunaprevir_Zhu2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

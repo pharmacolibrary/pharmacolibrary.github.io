@@ -31,6 +31,8 @@ Danielak D, Karaźniewicz-Łada M, Komosa A, Burchardt P, Lesiak M, Kruszyna Ł 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k12_clopidogrel v2_f_clopidogrel fm_clopidogrel v3_f_clopidogrel q2_f_clopidogrel v_f_clopidogrel kabs_clopidogrel"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | k12 [1/h] | k12 | 0.592 | 1/h | 3.53 | 25.3 (7.3% RSE) |
@@ -40,6 +42,8 @@ Danielak D, Karaźniewicz-Łada M, Komosa A, Burchardt P, Lesiak M, Kruszyna Ł 
 | Q2/F [L/h] | Q2/F | 252 | L/h | 4.2 |  |
 | V/F (L/kg) | V/F | 5.079 | L/kg |  |  |
 | ka (1/h) | kabs | 5.95 | 1/h |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clopidogrel/Clopidogrel_Danielak2017_reference/Clopidogrel_Danielak2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,11 +29,15 @@ Quartino AL, Li H, Kirschbrown WP, Mangat R, Wada DR, Garg A et al. Population p
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_trastuzumab_emtansine v1_trastuzumab_emtansine v2_trastuzumab_emtansine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ 1 Linear elimination clearance, CL (L/day) | CL | 0.127 | L/day |
 | θ 2 Volume of distribution, central compartment for non-AGC patients, Vc (L) | V1 | 2.62 | L |
 | θ 4 Volume of distribution, peripheral compartment, Vp (L) | V2 | 2.97 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trastuzumab_emtansine/TrastuzumabEmtansine_Quartino2019_reference/TrastuzumabEmtansine_Quartino2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

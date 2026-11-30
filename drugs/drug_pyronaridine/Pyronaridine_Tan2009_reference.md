@@ -31,6 +31,8 @@ Tan B, Naik H, Jang IJ, Yu KS, Kirsch LE, Shin CS et al. Population pharmacokine
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_pyronaridine v_f_pyronaridine v2_f_pyronaridine q_f_pyronaridine kabs_pyronaridine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 1190.0 | L/h |
@@ -38,6 +40,8 @@ Tan B, Naik H, Jang IJ, Yu KS, Kirsch LE, Shin CS et al. Population pharmacokine
 | V2/F | V2/F | 1210.0 | L |
 | Q/F | Q/F | 5.74 | L/h |
 | Ka | kabs | 3.85 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pyronaridine/Pyronaridine_Tan2009_reference/Pyronaridine_Tan2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

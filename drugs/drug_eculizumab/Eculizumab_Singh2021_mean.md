@@ -33,6 +33,8 @@ Singh P, Gao X, Kleijn HJ, Bellanti F, Pelto R. Eculizumab Pharmacokinetics and 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_eculizumab v1_eculizumab v2_eculizumab q_eculizumab cmax_eculizumab ctrough_eculizumab aucss_eculizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 0.00759 | L/h |
@@ -42,6 +44,8 @@ Singh P, Gao X, Kleijn HJ, Bellanti F, Pelto R. Eculizumab Pharmacokinetics and 
 | Cmax, ss (μg/ml) | Cmax | 928 | μg/ml |
 | Ctrough, ss (μg/ml) | Ctrough | 405 | μg/ml |
 | AUCss (μg·h/ml) | AUCSS | 180000 | μg·h/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eculizumab/Eculizumab_Singh2021_mean/Eculizumab_Singh2021_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

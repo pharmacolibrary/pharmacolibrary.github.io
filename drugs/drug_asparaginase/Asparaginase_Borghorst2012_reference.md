@@ -31,12 +31,16 @@ Borghorst S, Pieters R, Kuehnel HJ, Boos J, Hempel G. Population pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_asparaginase v1_asparaginase v2_asparaginase q_asparaginase"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total body clearance | CL | 0.13 | L/h |
 | volume of distribution in the central compartment | V1 | 4.11 | L |
 | volume of distribution in the peripheral compartment | V2 | 1.63 | L |
 | intercompartmental clearance | Q | 0.106 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_asparaginase/Asparaginase_Borghorst2012_reference/Asparaginase_Borghorst2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

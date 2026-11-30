@@ -30,6 +30,8 @@ Główka FK, Hermann TW, Danielak D, Zabel M, Hermann J. Bioavailability of mocl
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_moclobemide auc_moclobemide cmax_moclobemide tlag_moclobemide tmax_moclobemide t1_2z_moclobemide kel_moclobemide v_f_moclobemide cl_f_moclobemide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 3 | equation variable | 0.37 |  |
@@ -41,6 +43,8 @@ Główka FK, Hermann TW, Danielak D, Zabel M, Hermann J. Bioavailability of mocl
 | k [1/h] | kel | 0.610 | 1/h |
 | V/f [l] | V/F | 112.8 | l |
 | CL/f [l/h] | CL/F | 67.8 | l/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_moclobemide/Moclobemide_Gwka2019_aurorix/Moclobemide_Gwka2019_aurorix_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

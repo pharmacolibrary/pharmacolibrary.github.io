@@ -32,6 +32,8 @@ Lledo-Garcia R, Dixon K, Shock A, Oliver R. Pharmacokinetic-pharmacodynamic mode
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_rozanolixizumab v2_rozanolixizumab clfm_rozanolixizumab kd_rozanolixizumab equation_variable_rozanolixizumab cl_rozanolixizumab v_rozanolixizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Q (L/day) | Q | 0.27 | L/day |
@@ -41,6 +43,8 @@ Lledo-Garcia R, Dixon K, Shock A, Oliver R. Pharmacokinetic-pharmacodynamic mode
 | [FcRn] (nM) | equation variable | 592.8 | nM |
 | CLA (L/day) | CL | 0.0709 | L/day |
 | V (L) | V | 0.108 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rozanolixizumab/Rozanolixizumab_LledoGarcia2022_reference/Rozanolixizumab_LledoGarcia2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

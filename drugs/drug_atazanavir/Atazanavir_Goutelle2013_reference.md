@@ -31,6 +31,8 @@ Goutelle S, Baudry T, Gagnieu MC, Boibieux A, Livrozet JM, Peyramond D et al. Ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_atazanavir qb_atazanavir v_atazanavir tlag_atazanavir kabs_atazanavir q_atazanavir"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (liters/h) | CL | 13.4 | liters/h | 8.4 | 24.9 (40.7% RSE) |
@@ -39,6 +41,8 @@ Goutelle S, Baudry T, Gagnieu MC, Boibieux A, Livrozet JM, Peyramond D et al. Ph
 | Absorption lag time (h) | tlag | 0.9 | h |  |  |
 | ka low (h−1) | kabs | 0.4 | h−1 |  | 68.7 (89.6% RSE) |
 | Flow | Q | 0.4 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atazanavir/Atazanavir_Goutelle2013_reference/Atazanavir_Goutelle2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

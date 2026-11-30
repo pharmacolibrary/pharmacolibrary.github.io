@@ -30,6 +30,8 @@ Chen TL, Vogelsang GB, Petty BG, Brundrett RB, Noe DA, Santos GW et al. Plasma p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_thalidomide cl_thalidomide fe_thalidomide clr_thalidomide kabs_thalidomide tlag_thalidomide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent volume of distribution | V/F | 120.69 | liters |
@@ -38,6 +40,8 @@ Chen TL, Vogelsang GB, Petty BG, Brundrett RB, Noe DA, Santos GW et al. Plasma p
 | renal clearance rate | CLR | 0.08 | liter/hr |
 | K a (1/h) | kabs | 0.4 | 1/h |
 | T lag (h) | tlag | 0.73 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_thalidomide/Thalidomide_Chen1989_reference/Thalidomide_Chen1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,11 +33,15 @@ Eichler F, Poźniak B, Machnik M, Schenk I, Wingender A, Baudisch N et al. Pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cannabinoids v_cannabinoids q_cannabinoids"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance value | CL | 10.75 | L/h/kg |
 | V (derived from CL·t½/ln2) | V | 175100.9431 | L |
 | Q2 | Q | 1.35 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cannabinoids/Cannabinoids_Eichler2023_reference/Cannabinoids_Eichler2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,9 +30,13 @@ Mathad JS, Savic R, Britto P, Jayachandran P, Wiesner L, Montepiedra G et al. Ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_rifapentine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | RPT clearance in WLHIV | CL | 1.56 | L/hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rifapentine/Rifapentine_Mathad2022_reference/Rifapentine_Mathad2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

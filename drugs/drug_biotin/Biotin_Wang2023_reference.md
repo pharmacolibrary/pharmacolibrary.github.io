@@ -29,10 +29,14 @@ Wang Y, Liu Z, Han G, Yu P, Yang X, Wang J et al. A picogram BA-ELISA quantifica
 <figure class="pk-models-diagram"><img src="drugs/drug_biotin/Biotin_Wang2023_reference/Biotin_Wang2023_reference.svg" alt="Biotin_Wang2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_biotin v_biotin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLs (L·kg-1·min-1) | CL | 0.04 | L·kg-1·min-1 |
 | Vd (L/kg) | V | 1.55 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_biotin/Biotin_Wang2023_reference/Biotin_Wang2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

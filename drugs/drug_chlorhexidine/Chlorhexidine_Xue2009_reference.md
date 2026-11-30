@@ -30,11 +30,15 @@ Xue Y, Tang M, Hieda Y, Fujihara J, Takayama K, Takatsuka H et al. High-performa
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_chlorhexidine t1_2_chlorhexidine_2 v_chlorhexidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | alpha half-life (of distribution) | t1/2α | 0.05 | h |
 | beta half-life (of elimination) | t1/2β | 0.55 | h |
 | Vo | V | 5.0 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_chlorhexidine/Chlorhexidine_Xue2009_reference/Chlorhexidine_Xue2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

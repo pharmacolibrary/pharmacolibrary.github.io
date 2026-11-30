@@ -31,6 +31,8 @@ Melhem M, Hanze E, Lu S, Alskär O, Visser S, Gandhi Y. Population pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dostarlimab v1_dostarlimab q_dostarlimab v2_dostarlimab t1_2z_dostarlimab equation_variable_dostarlimab theta_q319_wt_dostarlimab theta_q319_wt_dostarlimab_2 theta_cl_age_dostarlimab"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L d −1 ) a | CL | 0.179 | units | 0.0551 (None% RSE) |
@@ -42,6 +44,8 @@ Melhem M, Hanze E, Lu S, Alskär O, Visser S, Gandhi Y. Population pharmacokinet
 | theta_q319_wt | theta_q319_wt | 0.470 |  |  |
 | theta_q319_wt | theta_q319_wt | 0.419 |  |  |
 | theta_cl_age | theta_cl_age | -0.227 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dostarlimab/Dostarlimab_Melhem2022_estimate_b/Dostarlimab_Melhem2022_estimate_b_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

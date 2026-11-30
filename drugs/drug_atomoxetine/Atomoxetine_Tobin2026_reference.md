@@ -33,6 +33,8 @@ Tobin KV, Pritchett A, Leeder JS, Gobburu J, Dunn A. Understanding Atomoxetine E
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_atomoxetine v_f_atomoxetine cl_f_atomoxetine ecyp2d6_pm_atomoxetine theta_q87_pm_atomoxetine theta_q87_im_atomoxetine theta_q87_pm_atomoxetine_2"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | ka | kabs | 27.35 | 1/h | 10.1 | 182.7 (None% RSE) |
@@ -42,6 +44,8 @@ Tobin KV, Pritchett A, Leeder JS, Gobburu J, Dunn A. Understanding Atomoxetine E
 | theta_q87_pm | theta_q87_pm | 3.02 |  | 11.67 |  |
 | theta_q87_im | theta_q87_im | 1.33 |  | 20.97 |  |
 | theta_q87_pm | theta_q87_pm | 2.32 |  | 18.27 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atomoxetine/Atomoxetine_Tobin2026_reference/Atomoxetine_Tobin2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

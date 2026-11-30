@@ -33,6 +33,8 @@ Adamiszak A, Pietrzkiewicz K, Bartkowska-Śniatkowska A, Smuszkiewicz P, Kusza K
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ceftaroline v1_ceftaroline q_ceftaroline vmax_ceftaroline v_ceftaroline v2_ceftaroline"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Cl (L/h) | CL | 10.27 | L/h | 7.0 |
@@ -41,6 +43,8 @@ Adamiszak A, Pietrzkiewicz K, Bartkowska-Śniatkowska A, Smuszkiewicz P, Kusza K
 | VPeripheral (L) | Vmax | 16.72 | L | 11.2 |
 | VPost-filter (L) | V | 1.29 | L | 4.23 |
 | VP | V2 | 7.82 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_Adamiszak2025_reference/CeftarolineFosamil_Adamiszak2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

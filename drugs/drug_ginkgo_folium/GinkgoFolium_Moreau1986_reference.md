@@ -32,12 +32,16 @@ Moreau JP, Eck CR, McCabe J, Skinner S. [Absorption, distribution and eliminatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_radiolabelled_ginkgo_biloba_extract_constituents_total_14c_radioactivity cl_radiolabelled_ginkgo_biloba_extract_constituents_total_14c_radioactivity v_radiolabelled_ginkgo_biloba_extract_constituents_total_14c_radioactivity kabs_radiolabelled_ginkgo_biloba_extract_constituents_total_14c_radioactivity"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | biological half-life | t1/2z | 4.5 | h |
 | CL (l/min/kg), Dose 4 mg/kg | CL | 0.07 | l/min/kg |
 | V (l/kg), Dose 4 mg/kg | V | 2.27 | l/kg |
 | ka | kabs | 1.0 | hour−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ginkgo_folium/GinkgoFolium_Moreau1986_reference/GinkgoFolium_Moreau1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

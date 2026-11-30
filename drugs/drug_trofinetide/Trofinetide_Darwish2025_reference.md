@@ -33,6 +33,8 @@ Darwish M, Passarell J, Maxwell K, Youakim JM, Bradley H, Bishop KM. Population 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_trofinetide v1_trofinetide q_trofinetide v2_trofinetide kabs_trofinetide fab_trofinetide theta_q319_weight_power_trofinetide theta_cl_category_trofinetide theta_q319_gfr_power_trofinetide theta_q319_age_power_trofinetide theta_v1_category_trofinetide theta_v2_category_trofinetide theta_kabs_fed_trofinetide theta_fab_fed_trofinetide theta_fab_category_trofinetide"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL | CL | 2.02 | L/h | 17.4 (None% RSE) |
@@ -50,6 +52,8 @@ Darwish M, Passarell J, Maxwell K, Youakim JM, Bradley H, Bishop KM. Population 
 | theta_kabs_fed | theta_kabs_fed | 24.1 |  |  |
 | theta_fab_fed | theta_fab_fed | 7.28 |  |  |
 | theta_fab_category | theta_fab_category | 19.9 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trofinetide/Trofinetide_Darwish2025_reference/Trofinetide_Darwish2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

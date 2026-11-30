@@ -31,9 +31,13 @@ Li Y, Yang J, Zhou E, Geng K, Lei Z, Yao X et al. A microdose cocktail and popul
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_atorvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ATV (OATP, BCRP, P-gp, CYP3A) | equation variable | 22.7 | OATP, BCRP, P-gp, CYP3A |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atorvastatin/Atorvastatin_Li2026_type_2_diabetes/Atorvastatin_Li2026_type_2_diabetes_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

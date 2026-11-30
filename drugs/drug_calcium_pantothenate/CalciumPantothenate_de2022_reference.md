@@ -33,10 +33,14 @@ de Vries LE, Jansen PAM, Barcelo C, Munro J, Verhoef JMJ, Pasaje CFA et al. Prec
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_calcium_pantothenate v_calcium_pantothenate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total clearance | CL | 13.4 | ml/min/kg |
 | V (derived from CL·t½/ln2) | V | 97.4339 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_calcium_pantothenate/CalciumPantothenate_de2022_reference/CalciumPantothenate_de2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

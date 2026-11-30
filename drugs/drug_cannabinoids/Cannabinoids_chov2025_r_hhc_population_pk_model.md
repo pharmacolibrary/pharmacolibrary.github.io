@@ -31,12 +31,16 @@
 <figure class="pk-models-diagram"><img src="drugs/drug_cannabinoids/Cannabinoids_chov2025_r_hhc_population_pk_model/Cannabinoids_chov2025_r_hhc_population_pk_model.svg" alt="Cannabinoids_chov2025_r_hhc_population_pk_model diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="tlag_hexahydrocannabinol kabs_hexahydrocannabinol v_f_hexahydrocannabinol cl_f_hexahydrocannabinol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tlag (h) | tlag | 0.49 | h |
 | Ka (h−1) | kabs | 0.47 | h−1 |
 | Vd/F (mL) | V/F | 1514.9 | mL |
 | CL/F (mL/h) | CL/F | 2457.4 | mL/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cannabinoids/Cannabinoids_chov2025_r_hhc_population_pk_model/Cannabinoids_chov2025_r_hhc_population_pk_model_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Liang S, Brundage RC, Jacobson PA, Blaes A, Kirstein MN. Pharmacokinetic-pharmac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_doxorubicin v_doxorubicin q_doxorubicin v2_doxorubicin q2_doxorubicin v3_doxorubicin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL dox (l h | CL | 54.2 | l h | 2 |
@@ -39,6 +41,8 @@ Liang S, Brundage RC, Jacobson PA, Blaes A, Kirstein MN. Pharmacokinetic-pharmac
 | V 2-dox (l) | V2 | 1650 | l | 3 |
 | Q 3-dox (l h | Q2 | 23.4 | l h | 4 |
 | V 3-dox (l) | V3 | 61.8 | l | 6 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Liang2016_reference/Doxorubicin_Liang2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

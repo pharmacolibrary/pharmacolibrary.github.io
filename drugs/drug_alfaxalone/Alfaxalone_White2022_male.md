@@ -33,12 +33,16 @@ White K, Aldurdunji M, Harris J, Ortori C, Paine S. Alfaxalone population pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_alfaxalone t1_2z_alfaxalone mrt_alfaxalone vss_alfaxalone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (ml/min/kg) | CL | 98.3 | ml/min/kg |
 | T½ (min) | t1/2z | 13.5 | min |
 | MRT (min) | MRT | 19.4 | min |
 | Vdss (L/kg) | Vss | 1.7 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alfaxalone/Alfaxalone_White2022_male/Alfaxalone_White2022_male_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

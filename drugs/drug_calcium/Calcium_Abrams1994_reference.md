@@ -31,12 +31,16 @@ Abrams SA, Schanler RJ, Yergey AL, Vieira NE, Bronner F. Compartmental analysis 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_calcium v_calcium kabs_calcium tlag_calcium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 18.2 | L/h |
 | Vd | V | 0.43 | L/kg |
 | Absorption rate (ka) | kabs | 0.22 | hr – 1 |
 | Lag Time (Tlag) | tlag | 0.249 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_calcium/Calcium_Abrams1994_reference/Calcium_Abrams1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

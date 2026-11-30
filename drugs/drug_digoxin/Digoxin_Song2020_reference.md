@@ -31,10 +31,14 @@ Song IH, Ilic K, Murphy J, Lasseter K, Martin P. Effects of Maribavir on P-Glyco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_digoxin v_f_digoxin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 2.19 | L/h |
 | V/F (derived from CL·t½/ln2) | V/F | 12.638 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_digoxin/Digoxin_Song2020_reference/Digoxin_Song2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

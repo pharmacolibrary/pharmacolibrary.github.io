@@ -30,10 +30,14 @@ Yu DK, Dimmitt DC, Lanman RC, Giesing DH. Pharmacokinetics of dothiepin in human
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dothiepin t1_2z_dothiepin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total intrinsic clearance of dothiepin | CL | 165.5 | L/h |
 | terminal half-life | t1/2z | 20 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dosulepin/Dosulepin_Yu1986_reference/Dosulepin_Yu1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,12 +33,16 @@ Zhou X, Yang X, Grinshpun B, Taylor A, Strong L, Dasari A et al. Population Phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_fruquintinib v_f_fruquintinib kabs_fruquintinib tlag_fruquintinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 0.808 | L/h |
 | V/F | V/F | 48.5 | L |
 | Ka | kabs | 2.52 | per h |
 | Tlag | tlag | 0.463 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fruquintinib/Fruquintinib_Zhou2025_fresco_2_nct04322539/Fruquintinib_Zhou2025_fresco_2_nct04322539_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

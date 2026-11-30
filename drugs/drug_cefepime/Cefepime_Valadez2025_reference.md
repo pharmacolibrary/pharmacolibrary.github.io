@@ -31,10 +31,14 @@ Valadez A, Zurawska M, Harlan E, Scheetz MH, Neely MN, Yarnold PR et al. Individ
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cefepime v_cefepime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL of patients not receiving ECMO | CL | 3.12 | L/h |
 | Vd for patients on ECMO | V | 23.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefepime/Cefepime_Valadez2025_reference/Cefepime_Valadez2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

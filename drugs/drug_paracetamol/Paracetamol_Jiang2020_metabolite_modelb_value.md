@@ -35,6 +35,8 @@ Jiang S, Madrasi K, Samant T, Lagishetty C, Vozmediano V, Chiew A et al. Populat
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_acetaminophen_protein_adducts vm_f_acetaminophen_protein_adducts theta_cl_f_category_acetaminophen_protein_adducts theta_q63_category_acetaminophen_protein_adducts v_f_acetaminophen_protein_adducts kabs_acetaminophen_protein_adducts tlag_acetaminophen_protein_adducts"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLAPAP/FIR (L/h) | CLm/F | 0.248 | L/h | 13 |
@@ -44,6 +46,8 @@ Jiang S, Madrasi K, Samant T, Lagishetty C, Vozmediano V, Chiew A et al. Populat
 | Vd/F | V/F | 0.16 | L/kg |  |
 | ka | kabs | 9.76 | h -1 |  |
 | Tlag | tlag | 4.2 | min |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paracetamol/Paracetamol_Jiang2020_metabolite_modelb_value/Paracetamol_Jiang2020_metabolite_modelb_value_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

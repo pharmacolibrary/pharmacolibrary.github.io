@@ -30,11 +30,15 @@ Gueorguieva I, Chow K, Chua L, Shcherbinin S, Zimmer JA, Evans CD et al. Donanem
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_donanemab v1_donanemab v2_donanemab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 0.0255 | L/h |
 | Central volume of distribution | V1 | 3.36 | L |
 | peripheral volume of distribution | V2 | 4.83 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_donanemab/Donanemab_Gueorguieva2025_reference/Donanemab_Gueorguieva2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

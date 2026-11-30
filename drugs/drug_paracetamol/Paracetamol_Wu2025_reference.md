@@ -31,6 +31,8 @@ Wu Y, Völler S, Goulooze SC, Allegaert K, Sherwin CMT, van Rongen A et al. A No
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clfm_paracetamol_glucuronide clfm_paracetamol_sulfate cl_paracetamol_sulfate cmax_paracetamol_sulfate v_paracetamol_glucuronide clfm_paracetamol_oxidative_metabolites correction_factor_for_urine_volume_paracetamol bwg_paracetamol bwe_paracetamol gapnaso_paracetamol kabs_paracetamol tlag_paracetamol"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | fGLU | CLfm | 0.0846 | L/h | 9.7 | 78.2 (19% RSE) |
@@ -45,6 +47,8 @@ Wu Y, Völler S, Goulooze SC, Allegaert K, Sherwin CMT, van Rongen A et al. A No
 | θGAPNAsO | θGAPNAsO | -3.849 |  |  |  |
 | ka | kabs | 9.76 | h -1 |  |  |
 | Tlag | tlag | 4.2 | min |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paracetamol/Paracetamol_Wu2025_reference/Paracetamol_Wu2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

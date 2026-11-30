@@ -31,6 +31,8 @@ Wittau M, Scheele J, Bulitta JB, Mayer B, Kaever V, Burhenne H et al. Pharmacoki
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_ratio_ertapenem theta_q331_category_ertapenem cl_ertapenem v_f_ertapenem v_ertapenem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC in the colon divided by area under the unbound concentration time curve in plasma | AUC ratio | 0.856 | l/h |
@@ -38,6 +40,8 @@ Wittau M, Scheele J, Bulitta JB, Mayer B, Kaever V, Burhenne H et al. Pharmacoki
 | Total clearance of unbound ertapenem | CL | 12.5 | l/h |
 | apparent volume of distribution of the colon compartment | V/F | 0.231 | liters |
 | volume of distribution at steady state | V | 7.3 | liters |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ertapenem/Ertapenem_Wittau2011_reference/Ertapenem_Wittau2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -27,12 +27,16 @@ Liu Y, He H, Zhang SS, Zhou J, Zhu JW, Xu J et al. PopPK and PBPK Models Guide M
 <figure class="pk-models-diagram"><img src="drugs/drug_meropenem/Meropenem_Liu2025_reference/Meropenem_Liu2025_reference.svg" alt="Meropenem_Liu2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_meropenem v1_meropenem v2_meropenem q_meropenem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h/kg) | CL | 0.24 | L/h/kg |
 | V1 (L/kg) | V1 | 1.53 | L/kg |
 | V2 (L/kg) | V2 | 6.06 | L/kg |
 | Q (L/h/kg) | Q | 0.014 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_meropenem/Meropenem_Liu2025_reference/Meropenem_Liu2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

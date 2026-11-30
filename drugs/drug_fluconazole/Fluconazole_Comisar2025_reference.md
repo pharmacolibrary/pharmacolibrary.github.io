@@ -31,6 +31,8 @@ Comisar CM, Hughes JH, Francis J, Chinda Y, Sano Y, Muto C et al. Population Pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_fluconazole v1_f_fluconazole v2_f_fluconazole q_f_fluconazole kabs_fluconazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 24.1 | L/h |
@@ -38,6 +40,8 @@ Comisar CM, Hughes JH, Francis J, Chinda Y, Sano Y, Muto C et al. Population Pha
 | Vp/F | V2/F | 46.0 | L |
 | Q/F | Q/F | 3.94 | L/h |
 | ka | kabs | 3.86 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluconazole/Fluconazole_Comisar2025_reference/Fluconazole_Comisar2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

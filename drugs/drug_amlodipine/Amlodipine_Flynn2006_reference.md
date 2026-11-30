@@ -29,11 +29,15 @@ Flynn JT, Nahata MC, Mahan JD, Portman RJ. Population pharmacokinetics of amlodi
 <figure class="pk-models-diagram"><img src="drugs/drug_amlodipine/Amlodipine_Flynn2006_reference/Amlodipine_Flynn2006_reference.svg" alt="Amlodipine_Flynn2006_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_amlodipine cl_f_amlodipine v_f_amlodipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka (h -1 ) | kabs | 0.79 | h -1 |
 | CL/F, L/h | CL/F | 17.9 | L/h |
 | V/F, L | V/F | 757 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amlodipine/Amlodipine_Flynn2006_reference/Amlodipine_Flynn2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

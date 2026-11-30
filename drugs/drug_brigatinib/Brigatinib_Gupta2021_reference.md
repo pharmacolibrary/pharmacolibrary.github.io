@@ -30,6 +30,8 @@ Gupta N, Wang X, Offman E, Prohn M, Narasimhan N, Kerstein D et al. Population P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_brigatinib v1_f_brigatinib q_f_brigatinib v2_f_brigatinib v3_f_brigatinib n_transit_brigatinib mtt_brigatinib"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CL/F | 10.6 | L/h | 2.7 | 48.4 (7.1% RSE) |
@@ -39,6 +41,8 @@ Gupta N, Wang X, Offman E, Prohn M, Narasimhan N, Kerstein D et al. Population P
 | V3/F (L) | V3/F | 78.5 | L | 8.6 |  |
 | No. of transit compartmentsc | n_transit | 2.35 |  |  |  |
 | Mean transit time (h) | MTT | 0.9 | h | 3.6 | 59 (7.5% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brigatinib/Brigatinib_Gupta2021_reference/Brigatinib_Gupta2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

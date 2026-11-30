@@ -31,6 +31,8 @@ Mellon G, Hammas K, Burdet C, Duval X, Carette C, El-Helali N et al. Population 
 <figure class="pk-models-diagram"><img src="drugs/drug_amoxicillin/Amoxicillin_Mellon2020_basic_model_value/Amoxicillin_Mellon2020_basic_model_value.svg" alt="Amoxicillin_Mellon2020_basic_model_value diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="fab_amoxicillin mtt_amoxicillin ktr_amoxicillin kabs_amoxicillin v1_amoxicillin cl_amoxicillin v2_amoxicillin q_amoxicillin equation_variable_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F (%) | Fab | 81.7 | % |
@@ -42,6 +44,8 @@ Mellon G, Hammas K, Burdet C, Duval X, Carette C, El-Helali N et al. Population 
 | V 2 (L) | V2 | 6.8 | L |
 | Q (L/h) | Q | 4.2 | L/h |
 | x F | equation variable | 0.99 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Mellon2020_basic_model_value/Amoxicillin_Mellon2020_basic_model_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

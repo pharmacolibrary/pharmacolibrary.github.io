@@ -28,11 +28,15 @@ Scavone JM, Greenblatt DJ, Harmatz JS, Shader RI. Kinetic and dynamic interactio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_brotizolam cmax_brotizolam t1_2z_brotizolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | brotizolam clearance | CL | 1.85 | ml min-1 kg-1 |
 | peak plasma concentrations | Cmax | 5.3 | ng ml-1 |
 | elimination half-life | t1/2z | 5.2 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brotizolam/Brotizolam_Scavone1986_reference/Brotizolam_Scavone1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

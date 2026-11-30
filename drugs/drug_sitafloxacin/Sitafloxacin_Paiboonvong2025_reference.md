@@ -28,6 +28,8 @@ Paiboonvong T, Montakantikul P, Panjasawatwong N, Singkham N, Punyawudho B. Popu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_sitafloxacin cl_f_sitafloxacin v_f_sitafloxacin mtt_sitafloxacin fu_sitafloxacin age_on_f_sitafloxacin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | F | Fab | 1 |  |  | 17.0 (17.1% RSE) |
@@ -36,6 +38,8 @@ Paiboonvong T, Montakantikul P, Panjasawatwong N, Singkham N, Punyawudho B. Popu
 | MTT (hr) | MTT | 1.48 | hr | 27.1 | 93.3 (27.1% RSE) |
 | fu | fu | 0.63 |  |  |  |
 | age_on_f | age_on_f | 2.58 |  | 7.64 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sitafloxacin/Sitafloxacin_Paiboonvong2025_reference/Sitafloxacin_Paiboonvong2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

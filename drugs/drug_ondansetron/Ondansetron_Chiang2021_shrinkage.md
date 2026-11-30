@@ -31,11 +31,15 @@ Chiang MD, Frey K, Lee C, Kharasch ED, Tallchief D, Sawyer C et al. Plasma and c
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ondansetron v_ondansetron q_ondansetron"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 33 | L/h |
 | V C (L) | V | 63.3 | L |
 | Q (L/h) | Q | 211 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ondansetron/Ondansetron_Chiang2021_shrinkage/Ondansetron_Chiang2021_shrinkage_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

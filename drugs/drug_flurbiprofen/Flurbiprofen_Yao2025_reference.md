@@ -33,6 +33,8 @@ Yao H, Luo X, Yuan J, Zhang H, An H, Feng Y. Exploring the Population Pharmacoki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_s_flurbiprofen cl_s_flurbiprofen v2_s_flurbiprofen q_s_flurbiprofen fg_s_flurbiprofen allometric_exponent_s_flurbiprofen"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Vc, L | V1 | 17.0 | L | 15.0 | 0.13 (None% RSE) |
@@ -41,6 +43,8 @@ Yao H, Luo X, Yuan J, Zhang H, An H, Feng Y. Exploring the Population Pharmacoki
 | Q, L·h−1 | Q | 0.45 | L·h−1 | 0.32 |  |
 | GG | FG | -2.01 |  | -1.42 |  |
 | BSA on Vc | allometric_exponent | 1.37 |  | 0.59 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flurbiprofen/Flurbiprofen_Yao2025_reference/Flurbiprofen_Yao2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

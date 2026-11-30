@@ -31,11 +31,15 @@ Ji XW, Zhu X, Li Y, Xue F, Kuan IHS, He QF et al. Model-Informed Drug Developmen
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="d1_cefoperazone_and_sulbactam cl_cefoperazone_and_sulbactam v_cefoperazone_and_sulbactam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | D1 (h) | D1 | 0.5 | h |
 | CL (L/h) | CL | 5.34 | L/h |
 | Vd | V | 20.9 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefoperazone/Cefoperazone_Ji2022_reference/Cefoperazone_Ji2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

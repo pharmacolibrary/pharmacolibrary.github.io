@@ -33,6 +33,8 @@ Główka FK, Hermann TW, Hermann J, Zabel M. Bioavailability of propylthiouracil
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_propylthiouracil mrt_propylthiouracil tlag_propylthiouracil v_f_propylthiouracil cl_f_propylthiouracil auc_ext_propylthiouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t_{1/2} [h] | t1/2z | 1.22 | h |
@@ -41,6 +43,8 @@ Główka FK, Hermann TW, Hermann J, Zabel M. Bioavailability of propylthiouracil
 | V_C/f [l] | V/F | 23.5 | l |
 | Clearance/f [ml/min] | CL/F | 225 | ml/min |
 | EBA [%] | AUC%ext | 96.8 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_propylthiouracil/Propylthiouracil_Gwka2018_reference/Propylthiouracil_Gwka2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

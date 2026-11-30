@@ -29,6 +29,8 @@ Rump AF, Woschée U, Theisohn M, Fischbach R, Heindel W, Lackner K et al. Pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_mitomycin_c tmax_mitomycin_c v_mitomycin_c cl_mitomycin_c t1_2_mitomycin_c t1_2_mitomycin_c_2 auc_mitomycin_c"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C(max) | Cmax | 913 | ng/ml |
@@ -38,6 +40,8 @@ Rump AF, Woschée U, Theisohn M, Fischbach R, Heindel W, Lackner K et al. Pharma
 | T(1/2 alpha) | t1/2α | 5.8 | min |
 | T(1/2 beta) | t1/2β | 50.4 | min |
 | AUC | AUC | 1472 | ng*h/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mitomycin/Mitomycin_Rump2002_reference/Mitomycin_Rump2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

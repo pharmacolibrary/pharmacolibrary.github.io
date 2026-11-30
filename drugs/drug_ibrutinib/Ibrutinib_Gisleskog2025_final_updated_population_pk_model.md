@@ -33,6 +33,8 @@ Gisleskog PO, Valenzuela B, Treijtel N, Deshpande S, Henninger T, Perez-Ruixo JJ
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ibrutinib v2_f_ibrutinib q_f_ibrutinib v3_f_ibrutinib kabs_ibrutinib tlag_ibrutinib d1_ibrutinib theta_q87_fed_f1_mod_fast_fixed_ibrutinib v_f_ibrutinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 1123 | L/h |
@@ -44,6 +46,8 @@ Gisleskog PO, Valenzuela B, Treijtel N, Deshpande S, Henninger T, Perez-Ruixo JJ
 | D1 fast/mod fast (h) | D1 | 2.45 | h |
 | theta_q87_fed_f1_mod_fast_fixed | theta_q87_fed_f1_mod_fast_fixed | 65.64 |  |
 | apparent volume of distribution at steady state (estimated as the sum of V2/F and V3/F) | V/F | 7286.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibrutinib/Ibrutinib_Gisleskog2025_final_updated_population_pk_model/Ibrutinib_Gisleskog2025_final_updated_population_pk_model_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

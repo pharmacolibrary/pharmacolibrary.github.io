@@ -35,6 +35,8 @@ Shen C, Huang X, Li J, Zhang P, Li L, Zhang W et al. Pharmacokinetic and pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_ratio_warfarin_salicylic_acid cl_warfarin_salicylic_acid v_warfarin_salicylic_acid kabs_warfarin_salicylic_acid tlag_warfarin_salicylic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ratio (90% CI) | Cmax_ratio | 1.07 |  |
@@ -42,6 +44,8 @@ Shen C, Huang X, Li J, Zhang P, Li L, Zhang W et al. Pharmacokinetic and pharmac
 | Vd | V | 14.3 | L |
 | ka (1/h) | kabs | 0.214 | 1/h |
 | Lag (h) | tlag | 1.29 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_warfarin/Warfarin_Shen2016_single_dose/Warfarin_Shen2016_single_dose_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

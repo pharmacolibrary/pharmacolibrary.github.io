@@ -28,11 +28,15 @@ Lönnebo A, Grahnén A, Karlsson MO. An integrated model for the effect of budes
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_budesonide v_budesonide kel_budesonide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL(lh-1) | CL | 81.5 | lh-1 |
 | V(l) | V | 219 | l |
 | k (h-1) | kel | 3.72 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_budesonide/Budesonide_Lnnebo2007_reference/Budesonide_Lnnebo2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

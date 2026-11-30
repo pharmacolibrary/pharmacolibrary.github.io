@@ -27,10 +27,14 @@ Saiz-Rodríguez M, Ochoa D, Herrador C, Belmonte C, Román M, Alday E et al. Pol
 <figure class="pk-models-diagram"><img src="drugs/drug_fentanyl/Fentanyl_SaizRodrguez2019_reference/Fentanyl_SaizRodrguez2019_reference.svg" alt="Fentanyl_SaizRodrguez2019_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_fentanyl v_fentanyl"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl | CL | 0.5 | L/h/kg |
 | Vd | V | 30.6 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fentanyl/Fentanyl_SaizRodrguez2019_reference/Fentanyl_SaizRodrguez2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

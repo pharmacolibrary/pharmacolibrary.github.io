@@ -29,10 +29,14 @@ Verme CN, Ludden TM, Clementi WA, Harris SC. Pharmacokinetics of quinidine in ma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k12_quinidine cl_quinidine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | P₁₂ | k12 | -0.178 | 1/h | 38.1 |
 | unexplained intersubject variance (proportional variance model) in clearance | CL | 0.0566 | clearance |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quinidine/Quinidine_Verme1992_reference/Quinidine_Verme1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

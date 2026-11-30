@@ -31,6 +31,8 @@ Johansson ÅM, Hill N, Perisoglou M, Whelan J, Karlsson MO, Standing JF. A popul
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_methotrexate v1_methotrexate q_methotrexate v2_methotrexate clu_methotrexate tlag_methotrexate"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL sec (L/h/70 kg) | CL | 10.9 | L/h/70 kg | 12.5 | 12.9 (62.3% RSE) |
@@ -39,6 +41,8 @@ Johansson ÅM, Hill N, Perisoglou M, Whelan J, Karlsson MO, Standing JF. A popul
 | V 2 (L/70 kg) | V2 | 4.23 | L/70 kg | 20.9 | 36.5 (46.2% RSE) |
 | u SCr,CL | CLu | 0.0874 | CL | 55.8 |  |
 | t lag,oral | tlag | 0.36 | hour |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Johansson2011_b3/Methotrexate_Johansson2011_b3_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

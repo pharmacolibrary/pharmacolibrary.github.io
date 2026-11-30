@@ -30,6 +30,8 @@ Cirincione B, Edwards J, Mager DE. Population Pharmacokinetics of an Extended-Re
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_exenatide clint_exenatide v_exenatide fab_exenatide equation_variable_exenatide ktr_exenatide km_exenatide vmax_exenatide q_exenatide v2_exenatide theta_q22_egfr_power_exenatide cl_exenatide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka (1/day) | kabs | 3.85 | 1/day |
@@ -44,6 +46,8 @@ Cirincione B, Edwards J, Mager DE. Population Pharmacokinetics of an Extended-Re
 | VP (L) | V2 | 7.04 | L |
 | theta_q22_egfr_power | theta_q22_egfr_power | 0.838 |  |
 | CL | CL | 0.059 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_exenatide/Exenatide_Cirincione2017_combined_single_and_multiple_dose_m/Exenatide_Cirincione2017_combined_single_and_multiple_dose_m_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

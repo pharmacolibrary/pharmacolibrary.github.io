@@ -33,11 +33,15 @@ Retout S, Schmitt C, Petry C, Mercier F, Frey N. Population Pharmacokinetic Anal
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_emicizumab v_f_emicizumab kabs_emicizumab"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F | CL/F | 0.272 | L/h | 28.7 (None% RSE) |
 | V/F | V/F | 10.4 | L | 25.9 (None% RSE) |
 | KA | kabs | 0.536 | 1/h | 72.5 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_emicizumab/Emicizumab_Retout2020_estimate/Emicizumab_Retout2020_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

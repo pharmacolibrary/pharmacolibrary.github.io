@@ -31,10 +31,14 @@ Buil-Bruna N, Garrido MJ, Dehez M, Manon A, Nguyen TX, Gomez-Panzani EL et al. P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_lanreotide cl_lanreotide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent volume of distribution | V/F | 18.3 | L |
 | apparent total serum clearance | CL | 513 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lanreotide/Lanreotide_BuilBruna2016v2_reference/Lanreotide_BuilBruna2016v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

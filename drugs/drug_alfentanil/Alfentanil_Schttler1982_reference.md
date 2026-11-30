@@ -28,6 +28,8 @@ Schüttler J, Stoeckel H. [Clinical pharmacokinetics of alfentanyl (author's tra
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_alfentanyl t1_2z_alfentanyl v_alfentanyl cl_alfentanyl fu_alfentanyl tlag_alfentanyl"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | plasma half-life of alfentanyl in the alpha-phase | t1/2α | 4 | min |
@@ -36,6 +38,8 @@ Schüttler J, Stoeckel H. [Clinical pharmacokinetics of alfentanyl (author's tra
 | total plasma clearance | CL | 336 | ml/min |
 | Plasma protein binding of alfentanyl | fu | 92 | % |
 | t lag , min | tlag | 0.96 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alfentanil/Alfentanil_Schttler1982_reference/Alfentanil_Schttler1982_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

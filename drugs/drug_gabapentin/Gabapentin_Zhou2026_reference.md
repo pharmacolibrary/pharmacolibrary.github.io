@@ -31,6 +31,8 @@ Zhou L, Yamamoto PA, Walker M, Conchon Costa AC, Lauretti GR, Dach F et al. Gaba
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_gabapentin kabs_gabapentin cl_f_gabapentin logt_egfr_84_85_on_cl_f_gabapentin v1_f_gabapentin q_gabapentin v2_f_gabapentin kel_gabapentin 2_gabapentin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | tlag (h) | tlag | 0.34 | h | 8.03 | 0.52 (14.23% RSE) |
@@ -42,6 +44,8 @@ Zhou L, Yamamoto PA, Walker M, Conchon Costa AC, Lauretti GR, Dach F et al. Gaba
 | V2/F (L) | V2/F | 357.67 | L | 31.27 |  |
 | ke1 (h-1) | kel | 0.53 | h-1 | 55.76 |  |
 | ke2 (h-1) | λ2 | 1 | h-1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gabapentin/Gabapentin_Zhou2026_reference/Gabapentin_Zhou2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

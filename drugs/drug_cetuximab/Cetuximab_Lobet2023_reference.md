@@ -29,12 +29,16 @@ Lobet S, Paintaud G, Azzopardi N, Passot C, Caulet M, Chautard R et al. Relation
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kint_cetuximab cl_cetuximab equation_variable_cetuximab v_cetuximab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | kint | kint | 0.95 | day-1 |
 | CL0 | CL | 0.38 | L/h |
 | kdes | equation variable | 0.049 | day-1 |
 | Vz | V | 6.313 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cetuximab/Cetuximab_Lobet2023_reference/Cetuximab_Lobet2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

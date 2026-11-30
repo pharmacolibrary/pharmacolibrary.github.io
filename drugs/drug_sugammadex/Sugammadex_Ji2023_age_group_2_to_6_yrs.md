@@ -31,6 +31,8 @@ Ji SH, Huh KY, Oh J, Jeong HJ, Jang YE, Kim EH et al. Reversal of rocuronium-ind
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_dose_sugammadex auc_dose_sugammadex t1_2z_sugammadex v_sugammadex cl_sugammadex"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Dose-normalized Cmax (µg/mL/mg) | Cmax/dose | 0.8 | µg/mL/mg |
@@ -38,6 +40,8 @@ Ji SH, Huh KY, Oh J, Jeong HJ, Jang YE, Kim EH et al. Reversal of rocuronium-ind
 | t1/2 (h) | t1/2z | 1.7 | h |
 | V (L) | V | 7.0 | L |
 | CL (L/min) | CL | 0.05 | L/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sugammadex/Sugammadex_Ji2023_age_group_2_to_6_yrs/Sugammadex_Ji2023_age_group_2_to_6_yrs_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

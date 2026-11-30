@@ -33,6 +33,8 @@ Li Q, Mai J, Wu M, Zhang H, Yang X, Huang Y et al. Pharmacokinetics, safety, and
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_rolapitant auct_rolapitant auc_rolapitant t1_2z_rolapitant vm_f_rolapitant clm_f_rolapitant"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (ng/mL) | Cmax | 10740.00 | ng/mL |
@@ -41,6 +43,8 @@ Li Q, Mai J, Wu M, Zhang H, Yang X, Huang Y et al. Pharmacokinetics, safety, and
 | t1/2 (hour) | t1/2z | 0.42 | hour |
 | V (L) | Vm/F | 13.64 | L |
 | CL (L/h) | CLm/F | 21.98 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rolapitant/Rolapitant_Li2026_fosrolapitant/Rolapitant_Li2026_fosrolapitant_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

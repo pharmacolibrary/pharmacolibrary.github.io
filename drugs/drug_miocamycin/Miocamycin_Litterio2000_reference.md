@@ -29,12 +29,16 @@ Litterio NJ, Rubio MR, Formentini EA, Díaz DC, Picco EJ, Encinas T et al. Pharm
 <figure class="pk-models-diagram"><img src="drugs/drug_miocamycin/Miocamycin_Litterio2000_reference/Miocamycin_Litterio2000_reference.svg" alt="Miocamycin_Litterio2000_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2_miocamycin t1_2_miocamycin_2 vss_miocamycin cl_miocamycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 alpha | t1/2α | 7.41 | min |
 | t1/2 beta | t1/2β | 2.49 | h |
 | volume of distribution at steady-state | Vss | 2.13 | l/kg |
 | clearance | CL | 0.6 | l/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_miocamycin/Miocamycin_Litterio2000_reference/Miocamycin_Litterio2000_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

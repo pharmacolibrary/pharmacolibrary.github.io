@@ -33,6 +33,8 @@ Pointreau Y, Azzopardi N, Ternant D, Calais G, Paintaud G. Cetuximab Pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_cetuximab cl_cetuximab v2_cetuximab q_cetuximab r1_cetuximab allometric_exponent_cetuximab equation_variable_cetuximab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | V₁, L | V1 | 3 | L | 0.09 |
@@ -42,6 +44,8 @@ Pointreau Y, Azzopardi N, Ternant D, Calais G, Paintaud G. Cetuximab Pharmacokin
 | k₀, mg/d | R1 | 56 | mg/d | 3.70 |
 | βV₁(BSA) | allometric_exponent | 21 | BSA | 0.26 |
 | βk₀(TTT) | equation variable | 49 | TTT | 0.59 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cetuximab/Cetuximab_Pointreau2016_reference/Cetuximab_Pointreau2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

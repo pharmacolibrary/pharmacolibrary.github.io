@@ -31,12 +31,16 @@ Panetta JC, Kirstein MN, Gajjar A, Nair G, Fouladi M, Heideman RL et al. Populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_temozolomide v_f_temozolomide cmax_temozolomide auc_temozolomide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | TMZ CL/F | CL/F | 5.4 | l/h |
 | Vc/F | V/F | 14.0 | l |
 | C(max) | Cmax | 9.1 | mg/l |
 | MTIC AUC | AUC | 1.0 | microg/ml.h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_temozolomide/Temozolomide_Panetta2003_reference/Temozolomide_Panetta2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

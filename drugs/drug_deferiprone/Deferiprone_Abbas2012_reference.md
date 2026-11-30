@@ -27,10 +27,14 @@ Abbas M, Nawaz R, Iqbal T, Alim M, Asi MR. Quantitative determination of deferip
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_deferiprone t1_2ka_deferiprone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | average area under the plasma concentration-time curve (AUC) of deferiprone | AUC | 17.0 | h.μg/ml |
 | Average absorption and elimination half-life values of deferiprone of 24 volunteers | t1/2ka | 0.62 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_deferiprone/Deferiprone_Abbas2012_reference/Deferiprone_Abbas2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

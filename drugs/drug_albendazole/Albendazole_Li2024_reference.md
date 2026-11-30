@@ -33,6 +33,8 @@ Li Z, Qin X, Wang C, Liu W. Pharmacokinetics and tissue residues of albendazole 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_albendazole_sulphoxide_abzso kabs_albendazole_sulphoxide_abzso t1_2z_albendazole_sulphoxide_abzso tmax_albendazole_sulphoxide_abzso cmax_albendazole_sulphoxide_abzso v_f_albendazole_sulphoxide_abzso auc_albendazole_sulphoxide_abzso clb_albendazole_sulphoxide_abzso"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K e | kel | 1 | 1/h |
@@ -43,6 +45,8 @@ Li Z, Qin X, Wang C, Liu W. Pharmacokinetics and tissue residues of albendazole 
 | Vd/F | V/F | 10.92 | L/kg |
 | AUC | AUC | 12.81 | μg·h/mL |
 | CLb | CLb | 0.59 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_albendazole/Albendazole_Li2024_reference/Albendazole_Li2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

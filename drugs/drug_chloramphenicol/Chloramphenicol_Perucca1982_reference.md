@@ -27,10 +27,14 @@ Perucca E. Pharmacokinetic interactions with antiepileptic drugs. Clinical pharm
 <figure class="pk-models-diagram"><img src="drugs/drug_chloramphenicol/Chloramphenicol_Perucca1982_reference/Chloramphenicol_Perucca1982_reference.svg" alt="Chloramphenicol_Perucca1982_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_chloramphenicol v_chloramphenicol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | plasma clearance | CL | 4.6 | ml/min |
 | V (derived from CL·t½/ln2) | V | 43.8002 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_chloramphenicol/Chloramphenicol_Perucca1982_reference/Chloramphenicol_Perucca1982_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

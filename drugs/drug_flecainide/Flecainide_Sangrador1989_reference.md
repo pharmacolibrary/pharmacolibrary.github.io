@@ -29,12 +29,16 @@ Sangrador G, Sánchez-Alcaraz A, Rodriguez M, Ibáñez P. Clinical pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_flecainide v_flecainide cl_flecainide kabs_flecainide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal plasma half-life (t1/2 beta) | t1/2β | 22.0 | h |
 | volume of distribution (V beta) | V | 7.99 | 1/kg |
 | Cl (L/h) | CL | 1.72 | L/h |
 | ka | kabs | 0.62 | h À1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flecainide/Flecainide_Sangrador1989_reference/Flecainide_Sangrador1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

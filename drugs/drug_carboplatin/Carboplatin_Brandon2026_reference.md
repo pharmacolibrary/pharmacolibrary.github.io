@@ -31,12 +31,16 @@ Brandon AM, Huisman-Siebinga H, Barnett S, Wetherell P, Kearns P, Gibson B et al
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_carboplatin v1_carboplatin v2_carboplatin q_carboplatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 16.4 | L/h |
 | V1 | V1 | 23.2 | L |
 | V2 | V2 | 102.0 | L |
 | Q | Q | 8.13 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carboplatin/Carboplatin_Brandon2026_reference/Carboplatin_Brandon2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Fournier A, Goutelle S, Que YA, Eggimann P, Pantet O, Sadeghipour F et al. Popul
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_amoxicillin v1_amoxicillin q_amoxicillin v2_amoxicillin kabs_amoxicillin tlag_amoxicillin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L/h) | CL | 13.1 | L/h | 12 |
@@ -41,6 +43,8 @@ Fournier A, Goutelle S, Que YA, Eggimann P, Pantet O, Sadeghipour F et al. Popul
 | V2 (L) | V2 | 16.6 | L | 15 |
 | ka (h−1) | kabs | 0.17 | h−1 |  |
 | tlag [h] | tlag | 0.125 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Fournier2018_base/Amoxicillin_Fournier2018_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

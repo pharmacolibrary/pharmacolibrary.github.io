@@ -31,6 +31,8 @@ Heizmann P, Eckert M, Ziegler WH. Pharmacokinetics and bioavailability of midazo
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="a1_midazolam 1_midazolam ct_midazolam kel_midazolam t1_2_midazolam auc_midazolam vss_midazolam cl_midazolam fab_midazolam v_midazolam kabs_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A (ng/ml) | A1 | 163 | ng/ml |
@@ -45,6 +47,8 @@ Heizmann P, Eckert M, Ziegler WH. Pharmacokinetics and bioavailability of midazo
 | V~s (L. min -1 9 kg -1) | V | 0.068 | L. min -1 9 kg -1 |
 | ka (h-1) | kabs | 0.52 | h-1 |
 | median onset time | tlag | 1.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Heizmann1983_o_a/Midazolam_Heizmann1983_o_a_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

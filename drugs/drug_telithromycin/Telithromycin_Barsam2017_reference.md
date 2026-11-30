@@ -31,11 +31,15 @@ Barsam SJ, Patel JP, Roberts LN, Kavarthapu V, Patel RK, Green B et al. The impa
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_telithromycin v_telithromycin kabs_telithromycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 8.59 | L/h |
 | V d (L) | V | 104.0 | L |
 | K a (/h) | kabs | 1.32 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_telithromycin/Telithromycin_Barsam2017_reference/Telithromycin_Barsam2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

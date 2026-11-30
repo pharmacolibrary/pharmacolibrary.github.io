@@ -29,10 +29,14 @@ Chan PL, Weatherley B, McFadyen L. A population pharmacokinetic meta-analysis of
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fg_maraviroc auc_maraviroc"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | fasted bioavailability | FG | 24 |  |
 | exposure | AUC | 43 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_maraviroc/Maraviroc_Chan2008_reference/Maraviroc_Chan2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

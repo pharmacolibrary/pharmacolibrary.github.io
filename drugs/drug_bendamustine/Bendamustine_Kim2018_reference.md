@@ -33,6 +33,8 @@ Kim T, Choi HY, Lee HS, Jung SH, Ahn JS, Kim HJ et al. Clinical response and pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_bendamustine cl_bendamustine v2_bendamustine q_bendamustine v3_bendamustine q3_bendamustine kabs_bendamustine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | V1 | V1 | 20.7 | L | 19.2 | 0.480 (42.9% RSE) |
@@ -42,6 +44,8 @@ Kim T, Choi HY, Lee HS, Jung SH, Ahn JS, Kim HJ et al. Clinical response and pha
 | V3 | V3 | 0.442 | L | 9.8 |  |
 | Q3 | Q3 | 1.360 | L/h | 16.8 |  |
 | K a | kabs | 6.0 | h−1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bendamustine/Bendamustine_Kim2018_reference/Bendamustine_Kim2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

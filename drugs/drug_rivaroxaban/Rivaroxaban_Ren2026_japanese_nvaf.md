@@ -33,11 +33,15 @@ Ren J, Li Y, Zheng X, Wu Z, Shi J, Han X. Population pharmacokinetic and pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_rivaroxaban cl_f_rivaroxaban v_f_rivaroxaban"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (/h) | kabs | 0.617 | /h |
 | CL/F (L/h) | CL/F | 4.72 | L/h |
 | Central V/F (L) | V/F | 42.9 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rivaroxaban/Rivaroxaban_Ren2026_japanese_nvaf/Rivaroxaban_Ren2026_japanese_nvaf_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

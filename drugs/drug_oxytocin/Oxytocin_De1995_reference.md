@@ -31,6 +31,8 @@ De Groot AN, Vree TB, Hekster YA, Pesman GJ, Sweep FC, Van Dongen PJ et al. Bioa
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_oxytocin t1_2_oxytocin_2 cl_oxytocin v_oxytocin t1_2ka_oxytocin t1_2z_oxytocin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | distribution half-life | t1/2α | 0.049 | h |
@@ -39,6 +41,8 @@ De Groot AN, Vree TB, Hekster YA, Pesman GJ, Sweep FC, Van Dongen PJ et al. Bioa
 | volume of distribution | V | 33.2 | L |
 | absorption half-life | t1/2ka | 0.45 | h |
 | apparent elimination half-life | t1/2z | 0.69 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxytocin/Oxytocin_De1995_reference/Oxytocin_De1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

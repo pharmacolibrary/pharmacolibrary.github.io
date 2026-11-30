@@ -33,12 +33,16 @@ Roch A, Woloch C, Blayac D, Solas C, Quaranta S, Mardelle V et al. Effect of flu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pancuronium v1_pancuronium v2_pancuronium q_pancuronium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Shock group CL | CL | 0.21 | L/hour |
 | Shock group V1 | V1 | 0.96 | L |
 | Shock group V2 | V2 | 2.8 | L |
 | Shock group Q | Q | 8.16 | L/hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pancuronium/Pancuronium_Roch2011_reference/Pancuronium_Roch2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

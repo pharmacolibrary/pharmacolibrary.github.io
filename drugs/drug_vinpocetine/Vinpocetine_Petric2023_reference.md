@@ -32,6 +32,8 @@ Petric Z, Paixão P, Filipe A, Guimarães Morais J. Clinical Pharmacology of Vin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_apovincaminic_acid_ava d1_apovincaminic_acid_ava clm_f_apovincaminic_acid_ava v1_apovincaminic_acid_ava q_apovincaminic_acid_ava v2_apovincaminic_acid_ava v1_f_apovincaminic_acid_ava q_f_apovincaminic_acid_ava equation_variable_apovincaminic_acid_ava allometric_exponent_apovincaminic_acid_ava"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tlag_pop h | tlag | 0.17 | h |
@@ -44,6 +46,8 @@ Petric Z, Paixão P, Filipe A, Guimarães Morais J. Clinical Pharmacology of Vin
 | ω_Q/F | Q/F | 0.47 | omega |
 | corr_V1/F_Cl/F | equation variable | 0.72 |  |
 | b | allometric_exponent | 0.14 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vinpocetine/Vinpocetine_Petric2023_reference/Vinpocetine_Petric2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

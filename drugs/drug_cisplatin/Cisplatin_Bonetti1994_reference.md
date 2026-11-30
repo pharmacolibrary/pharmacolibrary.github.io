@@ -31,11 +31,15 @@ Bonetti A, Franceschi T, Apostoli P, Cetto GL, Recaldin E, Molino A et al. Cispl
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_total_platinum t1_2_total_platinum t1_2_total_platinum_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | creatinine clearance (from | CLR | 44.4 | ml/min |
 | t1/2 alpha | t1/2α | 0.35 | h |
 | t1/2 beta | t1/2β | 63.08 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cisplatin/Cisplatin_Bonetti1994_reference/Cisplatin_Bonetti1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

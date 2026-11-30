@@ -27,6 +27,8 @@ Paar WD, Brockmeier D, Hirzebruch M, Schmidt EK, von Unruh GE, Dengler HJ. Pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_prenylamine cl_prenylamine frel_prenylamine fab_prenylamine auc_prenylamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Terminal elimination half-life | t1/2z | 14.1 | h |
@@ -34,6 +36,8 @@ Paar WD, Brockmeier D, Hirzebruch M, Schmidt EK, von Unruh GE, Dengler HJ. Pharm
 | relative bioavailability of prenylamine (Segontin 100) | Frel | 82.2 | % |
 | absolute bioavailability | Fab | 15 | % |
 | AUC of the (+)-enantiomer | AUC | 20 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_prenylamine/Prenylamine_Paar1990_reference/Prenylamine_Paar1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

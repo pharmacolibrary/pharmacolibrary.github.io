@@ -31,6 +31,8 @@ Hardmeier M, Zimmermann R, Rüegg S, Pflüger M, Deuster S, Suter K et al. Intra
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_midazolam tmax_midazolam fab_midazolam t1_2ka_midazolam cmax_midazolam cl_midazolam v_midazolam kabs_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 (h) | t1/2z | 3.0 | h |
@@ -42,6 +44,8 @@ Hardmeier M, Zimmermann R, Rüegg S, Pflüger M, Deuster S, Suter K et al. Intra
 | V~s (L. min -1 9 kg -1) | V | 0.068 | L. min -1 9 kg -1 |
 | ka (h-1) | kabs | 0.52 | h-1 |
 | median onset time | tlag | 1.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Hardmeier2012_midazolam_3_mg_i_n/Midazolam_Hardmeier2012_midazolam_3_mg_i_n_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

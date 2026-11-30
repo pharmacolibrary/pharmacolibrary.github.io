@@ -31,10 +31,14 @@ Krieger K, Pyka T, Mingels C, Sari H, Gjedde A, Rominger A et al. Kinetics of th
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_amino_acids v_amino_acids"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 1TCM-K1 (ml g−1 min−1) | CL | 0.083 | ml g−1 min−1 |
 | VD (ml g−1) | V | 0.092 | ml g−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amino_acids/AminoAcids_Krieger2025_reference/AminoAcids_Krieger2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

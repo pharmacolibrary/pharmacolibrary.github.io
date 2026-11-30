@@ -31,12 +31,16 @@ Le Bricon T, Coudray-Lucas C, Lioret N, Lim SK, Plassart F, Schlegel L et al. Or
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_ornithine t1_2z_ornithine cl_ornithine v_ornithine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption constant | kabs | 0.028 | min-1 |
 | elimination half-life | t1/2z | 89 | min |
 | lowest creatinine clearance was | CL | 26.0 | mL/min |
 | volume of distribution was | V | 33.2 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ornithine_oxoglurate/OrnithineOxoglurate_Le1997_reference/OrnithineOxoglurate_Le1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Preechagoon Y, Charles B, Piotrovskij V, Donovan T, Van Peer A. Population pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_cisapride v_f_cisapride kabs_cisapride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 0.538 | L/h |
 | V /F | V/F | 21.9 | l |
 | Ka (absorption rate constant) | kabs | 2.58 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cisapride/Cisapride_Preechagoon1999_reference/Cisapride_Preechagoon1999_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

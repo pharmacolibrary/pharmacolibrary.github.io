@@ -29,6 +29,8 @@ Meredith PA, Elliott HL, Kelman AW, Vincent J, Reid JL. Pharmacokinetic and phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_doxazosin fab_doxazosin cl_doxazosin v_doxazosin kabs_doxazosin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean elimination half-life | t1/2z | 5395 | min |
@@ -36,6 +38,8 @@ Meredith PA, Elliott HL, Kelman AW, Vincent J, Reid JL. Pharmacokinetic and phar
 | clearance | CL | 140 | ml/min |
 | Doxazosin (0.3 mgkg-') | V | 45.1 | l kg-1 |
 | ka | kabs | 0.077 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxazosin/Doxazosin_Meredith1988_reference/Doxazosin_Meredith1988_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

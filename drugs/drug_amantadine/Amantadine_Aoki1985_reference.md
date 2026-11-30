@@ -29,6 +29,8 @@ Aoki FY, Sitar DS. Amantadine kinetics in healthy elderly men: implications for 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_amantadine fe_amantadine cl_ratio_amantadine cl_amantadine v_amantadine kabs_amantadine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 | t1/2z | 28.9 | hr |
@@ -37,6 +39,8 @@ Aoki FY, Sitar DS. Amantadine kinetics in healthy elderly men: implications for 
 | CL (L/h/70 kg) | CL | 22.6 | L/h/70 kg |
 | V (L/70 kg) | V | 38.9 | L/70 kg |
 | KA (h−1) | kabs | 3.3 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amantadine/Amantadine_Aoki1985_reference/Amantadine_Aoki1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

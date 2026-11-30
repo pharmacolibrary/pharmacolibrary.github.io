@@ -31,12 +31,16 @@ Panoilia E, Schindler E, Samantas E, Aravantinos G, Kalofonos HP, Christodoulou 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_capecitabine v1_capecitabine v2_capecitabine q_capecitabine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Bevacizumab CL | CL | 0.17 | L/day |
 | V 1 | V1 | 3.14 | L |
 | V 2 | V2 | 2.63 | L |
 | Q | Q | 0.36 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_capecitabine/Capecitabine_Panoilia2015_reference/Capecitabine_Panoilia2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

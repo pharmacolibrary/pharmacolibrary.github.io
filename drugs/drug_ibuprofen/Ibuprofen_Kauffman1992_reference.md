@@ -31,6 +31,8 @@ Kauffman RE, Nelson MV. Effect of age on ibuprofen pharmacokinetics and antipyre
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_ibuprofen tmax_ibuprofen t1_2ka_ibuprofen t1_2z_ibuprofen auc_ibuprofen kel_ibuprofen v_ibuprofen kabs_ibuprofen tlag_ibuprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (mg/L) | Cmax | 35.8 | mg/L |
@@ -42,6 +44,8 @@ Kauffman RE, Nelson MV. Effect of age on ibuprofen pharmacokinetics and antipyre
 | Vd | V | 62.1 | ml/kg |
 | absorption rate constant | kabs | 0.6562 | hour−1 |
 | T lag | tlag | 0.1 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibuprofen/Ibuprofen_Kauffman1992_reference/Ibuprofen_Kauffman1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

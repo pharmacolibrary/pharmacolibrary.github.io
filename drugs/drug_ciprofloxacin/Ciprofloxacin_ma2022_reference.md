@@ -33,6 +33,8 @@
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_desethylene_ciprofloxacin kel_desethylene_ciprofloxacin kel_desethylene_ciprofloxacin_2 km_desethylene_ciprofloxacin kfm_desethylene_ciprofloxacin cl_desethylene_ciprofloxacin kabs_desethylene_ciprofloxacin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Vd_pop (L) | V | 565.62 | L | 25.7 |
@@ -42,6 +44,8 @@
 | Kpm_pop (h−1) | kfm | 0.017 | h−1 | 30.1 |
 | β_Kpm_CLCR | CL | 0.81 |  | 19.2 |
 | Ka (h−1) | kabs | 1.0 | h−1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_ma2022_reference/Ciprofloxacin_ma2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

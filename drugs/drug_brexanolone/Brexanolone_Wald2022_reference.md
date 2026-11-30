@@ -32,6 +32,8 @@ Wald J, Henningsson A, Hanze E, Hoffmann E, Li H, Colquhoun H et al. Allopregnan
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_allopregnanolone tmax_allopregnanolone cavg_allopregnanolone css_allopregnanolone auct_allopregnanolone auc_allopregnanolone t1_2z_allopregnanolone kel_allopregnanolone cl_allopregnanolone v_allopregnanolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax, ng/mL | Cmax | 89.7 | ng/mL |
@@ -44,6 +46,8 @@ Wald J, Henningsson A, Hanze E, Hoffmann E, Li H, Colquhoun H et al. Allopregnan
 | λZ, 1/h | kel | 0.06 | 1/h |
 | CL, L/h | CL | 87.5 | L/h |
 | VZ, L | V | 1431.2 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brexanolone/Brexanolone_Wald2022_reference/Brexanolone_Wald2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Ji X-w, Mak WY, Xue F, Yang W-y, Kuan IH-S, Xiang X-q et al. Population pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_eravacycline v1_eravacycline q_eravacycline v2_eravacycline v3_eravacycline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 16.3 | L/h |
@@ -40,6 +42,8 @@ Ji X-w, Mak WY, Xue F, Yang W-y, Kuan IH-S, Xiang X-q et al. Population pharmaco
 | Q1 (L/h) | Q | 33.9 | L/h |
 | VP1 (L) | V2 | 39 | L |
 | VP2 (L) | V3 | 122 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eravacycline/Eravacycline_Ji2025_reference/Eravacycline_Ji2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

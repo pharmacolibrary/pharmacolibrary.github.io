@@ -31,6 +31,8 @@ Kos MK, Miksić M, Jovanović M, Roškar R, Grosek Š, Grabnar I. Maturation of 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_midazolam v2_midazolam q_midazolam cl_midazolam kabs_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ V1 (L/70 kg) | V1 | 5.71 | L/70 kg |
@@ -39,6 +41,8 @@ Kos MK, Miksić M, Jovanović M, Roškar R, Grosek Š, Grabnar I. Maturation of 
 | θ CL | θ CL | 8.52 | L/h/70 kg |
 | ka (h-1) | kabs | 0.52 | h-1 |
 | median onset time | tlag | 1.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Kos2020_reference/Midazolam_Kos2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

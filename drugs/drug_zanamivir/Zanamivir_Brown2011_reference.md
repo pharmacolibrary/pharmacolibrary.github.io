@@ -31,11 +31,15 @@ Brown AN, Bulitta JB, McSharry JJ, Weng Q, Adams JR, Kulawy R et al. Effect of h
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_zanamivir cl_zanamivir v_zanamivir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | half-life | t1/2z | 2.5 | h |
 | CL 2 mg/kg | CL | 14.1 | mL/h |
 | Vd 2 mg/kg | V | 5089.0 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zanamivir/Zanamivir_Brown2011_reference/Zanamivir_Brown2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

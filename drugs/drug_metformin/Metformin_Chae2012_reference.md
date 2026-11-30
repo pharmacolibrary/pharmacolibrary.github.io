@@ -33,12 +33,16 @@ Chae JW, Baek IH, Lee BY, Cho SK, Kwon KI. Population PK/PD analysis of metformi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_metformin v_metformin kabs_metformin equation_variable_metformin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (l h⁻¹) | CL | 52.6 | l h⁻¹ | 4.18 | 29.7 (None% RSE) |
 | V (l) | V | 113 | l | 56.6 | 22.1 (None% RSE) |
 | Ka (h⁻¹) | kabs | 0.41 | h⁻¹ | 2.43 |  |
 | r | equation variable | 0.55 |  | 9.05 | 4.05 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Chae2012_reference/Metformin_Chae2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,11 +32,15 @@ Hess MM, Boucher BA, Laizure SC, Stevens RC, Sanders PL, Janning SW et al. Trime
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_sulfamethoxazole t1_2z_sulfamethoxazole cl_sulfamethoxazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume | V | 2.1 | L/kg |
 | half-life | t1/2z | 9.7 | hours |
 | clearance | CL | 2.6 | ml/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulfamethoxazole/Sulfamethoxazole_Hess1993_reference/Sulfamethoxazole_Hess1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

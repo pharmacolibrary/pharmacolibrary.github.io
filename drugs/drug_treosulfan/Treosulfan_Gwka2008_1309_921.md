@@ -31,6 +31,8 @@ Główka FK, Karaźniewicz-Łada M, Grund G, Wróbel T, Wachowiak J. Pharmacokin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_treosulfan cmax_treosulfan t1_2z_treosulfan vss_treosulfan cl_treosulfan fe_treosulfan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC 0-N (mg/l h) | AUC | 1309 | mg/l h |
@@ -39,6 +41,8 @@ Główka FK, Karaźniewicz-Łada M, Grund G, Wróbel T, Wachowiak J. Pharmacokin
 | V ss (l) | Vss | 25.8 | l |
 | Cl tot (ml/min) | CL | 232 | ml/min |
 | Dose eliminated with urine (%) | fe | 33.3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_treosulfan/Treosulfan_Gwka2008_1309_921/Treosulfan_Gwka2008_1309_921_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

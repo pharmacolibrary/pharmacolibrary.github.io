@@ -33,12 +33,16 @@ Heida A, Jager NGL, Aarnoutse RE, de Winter BCM, de Jong H, Keizer RJ et al. Mod
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_f_mycophenolic_acid v2_f_mycophenolic_acid q_f_mycophenolic_acid cl_f_1_body_weight_70_0_75_albumin_34_2_1_mycophenolic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc/F | V1/F | 24.9 | L |
 | Vp/F | V2/F | 1590 | L |
 | Q/F | Q/F | 36.2 | L h−1 |
 | Cl/F = θ1 * (body weight/70)0.75 *(Albumin/34) θ2 θ1 | Cl/F = θ1 * (body weight/70)0.75 *(Albumin/34) θ2 θ1 | 16.0 | L h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mycophenolic_acid/MycophenolicAcid_Heida2024_reference/MycophenolicAcid_Heida2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

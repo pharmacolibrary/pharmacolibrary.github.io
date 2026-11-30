@@ -31,10 +31,14 @@ Struemper H, Sale M, Patel BR, Østergaard M, Österborg A, Wierda WG et al. Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ofatumumab vss_ofatumumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 7.5 | mL/h |
 | steady-state volume of distribution | Vss | 5.3 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ofatumumab/Ofatumumab_Struemper2014_reference/Ofatumumab_Struemper2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

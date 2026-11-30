@@ -33,6 +33,8 @@ SherwinK BSy Department of Pharmaceutics College of Pharmacy University of Flori
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_para_aminosalicylic_acid v_f_para_aminosalicylic_acid ktr_para_aminosalicylic_acid n_transit_para_aminosalicylic_acid gender_on_cl_f_para_aminosalicylic_acid"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F, liters/h | CL/F | 8.14 | liters/h | 11.3 |
@@ -40,6 +42,8 @@ SherwinK BSy Department of Pharmaceutics College of Pharmacy University of Flori
 | K tr , h Ϫ1 | ktr | 0.617 | h Ϫ1 | 10.2 |
 | No. of transit compartments | n_transit | 3 |  |  |
 | gender_on_cl_f | gender_on_cl_f | 0.315 |  | 40.3 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_4_aminosalicylic_acid/D_4AminosalicylicAcid_Sy2015_reference/D_4AminosalicylicAcid_Sy2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

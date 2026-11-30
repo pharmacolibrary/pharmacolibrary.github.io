@@ -35,6 +35,8 @@ Ngara B, Flori L, van Wijk RC, Ernest JP, Tyagi S, Soni H et al. Translational M
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_pretomanid km_pretomanid v1_f_pretomanid vmax_pretomanid v2_f_pretomanid q_f_pretomanid kd_pretomanid t1_2z_pretomanid kabs_pretomanid mtt_pretomanid n_transit_pretomanid"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F, Lh−1 | CL/F | 404 | L/h | 9 |
@@ -48,6 +50,8 @@ Ngara B, Flori L, van Wijk RC, Ernest JP, Tyagi S, Soni H et al. Translational M
 | Ka, h−1 | kabs | 1.69 | h−1 |  |
 | MTT | MTT | 0.34 |  |  |
 | ntr | n_transit | 1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pretomanid/Pretomanid_Ngara2025_estimates_rse/Pretomanid_Ngara2025_estimates_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

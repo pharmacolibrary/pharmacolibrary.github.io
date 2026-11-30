@@ -32,6 +32,8 @@ Serrano-Rodríguez JM, Miraz R, Saitua A, Díez de Castro E, Ledesma-Escobar C, 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_cannabigerol auc_cannabigerol cmax_cannabigerol tmax_cannabigerol t1_2z_cannabigerol auc_ratio_cannabigerol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC24 (μmol/L·h) | AUCt | 62419.46 | μmol/L·h |
@@ -40,6 +42,8 @@ Serrano-Rodríguez JM, Miraz R, Saitua A, Díez de Castro E, Ledesma-Escobar C, 
 | Tmax (h) | tmax | 2.28 | h |
 | t1/2 (h) | t1/2z | 21.01 | h |
 | AUCm/AUCp | AUC ratio | 54.25 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_iv_formulation_of_cbg_at_1/Cannabigerol_SerranoRodrguez2025_iv_formulation_of_cbg_at_1_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

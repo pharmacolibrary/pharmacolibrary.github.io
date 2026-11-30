@@ -31,6 +31,8 @@ Fernandez-Teruel C, Cullberg M, Eberlein C, Barry ST, Zhou D. Population Pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_capivasertib cl_f_capivasertib v2_f_capivasertib v3_f_capivasertib q3_f_capivasertib tlag_capivasertib frel_capivasertib t1_2z_capivasertib q_f_capivasertib v_f_capivasertib equation_variable_capivasertib"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Ka (1/h) | kabs | 0.408 | 1/h | 1.46 |  |
@@ -44,6 +46,8 @@ Fernandez-Teruel C, Cullberg M, Eberlein C, Barry ST, Zhou D. Population Pharmac
 | Q4/F (L/h) | Q/F | 19.9 | L/h | 1.31 |  |
 | V4/F (L) | V/F | 95.7 | L | 1.32 |  |
 | D2 (h) | equation variable | 45.1 | h | 0.331 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_capivasertib/Capivasertib_FernandezTeruel2024_reference/Capivasertib_FernandezTeruel2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Narang PK, Adir J, Josselson J, Yacobi A, Sadler J. Pharmacokinetics of bretyliu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_bretylium t1_2_bretylium kel_bretylium t1_2_bretylium_2 k12_bretylium k21_bretylium kabs_bretylium v1_bretylium v2_bretylium vss_bretylium clr_bretylium q_bretylium fe_bretylium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | α (hr⁻¹) | λ1 | 1.81 | hr⁻¹ |
@@ -48,6 +50,8 @@ Narang PK, Adir J, Josselson J, Yacobi A, Sadler J. Pharmacokinetics of bretyliu
 | RC (liters/hr-kg) | CLR | 0.608 | L/h/kg |
 | TBC (liters/hr-kg) | Q | 10.724 | L/h/kg |
 | Percent dose in urine after 24 hr | fe | 71.9 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bretylium_tosilate/BretyliumTosilate_Narang1980_mean/BretyliumTosilate_Narang1980_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

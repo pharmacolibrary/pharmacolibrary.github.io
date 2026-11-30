@@ -30,6 +30,8 @@ Brazzell RK, Khoo KC, Szuna AJ, Sandor D, Aogaichi K, Wills RJ. Pharmacokinetics
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_cibenzoline kel_cibenzoline equation_variable_cibenzoline v_cibenzoline kexcr_cibenzoline ae_cibenzoline clr_cibenzoline t1_2z_cibenzoline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | α (hr-1) | λ1 | 0.406 | hr-1 |
@@ -40,6 +42,8 @@ Brazzell RK, Khoo KC, Szuna AJ, Sandor D, Aogaichi K, Wills RJ. Pharmacokinetics
 | Xu (0–48) (mg) | Ae | 50.4 | mg |
 | Clr (ng/mL) | CLR | 265 | ng/mL |
 | t1/2 (hr) | t1/2z | 9.4 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cibenzoline/Cibenzoline_Brazzell1985_reference/Cibenzoline_Brazzell1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

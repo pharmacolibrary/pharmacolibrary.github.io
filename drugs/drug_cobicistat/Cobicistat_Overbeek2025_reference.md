@@ -30,6 +30,8 @@ Overbeek JK, van Erp NP, Burger DM, den Broeder AA, Koolen SLW, Huitema ADR et a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_cobicistat clint_cobicistat fab_cobicistat cl_cobicistat kabs_cobicistat"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc (L) | V | 8.7 | L |
@@ -37,6 +39,8 @@ Overbeek JK, van Erp NP, Burger DM, den Broeder AA, Koolen SLW, Huitema ADR et a
 | F1cobicistat | Fab | 6 |  |
 | darunavir clearance (9) | CL | 10.9 | L/h |
 | absorption rate constant | kabs | 0.306 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cobicistat/Cobicistat_Overbeek2025_reference/Cobicistat_Overbeek2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

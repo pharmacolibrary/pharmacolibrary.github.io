@@ -31,11 +31,15 @@ Yang F, Paccaly AJ, Rippley RK, Davis JD, DiCioccio AT. Population pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="allometric_exponent_cemiplimab equation_variable_cemiplimab v_cemiplimab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | WGT_ON_CLQ | allometric_exponent | 0.477 |  | 12.1 |
 | IGG_ON_CLQ | equation variable | 0.184 |  | 15.1 |
 | volume of distribution (Vss) | V | 5.89 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cemiplimab/Cemiplimab_Yang2021_reference/Cemiplimab_Yang2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,11 +33,15 @@ Duong NH, Do TN, Nguyen TT, Phan KQ, Nguyen LT. Cellular Heterogeneity in Drug U
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_cobimetinib kabs_cobimetinib cl_cobimetinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V/F | V/F | 806 | L |
 | ka | kabs | 2.0 | h⁻1 |
 | systemic clearance | CL | 35.5 | mL/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cobimetinib/Cobimetinib_Duong2026_model_h_h/Cobimetinib_Duong2026_model_h_h_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

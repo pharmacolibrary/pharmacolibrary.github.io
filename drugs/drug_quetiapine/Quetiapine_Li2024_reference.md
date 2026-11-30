@@ -31,6 +31,8 @@ Li X, Sale M, Nieforth K, Bigos KL, Craig J, Wang F et al. pyDarwin: A Machine L
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v2_quetiapine cl_quetiapine kabs_quetiapine q_quetiapine equation_variable_quetiapine theta_q61_wt_power_quetiapine theta_cl_sex_power_quetiapine theta_kabs_sex_power_quetiapine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | THETA(1) V2 UNITS = L | V2 | 386 | L | 0.106 | 2.08 (0.16% RSE) |
@@ -41,6 +43,8 @@ Li X, Sale M, Nieforth K, Bigos KL, Craig J, Wang F et al. pyDarwin: A Machine L
 | theta_q61_wt_power | theta_q61_wt_power | 2.4 |  | 0.175 |  |
 | theta_cl_sex_power | theta_cl_sex_power | -0.0803 |  | 0.252 |  |
 | theta_kabs_sex_power | theta_kabs_sex_power | 0.0686 |  | 0.303 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quetiapine/Quetiapine_Li2024_reference/Quetiapine_Li2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

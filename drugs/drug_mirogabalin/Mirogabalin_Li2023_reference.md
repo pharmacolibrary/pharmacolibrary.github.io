@@ -31,10 +31,14 @@ Li Y, Toyama K, Nakatsu T, Ishizuka H, Wu H, Cao G et al. Safety, Tolerability a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_mirogabalin v_f_mirogabalin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 17.6 | L/h |
 | Vz/F (L) | V/F | 73.4 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mirogabalin/Mirogabalin_Li2023_reference/Mirogabalin_Li2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

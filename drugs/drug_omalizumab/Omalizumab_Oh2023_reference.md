@@ -30,6 +30,8 @@ Oh E, Wada R, Le K, Zheng Y, Jin J, Poon V et al. PK/PD modeling to characterize
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="body_weight_kg_on_slope_omalizumab cl_f_omalizumab cl_omalizumab v_f_omalizumab kabs_omalizumab tlag_omalizumab kd_omalizumab 1_omalizumab body_weight_on_cl_x_cl_e_cl_c_omalizumab bodyweight_on_v_x_v_e_v_c_omalizumab bodyweight_on_r_e_omalizumab theta_q324_ethnicity_omalizumab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | body_weight_kg_on_slope | body_weight_kg_on_slope | 0.0143 |  | 23 |  |
@@ -44,6 +46,8 @@ Oh E, Wada R, Le K, Zheng Y, Jin J, Poon V et al. PK/PD modeling to characterize
 | bodyweight_on_v_x_v_e_v_c | bodyweight_on_v_x_v_e_v_c | 0.76 |  | 9 |  |
 | bodyweight_on_r_e | bodyweight_on_r_e | 0.51 |  | 23 |  |
 | theta_q324_ethnicity | theta_q324_ethnicity | 0.568 |  | 47 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omalizumab/Omalizumab_Oh2023_reference/Omalizumab_Oh2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

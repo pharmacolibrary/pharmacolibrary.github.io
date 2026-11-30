@@ -31,6 +31,8 @@ Dvořáčková E, Michaličková D, Petrus J, Klapková E, Dutková A, Kotowski 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_ganciclovir cl_ganciclovir v2_ganciclovir kabs_ganciclovir q_ganciclovir tlag_ganciclovir frel_ganciclovir egfr_ganciclovir"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | V1, L | V1 | 43.1 | L | 19 | 0.431 (48% RSE) |
@@ -41,6 +43,8 @@ Dvořáčková E, Michaličková D, Petrus J, Klapková E, Dutková A, Kotowski 
 | Tlag, h | tlag | 0.563 | h | 34 |  |
 | θF | Frel | 0.304 |  | 48 |  |
 | θeGFR | θeGFR | 4.96 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ganciclovir/Ganciclovir_Dvokov2026_reference/Ganciclovir_Dvokov2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

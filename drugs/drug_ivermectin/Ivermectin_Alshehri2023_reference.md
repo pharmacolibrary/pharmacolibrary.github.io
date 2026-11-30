@@ -33,6 +33,8 @@ Alshehri A, Chhonker YS, Bala V, Edi C, Bjerum CM, Koudou BG et al. Population p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ivermectin q_f_ivermectin v1_f_ivermectin v2_f_ivermectin tlag_ivermectin kabs_ivermectin sex_male_on_vp_f_ivermectin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 7.02 | L/h | 6.7 |
@@ -42,6 +44,8 @@ Alshehri A, Chhonker YS, Bala V, Edi C, Bjerum CM, Koudou BG et al. Population p
 | Tlag (h) | tlag | 0.75 | h | 9.5 |
 | Ka (1/h) | kabs | 0.71 | 1/h | 13.6 |
 | sex_male_on_vp_f | sex_male_on_vp_f | -0.74 |  | 12.4 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ivermectin/Ivermectin_Alshehri2023_reference/Ivermectin_Alshehri2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

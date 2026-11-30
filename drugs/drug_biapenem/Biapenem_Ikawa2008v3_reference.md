@@ -29,12 +29,16 @@ Ikawa K, Morikawa N, Ikeda K, Miki M, Nishimura S, Kobayashi M. Population pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_biapenem v_biapenem q_biapenem kabs_biapenem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 0.0458 | L/h |
 | V(c) (L) | V | 0.162 | L |
 | Q (L/h) | Q | 2.05 | L/h |
 | Ka (final) | kabs | 0.5 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_biapenem/Biapenem_Ikawa2008v3_reference/Biapenem_Ikawa2008v3_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

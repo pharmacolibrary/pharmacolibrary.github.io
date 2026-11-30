@@ -31,6 +31,8 @@ Saeheng T, Na-Bangchang K. Prediction of improved antimalarial chemotherapy of a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ktr_mefloquine v_mefloquine kel_mefloquine frel_mefloquine equation_variable_mefloquine kabs_mefloquine tlag_mefloquine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Tk_pop | ktr | 9.83 | 1/h | 18.8 |
@@ -40,6 +42,8 @@ Saeheng T, Na-Bangchang K. Prediction of improved antimalarial chemotherapy of a
 | A | equation variable | 161 |  | 45.4 |
 | absorption rate constant | kabs | 0.28 | h⁻¹ |  |
 | T lag,1 | tlag | 0.147 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mefloquine/Mefloquine_Saeheng2023_reference/Mefloquine_Saeheng2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,12 +29,16 @@ Helfer VE, Medina-Aymerich L, Muller WJ, Meyer M, Al-Uzri A, McCulloh R et al. P
 <figure class="pk-models-diagram"><img src="drugs/drug_pentobarbital/Pentobarbital_Helfer2026_estimate/Pentobarbital_Helfer2026_estimate.svg" alt="Pentobarbital_Helfer2026_estimate diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_pentobarbital v1_pentobarbital q_pentobarbital v2_pentobarbital"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L/h/70 kg) | CL | 5.21 | L/h/70 kg | 13.2 |
 | V1 (L/70 kg) | V1 | 37.4 | L/70 kg | 19.3 |
 | Q (L/h/70 kg) | Q | 18.1 | L/h/70 kg | 20.2 |
 | V2 (L/70 kg) | V2 | 63.9 | L/70 kg | 14.2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pentobarbital/Pentobarbital_Helfer2026_estimate/Pentobarbital_Helfer2026_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

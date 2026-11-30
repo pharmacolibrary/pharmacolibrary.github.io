@@ -28,10 +28,14 @@ Dai C, Lin M, Xu N, Fu Y, Li X, Shi Y et al. The impact of CYP3A4 rs2242480 on o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_lurasidone auc_lurasidone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 330 | L/h |
 | AUC | AUC | 167 | mg·h·L-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lurasidone/Lurasidone_Dai2026_reference/Lurasidone_Dai2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,10 +30,14 @@ Ji Y, Wang C, Combes FP, Ho YY, Fasching PA, Untch M et al. Quantitative Pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_ribociclib cl_f_ribociclib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Intercept | equation variable | 0.160 |  | 1.25 |
 | CL/F | CL/F | 38.4 | L/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ribociclib/Ribociclib_Ji2026_reference/Ribociclib_Ji2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

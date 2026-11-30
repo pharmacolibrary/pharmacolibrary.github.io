@@ -31,10 +31,14 @@ de Oliveira Baraldi C, Lanchote VL, de Jesus Antunes N, de Jesus Ponte Carvalho 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_metformin v_metformin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | median Cl/f | CL/F | 105.0 | L/h |
 | volume of distribution | V | 551.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_de2011_reference/Metformin_de2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Shang J, Huang L, Huang J, Ren X, Liu Y, Feng Y. Population pharmacokinetic mode
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ipilimumab v1_ipilimumab v2_ipilimumab q_ipilimumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | estimated CL | CL | 0.249 | L/day |
 | VC | V1 | 3.48 | L |
 | peripheral (VP) compartments | V2 | 2.78 | L |
 | inter-compartmental clearance (Q) | Q | 0.703 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ipilimumab/Ipilimumab_Shang2022_reference/Ipilimumab_Shang2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,12 +33,16 @@ Lee SK, Gosselin NH, Taylor J, Roberts MS, McKeever K, Shi J. Population Pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_burosumab cl_f_burosumab covariate_effect_of_wt_on_cl_f_burosumab theta_v_f_wt_burosumab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | V/F (L) | V/F | 9.02 | L |  |
 | CL/F (L/day) | CL/F | 0.297 | L/day |  |
 | covariate_effect_of_wt_on_cl_f | covariate_effect_of_wt_on_cl_f | 0.912 |  | 6.39 |
 | theta_v_f_wt | theta_v_f_wt | 1.05 |  | 11.8 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_burosumab/Burosumab_Lee2022_reference/Burosumab_Lee2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

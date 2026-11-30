@@ -33,10 +33,14 @@ Hefnawy MM, Alanazi MM, Al-Hossaini AM, Alnasser AI, El-Azab AS, Jardan YAB et a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_acalabrutinib v_f_acalabrutinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl/F e (Binimetinib *) | CL/F | 0.21 | L/h |
 | V/F (derived from CL·t½/ln2) | V/F | 1.0271 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_acalabrutinib/Acalabrutinib_Hefnawy2022_reference/Acalabrutinib_Hefnawy2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

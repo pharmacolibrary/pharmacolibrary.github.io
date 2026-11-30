@@ -35,10 +35,14 @@ Yoo H, Kim Y, Jang IJ, Yu KS, Lee S. Pharmacokinetic/Pharmacodynamic Interaction
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_glimepiride v_f_glimepiride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLss/F (L/h) | CL/F | 45.6 | L/h |
 | V/F (derived from CL·t½/ln2) | V/F | 1868.3478 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glimepiride/Glimepiride_Yoo2020v2_reference/Glimepiride_Yoo2020v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -27,12 +27,16 @@ Xue FS, Liao X, Tong SY, Liu JH, Li L, Zou Q et al. Pharmacokinetics of vecuroni
 <figure class="pk-models-diagram"><img src="drugs/drug_vecuronium/Vecuronium_Xue1997_reference/Vecuronium_Xue1997_reference.svg" alt="Vecuronium_Xue1997_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v_vecuronium vss_vecuronium t1_2z_vecuronium cl_vecuronium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean volume of the central compartment | V | 42.3 | ml kg-1 |
 | volume of distribution at steady state | Vss | 168.4 | ml kg-1 |
 | elimination half-life | t1/2z | 50.3 | min |
 | CL | CL | 3.02 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vecuronium/Vecuronium_Xue1997_reference/Vecuronium_Xue1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

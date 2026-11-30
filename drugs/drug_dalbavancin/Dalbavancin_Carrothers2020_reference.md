@@ -31,11 +31,15 @@ Carrothers TJ, Chittenden JT, Critchley I. Dalbavancin Population Pharmacokineti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_dalbavancin k12_dalbavancin k14_dalbavancin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θ1 | equation variable | 0.0531 |  | 1.1 |
 | θ12 | k12 | 0.486 | 1/h | 12.1 |
 | θ14 | k14 | 0.365 | 1/h | 29.6 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dalbavancin/Dalbavancin_Carrothers2020_reference/Dalbavancin_Carrothers2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

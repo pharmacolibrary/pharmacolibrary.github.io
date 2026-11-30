@@ -30,6 +30,8 @@ Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nicotine v1_nicotine q_nicotine v2_nicotine q3_nicotine v3_nicotine d1_nicotine kabs_nicotine frel_nicotine ktr_nicotine tlag_nicotine equation_variable_nicotine fab_nicotine kel_nicotine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 67.4 | L/h | 27.0 (None% RSE) |
@@ -46,6 +48,8 @@ Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine P
 | pow | equation variable | 12.3 |  |  |
 | F (%) | Fab | 75.8 |  |  |
 | Krel (h−1) | kel | 0.146 | h−1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nicotine/Nicotine_Olsson2021_estimate/Nicotine_Olsson2021_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

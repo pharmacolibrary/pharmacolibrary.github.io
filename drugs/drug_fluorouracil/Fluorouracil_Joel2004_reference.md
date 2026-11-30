@@ -33,11 +33,15 @@ Joel SP, Papamichael D, Richards F, Davis T, Aslanis V, Chatelut E et al. Lack o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fluorouracil v_fluorouracil kabs_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total plasma clearance immediately after bolus 5FU, on the basis of AUC 0-1, when 5FU was given alone | CL | 38.5 | L/h |
 | central volume of distribution | V | 12.7 | L |
 | absorption rate | kabs | 0.13 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Joel2004_reference/Fluorouracil_Joel2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

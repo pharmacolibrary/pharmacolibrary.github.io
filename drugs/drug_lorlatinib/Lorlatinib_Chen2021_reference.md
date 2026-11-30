@@ -31,6 +31,8 @@ Chen J, Houk B, Pithavala YK, Ruiz-Garcia A. Population pharmacokinetic model wi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_lorlatinib v2_lorlatinib kabs_lorlatinib v3_lorlatinib d1_lorlatinib cl_f_lorlatinib cl_lorlatinib theta_q900_category_lorlatinib ind_lorlatinib f_lorlatinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ CLI (L/h) | Q | 9.035 | L/h |
@@ -43,6 +45,8 @@ Chen J, Houk B, Pithavala YK, Ruiz-Garcia A. Population pharmacokinetic model wi
 | theta_q900_category | theta_q900_category | 0.115 |  |
 | θ IND | θ IND | 0.02 |  |
 | θ F | θ F | 0.759 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lorlatinib/Lorlatinib_Chen2021_reference/Lorlatinib_Chen2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

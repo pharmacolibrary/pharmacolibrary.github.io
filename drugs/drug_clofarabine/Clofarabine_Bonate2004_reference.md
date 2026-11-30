@@ -29,6 +29,8 @@ Bonate PL, Craig A, Gaynon P, Gandhi V, Jeha S, Kadota R et al. Population pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnorm_clofarabine v_clofarabine equation_variable_clofarabine cl_clofarabine v1_clofarabine q_clofarabine v2_clofarabine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance-related terms | CLnorm | 0.75 | kg |
@@ -38,6 +40,8 @@ Bonate PL, Craig A, Gaynon P, Gandhi V, Jeha S, Kadota R et al. Population pharm
 | central volume | V1 | 115 | L |
 | intercompartmental clearance | Q | 20.5 | L/h |
 | peripheral volume | V2 | 94.5 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clofarabine/Clofarabine_Bonate2004_reference/Clofarabine_Bonate2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

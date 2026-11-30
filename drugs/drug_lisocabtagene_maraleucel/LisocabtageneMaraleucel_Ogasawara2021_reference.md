@@ -30,12 +30,16 @@ Ogasawara K, Dodds M, Mack T, Lymp J, Dell'Aringa J, Smith J. Population Cellula
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_lisocabtagene_maraleucel cmax_lisocabtagene_maraleucel t1_2_lisocabtagene_maraleucel t1_2_lisocabtagene_maraleucel_2"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Tlag, days | tlag | 3.27 | days | 10.8 | 66.5 (None% RSE) |
 | Cmax, copies/μg | Cmax | 23600 |  | 10.4 | 91.5 (None% RSE) |
 | HLα, days | t1/2α | 5.00 | days | 9.1 |  |
 | HLβ, days | t1/2β | 352 | days | 23.0 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lisocabtagene_maraleucel/LisocabtageneMaraleucel_Ogasawara2021_reference/LisocabtageneMaraleucel_Ogasawara2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

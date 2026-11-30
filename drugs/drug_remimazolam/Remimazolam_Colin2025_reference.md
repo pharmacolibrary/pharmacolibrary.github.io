@@ -29,6 +29,8 @@ Colin PJ, Bichajian LH, Curt VR, Koomen JV, Stöhr T, Struys MMRF et al. Pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_remimazolam v2_remimazolam v3_remimazolam cl_remimazolam q_remimazolam q2_remimazolam cl_cns7054 mtt_cns7054"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Volume of central compartment, l · 70 kg-1 | V1 | 12.2 | l · 70 kg-1 | 49.5 (None% RSE) |
@@ -39,6 +41,8 @@ Colin PJ, Bichajian LH, Curt VR, Koomen JV, Stöhr T, Struys MMRF et al. Pharmac
 | Slow distributional clearance, l · min-1 · 70 kg-1 | Q2 | 0.23 | l · min-1 · 70 kg-1 |  |
 | Elimination clearance, l · h-1 · 70 kg-1* | CL | 4.07 | L/h/70kg |  |
 | Mean transit time, min | MTT | 3.97 | min |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_remimazolam/Remimazolam_Colin2025_reference/Remimazolam_Colin2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

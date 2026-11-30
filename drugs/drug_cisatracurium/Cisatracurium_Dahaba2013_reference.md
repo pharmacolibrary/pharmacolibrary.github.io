@@ -28,12 +28,16 @@ Dahaba AA, Suljevic I, Oettl K, Xiao Z, Dong H, Xiong L et al. Influence of acut
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_cisatracurium ct_cisatracurium t1_2_cisatracurium t1_2_cisatracurium_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Central and steady state apparent volumes of distribution (V1, Vdss) and slope factor (γ) ... ANH | V | 90.8 | mL kg-1 |
 | effect-compartment concentration at 50% neuromuscular block was lower in the ANH | Ct | 136.4 | ng·mL-1 |
 | Elimination half-life (t1/2 β) and mean residence time (MRT) ... ANH | t1/2β | 37.2 | min |
 | distribution half-life (t1/2 α), effect-compartment equilibration rate-constant (keo), central and total clearances (Clc, Cl) ... ANH | t1/2α | 2.4 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cisatracurium/Cisatracurium_Dahaba2013_reference/Cisatracurium_Dahaba2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

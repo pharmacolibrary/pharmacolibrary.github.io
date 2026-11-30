@@ -29,6 +29,8 @@ Nonoshita K, Suzuki Y, Tanaka R, Kaneko T, Ohchi Y, Sato Y et al. Population pha
 <figure class="pk-models-diagram"><img src="drugs/drug_doripenem/Doripenem_Nonoshita2020_base_model/Doripenem_Nonoshita2020_base_model.svg" alt="Doripenem_Nonoshita2020_base_model diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="clb_doripenem cl_crrt_doripenem v1_doripenem v2_doripenem q_doripenem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLbody(non-CRRT) (L h−1) | CLb | 3.89 | L h−1 |
@@ -36,6 +38,8 @@ Nonoshita K, Suzuki Y, Tanaka R, Kaneko T, Ohchi Y, Sato Y et al. Population pha
 | V1 (L) | V1 | 6.76 | L |
 | V2 (L) | V2 | 8.54 | L |
 | Q ( L h−1) | Q | 4.62 | L h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doripenem/Doripenem_Nonoshita2020_base_model/Doripenem_Nonoshita2020_base_model_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

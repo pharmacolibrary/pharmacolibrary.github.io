@@ -31,12 +31,16 @@ Kurup S, de Mendizabal NV, Becker S, Bolella E, De Sousa D, Fätkenheuer G et al
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_angiotensin_ii v1_angiotensin_ii v2_angiotensin_ii q_angiotensin_ii"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLL (L/h) | CL | 0.000412 | L/h |
 | Vc (L) | V1 | 3.08 | L |
 | VP (L) | V2 | 4.36 | L |
 | Q2 (L/h) | Q | 0.0359 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_angiotensin_ii/AngiotensinIi_Kurup2024_reference/AngiotensinIi_Kurup2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

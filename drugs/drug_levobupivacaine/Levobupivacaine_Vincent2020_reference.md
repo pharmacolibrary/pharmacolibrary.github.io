@@ -33,6 +33,8 @@ Vincent M, Mathieu O, Nolain P, Menacé C, Khier S. Population Pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_levobupivacaine v_f_levobupivacaine kabs_levobupivacaine fab_levobupivacaine theta_cl_f_weight_levobupivacaine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Cl/F (L/min) | CL/F | 0.15 | L/min | 14 | 41 (None% RSE) |
@@ -40,6 +42,8 @@ Vincent M, Mathieu O, Nolain P, Menacé C, Khier S. Population Pharmacokinetics 
 | Ka (/min) | kabs | 0.18 | /min | 19 | 81 (None% RSE) |
 | F (Small volume) | Fab | 1 | Small volume |  |  |
 | theta_cl_f_weight | theta_cl_f_weight | 0.87 |  | 44 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levobupivacaine/Levobupivacaine_Vincent2020_reference/Levobupivacaine_Vincent2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

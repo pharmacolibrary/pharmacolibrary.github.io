@@ -32,6 +32,8 @@ not matched (stem Tsushima_2020)
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_paclitaxel v1_paclitaxel km_paclitaxel vmax_paclitaxel k21_paclitaxel q3_paclitaxel v3_paclitaxel bsaonv3_paclitaxel"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | tvCL (L/h) | CL | 29.7 | L/h | 0.0532 (None% RSE) |
@@ -42,6 +44,8 @@ not matched (stem Tsushima_2020)
 | Q3 (L/h) | Q3 | 33.5 | L/h |  |
 | tvV3 (L) | V3 | 61.2 | L | 0.0419 (None% RSE) |
 | θBSAonV3 | θBSAonV3 | 0.957 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paclitaxel/Paclitaxel_Tsushima2020_reference/Paclitaxel_Tsushima2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Hughes JH, Sweeney K, Ahadieh S, Ouellet D. Predictions of Systemic, Intracellul
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_azithromycin cl_f_azithromycin normalization_for_body_weight_azithromycin v1_f_azithromycin q_f_azithromycin q2_f_azithromycin v3_f_azithromycin kon_azithromycin koff_azithromycin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | k a, hour−1 | kabs | 0.259 | hour−1 |  |
@@ -42,6 +44,8 @@ Hughes JH, Sweeney K, Ahadieh S, Ouellet D. Predictions of Systemic, Intracellul
 | VP2/F, L | V3/F | 2610 | L |  |
 | k on, hour−1 | kon | 0.56 | hour−1 |  |
 | k off, hour−1 | koff | 0.05 | hour−1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azithromycin/Azithromycin_Hughes2020_hybrid_model_5_14/Azithromycin_Hughes2020_hybrid_model_5_14_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Cressey TR, Urien S, Hirt D, Halue G, Techapornroong M, Bowonwatanuwong C et al.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_indinavir v_indinavir kabs_indinavir tlag_indinavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | indinavir apparent oral clearance | CL/F | 21.3 | L/h/70 kg |
 | indinavir volume of distribution | V | 90.7 | L/70 kg |
 | absorption rate constant | kabs | 0.871 | h -1 |
 | absorption lag-time | tlag | 0.485 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_indinavir/Indinavir_Cressey2011_reference/Indinavir_Cressey2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

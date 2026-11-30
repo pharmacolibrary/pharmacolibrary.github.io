@@ -35,6 +35,8 @@ Andersen HB, Christensen B, Findlay JW, Jansen JA. Pharmacokinetics of intraveno
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_fentanyl v2_fentanyl v3_fentanyl t1_2_fentanyl t1_2_fentanyl_2 clnorm_fentanyl cl_fentanyl q_fentanyl kabs_fentanyl tlag_fentanyl"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1 (l/kg) | V1 | 0.77 | l/kg |
@@ -47,6 +49,8 @@ Andersen HB, Christensen B, Findlay JW, Jansen JA. Pharmacokinetics of intraveno
 | CO (L/min) | Q | 6.79 | L/min |
 | Pt Number 1 keo Three Doses | kabs | 0.27 | minute -1 |
 | t1pp ranged from | tlag | 15.0 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fentanyl/Fentanyl_Andersen1986_reference/Fentanyl_Andersen1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

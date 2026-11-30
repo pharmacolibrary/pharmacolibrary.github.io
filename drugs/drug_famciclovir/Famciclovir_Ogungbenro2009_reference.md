@@ -31,6 +31,8 @@ Ogungbenro K, Matthews I, Looby M, Kaiser G, Graham G, Aarons L. Population phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_penciclovir clm_f_penciclovir v1_penciclovir v2_penciclovir q_penciclovir fab_penciclovir tlag_penciclovir equation_variable_penciclovir theta_q319_weight_power_penciclovir"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | ka (h -1 ) | kabs | 1.86 | h -1 | 0.640 (None% RSE) |
@@ -42,6 +44,8 @@ Ogungbenro K, Matthews I, Looby M, Kaiser G, Graham G, Aarons L. Population phar
 | Tlag (h) | tlag | 0.206 | h |  |
 | 3 | equation variable | -2200 |  |  |
 | theta_q319_weight_power | theta_q319_weight_power | 0.28 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_famciclovir/Famciclovir_Ogungbenro2009_reference/Famciclovir_Ogungbenro2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

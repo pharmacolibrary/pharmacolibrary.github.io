@@ -33,12 +33,16 @@ Gibbs JP, Doshi S, Kuchimanchi M, Grover A, Emery MG, Dodds MG et al. Impact of 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_evolocumab v_evolocumab cl_evolocumab kint_evolocumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka | kabs | 0.245 | 1/h |
 | V | V | 2.66 | L |
 | CL | CL | 0.256 | L/day |
 | kint | kint | 0.0529 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_evolocumab/Evolocumab_Gibbs2017_fixed_effects_population_mean_parameter/Evolocumab_Gibbs2017_fixed_effects_population_mean_parameter_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

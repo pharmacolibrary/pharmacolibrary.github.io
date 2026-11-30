@@ -27,12 +27,16 @@ Doshi S, Chow A, Pérez Ruixo JJ. Exposure-response modeling of darbepoetin alfa
 <figure class="pk-models-diagram"><img src="drugs/drug_darbepoetin_alfa/DarbepoetinAlfa_Doshi2010_reference/DarbepoetinAlfa_Doshi2010_reference.svg" alt="DarbepoetinAlfa_Doshi2010_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="fab_darbepoetin_alfa mat_darbepoetin_alfa cl_darbepoetin_alfa v_darbepoetin_alfa"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Absolute bioavailability | Fab | 44 | % |
 | total mean absorption time | MAT | 52 | h |
 | clearance | CL | 3.4 | L/d/70 kg |
 | volume of distribution | V | 5.9 | L/70 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_darbepoetin_alfa/DarbepoetinAlfa_Doshi2010_reference/DarbepoetinAlfa_Doshi2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Van Wart S, Phillips L, Ludwig EA, Russo R, Gajjar DA, Bello A et al. Population
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_garenoxacin v_f_garenoxacin wtkg_v_power_garenoxacin kabs_garenoxacin theta_q22_crcl_power_garenoxacin theta_q61_category_garenoxacin theta_q22_category_garenoxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k a (l/h) CL/F a coefficient (ml/min) | CL/F | 25.5 | ml/min |
@@ -39,6 +41,8 @@ Van Wart S, Phillips L, Ludwig EA, Russo R, Gajjar DA, Bello A et al. Population
 | theta_q22_crcl_power | theta_q22_crcl_power | 0.436 |  |
 | theta_q61_category | theta_q61_category | 17.7 |  |
 | theta_q22_category | theta_q22_category | 10.9 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_garenoxacin/Garenoxacin_Van2004_reference/Garenoxacin_Van2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

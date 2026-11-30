@@ -33,6 +33,8 @@ Li Q, Kong D, Du Q, Zhao J, Zhen Y, Li T et al. Enantioselective pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_r_doxazosin t1_2z_r_doxazosin tmax_r_doxazosin cmax_r_doxazosin auct_r_doxazosin auc_r_doxazosin mrt_r_doxazosin v_f_r_doxazosin cl_f_r_doxazosin fab_r_doxazosin cl_r_doxazosin vss_r_doxazosin kabs_doxazosin_enantiomers"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | λ (1/min) | kel | 0.0060 | 1/min |
@@ -48,6 +50,8 @@ Li Q, Kong D, Du Q, Zhao J, Zhen Y, Li T et al. Enantioselective pharmacokinetic
 | Cl (mL/min/kg) | CL | 48.3 | mL/min/kg |
 | Vss (mL/kg) | Vss | 4683 | mL/kg |
 | ka | kabs | 0.077 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxazosin/Doxazosin_Li2015_r_doxazosin/Doxazosin_Li2015_r_doxazosin_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

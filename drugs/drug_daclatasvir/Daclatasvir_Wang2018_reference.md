@@ -31,6 +31,8 @@ Wang HC, Ren YP, Qiu Y, Zheng J, Li GL, Hu CP et al. Integrated pharmacokinetic/
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_daclatasvir v1_daclatasvir q_daclatasvir v2_daclatasvir kabs_daclatasvir"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L/h) | CL | 5.24 | L/h | 4.60 |
@@ -38,6 +40,8 @@ Wang HC, Ren YP, Qiu Y, Zheng J, Li GL, Hu CP et al. Integrated pharmacokinetic/
 | Q (L/h) | Q | 2.62 | L/h | 17.7 |
 | Vp (L) | V2 | 25.0 | L | 12.7 |
 | Ka (h⁻¹) | kabs | 1.17 | h⁻¹ | 12.8 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_daclatasvir/Daclatasvir_Wang2018_reference/Daclatasvir_Wang2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

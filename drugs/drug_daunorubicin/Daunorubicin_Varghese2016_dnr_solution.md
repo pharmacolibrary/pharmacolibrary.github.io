@@ -33,6 +33,8 @@ Varghese SE, Fariya MK, Rajawat GS, Steiniger F, Fahr A, Nagarsenker MS. Lecithi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="c0_daunorubicin v_daunorubicin kel_daunorubicin cl_daunorubicin t1_2z_daunorubicin auc_daunorubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C 0 (ng/mL) | C0 | 19.142 | ng/mL |
@@ -41,6 +43,8 @@ Varghese SE, Fariya MK, Rajawat GS, Steiniger F, Fahr A, Nagarsenker MS. Lecithi
 | Cl (L/h) | CL | 23.24 | L/h |
 | t 1/2 | t1/2z | 1.635 | h |
 | AUC (ng h/mL) | AUC | 39.7 | ng h/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_daunorubicin/Daunorubicin_Varghese2016_dnr_solution/Daunorubicin_Varghese2016_dnr_solution_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

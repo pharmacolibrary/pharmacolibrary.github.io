@@ -29,11 +29,15 @@ Albanell-Fernández M. Echinocandins Pharmacokinetics: A Comprehensive Review of
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_caspofungin v1_caspofungin v2_caspofungin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL estimates | CL | 0.69 | L/h |
 | Vc estimates | V1 | 8.84 | L |
 | Vp | V2 | 2.77 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_caspofungin/Caspofungin_AlbanellFernndez2025_reference/Caspofungin_AlbanellFernndez2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

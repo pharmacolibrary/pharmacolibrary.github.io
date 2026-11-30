@@ -31,12 +31,16 @@ Davis PJ, Killian A, Stiller RL, Cook DR, Guthrie RD, Scierka AM. Pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_alfentanil cl_alfentanil t1_2z_alfentanil tlag_alfentanil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent volume of distribution | V/F | 1.0 | l/kg |
 | clearance | CL | 2.2 | ml/kg/min |
 | elimination half-life | t1/2z | 525 | min |
 | t lag , min | tlag | 0.96 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alfentanil/Alfentanil_Davis1989_reference/Alfentanil_Davis1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

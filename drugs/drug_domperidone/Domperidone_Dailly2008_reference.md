@@ -28,11 +28,15 @@ Dailly E, Drouineau MH, Gournay V, Rozé JC, Jolliet P. Population pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_domperidone v_domperidone kabs_domperidone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance (Cl/F) | CL | 0.92 | L/h |
 | volume of distribution (Vd/F) | V | 0.405 | L |
 | absorption constant rate (Ka) | kabs | 0.0843 | h(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_domperidone/Domperidone_Dailly2008_reference/Domperidone_Dailly2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

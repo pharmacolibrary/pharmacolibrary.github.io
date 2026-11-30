@@ -31,10 +31,14 @@ Hu L, Wang C, Huang S, Tang X, Li Y. A Systematic Review of Population Pharmacok
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_captopril v_captopril"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL values for CP-A | CL | 3.31 | L/h |
 | V (derived from CL·t½/ln2) | V | 116.5178 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_captopril/Captopril_Hu2025_reference/Captopril_Hu2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

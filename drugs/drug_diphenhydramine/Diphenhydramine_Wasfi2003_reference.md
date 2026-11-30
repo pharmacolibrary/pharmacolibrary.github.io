@@ -29,12 +29,16 @@ Wasfi IA, Abdel Hadi AA, Elghazali M, Alkateeri NA, Hussain MM, Hamid AM. Compar
 <figure class="pk-models-diagram"><img src="drugs/drug_diphenhydramine/Diphenhydramine_Wasfi2003_reference/Diphenhydramine_Wasfi2003_reference.svg" alt="Diphenhydramine_Wasfi2003_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_diphenhydramine clb_diphenhydramine vss_diphenhydramine v_diphenhydramine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal elimination half lives (h) | t1/2z | 1.58 | h |
 | total body clearances (L/h per kg) | CLb | 1.42 | L/h per kg |
 | volumes of distribution at steady state (L/kg) | Vss | 2.38 | L/kg |
 | volumes of the central compartment of the two compartment pharmacokinetic model | V | 1.58 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diphenhydramine/Diphenhydramine_Wasfi2003_reference/Diphenhydramine_Wasfi2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

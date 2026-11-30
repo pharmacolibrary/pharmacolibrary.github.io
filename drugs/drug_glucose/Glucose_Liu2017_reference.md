@@ -31,6 +31,8 @@ Liu S, Chen P, Zhao Y, Dai G, Sun B, Wang Y et al. Pharmacokinetic and pharmacod
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_glucose v_f_glucose v2_glucose q_glucose tlag_glucose kabs_glucose"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 7.8 | L/h |
@@ -39,6 +41,8 @@ Liu S, Chen P, Zhao Y, Dai G, Sun B, Wang Y et al. Pharmacokinetic and pharmacod
 | Cl2 (L/h) | Q | 9.85 | L/h |
 | Tlag (h) | tlag | 0.09 | h |
 | Ka (/h) | kabs | 9.57 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glucose/Glucose_Liu2017_reference/Glucose_Liu2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

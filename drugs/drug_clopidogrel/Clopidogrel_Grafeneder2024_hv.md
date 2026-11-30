@@ -33,6 +33,8 @@ Grafeneder J, van Os W, Minichmayr IK, Kovacevic Miljevic KD, Reiter B, Säemann
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_clopidogrel_active_metabolite cmax_ratio_clopidogrel_active_metabolite auclast_clopidogrel_active_metabolite t1_2z_clopidogrel_active_metabolite cmax_pantoprazole auclast_pantoprazole t1_2z_pantoprazole cl_pantoprazole v_pantoprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax, CLO [ng/ml] | Cmax | 1.9 | ng/ml |
@@ -44,6 +46,8 @@ Grafeneder J, van Os W, Minichmayr IK, Kovacevic Miljevic KD, Reiter B, Säemann
 | t1/2 [min] | t1/2z | 83.9 | min |
 | Clearance [ml/min] | CL | 81.9 | ml/min |
 | Vd [ml] | V | 8484 | ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clopidogrel/Clopidogrel_Grafeneder2024_hv/Clopidogrel_Grafeneder2024_hv_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

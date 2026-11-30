@@ -31,6 +31,8 @@ Patel IH, Chen S, Parsonnet M, Hackman MR, Brooks MA, Konikoff J et al. Pharmaco
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_ceftriaxone ct_ceftriaxone auc_ceftriaxone v_ceftriaxone kabs_ceftriaxone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A (pg/ml) | equation variable | 37.1 | pg/ml |
@@ -38,6 +40,8 @@ Patel IH, Chen S, Parsonnet M, Hackman MR, Brooks MA, Konikoff J et al. Pharmaco
 | AUC (pg.h/mi) | AUC | 551 | pg.h/mi |
 | V, (liter) | V | 4.54 | liter |
 | Ka (h−1)   1 0.55 | kabs | 1.0 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ceftriaxone/Ceftriaxone_Patel1981_reference/Ceftriaxone_Patel1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

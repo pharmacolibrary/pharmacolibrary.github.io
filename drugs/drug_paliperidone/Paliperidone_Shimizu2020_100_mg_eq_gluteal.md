@@ -33,6 +33,8 @@ Shimizu H, Neyens M, De Meulder M, Gopal S, Tsukamoto Y, Samtani MN et al. Popul
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_paliperidone tmax_paliperidone auc_paliperidone cavg_paliperidone t1_2z_paliperidone cl_paliperidone kabs_paliperidone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (ng/mL) | Cmax | 12 | ng/mL |
@@ -42,6 +44,8 @@ Shimizu H, Neyens M, De Meulder M, Gopal S, Tsukamoto Y, Samtani MN et al. Popul
 | t1/2 (days) | t1/2z | 10 | days |
 | apparent total CL in a 9-year-old child weighing 29 kg | CL | 3.8 | L/h |
 | KaSC-RIS | kabs | 2.84 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paliperidone/Paliperidone_Shimizu2020_100_mg_eq_gluteal/Paliperidone_Shimizu2020_100_mg_eq_gluteal_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

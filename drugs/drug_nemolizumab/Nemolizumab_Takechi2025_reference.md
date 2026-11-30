@@ -31,6 +31,8 @@ Takechi T, Shimizu J, Kabashima K, Ieiri I. Quantitative Evaluation of Nemolizum
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_nemolizumab v_f_nemolizumab kabs_nemolizumab kp_nemolizumab kd_nemolizumab"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/day) | CL/F | 0.340 | L/day | 0.135 (None% RSE) |
@@ -38,6 +40,8 @@ Takechi T, Shimizu J, Kabashima K, Ieiri I. Quantitative Evaluation of Nemolizum
 | k a (1/day) | kabs | 0.548 | 1/day | 0.404 (None% RSE) |
 | K p (× 10 -3 /day) | Kp | 2.74 |  | 10.4 (None% RSE) |
 | K d (× 10 -3 /day) | KD | 28.7 |  | 2.10 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nemolizumab/Nemolizumab_Takechi2025_reference/Nemolizumab_Takechi2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

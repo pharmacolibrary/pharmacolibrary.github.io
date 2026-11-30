@@ -31,11 +31,15 @@ Darstein C, Yoon D, Yang Y, Kapoor S, Dasgupta K, Wu S et al. Population pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_asciminib vss_asciminib aucss_asciminib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance | CL/F | 6.84 | L/h |
 | steady-state volume of distribution | Vss | 110 | L |
 | steady-state daily AUC | AUCSS | 12 | ng.h/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_asciminib/Asciminib_Darstein2025_reference/Asciminib_Darstein2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

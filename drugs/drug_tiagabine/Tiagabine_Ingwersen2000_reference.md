@@ -31,12 +31,16 @@ Ingwersen SH, Pedersen PC, Groes L, Nielsen KK, Aarons L. Population pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tiagabine v_f_tiagabine kel_tiagabine t1_2z_tiagabine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/f | CL/F | 6.1 | l/h |
 | V/f | V/F | 62.0 | l |
 | k(a) | kel | 1.25 | h(-1) |
 | population half-life | t1/2z | 5.72 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tiagabine/Tiagabine_Ingwersen2000_reference/Tiagabine_Ingwersen2000_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

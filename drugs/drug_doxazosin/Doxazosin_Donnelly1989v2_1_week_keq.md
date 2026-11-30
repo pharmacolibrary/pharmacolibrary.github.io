@@ -31,6 +31,8 @@ Donnelly R, Elliott HL, Meredith PA, Reid JL. Concentration-effect relationships
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_doxazosin equation_variable_doxazosin k12_doxazosin v_doxazosin kabs_doxazosin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 2 | λ1 | 0.3 | h⁻¹ |
@@ -38,6 +40,8 @@ Donnelly R, Elliott HL, Meredith PA, Reid JL. Concentration-effect relationships
 | 8 | k12 | 0.8 | h⁻¹ |
 | Doxazosin (0.3 mgkg-') | V | 45.1 | l kg-1 |
 | ka | kabs | 0.077 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxazosin/Doxazosin_Donnelly1989v2_1_week_keq/Doxazosin_Donnelly1989v2_1_week_keq_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

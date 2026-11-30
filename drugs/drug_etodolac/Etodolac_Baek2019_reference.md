@@ -31,6 +31,8 @@ Baek IH. Pharmacokinetic modeling and simulation of etodolac following single or
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_etodolac kabs_etodolac t1_2z_etodolac auc_ratio_etodolac auct_etodolac"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tmax | tmax | 0.85 | h |
@@ -38,6 +40,8 @@ Baek IH. Pharmacokinetic modeling and simulation of etodolac following single or
 | T1/2 | t1/2z | 39.55 | h |
 | accumulation index | AUC ratio | 1.6 |  |
 | AUCτ | AUCt | 408.18 | ng·hr/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etodolac/Etodolac_Baek2019_reference/Etodolac_Baek2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

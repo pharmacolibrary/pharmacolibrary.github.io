@@ -30,6 +30,8 @@ Li L, Qu J, Song M, Zhao Q, Yang Y, Tan X et al. Flat dose regimen of toripalima
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_toripalimab equation_variable_toripalimab clr_toripalimab v1_toripalimab v2_toripalimab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CLTV (mL/h) | CL | 14.8 | mL/h | 2 | 31 (5% RSE) |
@@ -37,6 +39,8 @@ Li L, Qu J, Song M, Zhao Q, Yang Y, Tan X et al. Flat dose regimen of toripalima
 | CLCRCL | CLR | 0.229 |  | 17 |  |
 | V1 (mL) | V1 | 3707 | mL | 3 | 27 (15% RSE) |
 | V2TV (mL) | V2 | 866 | mL | 16 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_toripalimab/Toripalimab_Li2022_reference/Toripalimab_Li2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

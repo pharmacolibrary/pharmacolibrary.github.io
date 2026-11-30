@@ -31,6 +31,8 @@ Frederiksen T, Areberg J, Schmidt E, Bjerregaard Stage T, Brøsen K. Quantificat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_vortioxetine kabs_lu_aa34443 fm_lu_aa34443 v1_vortioxetine q_vortioxetine v2_vortioxetine q_lu_aa34443 v1_lu_aa34443 cl_lu_aa34443 v2_lu_aa34443 tlag_vortioxetine theta_q370_cyp2d6_lu_aa34443 theta_q22_cyp2c19_vortioxetine theta_q77_height_vortioxetine theta_q900_weight_vortioxetine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Absorption rate constant, ka | kabs | 0.160 | 1/h | 1.6 | 50.8 (6.1% RSE) |
@@ -48,6 +50,8 @@ Frederiksen T, Areberg J, Schmidt E, Bjerregaard Stage T, Brøsen K. Quantificat
 | theta_q22_cyp2c19 | theta_q22_cyp2c19 | 12.5 |  |  |  |
 | theta_q77_height | theta_q77_height | 1.48 |  | 11.1 |  |
 | theta_q900_weight | theta_q900_weight | 0.918 |  | 21.0 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vortioxetine/Vortioxetine_Frederiksen2021v2_reference/Vortioxetine_Frederiksen2021v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

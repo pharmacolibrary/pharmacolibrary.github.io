@@ -31,6 +31,8 @@ Hampton CE, Queiroz-Williams P, Oubre MJ, Martin A, Gisclair AT, Pypendop BH. Ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_gabapentin cl_gabapentin vss_gabapentin t1_2z_gabapentin t1_2ka_gabapentin cmax_gabapentin tmax_gabapentin fab_gabapentin kabs_gabapentin tlag_gabapentin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of the central compartment | V | 170 | ml/kg |
@@ -43,6 +45,8 @@ Hampton CE, Queiroz-Williams P, Oubre MJ, Martin A, Gisclair AT, Pypendop BH. Ph
 | oral bioavailability | Fab | 47 | % |
 | K01 (1/hr) | kabs | 5.24 | 1/hr |
 | TLAG (hr) | tlag | 0.45 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gabapentin/Gabapentin_Hampton2021_reference/Gabapentin_Hampton2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Alonso R, Rodríguez-Achaerandio A, Aguirre-Quiñonero A, Artetxe A, Martínez-B
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ceftriaxone v_ceftriaxone kabs_ceftriaxone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h)  144 ± 39.5 | CL/F | 144.0 | L/h |
 | Vd (L)   14.70 ± 4.93 19 ± 0.03 | V | 14.7 | L |
 | Ka (h−1)   1 0.55 | kabs | 1.0 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ceftriaxone/Ceftriaxone_Alonso2021_reference/Ceftriaxone_Alonso2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

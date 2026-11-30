@@ -35,6 +35,8 @@ Johnson M, Kozielska M, Pilla Reddy V, Vermeulen A, Li C, Grimwood S et al. Mech
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_olanzapine cl_olanzapine v2_olanzapine q_olanzapine fab_olanzapine kabs_olanzapine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | V1(l/kg) | V1 | 4.17 | l/kg | 4.22 |
@@ -43,6 +45,8 @@ Johnson M, Kozielska M, Pilla Reddy V, Vermeulen A, Li C, Grimwood S et al. Mech
 | Q (l/h/kg) | Q | 1.67 | l/h/kg | 1.70 |
 | FIP | Fab | 0.633 |  | 0.636 |
 | Ka (h−1) | kabs | 0.6 | h−1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_olanzapine/Olanzapine_Johnson2011_reference/Olanzapine_Johnson2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

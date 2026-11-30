@@ -32,6 +32,8 @@ Parker E, Aarons L, Rowland M, Resplandy G. The pharmacokinetics of perindoprila
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_perindoprilat clm_f_perindoprilat bmax_perindoprilat q_perindoprilat kabs_perindoprilat"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V 1 (L) | V | 6.4 | L |
@@ -39,6 +41,8 @@ Parker E, Aarons L, Rowland M, Resplandy G. The pharmacokinetics of perindoprila
 | B max (g L -1 ) | Bmax | 2.5 | g L -1 |
 | k 12 (h -1 ) | Q | 1.3 | h -1 |
 | T inp (h) | kabs | 6.6 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_perindopril/Perindopril_Parker2005_single_dose/Perindopril_Parker2005_single_dose_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Wang Z, Li L, Huang S, Wang X, Liu S, Li X et al. Joint population pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_amisulpride v_f_amisulpride kabs_amisulpride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F typical value | CL/F | 104.0 | L/h |
 | V/F typical value | V/F | 78.8 | L |
 | fixed absorption rate | kabs | 0.08 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amisulpride/Amisulpride_Wang2022_reference/Amisulpride_Wang2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

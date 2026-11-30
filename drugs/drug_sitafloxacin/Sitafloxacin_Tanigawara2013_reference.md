@@ -28,10 +28,14 @@ Tanigawara Y, Kaku M, Totsuka K, Tsuge H, Saito A. Population pharmacokinetics a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_sitafloxacin kabs_sitafloxacin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | V d/F (l/kg) | V/F | 1.72 | l/kg | 0.0513 |
 | k a (h−1) | kabs | 1.67 | h−1 | 0.470 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sitafloxacin/Sitafloxacin_Tanigawara2013_reference/Sitafloxacin_Tanigawara2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

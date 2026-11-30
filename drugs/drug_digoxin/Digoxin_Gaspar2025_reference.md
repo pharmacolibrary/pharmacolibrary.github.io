@@ -31,12 +31,16 @@ Gaspar F, Jacost-Descombes C, Gosselin P, Reny JL, Guidi M, Csajka C et al. Impr
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_digoxin v1_f_digoxin v2_f_digoxin q_f_digoxin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 114.64 | L/h |
 | V1/F | V1/F | 14.9 | L |
 | V2/F | V2/F | 145.7 | L |
 | Q/F | Q/F | 52.02 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_digoxin/Digoxin_Gaspar2025_reference/Digoxin_Gaspar2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -35,11 +35,15 @@ Sang K, Hao H, Huang L, Wang X, Yuan Z. Pharmacokinetic-Pharmacodynamic Modeling
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_escherichia_coli v_f_escherichia_coli kabs_escherichia_coli"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl/F (mL/h/kg) | CL/F | 48.47 | mL/h/kg |
 | V/F (mL/kg) | V/F | 413.02 | mL/kg |
 | Ka (h−1) | kabs | 2.79 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_escherichia_coli/EscherichiaColi_Sang2015_reference/EscherichiaColi_Sang2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

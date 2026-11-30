@@ -31,10 +31,14 @@ Nurfaradilla SA, Saputri FC, Harahap Y. Pharmacokinetic Herb-Drug Interaction be
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_rutoside v_f_rutoside"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl/F (mL/h·kg) | CL/F | 0.0257 | mL/h·kg |
 | Vd/F (mL/kg) | V/F | 0.0541 | mL/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rutoside/Rutoside_Nurfaradilla2020_reference/Rutoside_Nurfaradilla2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

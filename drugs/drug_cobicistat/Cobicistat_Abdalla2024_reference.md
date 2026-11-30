@@ -28,11 +28,15 @@ Abdalla S, Compagnucci A, Riault Y, Chan MK, Bamford A, Nolan A et al. Simultane
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_cobicistat v_f_cobicistat v2_cobicistat"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Oral clearance of total DRV | CL/F | 9.7 | L/h |
 | V /F RTV, i (L) | V/F | 107.6 | L |
 | peripheral volume of darunavir (from) | V2 | 83.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cobicistat/Cobicistat_Abdalla2024_reference/Cobicistat_Abdalla2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

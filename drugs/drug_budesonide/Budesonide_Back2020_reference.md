@@ -30,12 +30,16 @@ Back HM, Lee JB, Kim A, Park SJ, Kim J, Chae JW et al. Exposure-Response and Cli
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_budesonide cl_budesonide kabs_budesonide v2_budesonide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc (L) | V1 | 216 | L |
 | CL (L·hr−1) | CL | 18.4 | L·hr−1 |
 | ka,Lung (hr−1) | kabs | 19.7 | hr−1 |
 | Vp,BUD (L) | V2 | 106 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_budesonide/Budesonide_Back2020_reference/Budesonide_Back2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

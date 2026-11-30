@@ -33,11 +33,15 @@ Grafeneder J, van Os W, Minichmayr IK, Kovacevic Miljevic KD, Reiter B, Säemann
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="intermediate_metabolizer_clopidogrel_active_metabolite normal_metabolizer_clopidogrel_active_metabolite rapid_metabolizer_clopidogrel_active_metabolite"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | intermediate_metabolizer | intermediate_metabolizer | 7 |  |
 | normal_metabolizer | normal_metabolizer | 8 |  |
 | rapid_metabolizer | rapid_metabolizer | 1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pantoprazole/Pantoprazole_Grafeneder2024_hv_n_16/Pantoprazole_Grafeneder2024_hv_n_16_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

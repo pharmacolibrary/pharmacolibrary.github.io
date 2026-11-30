@@ -30,6 +30,8 @@ Liu W, Xu J, Zhou Y, Chen J, Ma J, Zeng L. Pharmacokinetics and tissue residues 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_moroxydine_hydrochloride t1_2z_moroxydine_hydrochloride cmax_moroxydine_hydrochloride v_f_moroxydine_hydrochloride clb_moroxydine_hydrochloride auc_moroxydine_hydrochloride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2ka | t1/2ka | 4.29 | h |
@@ -38,6 +40,8 @@ Liu W, Xu J, Zhou Y, Chen J, Ma J, Zeng L. Pharmacokinetics and tissue residues 
 | Vd /F | V/F | 4.55 | L/kg |
 | CLb | CLb | 0.25 | h·kg |
 | AUC | AUC | 75.89 | μg·h/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_moroxydine/Moroxydine_Liu2016_reference/Moroxydine_Liu2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

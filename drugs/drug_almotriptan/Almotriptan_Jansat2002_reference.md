@@ -28,6 +28,8 @@ Jansat JM, Costa J, Salvà P, Fernandez FJ, Martinez-Tobed A. Absolute bioavaila
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_almotriptan tmax_almotriptan t1_2z_almotriptan clr_almotriptan kabs_almotriptan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability | Fab | 100 | % |
@@ -35,6 +37,8 @@ Jansat JM, Costa J, Salvà P, Fernandez FJ, Martinez-Tobed A. Absolute bioavaila
 | elimination half-life (t(1/2) | t1/2z | 3.4 | hours |
 | renal clearance | CLR | 50 | % |
 | k a | kabs | 0.648 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_almotriptan/Almotriptan_Jansat2002_reference/Almotriptan_Jansat2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

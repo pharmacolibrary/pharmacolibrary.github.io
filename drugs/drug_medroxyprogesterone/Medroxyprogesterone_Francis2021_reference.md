@@ -35,6 +35,8 @@ Francis J, Mngqibisa R, McIlleron H, Kendall MA, Wu X, Dooley KE et al. A Semime
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_medroxyprogesterone_acetate v_medroxyprogesterone_acetate fraction_of_medroxyprogesterone_acetate_available_for_immediate_absorption_ffast_medroxyprogesterone_acetate fu_medroxyprogesterone_acetate kabs_medroxyprogesterone_acetate kel_medroxyprogesterone_acetate theta_q81_category_medroxyprogesterone_acetate theta_q311_category_medroxyprogesterone_acetate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance (CL) (L/hour) a | CL | 47.2 | L/h |
@@ -45,6 +47,8 @@ Francis J, Mngqibisa R, McIlleron H, Kendall MA, Wu X, Dooley KE et al. A Semime
 | Final release rate constant ‐ Krelease (1/day) | kel | 0.0193 | 1/day |
 | theta_q81_category | theta_q81_category | 11.6 |  |
 | theta_q311_category | theta_q311_category | 0.954 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_medroxyprogesterone/Medroxyprogesterone_Francis2021_reference/Medroxyprogesterone_Francis2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -31,12 +31,16 @@ Bressolle F, Bres J, Blanchin MD, Gomeni R. Sulpiride pharmacokinetics in humans
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_sulpiride cl_sulpiride clr_sulpiride fab_sulpiride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | initial volume of distribution | Vss | 0.145 | L/kg |
 | total clearance | CL | 89.8 | mL/min |
 | renal clearance | CLR | 83.0 | mL/min |
 | f | Fab | 0.15 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulpiride/Sulpiride_Bressolle1984_reference/Sulpiride_Bressolle1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

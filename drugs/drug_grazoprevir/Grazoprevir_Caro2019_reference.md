@@ -28,10 +28,14 @@ Caro L, Wenning L, Feng HP, Guo Z, Du L, Bhagunde P et al. Pharmacokinetics of e
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="aucss_grazoprevir auct_grazoprevir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absolute geometric means of steady-state EBR AUC0-24 | AUCSS | 2.78 | μM*h |
 | GZR AUC0-24 | AUCt | 1.8 | μM*h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_grazoprevir/Grazoprevir_Caro2019_reference/Grazoprevir_Caro2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

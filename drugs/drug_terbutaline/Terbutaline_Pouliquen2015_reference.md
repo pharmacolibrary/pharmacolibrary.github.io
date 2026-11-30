@@ -31,10 +31,14 @@ Pouliquen IJ, Kornmann O, Barton SV, Price JA, Ortega HG. Characterization of th
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_terbutaline v1_terbutaline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/day) | CL | 0.21 | L/day |
 | Vc (L) | V1 | 3.6 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_terbutaline/Terbutaline_Pouliquen2015_reference/Terbutaline_Pouliquen2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

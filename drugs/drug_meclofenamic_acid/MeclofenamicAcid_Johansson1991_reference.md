@@ -31,11 +31,15 @@ Johansson IM, Kallings P, Hammarlund-Udenaes M. Studies of meclofenamic acid and
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_meclofenamic_acid v_f_meclofenamic_acid cl_meclofenamic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | average elimination half-life | t1/2z | 1.4 | h |
 | apparent volume of distribution | V/F | 0.14 | l/kg |
 | plasma clearance | CL | 0.12 | l/h kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_meclofenamic_acid/MeclofenamicAcid_Johansson1991_reference/MeclofenamicAcid_Johansson1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

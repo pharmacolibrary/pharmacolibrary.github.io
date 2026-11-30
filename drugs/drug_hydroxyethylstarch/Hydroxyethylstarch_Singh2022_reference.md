@@ -31,10 +31,14 @@ Singh D, Fuhr R, Bird NP, Mole S, Hardes K, Man YL et al. A Phase 1 study of the
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_hydroxyethylstarch v_f_hydroxyethylstarch"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F, L day−1 | CL/F | 0.08 | L day−1 |
 | Vz/F,L | V/F | 6.11 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydroxyethylstarch/Hydroxyethylstarch_Singh2022_reference/Hydroxyethylstarch_Singh2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

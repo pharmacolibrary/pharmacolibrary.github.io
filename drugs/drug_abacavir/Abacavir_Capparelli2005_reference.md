@@ -31,6 +31,8 @@ Capparelli EV, Letendre SL, Ellis RJ, Patel P, Holland D, McCutchan JA. Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_abacavir auc_ratio_abacavir k12_abacavir t1_2z_abacavir kabs_abacavir tlag_abacavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vol of distribution (liters) | V | 135 | liters |
@@ -39,6 +41,8 @@ Capparelli EV, Letendre SL, Ellis RJ, Patel P, Holland D, McCutchan JA. Populati
 | Plasma half-life (h) | t1/2z | 1.2 | h |
 | ka | kabs | 2.24 | h-1 |
 | absorption tlag | tlag | 0.263 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abacavir/Abacavir_Capparelli2005_reference/Abacavir_Capparelli2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

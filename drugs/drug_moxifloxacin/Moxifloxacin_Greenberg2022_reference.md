@@ -29,6 +29,8 @@ Greenberg RG, Landersdorfer CB, Rivera-Chaparro N, Harward M, Conrad T, Nakamura
 <figure class="pk-models-diagram"><img src="drugs/drug_moxifloxacin/Moxifloxacin_Greenberg2022_reference/Moxifloxacin_Greenberg2022_reference.svg" alt="Moxifloxacin_Greenberg2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_moxifloxacin v_moxifloxacin fab_moxifloxacin kabs_moxifloxacin t1_2z_moxifloxacin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL | CL | 18.2 | L/h |  |
@@ -36,6 +38,8 @@ Greenberg RG, Landersdorfer CB, Rivera-Chaparro N, Harward M, Conrad T, Nakamura
 | F | Fab | 0.76 |  | 0.20 (0.91% RSE) |
 | ka | kabs | 2.21 | 1/h |  |
 | t1/2 | t1/2z | 6.36 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_moxifloxacin/Moxifloxacin_Greenberg2022_reference/Moxifloxacin_Greenberg2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

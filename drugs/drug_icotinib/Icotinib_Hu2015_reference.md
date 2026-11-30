@@ -28,6 +28,8 @@ Hu P, Chen J, Liu D, Zheng X, Zhao Q, Jiang J. Development of population pharmac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_icotinib q_icotinib v_icotinib kabs_icotinib fab_icotinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Typical value of clearance | CL | 29.5 | L/h |
@@ -35,6 +37,8 @@ Hu P, Chen J, Liu D, Zheng X, Zhao Q, Jiang J. Development of population pharmac
 | central volume of distribution | V | 18.5 | L |
 | maximum absorption rate | kabs | 122.2 | L |
 | bioavailability | Fab | 48 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_icotinib/Icotinib_Hu2015_reference/Icotinib_Hu2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

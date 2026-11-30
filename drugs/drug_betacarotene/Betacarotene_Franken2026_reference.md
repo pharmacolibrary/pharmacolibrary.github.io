@@ -31,6 +31,8 @@ Franken LG, van Lieshout B, Eugenio J, Verbeek R, Voermans M, van den Berg E et 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_betacarotene v_betacarotene v2_betacarotene q_betacarotene tlag_betacarotene kabs_betacarotene"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (L/h/kg); IIV | CL | 7.67 | L/h/kg |
@@ -39,6 +41,8 @@ Franken LG, van Lieshout B, Eugenio J, Verbeek R, Voermans M, van den Berg E et 
 | Q (L/h/kg) | Q | 10.53 | L/h/kg |
 | Absorption lag time (h) | tlag | 0.39 | h |
 | KA (h-1); IIV | kabs | 1.3 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_betacarotene/Betacarotene_Franken2026_reference/Betacarotene_Franken2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

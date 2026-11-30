@@ -33,10 +33,14 @@ Kim MJ, Han DG, Park HS, Ha S, Noh SG, Kim J et al. Benzoxazole Derivatives as P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_methionine v_methionine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 6.13 | mL/min/kg |
 | V (derived from CL·t½/ln2) | V | 136.8124 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methionine/Methionine_Kim2025_reference/Methionine_Kim2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

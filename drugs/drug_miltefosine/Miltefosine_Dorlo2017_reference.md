@@ -29,6 +29,8 @@ Dorlo TPC, Kip AE, Younis BM, Ellis SJ, Alves F, Beijnen JH et al. Visceral leis
 <figure class="pk-models-diagram"><img src="drugs/drug_miltefosine/Miltefosine_Dorlo2017_reference/Miltefosine_Dorlo2017_reference.svg" alt="Miltefosine_Dorlo2017_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_miltefosine cl_f_miltefosine v1_miltefosine q_f_miltefosine v2_miltefosine fab_miltefosine frel_miltefosine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Absorption rate, ka (/day) | kabs | 1.49 | /day | 17.7 | 68.0 (24.5% RSE) |
@@ -38,6 +40,8 @@ Dorlo TPC, Kip AE, Younis BM, Ellis SJ, Alves F, Beijnen JH et al. Visceral leis
 | Peripheral volume of distribution, Vp/F (L) | V2 | 2.25 | L | 14.1 |  |
 | F (%, at end of treatment) | Fab | 100 | %, at end of treatment |  |  |
 | Reduction in F at baselined (% change from end of treatment) | Frel | -74.3 | % change from end of treatment | 4.68 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_miltefosine/Miltefosine_Dorlo2017_reference/Miltefosine_Dorlo2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

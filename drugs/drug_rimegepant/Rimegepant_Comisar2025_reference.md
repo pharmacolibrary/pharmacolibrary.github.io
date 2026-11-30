@@ -33,6 +33,8 @@ Comisar CM, Hughes JH, Mo G, Bhardwaj R, Jakate A, Lim CN et al. Exposure Matchi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_rimegepant v1_f_rimegepant v2_f_rimegepant q_f_rimegepant ktr_rimegepant kabs_rimegepant fed_on_f1_rimegepant fab_rimegepant body_weight_effect_on_cl_f_and_q_f_rimegepant theta_cl_f_hepatic_rimegepant theta_q338_fed_rimegepant theta_ktr_formulation_rimegepant theta_cl_f_hepatic_rimegepant_2 theta_v1_f_body_weight_rimegepant"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F, L/h | CL/F | 25.2 | L/h | 4.8 | 32.3 (4.7% RSE) |
@@ -49,6 +51,8 @@ Comisar CM, Hughes JH, Mo G, Bhardwaj R, Jakate A, Lim CN et al. Exposure Matchi
 | theta_ktr_formulation | theta_ktr_formulation | 2.19 |  | 22.6 |  |
 | theta_cl_f_hepatic | theta_cl_f_hepatic | -0.203 |  | 27.6 |  |
 | theta_v1_f_body_weight | theta_v1_f_body_weight | 1.18 |  | 8.3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rimegepant/Rimegepant_Comisar2025_reference/Rimegepant_Comisar2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

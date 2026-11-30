@@ -29,10 +29,14 @@ Hamamoto-Hardman BD, Steffey EP, McKemie DS, Kass PH, Knych HK. Meperidine pharm
 <figure class="pk-models-diagram"><img src="drugs/drug_pethidine/Pethidine_HamamotoHardman2020_reference/Pethidine_HamamotoHardman2020_reference.svg" alt="Pethidine_HamamotoHardman2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_pethidine v_pethidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 18.0 | mL/min/kg |
 | V (derived from CL·t½/ln2) | V | 210.5007 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pethidine/Pethidine_HamamotoHardman2020_reference/Pethidine_HamamotoHardman2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

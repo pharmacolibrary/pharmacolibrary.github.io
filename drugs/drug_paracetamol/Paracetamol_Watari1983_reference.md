@@ -33,6 +33,8 @@ Watari N, Iwai M, Kaneniwa N. Pharmacokinetic study of the fate of acetaminophen
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ct_acetaminophen_sulfate a1_acetaminophen_sulfate a2_acetaminophen_sulfate v_acetaminophen_sulfate q_acetaminophen_sulfate kel_acetaminophen_sulfate cl_acetaminophen_sulfate vss_acetaminophen_sulfate clb_acetaminophen kabs_acetaminophen tlag_acetaminophen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C1 (μM) | Ct | 170 | μM |
@@ -46,6 +48,8 @@ Watari N, Iwai M, Kaneniwa N. Pharmacokinetic study of the fate of acetaminophen
 | CLb (ml/min/kg) | CLb | 9.16 | ml/min/kg |
 | ka | kabs | 9.76 | h -1 |
 | Tlag | tlag | 4.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paracetamol/Paracetamol_Watari1983_reference/Paracetamol_Watari1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

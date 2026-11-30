@@ -28,10 +28,14 @@ Fuller RW, Collier JG. The pharmacokinetic assessment of sodium cromoglycate. Th
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_sodium_cromoglycate cl_sodium_cromoglycate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The apparent volume of distribution of SCG (Vd beta) | V/F | 0.2 | litre kg-1 |
 | the mean plasma clearance | CL | 0.35 | litre h-1kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cromoglicic_acid/CromoglicicAcid_Fuller1983_reference/CromoglicicAcid_Fuller1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

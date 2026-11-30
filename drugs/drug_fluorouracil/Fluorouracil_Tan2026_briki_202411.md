@@ -31,6 +31,8 @@ Tan Z, Sancho-Araiz A, Völler S, Peeters SLJ, Manten T, Deenen MJ et al. Advanc
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_5_fluorouracil v2_5_fluorouracil q_5_fluorouracil vmax_5_fluorouracil km_5_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1 (L) | V1 | 12.8 | L |
@@ -38,6 +40,8 @@ Tan Z, Sancho-Araiz A, Völler S, Peeters SLJ, Manten T, Deenen MJ et al. Advanc
 | Q (L/h) | Q | 137 | L/h |
 | Vmax (mg/h) | Vmax | 1630 | mg/h |
 | KM (mg/L) | Km | 7.24 | mg/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Tan2026_briki_202411/Fluorouracil_Tan2026_briki_202411_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

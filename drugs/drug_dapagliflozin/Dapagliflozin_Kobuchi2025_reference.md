@@ -30,6 +30,8 @@ Kobuchi S, Sakai S, Terada R, Kato KI, Hayakawa T, Sakaeda T. Population Pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_dapagliflozin kabs_dapagliflozin v_f_dapagliflozin bw_dapagliflozin cl_f_dapagliflozin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2HbA1c (day) | t1/2z | 16.1 | day |
@@ -37,6 +39,8 @@ Kobuchi S, Sakai S, Terada R, Kato KI, Hayakawa T, Sakaeda T. Population Pharmac
 | V/F (L) | V/F | 73.9 | L |
 | θBW | θBW | 0.41 |  |
 | θCL/F | θCL/F | 229.3 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dapagliflozin/Dapagliflozin_Kobuchi2025_reference/Dapagliflozin_Kobuchi2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

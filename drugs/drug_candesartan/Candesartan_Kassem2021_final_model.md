@@ -33,6 +33,8 @@ Kassem I, Sanche S, Li J, Bonnefois G, Dubé MP, Rouleau JL et al. Population Ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_candesartan v_f_candesartan kabs_candesartan tlag_candesartan theta_cl_f_weight_candesartan theta_cl_f_egfr_candesartan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F, L/h | CL/F | 8.63 | L/h |
@@ -41,6 +43,8 @@ Kassem I, Sanche S, Li J, Bonnefois G, Dubé MP, Rouleau JL et al. Population Ph
 | T LAG (h) | tlag | 0.165 | h |
 | theta_cl_f_weight | theta_cl_f_weight | 0.963 |  |
 | theta_cl_f_egfr | theta_cl_f_egfr | 0.56 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_candesartan/Candesartan_Kassem2021_final_model/Candesartan_Kassem2021_final_model_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -28,6 +28,8 @@ Beliveau M, Chang C, Lewis L, Letsoalo MP, Karim QA, Karim SSA et al. Population
 ## Parameters
 > ⚠️ Status "not_reviewed": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_tenofovir_alafenamide km_tenofovir vmax_tenofovir kel_tenofovir_diphosphate frel_tenofovir_alafenamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | (V/F)TAF (L) | V/F | 62.6 | L |
@@ -35,6 +37,8 @@ Beliveau M, Chang C, Lewis L, Letsoalo MP, Karim QA, Karim SSA et al. Population
 | Vmax (fmol/106 cells/h) | Vmax | 1.44 | fmol/106 cells/h |
 | Ke(TFV-DP) (h-1) | kel | 0.006 | h-1 |
 | Frel(TAF) | Frel | 9.24 | TAF |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Beliveau2026_estimate/TenofovirAlafenamide_Beliveau2026_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Veal GJ, Cole M, Chinnaswamy G, Sludden J, Jamieson D, Errington J et al. Cyclop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cyclophosphamide v_cyclophosphamide auc_cyclophosphamide kabs_cyclophosphamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h/m2) | CL | 1.83 | L/h/m2 |
 | V1 (L) | V | 17.3 | L |
 | AUC (mg/ml min) | AUC | 10.3 | mg/ml.min |
 | K a | kabs | 0.773 | day -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cyclophosphamide/Cyclophosphamide_Veal2016_reference/Cyclophosphamide_Veal2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

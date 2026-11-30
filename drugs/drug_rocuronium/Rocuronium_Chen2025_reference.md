@@ -31,12 +31,16 @@ Chen Y, Zhang ZJ, Zhang XF, Peng Y, Jiao Z, Wu JX. Model-Informed Precision Dosi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_rocuronium v_f_rocuronium v2_rocuronium q_rocuronium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 1.24 | L/min/70 kg |
 | apparent volume of distribution | V/F | 17.5 | L |
 | V2 (L) | V2 | 28.2 | L |
 | Q2 (L/min) | Q | 0.293 | L/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rocuronium/Rocuronium_Chen2025_reference/Rocuronium_Chen2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,6 +29,8 @@ Okusanya O, Forrest A, DiFrancesco R, Bilic S, Rosenkranz S, Para MF et al. Comp
 <figure class="pk-models-diagram"><img src="drugs/drug_amprenavir/Amprenavir_Okusanya2007_reference/Amprenavir_Okusanya2007_reference.svg" alt="Amprenavir_Okusanya2007_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v1_f_amprenavir v2_f_amprenavir q_amprenavir cl_f_amprenavir clb_amprenavir tlag_amprenavir kabs_amprenavir kel_amprenavir k12_amprenavir k21_amprenavir t1_2z_amprenavir t1_2_amprenavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc/F (liters/kg) | V1/F | 0.987 | liters/kg |
@@ -43,6 +45,8 @@ Okusanya O, Forrest A, DiFrancesco R, Bilic S, Rosenkranz S, Para MF et al. Comp
 | kpc (h Ϫ1 ) | k21 | 0.059 | h Ϫ1 |
 | ␣ t 1/2 (h) | t1/2z | 0.520 | h |
 | ␤ t 1/2 (h) | t1/2β | 21.0 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amprenavir/Amprenavir_Okusanya2007_reference/Amprenavir_Okusanya2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

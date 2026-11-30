@@ -31,11 +31,15 @@ Duchin KL, Singhvi SM, Willard DA, Migdalof BH, McKinstry DN. Captopril kinetics
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_captopril fe_captopril v_captopril"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0-∞ (ng × hr/ml) | AUC∞ | 159.4 | ng*hr/mL |
 | Cumulative urinary excretion (% dose) | fe | 38.3 | % dose |
 | Vd (/ kg") | V | 0.7 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_captopril/Captopril_Duchin1982_intravenous_dose_unchanged_captopril/Captopril_Duchin1982_intravenous_dose_unchanged_captopril_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

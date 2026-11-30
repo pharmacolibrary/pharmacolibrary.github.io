@@ -33,6 +33,8 @@ Ma C, Almasan A, Gurkan-Cavusoglu E. Computational analysis of 5-fluorouracil an
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_5_fluorouracil v1_5_fluorouracil v2_5_fluorouracil km_5_fluorouracil fu_5_fluorouracil vmax_5_fluorouracil kel_5_fluorouracil vmax_5_fu_anabolites km_5_fu_anabolites kel_futp vmax_fdutp km_fdutp kel_fdutp kabs_5_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Q21 | Q | 0.038 |  |
@@ -49,6 +51,8 @@ Ma C, Almasan A, Gurkan-Cavusoglu E. Computational analysis of 5-fluorouracil an
 | Km,75 | Km | 1.382 |  |
 | k07 | kel | 6.038 |  |
 | absorption rate | kabs | 0.13 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Ma2022_reference/Fluorouracil_Ma2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

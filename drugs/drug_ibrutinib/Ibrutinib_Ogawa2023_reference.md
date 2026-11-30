@@ -29,9 +29,13 @@ Ogawa T, Mita S, Atluri H, Iwaki Y. Population Pharmacokinetic and Exposure-Safe
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="frel_ibrutinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | relative bioavailability (F1) (moderate CYP3A inhibitors) | Frel | 2.22 | fold |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibrutinib/Ibrutinib_Ogawa2023_reference/Ibrutinib_Ogawa2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

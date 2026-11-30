@@ -31,6 +31,8 @@ Ohtani H, Hakoda R, Imaoka A, Akiyoshi T. In silico evaluation of warfarin-bucol
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_warfarin vss_warfarin cl_f_warfarin clint_warfarin kabs_s_warfarin tlag_s_warfarin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MW (g/mol) | MW | 266.34 | g/mol |
@@ -39,6 +41,8 @@ Ohtani H, Hakoda R, Imaoka A, Akiyoshi T. In silico evaluation of warfarin-bucol
 | CL int | CLint | 0.0099 |  |
 | ka (1/h) | kabs | 0.214 | 1/h |
 | Lag (h) | tlag | 1.29 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_warfarin/Warfarin_Ohtani2016_bucolome/Warfarin_Ohtani2016_bucolome_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

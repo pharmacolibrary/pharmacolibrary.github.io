@@ -33,6 +33,8 @@ Grasela TH, Sheiner LB. Population pharmacokinetics of procainamide from routine
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_procainamide cl_procainamide v_procainamide fab_procainamide tmax_procainamide decrease_in_clr_and_cla_associated_with_chf_procainamide"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLR (L/h) | CLR | 14.4 | L/h | 2.3 |
@@ -41,6 +43,8 @@ Grasela TH, Sheiner LB. Population pharmacokinetics of procainamide from routine
 | F (Pronestyl®) | Fab | 0.85 | Pronestyl® | 0.09 |
 | Time to peak (Pronestyl®) [hours] | tmax | 0.70 | hours | 0.02 |
 | decrease_in_clr_and_cla_associated_with_chf | decrease_in_clr_and_cla_associated_with_chf | 0.11 |  | 0.15 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_procainamide/Procainamide_Grasela1984_reference/Procainamide_Grasela1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

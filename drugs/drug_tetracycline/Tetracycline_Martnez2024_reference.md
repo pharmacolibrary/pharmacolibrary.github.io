@@ -29,10 +29,14 @@ Martínez J, Escudero E, Badillo E, Yuste MT, Galecio JS, Marin P. Pharmacokinet
 <figure class="pk-models-diagram"><img src="drugs/drug_tetracycline/Tetracycline_Martnez2024_reference/Tetracycline_Martnez2024_reference.svg" alt="Tetracycline_Martnez2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_tetracycline v_tetracycline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (L/h/kg) | CL | 0.28 | L/h/kg |
 | Vz (L/kg) | V | 0.85 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tetracycline/Tetracycline_Martnez2024_reference/Tetracycline_Martnez2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

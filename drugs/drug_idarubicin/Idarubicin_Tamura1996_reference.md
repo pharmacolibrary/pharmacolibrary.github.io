@@ -26,12 +26,16 @@ Tamura K. A phase I study of idarubicin hydrochloride in patients with acute leu
 <figure class="pk-models-diagram"><img src="drugs/drug_idarubicin/Idarubicin_Tamura1996_reference/Idarubicin_Tamura1996_reference.svg" alt="Idarubicin_Tamura1996_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2_idarubicin t1_2_idarubicin_2 vss_idarubicin cl_idarubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | plasma t1/2 alpha | t1/2α | 0.25 | hours |
 | t1/2 beta | t1/2β | 9.4 | hours |
 | steady-state volume of distribution (Vdss) | Vss | 934.9 | L/m2 |
 | plasma clearance | CL | 82.3 | L/h/m2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_idarubicin/Idarubicin_Tamura1996_reference/Idarubicin_Tamura1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

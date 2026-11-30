@@ -33,12 +33,16 @@ Glatard A, Guidi M, Dobrinas M, Cornuz J, Csajka C, Eap CB. Influence of body we
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_varenicline v_f_varenicline cl_varenicline kabs_varenicline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 9.6 | L/h |
 | V/F | V/F | 211 | L |
 | CL/F estimate for a 70-kg individual with normal creatinine clearance in Hom-Alt/Het-Alt individuals | CL | 8.5 | L/h |
 | ka fixed | kabs | 0.98 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_varenicline/Varenicline_Glatard2019_reference/Varenicline_Glatard2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Khoei A, Edmonds A, Chang Y, Ramirez C, Vogan M, Poliseno A et al. Dolutegravir 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_bictegravir v_f_bictegravir kabs_bictegravir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance (CL/F) | CL/F | 1.0 | L/h |
 | apparent volume of distribution (V/F) | V/F | 17.4 | L |
 | absorption rate constant (KA) literature value | kabs | 2.24 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bictegravir/Bictegravir_Khoei2026_reference/Bictegravir_Khoei2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

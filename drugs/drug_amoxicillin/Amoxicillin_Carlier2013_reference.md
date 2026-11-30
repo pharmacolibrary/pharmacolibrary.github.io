@@ -35,6 +35,8 @@ Carlier M, Noë M, De Waele JJ, Stove V, Verstraete AG, Lipman J et al. Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_amoxicillin v1_amoxicillin v2_amoxicillin q_amoxicillin kabs_amoxicillin tlag_amoxicillin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 10.3 | L/h | 39.9 (None% RSE) |
@@ -43,6 +45,8 @@ Carlier M, Noë M, De Waele JJ, Stove V, Verstraete AG, Lipman J et al. Populati
 | Q (L/h) | Q | 15.7 | L/h |  |
 | ka (h−1) | kabs | 0.17 | h−1 |  |
 | tlag [h] | tlag | 0.125 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Carlier2013_reference/Amoxicillin_Carlier2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

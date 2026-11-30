@@ -31,11 +31,15 @@ Takechi T, Shimizu J, Kabashima K, Ieiri I. Quantitative Evaluation of Nemolizum
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_dupilumab v_f_dupilumab kabs_dupilumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | PopPK CL/F (L/day) | CL/F | 0.34 | L/day |
 | V/F (L) | V/F | 8.44 | L |
 | ka (1/day) | kabs | 0.548 | 1/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dupilumab/Dupilumab_Takechi2025_reference/Dupilumab_Takechi2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

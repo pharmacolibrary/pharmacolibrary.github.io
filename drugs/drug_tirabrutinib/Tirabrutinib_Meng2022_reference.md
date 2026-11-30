@@ -28,9 +28,13 @@ Meng A, Humeniuk R, Jürgensmeier JM, Hsueh CH, Matzkies F, Grant E et al. Semi-
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_tirabrutinib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θ2 | equation variable | 357 | L | 7 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tirabrutinib/Tirabrutinib_Meng2022_reference/Tirabrutinib_Meng2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

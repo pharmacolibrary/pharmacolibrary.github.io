@@ -27,11 +27,15 @@ Vuylsteke A, Milner Q, Ericsson H, Mur D, Dunning J, Jolin-Mellgård A et al. Ph
 <figure class="pk-models-diagram"><img src="drugs/drug_clevidipine/Clevidipine_Vuylsteke2000_reference/Clevidipine_Vuylsteke2000_reference.svg" alt="Clevidipine_Vuylsteke2000_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_clevidipine vss_clevidipine clb_clevidipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 0.069 | L/h |
 | volume of distribution at steady state | Vss | 0.19 | litres kg-1 |
 | total blood clearance of clevidipine | CLb | 0.055 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clevidipine/Clevidipine_Vuylsteke2000_reference/Clevidipine_Vuylsteke2000_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

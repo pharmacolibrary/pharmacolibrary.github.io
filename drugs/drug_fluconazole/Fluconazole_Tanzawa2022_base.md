@@ -33,6 +33,8 @@ Tanzawa A, Saito J, Shoji K, Kojo Y, Funaki T, Maruyama H et al. Fluconazole Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kfm_fluconazole cl_fluconazole v_fluconazole cl_f_fluconazole kabs_fluconazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θkc | kfm | 0.43 | 1/h |
@@ -40,6 +42,8 @@ Tanzawa A, Saito J, Shoji K, Kojo Y, Funaki T, Maruyama H et al. Fluconazole Pop
 | θV | θV | 0.93 | L/kg |
 | CL/F | CL/F | 24.1 | L/h |
 | ka | kabs | 3.86 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluconazole/Fluconazole_Tanzawa2022_base/Fluconazole_Tanzawa2022_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Riggs MM, Bergsma TT, Rogers JA, Gastonguay MR, Subramanian GM, Chen C et al. Po
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_albinterferon_alfa_2b cl_f_albinterferon_alfa_2b v_f_albinterferon_alfa_2b"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | First-order absorption rate constant | kabs | 0.0148 | h(-1) |
 | apparent clearance | CL/F | 38.9 | mL/h |
 | apparent volume of distribution | V/F | 11.6 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_albinterferon_alfa_2b/AlbinterferonAlfa2b_Riggs2012_reference/AlbinterferonAlfa2b_Riggs2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

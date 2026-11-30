@@ -31,12 +31,16 @@ Favié LMA, Groenendaal F, van den Broek MPH, Rademaker CMA, de Haan TR, van Str
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_phenobarbital v_phenobarbital kabs_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Cl, L/h d | CL | 3.39 | L/h d | 0.633 (None% RSE) |
 | V, L d | V | 4.18 | L d |  |
 | ka (h-1) | kabs | 0.52 | h-1 |  |
 | median onset time | tlag | 1.2 | min |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Favi2019_ohm_a_estimate/Midazolam_Favi2019_ohm_a_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

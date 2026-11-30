@@ -31,6 +31,8 @@ Frenay M, Milano G, Renee N, Pons D, Khater R, François E et al. Pharmacokineti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_doxorubicin t1_2_doxorubicin_2 auc_doxorubicin cl_doxorubicin v_doxorubicin t1_2z_doxorubicin auc_ratio_doxorubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2α (h) | t1/2α | 0.095 | h |
@@ -40,6 +42,8 @@ Frenay M, Milano G, Renee N, Pons D, Khater R, François E et al. Pharmacokineti
 | Vd (l) | V | 934 | l |
 | t1/2 (h) | t1/2z | 31 | h |
 | R† | AUC ratio | 42.3 | 45 mg/m² |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Frenay1989_reference/Doxorubicin_Frenay1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

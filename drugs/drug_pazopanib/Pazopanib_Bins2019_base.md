@@ -33,6 +33,8 @@ Bins S, Huitema ADR, Laven P, Bouazzaoui SE, Yu H, van Erp N et al. Impact of CY
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_pazopanib fab_pazopanib tlag_pazopanib cl_pazopanib v1_pazopanib q_pazopanib v2_pazopanib frel_pazopanib kel_pazopanib"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Fast absorption rate constant | kabs | 0.38 | 1/h | 32 | 142 (20% RSE) |
@@ -44,6 +46,8 @@ Bins S, Huitema ADR, Laven P, Bouazzaoui SE, Yu H, van Erp N et al. Impact of CY
 | Volume of distribution of peripheral compartment | V2 | 25.3 | L | 27 | 98 (17% RSE) |
 | Magnitude of decrease in relative bioavailability in time | Frel | 49.7 |  | 27 | 36 (16% RSE) |
 | First-order decay constant | kel | 0.15 | 1/h | 44 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pazopanib/Pazopanib_Bins2019_base/Pazopanib_Bins2019_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

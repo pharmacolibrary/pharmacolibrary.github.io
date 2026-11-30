@@ -28,6 +28,8 @@ Tan L, Taylor E, Hannam JA, Salkeld L, Salman S, Anderson BJ. Pharmacokinetics a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnorm_parecoxib v1_parecoxib q_parecoxib v2_parecoxib q2_parecoxib v3_parecoxib cl_valdecoxib v_valdecoxib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLPARECOXIB | CLnorm | 19.1 | L·h-1 ·70 kg-1 |
@@ -38,6 +40,8 @@ Tan L, Taylor E, Hannam JA, Salkeld L, Salman S, Anderson BJ. Pharmacokinetics a
 | V3PARECOXIB | V3 | 2.03 | L·70 kg-1 |
 | CLVALDECOXIB | CL | 9.53 | L·h-1 ·70 kg-1 |
 | VVALDECOXIB | V | 51 | L·70 kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_parecoxib/Parecoxib_Tan2016_reference/Parecoxib_Tan2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

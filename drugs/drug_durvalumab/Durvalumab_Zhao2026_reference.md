@@ -33,6 +33,8 @@ Zhao X, Ding J, Zhao J, Zhang L, Abegesah A, Zhang YQ et al. Population pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_durvalumab v1_durvalumab v2_durvalumab q_durvalumab equation_variable_durvalumab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL | CL | 0.285 | L/day | 1.68 | 0.0408 (5.77% RSE) |
@@ -40,6 +42,8 @@ Zhao X, Ding J, Zhao J, Zhang L, Abegesah A, Zhang YQ et al. Population pharmaco
 | V2 | V2 | 2.30 | L | 2.09 |  |
 | Qintercompartmental | Q | 0.381 | L/day | 4.90 |  |
 | COMB1 on CL | equation variable | -0.0701 | ‐ | 17.9 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_durvalumab/Durvalumab_Zhao2026_reference/Durvalumab_Zhao2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,10 +29,14 @@ Guerret M, Cheymol G, Hubert M, Julien-Larose C, Lavene D. Simultaneous study of
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nicardipine v_nicardipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total plasma clearance | CL | 800 | ml/min |
 | volume of distribution | V | 1 | l/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nicardipine/Nicardipine_Guerret1989_reference/Nicardipine_Guerret1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

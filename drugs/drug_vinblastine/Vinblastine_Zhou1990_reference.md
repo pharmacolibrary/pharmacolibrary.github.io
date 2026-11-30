@@ -33,6 +33,8 @@ Zhou XJ, Martin M, Placidi M, Cano JP, Rahmani R. In vivo and in vitro pharmacok
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_vinblastine vss_vinblastine clnorm_vinblastine theta_q415_weight_power_vinblastine theta_q59_weight_power_vinblastine theta_q415_weight_power_vinblastine_2 theta_q60_weight_power_vinblastine cl_vinblastine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Estimated parameters: Vc (l/kg) | V1 | 5.86 | l/kg |
@@ -43,6 +45,8 @@ Zhou XJ, Martin M, Placidi M, Cano JP, Rahmani R. In vivo and in vitro pharmacok
 | theta_q415_weight_power | theta_q415_weight_power | 47.0 |  |
 | theta_q60_weight_power | theta_q60_weight_power | 7.5 |  |
 | Systemic clearance | CL | 46.2 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vinblastine/Vinblastine_Zhou1990_reference/Vinblastine_Zhou1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

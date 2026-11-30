@@ -27,11 +27,15 @@ Ly NS, Li J, Faggioni R, Roskos LK, Brose MS. Population Pharmacokinetics and Ex
 <figure class="pk-models-diagram"><img src="drugs/drug_sodium_iodide_131i/SodiumIodide131i_Ly2023_reference/SodiumIodide131i_Ly2023_reference.svg" alt="SodiumIodide131i_Ly2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_sodium_iodide_131i v1_f_sodium_iodide_131i kabs_sodium_iodide_131i"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 2.05 | L/h |
 | Vc/F | V1/F | 98.8 | L |
 | Ka | kabs | 3.39 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_iodide_131i/SodiumIodide131i_Ly2023_reference/SodiumIodide131i_Ly2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Ekstrand C, Löwgren M, Erkas M, Devreese M, De Baere S, Vo-Thanh J et al. Compa
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sulfadiazine v1_sulfadiazine v2_sulfadiazine q_sulfadiazine kabs_sulfadiazine fab_sulfadiazine equation_variable_sulfadiazine v_sulfadiazine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Cl | CL | 0.43 | L/h/kg | 9.78 | 28.47 (None% RSE) |
@@ -43,6 +45,8 @@ Ekstrand C, Löwgren M, Erkas M, Devreese M, De Baere S, Vo-Thanh J et al. Compa
 | F | Fab | 0.94 |  | 8.20 | 36.10 (None% RSE) |
 | b | equation variable | 0.41 |  | 4.15 |  |
 | V | V | 2.62 | L/kg | 6.38 | 22.69 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulfadiazine/Sulfadiazine_Ekstrand2026_reference/Sulfadiazine_Ekstrand2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,6 +29,8 @@ Jullien V, Tréluyer JM, Chappuy H, Dimet J, Rey E, Dupin N et al. Weight relate
 <figure class="pk-models-diagram"><img src="drugs/drug_abacavir/Abacavir_Jullien2005_reference/Abacavir_Jullien2005_reference.svg" alt="Abacavir_Jullien2005_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_abacavir v1_f_abacavir q_f_abacavir v2_f_abacavir kabs_abacavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | TV (CL/F) (l h⁻¹) | CL/F | 47.5 | l h⁻¹ |
@@ -36,6 +38,8 @@ Jullien V, Tréluyer JM, Chappuy H, Dimet J, Rey E, Dupin N et al. Weight relate
 | TV (Q/F) (l h⁻¹) | Q/F | 10 | l h⁻¹ |
 | TV(Vp/F) (l) | V2/F | 24 | l |
 | TV(Ka) (h⁻¹) | kabs | 1.8 | h⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abacavir/Abacavir_Jullien2005_reference/Abacavir_Jullien2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

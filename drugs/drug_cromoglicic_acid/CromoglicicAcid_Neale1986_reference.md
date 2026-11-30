@@ -28,10 +28,14 @@ Neale MG, Brown K, Hodder RW, Auty RM. The pharmacokinetics of sodium cromoglyca
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_sodium_cromoglycate kel_sodium_cromoglycate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | fast absorption rate constant | kabs | 0.54 | min-1 |
 | slower rate constant | kel | 0.0097 | min-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cromoglicic_acid/CromoglicicAcid_Neale1986_reference/CromoglicicAcid_Neale1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

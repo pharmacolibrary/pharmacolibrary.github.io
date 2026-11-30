@@ -31,6 +31,8 @@ Eichelbaum M, Spannbrucker N, Dengler HJ. Influence of the defective metabolism 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_sparteine v2_sparteine k21_sparteine k12_sparteine kd_sparteine v1_sparteine v_sparteine clnr_sparteine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC | AUC | 175.1 |  |
@@ -41,6 +43,8 @@ Eichelbaum M, Spannbrucker N, Dengler HJ. Influence of the defective metabolism 
 | V 1 | V1 | 59.4 | L |
 | Vd,~s | V | 99.3 | L |
 | Clre n | CLNR | 180.7 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sparteine/Sparteine_Eichelbaum1979_metaboliser/Sparteine_Eichelbaum1979_metaboliser_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

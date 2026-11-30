@@ -29,10 +29,14 @@ Albanell-Fernández M, Rodríguez-Reyes M, Bastida C, Soy D. A Review of Vancomy
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vnorm_gentamicin mean_cl_in_l_h_kg_gentamicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean Vd in L/kg | Vnorm | 0.472 | L/kg |
 | Mean CL in L/h/kg | Mean CL in L/h/kg | 0.042 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gentamicin/Gentamicin_AlbanellFernndez2025_botha_et_al_2003_67/Gentamicin_AlbanellFernndez2025_botha_et_al_2003_67_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

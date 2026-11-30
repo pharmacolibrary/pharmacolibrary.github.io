@@ -31,12 +31,16 @@ Zang YN, Guo W, Niu MX, Bao S, Wang Q, Wang Y et al. Population pharmacokinetics
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="allometric_exponent_valproic_acid kabs_valproic_acid cl_f_valproic_acid v_f_valproic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | body weight | allometric_exponent | 0.56 | exponent |
 | absorption rate constant (Ka) | kabs | 0.18 | h-1 |
 | apparent clearance (CL/F) | CL/F | 0.46 | L/h |
 | apparent distribution volume (V/F) | V/F | 12.84 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_valproic_acid/ValproicAcid_Zang2022_reference/ValproicAcid_Zang2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

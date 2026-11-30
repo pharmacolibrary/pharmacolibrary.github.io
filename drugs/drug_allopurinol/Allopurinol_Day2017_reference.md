@@ -27,10 +27,14 @@ Day RO, Kannangara DR, Stocker SL, Carland JE, Williams KM, Graham GG. Allopurin
 <figure class="pk-models-diagram"><img src="drugs/drug_allopurinol/Allopurinol_Day2017_reference/Allopurinol_Day2017_reference.svg" alt="Allopurinol_Day2017_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_allopurinol v_allopurinol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | oxypurinol CL is | CL | 19.0 | mL/min |
 | V (derived from CL·t½/ln2) | V | 1.9736 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_allopurinol/Allopurinol_Day2017_reference/Allopurinol_Day2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

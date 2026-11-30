@@ -28,11 +28,15 @@ Melin J, Parkinson J, Hamrén B, Penland RC, Boulton DW, Tang W. Dapagliflozin p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_dapagliflozin v_f_dapagliflozin kabs_dapagliflozin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance | CL/F | 23.0 | L/h |
 | V/F (L) | V/F | 73.9 | L |
 | ka (1/day) | kabs | 57.4 | 1/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dapagliflozin/Dapagliflozin_Melin2024_reference/Dapagliflozin_Melin2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

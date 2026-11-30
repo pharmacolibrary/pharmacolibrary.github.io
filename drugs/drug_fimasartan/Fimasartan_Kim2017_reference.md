@@ -31,6 +31,8 @@ Kim CO, Jeon S, Han S, Hong T, Park MS, Yoon YR et al. Decreased potency of fima
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fimasartan v2_fimasartan v3_fimasartan kabs_fimasartan q_fimasartan d1_fimasartan tlag_fimasartan 1_fimasartan"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL | CL | 27.0 | L/h | 13.3 |  |
@@ -41,6 +43,8 @@ Kim CO, Jeon S, Han S, Hong T, Park MS, Yoon YR et al. Decreased potency of fima
 | D2 | D1 | 0.583 | h | 9.8 |  |
 | LAG | tlag | 2.0 | h | 0.1 |  |
 | α | λ1 | 0.642 |  | 7.4 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fimasartan/Fimasartan_Kim2017_reference/Fimasartan_Kim2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

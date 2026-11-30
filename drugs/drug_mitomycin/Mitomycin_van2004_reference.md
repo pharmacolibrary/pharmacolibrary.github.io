@@ -29,12 +29,16 @@ van Ruth S, Mathôt RA, Sparidans RW, Beijnen JH, Verwaal VJ, Zoetmulder FA. Pop
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_mitomycin k12_mitomycin cl_mitomycin v2_mitomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The average volume of distribution of the perfusate compartment (V1) | V1 | 4.5 | L |
 | rate constant from the perfusate to the systemic circulation (k12) | k12 | 0.014 | min(-1) |
 | clearance from the central compartment (CL) | CL | 0.55 | L/min |
 | volume of distribution of the peripheral plasma compartment (V3) | V2 | 36 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mitomycin/Mitomycin_van2004_reference/Mitomycin_van2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

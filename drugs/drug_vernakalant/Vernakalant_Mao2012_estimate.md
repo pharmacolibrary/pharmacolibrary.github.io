@@ -33,6 +33,8 @@ Mao ZL, Townsend RW, Gao Y, Wheeler JJ, Kastrissios H, Keirns J. Population phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_vernakalant q_vernakalant v1_vernakalant v2_vernakalant t1_2_vernakalant t1_2z_vernakalant cmax_vernakalant"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL, L/h/kg | CL | 0.20 | L/h/kg |
@@ -42,6 +44,8 @@ Mao ZL, Townsend RW, Gao Y, Wheeler JJ, Kastrissios H, Keirns J. Population phar
 | Distribution half-life, h | t1/2α | 0.16 | h |
 | Terminal half-life, h | t1/2z | 3.45 | h |
 | Cmax, ng/mL | Cmax | 4303 | ng/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vernakalant/Vernakalant_Mao2012_estimate/Vernakalant_Mao2012_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

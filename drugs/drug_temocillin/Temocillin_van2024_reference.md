@@ -27,12 +27,16 @@ van Os W, Nussbaumer-Pröll A, Pham AD, Wijnant GJ, Ngougni Pokem P, Van Bambeke
 <figure class="pk-models-diagram"><img src="drugs/drug_temocillin/Temocillin_van2024_reference/Temocillin_van2024_reference.svg" alt="Temocillin_van2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_temocillin v1_temocillin v2_temocillin q_temocillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 3.69 | L/h |
 | V c (L) | V1 | 14.0 | L |
 | V p (L) | V2 | 21.7 | L |
 | Q (L/h) | Q | 8.45 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_temocillin/Temocillin_van2024_reference/Temocillin_van2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

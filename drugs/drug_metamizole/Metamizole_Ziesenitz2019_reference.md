@@ -31,9 +31,13 @@ Ziesenitz VC, Rodieux F, Atkinson A, Borter C, Bielicki JA, Haschke M et al. Dos
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_4_methylaminoantipyrine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0-inf of 4-methylaminoantipyrine in children 2-6 years | AUC∞ | 29.9 | mg/L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metamizole/Metamizole_Ziesenitz2019_reference/Metamizole_Ziesenitz2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

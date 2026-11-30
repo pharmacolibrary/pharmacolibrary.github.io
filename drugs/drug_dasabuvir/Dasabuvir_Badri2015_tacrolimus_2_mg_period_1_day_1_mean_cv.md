@@ -33,6 +33,8 @@ Badri P, Dutta S, Coakley E, Cohen D, Ding B, Podsadecki T et al. Pharmacokineti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_dose_cyclosporine auc_dose_cyclosporine auc_dose_dasabuvir cmax_dasabuvir tmax_dasabuvir auc_dasabuvir t1_2z_dasabuvir ct_dasabuvir equation_variable_dasabuvir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax/D (ng/mL/mg) | Cmax/dose | 5.7 | ng/mL/mg |
@@ -44,6 +46,8 @@ Badri P, Dutta S, Coakley E, Cohen D, Ding B, Podsadecki T et al. Pharmacokineti
 | t1/2 (h) 1 | t1/2z | 32 | h |
 | C24 (ng/mL) | Ct | 1.1 | ng/mL |
 | C12 (ng/mL) | equation variable | 1.6 | ng/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dasabuvir/Dasabuvir_Badri2015_tacrolimus_2_mg_period_1_day_1_mean_cv/Dasabuvir_Badri2015_tacrolimus_2_mg_period_1_day_1_mean_cv_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

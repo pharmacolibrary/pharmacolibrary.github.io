@@ -31,6 +31,8 @@ Beermann B, Groschinsky-Grind M. Pharmacokinetics of hydrochlorothiazide in man.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_hydrochlorothiazide clu_hydrochlorothiazide cl_hd_hydrochlorothiazide kabs_hydrochlorothiazide tlag_hydrochlorothiazide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MILL | equation variable | 2402 |  |
@@ -38,6 +40,8 @@ Beermann B, Groschinsky-Grind M. Pharmacokinetics of hydrochlorothiazide in man.
 | HD | CL_HD | 1131 | L/h |
 | Ka (1/h) | kabs | 0.35 | 1/h |
 | mean absorption lag time | tlag | 4.0 | minutes |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Beermann1977_75_mg_hct/Hydrochlorothiazide_Beermann1977_75_mg_hct_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

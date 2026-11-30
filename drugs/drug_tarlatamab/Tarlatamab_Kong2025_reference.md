@@ -27,11 +27,15 @@ Kong S, Minocha M, Chen PW, Martinez P, Anderson ES, Parkes A et al. Population 
 <figure class="pk-models-diagram"><img src="drugs/drug_tarlatamab/Tarlatamab_Kong2025_reference/Tarlatamab_Kong2025_reference.svg" alt="Tarlatamab_Kong2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_tarlatamab v_tarlatamab t1_2z_tarlatamab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tarlatamab clearance (CL) | CL | 0.649 | L/day |
 | central volume of distribution (VC) | V | 3.44 | L |
 | model-estimated median terminal phase elimination half-life | t1/2z | 11.2 | days |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tarlatamab/Tarlatamab_Kong2025_reference/Tarlatamab_Kong2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

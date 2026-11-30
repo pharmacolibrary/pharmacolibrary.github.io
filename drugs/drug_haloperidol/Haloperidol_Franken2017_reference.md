@@ -33,11 +33,15 @@ Franken LG, Mathot RAA, Masman AD, Baar FPM, Tibboel D, van Gelder T et al. Popu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_haloperidol cl_haloperidol v_haloperidol"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | F | Fab | 0.861 |  | 18 | 55 (None% RSE) |
 | CL (L/h) | CL | 29.3 | L/h | 11 | 43 (None% RSE) |
 | Vd (L) | V | 1260 | L | 19 | 70 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_haloperidol/Haloperidol_Franken2017_reference/Haloperidol_Franken2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

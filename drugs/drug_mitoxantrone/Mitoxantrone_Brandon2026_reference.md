@@ -33,6 +33,8 @@ Brandon AM, Huisman-Siebinga H, Barnett S, Wetherell P, Kearns P, Gibson B et al
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_mitoxantrone v1_mitoxantrone q_mitoxantrone v2_mitoxantrone wt_effect_on_v1_v2_mitoxantrone theta_cl_wt_mitoxantrone"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/h) | CL | 39.1 | L/h | 9.61 | 64.0 (26.2% RSE) |
@@ -41,6 +43,8 @@ Brandon AM, Huisman-Siebinga H, Barnett S, Wetherell P, Kearns P, Gibson B et al
 | V2 (L) | V2 | 85.9 | L | 22.6 | 133 (64.4% RSE) |
 | wt_effect_on_v1_v2 | wt_effect_on_v1_v2 | 1 |  |  |  |
 | theta_cl_wt | theta_cl_wt | 0.75 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mitoxantrone/Mitoxantrone_Brandon2026_reference/Mitoxantrone_Brandon2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

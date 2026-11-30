@@ -31,6 +31,8 @@ Lin R, Lin W, Wang C, Dong J, Zheng W, Zeng D et al. Population pharmacokinetics
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_6_tgn km_6_tgn v_6_tgn mesa_6_tgn tpmt_6_tgn"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLp(L/h) | CLm/F | 11.6 | L/h | 6.4 |
@@ -38,6 +40,8 @@ Lin R, Lin W, Wang C, Dong J, Zheng W, Zeng D et al. Population pharmacokinetics
 | Vp(L) | V | 809 | L | 18.2 |
 | θMESA | θMESA | 0.802 |  |  |
 | θTPMT | θTPMT | 0.515 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azathioprine/Azathioprine_Lin2021_reference/Azathioprine_Lin2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

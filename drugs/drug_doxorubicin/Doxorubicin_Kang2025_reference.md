@@ -29,11 +29,15 @@ Kang M, Kim J, Lee Y, Shin JS, Park MS, Jiang Q et al. Population Pharmacokineti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_doxorubicin v_f_doxorubicin v2_f_doxorubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 37.9 | L/h |
 | V/F | V/F | 902.0 | L |
 | Vp/F | V2/F | 519.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Kang2025_reference/Doxorubicin_Kang2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

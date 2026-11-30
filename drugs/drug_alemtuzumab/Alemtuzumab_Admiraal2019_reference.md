@@ -31,6 +31,8 @@ Admiraal R, Jol-van der Zijde CM, Furtado Silva JM, Knibbe CAJ, Lankester AC, Bo
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_alemtuzumab v2_alemtuzumab q_alemtuzumab d1_alemtuzumab vmax_alemtuzumab km_alemtuzumab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLpop (L/day) | CL | 0.24 | L/day | 0.25 |
@@ -39,6 +41,8 @@ Admiraal R, Jol-van der Zijde CM, Furtado Silva JM, Knibbe CAJ, Lankester AC, Bo
 | d | D1 | 0.75 | h | 0.74 |
 | Vmax,pop (AU/day) | Vmax | 0.4 | AU/day | 0.42 |
 | Km,pop (AU/L) | Km | 1.48 | AU/L | 1.38 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alemtuzumab/Alemtuzumab_Admiraal2019_reference/Alemtuzumab_Admiraal2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

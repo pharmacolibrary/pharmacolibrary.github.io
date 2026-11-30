@@ -31,6 +31,8 @@ Horton CM, Dudley MN, Kaul S, Mayer KH, Squires K, Dunkle L et al. Population ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_stavudine vss_stavudine q_f_stavudine kabs_stavudine v1_f_stavudine fab_stavudine cl_stavudine v1_stavudine q_stavudine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (liters/h) | CL/F | 30.9 | liters/h |
@@ -42,6 +44,8 @@ Horton CM, Dudley MN, Kaul S, Mayer KH, Squires K, Dunkle L et al. Population ph
 | CL (liters/h) | CL | 34.6 | liters/h |
 | V 1 (liters) | V1 | 23.9 | liters |
 | Q (liters/h) | Q | 20.3 | liters/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_stavudine/Stavudine_Horton1995_reference/Stavudine_Horton1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

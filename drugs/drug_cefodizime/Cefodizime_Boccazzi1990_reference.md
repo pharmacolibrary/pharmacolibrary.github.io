@@ -29,10 +29,14 @@ Boccazzi A, Fusi G, Mezzopane AM, Maretti M, Careddu P. The pharmacokinetics of 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_cefodizime auc_cefodizime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean T1/2 beta | t1/2β | 1.9 | h |
 | Mean AUCs | AUC | 217.2 | mg.h/l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefodizime/Cefodizime_Boccazzi1990_reference/Cefodizime_Boccazzi1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

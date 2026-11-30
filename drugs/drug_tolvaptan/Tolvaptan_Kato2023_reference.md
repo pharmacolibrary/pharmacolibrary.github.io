@@ -31,12 +31,16 @@ Kato T, Yasuda Y, Okamoto H, Saito Y, Nakano Y, Matsuura K et al. Total body flu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ctrough_tolvaptan auc_tolvaptan cl_f_tolvaptan v_f_tolvaptan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Trough | Ctrough | .0005 | ng/mL |
 | AUC0–∞ | AUC∞ | -2.881 |  |
 | CL/F | CL/F | 0.17 | L/kg/h |
 | Vd/F | V/F | 1.63 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolvaptan/Tolvaptan_Kato2023_reference/Tolvaptan_Kato2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

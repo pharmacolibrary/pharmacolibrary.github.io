@@ -29,6 +29,8 @@ Marques L, Vale N. Toward Personalized Salbutamol Therapy: Validating Virtual Pa
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_terbutaline v1_terbutaline v2_terbutaline q_terbutaline kabs_terbutaline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl (mL/h) Virtual Dataset Geometric Mean | CL | 118.0 | mL/h |
@@ -36,6 +38,8 @@ Marques L, Vale N. Toward Personalized Salbutamol Therapy: Validating Virtual Pa
 | V2 (L) | V2 | 0.66 | L |
 | Q (L/h) | Q | 10.59 | L/h |
 | ka (h−1) | kabs | 3.71 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_terbutaline/Terbutaline_Marques2024v2_reference/Terbutaline_Marques2024v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

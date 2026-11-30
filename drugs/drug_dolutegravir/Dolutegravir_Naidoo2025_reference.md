@@ -29,9 +29,13 @@ Naidoo A, Waalewijn H, Naidoo K, Letsoalo M, Cromhout G, Sewnarain L et al. Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dolutegravir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Typical dolutegravir clearance | CL | 0.584 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dolutegravir/Dolutegravir_Naidoo2025_reference/Dolutegravir_Naidoo2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

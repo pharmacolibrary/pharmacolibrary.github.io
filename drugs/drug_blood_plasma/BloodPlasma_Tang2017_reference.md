@@ -35,10 +35,14 @@ Tang Z, Wang Q, He Z, Yin L, Zhang Y, Wang S. Liver, blood microdialysate and pl
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_blood_plasma v_f_blood_plasma"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL z /F (l/min/kg) | CL/F | 0.09 | l/min/kg |
 | Vz /F (l/kg ) | V/F | 18.96 | l/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_blood_plasma/BloodPlasma_Tang2017_reference/BloodPlasma_Tang2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

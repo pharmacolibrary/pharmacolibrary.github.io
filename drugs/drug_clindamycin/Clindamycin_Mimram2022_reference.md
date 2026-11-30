@@ -33,11 +33,15 @@ Mimram L, Magréault S, Kerroumi Y, Salmon D, Kably B, Marmor S et al. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_clindamycin v_f_clindamycin kabs_clindamycin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 23.00 | L/h | 0.14 (None% RSE) |
 | V/F (L) | V/F | 103.00 | L | 0.08 (None% RSE) |
 | Ka (/h) | kabs | 3.53 | /h | 0.60 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clindamycin/Clindamycin_Mimram2022_reference/Clindamycin_Mimram2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

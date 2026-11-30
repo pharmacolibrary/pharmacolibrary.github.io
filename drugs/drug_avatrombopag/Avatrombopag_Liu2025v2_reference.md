@@ -30,12 +30,16 @@ Liu X, Chen L, Ju G, Li C, Liu B, Fei Y et al. Investigation of the. Pharmaceuti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_avatrombopag v_f_avatrombopag kabs_avatrombopag mtt_avatrombopag"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 7.85 | L/h | 0.182 (None% RSE) |
 | Vd/F (L) | V/F | 199 | L | 0.159 (None% RSE) |
 | ka (/h) | kabs | 0.582 | /h | 0.504 (None% RSE) |
 | MTT (h) | MTT | 1.33 | h | 0.131 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_avatrombopag/Avatrombopag_Liu2025v2_reference/Avatrombopag_Liu2025v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

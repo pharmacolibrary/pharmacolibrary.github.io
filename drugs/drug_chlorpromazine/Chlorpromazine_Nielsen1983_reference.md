@@ -27,10 +27,14 @@ Nielsen HC, Wiriyathian S, Rosenfeld R, Leveno K, Garriott JC. Chlorpromazine ex
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_chlorpromazine t1_2_chlorpromazine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | rapid half-life | t1/2z | 1.46 | days |
 | slow half-life | t1/2β | 3.19 | days |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_chlorpromazine/Chlorpromazine_Nielsen1983_reference/Chlorpromazine_Nielsen1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

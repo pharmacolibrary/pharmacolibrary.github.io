@@ -29,12 +29,16 @@ Thakkar N, Guptill JT, Aleš K, Jacobus D, Jacobus L, Peloquin C et al. Populati
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_pyridostigmine v1_f_pyridostigmine q_f_pyridostigmine kabs_pyridostigmine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F, L/h | CL/F | 90.0 | L/h |
 | Vc/F, L | V1/F | 24.0 | L |
 | Q/F, L/h | Q/F | 111.0 | L/h |
 | KA, h−1 | kabs | 0.9 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pyridostigmine/Pyridostigmine_Thakkar2017_reference/Pyridostigmine_Thakkar2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

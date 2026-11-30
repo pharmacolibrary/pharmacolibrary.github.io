@@ -33,12 +33,16 @@ Deyme L, Barbolosi D, Gattacceca F. Population pharmacokinetics of FOLFIRINOX: a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_oxaliplatin v1_oxaliplatin v2_oxaliplatin q_oxaliplatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl | CL | 51.0 | L/h |
 | V1 | V1 | 22.0 | L |
 | V2 | V2 | 70.0 | L |
 | Q | Q | 6.0 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxaliplatin/Oxaliplatin_Deyme2019_reference/Oxaliplatin_Deyme2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

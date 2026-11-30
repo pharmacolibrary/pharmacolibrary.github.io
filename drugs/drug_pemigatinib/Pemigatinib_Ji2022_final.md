@@ -33,6 +33,8 @@ Ji T, Chen X, Liu X, Yeleswaram S. Population Pharmacokinetics Analysis of Pemig
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_pemigatinib cl_f_pemigatinib v1_f_pemigatinib v2_f_pemigatinib q_f_pemigatinib sex_male_vs_female_on_cl_pemigatinib body_weight_median_73_3_kg_on_vc_f_pemigatinib body_weight_on_vp_f_pemigatinib"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | ka, h−1 | kabs | 1.49 | h−1 | 12.3 |  |
@@ -43,6 +45,8 @@ Ji T, Chen X, Liu X, Yeleswaram S. Population Pharmacokinetics Analysis of Pemig
 | sex_male_vs_female_on_cl | sex_male_vs_female_on_cl | 0.190 |  | 26.4 |  |
 | body_weight_median_73.3_kg_on_vc_f | body_weight_median_73.3_kg_on_vc_f | 0.738 |  | 17.9 |  |
 | body_weight_on_vp_f | body_weight_on_vp_f | 1.22 |  | 28.2 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pemigatinib/Pemigatinib_Ji2022_final/Pemigatinib_Ji2022_final_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

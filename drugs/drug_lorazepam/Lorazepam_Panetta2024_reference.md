@@ -31,12 +31,16 @@ Panetta JC, Selvo NS, Mater DV, Stewart CF. Population Pharmacokinetic and Pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_lorazepam v_f_lorazepam tlag_lorazepam kabs_lorazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | palbociclib apparent oral clearance | CL/F | 58.0 | L/h |
 | V/F (derived from CL·t½/ln2) | V/F | 945.5423 | L |
 | Tlag | tlag | 0.8 | h |
 | ka | kabs | 0.48 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lorazepam/Lorazepam_Panetta2024_reference/Lorazepam_Panetta2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

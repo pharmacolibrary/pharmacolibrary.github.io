@@ -30,6 +30,8 @@ Hibma JE, Irby D, Liu A, Elmeliegy M, King LE, Gifondorwa D et al. Elranatamab P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sbcma v1_sbcma v2_sbcma q_sbcma fab_sbcma kabs_sbcma kd_sbcma theta_cl_sex_sbcma theta_kabs_age_sbcma"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLelranatamab (L/day) | CL | 0.324 | L/day | 9.114 |
@@ -41,6 +43,8 @@ Hibma JE, Irby D, Liu A, Elmeliegy M, King LE, Gifondorwa D et al. Elranatamab P
 | Kd (nM) | KD | 3.138 | nM | 3.312 |
 | theta_cl_sex | theta_cl_sex | -0.492 |  | 12.533 |
 | theta_kabs_age | theta_kabs_age | -1.459 |  | 20.025 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_elranatamab/Elranatamab_Hibma2026_reference/Elranatamab_Hibma2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

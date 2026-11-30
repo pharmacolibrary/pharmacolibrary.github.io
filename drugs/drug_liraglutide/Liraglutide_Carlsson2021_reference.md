@@ -29,6 +29,8 @@ Carlsson Petri KC, Hale PM, Hesse D, Rathor N, Mastrandrea LD. Liraglutide pharm
 <figure class="pk-models-diagram"><img src="drugs/drug_liraglutide/Liraglutide_Carlsson2021_reference/Liraglutide_Carlsson2021_reference.svg" alt="Liraglutide_Carlsson2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_liraglutide cl_f_liraglutide v_f_liraglutide sex_contrast_male_female_on_cl_f_liraglutide age_contrast_child_adult_on_cl_f_liraglutide age_contrast_adolescent_adult_on_cl_f_liraglutide theta_q319_body_weight_power_liraglutide theta_q319_body_weight_power_liraglutide_2"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Absorption rate constant | kabs | 0.0804 | 1/h |  |  |
@@ -39,6 +41,8 @@ Carlsson Petri KC, Hale PM, Hesse D, Rathor N, Mastrandrea LD. Liraglutide pharm
 | age_contrast_adolescent_adult_on_cl_f | age_contrast_adolescent_adult_on_cl_f | 1.06 |  | 6.24 |  |
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 0.762 |  | 13.2 |  |
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 0.587 |  | 9.75 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_liraglutide/Liraglutide_Carlsson2021_reference/Liraglutide_Carlsson2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

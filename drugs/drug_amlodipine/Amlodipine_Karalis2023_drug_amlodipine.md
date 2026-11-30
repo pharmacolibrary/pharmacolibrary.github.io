@@ -33,11 +33,15 @@ Karalis VD. An In Silico Approach toward the Appropriate Absorption Rate Metric 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_amlodipine cl_f_amlodipine v_f_amlodipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (min−1) | kabs | 0.01417 | min−1 |
 | Cl/F (mL/min) | CL/F | 370 | mL/min |
 | V1/F (mL) | V/F | 1300 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amlodipine/Amlodipine_Karalis2023_drug_amlodipine/Amlodipine_Karalis2023_drug_amlodipine_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

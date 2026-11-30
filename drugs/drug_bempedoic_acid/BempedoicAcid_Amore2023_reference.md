@@ -31,11 +31,15 @@ Amore BM, Patel N, Batheja P, Templeton IE, Jones HM, Louie MJ et al. Physiologi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_bempedoic_acid v_bempedoic_acid q_bempedoic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLoral | CL | 0.81 | L/h |
 | V (derived from CL·t½/ln2) | V | 24.5402 | L |
 | flow rate | Q | 1.5 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bempedoic_acid/BempedoicAcid_Amore2023_reference/BempedoicAcid_Amore2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

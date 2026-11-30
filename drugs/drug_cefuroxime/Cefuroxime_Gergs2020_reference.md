@@ -29,11 +29,15 @@ Gergs U, Becker L, Okoniewski R, Weiss M, Delank KS, Neumann J. Population pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cefuroxime v_cefuroxime kabs_cefuroxime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 7.86 | l/h |
 | Vz (L/kg) Mean (SD) 0.12 mg/kg | V | 0.065 | L/kg |
 | Ka (h−1) | kabs | 9.78 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefuroxime/Cefuroxime_Gergs2020_reference/Cefuroxime_Gergs2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Samukawa Y, Mutoh M, Chen S, Mizui N. Mechanism-Based Pharmacokinetic-Pharmacody
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_iodine v1_iodine v2_iodine q_iodine tlag_iodine kabs_iodine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | oral clearance | CL/F | 2.78 | L/h |
@@ -39,6 +41,8 @@ Samukawa Y, Mutoh M, Chen S, Mizui N. Mechanism-Based Pharmacokinetic-Pharmacody
 | inter-compartmental clearance | Q | 3.69 | L/h |
 | absorption lagtime | tlag | 0.174 | h |
 | absorption rate constant | kabs | 20.3 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_iodine/Iodine_Samukawa2017_reference/Iodine_Samukawa2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

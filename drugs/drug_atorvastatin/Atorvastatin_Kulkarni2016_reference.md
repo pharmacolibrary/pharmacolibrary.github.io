@@ -31,10 +31,14 @@ Kulkarni P, Korzekwa K, Nagar S. Intracellular Unbound Atorvastatin Concentratio
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_atorvastatin v_atorvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Diffusional clearance into the membrane (Korzekwa et al., 2012) | CL | 2.5 | ml/min |
 | Volume of intrahepatic vasculature (basolateral compartment) (Blouin et al., 1977) | V | 0.8 | ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atorvastatin/Atorvastatin_Kulkarni2016_reference/Atorvastatin_Kulkarni2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

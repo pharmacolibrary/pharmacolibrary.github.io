@@ -31,11 +31,15 @@ Hurwitz SJ, Asif G, Kivel NM, Schinazi RF. Development of an optimized dose for 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_zidovudine kabs_zidovudine v_f_zidovudine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | 2 CL/F | CL/F | 0.0703 |  | 28.2 |
 | k a (h Ϫ1 ) | kabs | 2.66 | h Ϫ1 |  |
 | V/F (liters) | V/F | 344 | liters |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abacavir/Abacavir_Hurwitz2008_reference/Abacavir_Hurwitz2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

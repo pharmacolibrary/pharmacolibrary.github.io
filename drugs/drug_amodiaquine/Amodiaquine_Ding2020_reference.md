@@ -31,6 +31,8 @@ Ding J, Coldiron ME, Assao B, Guindo O, Blessborn D, Winterberg M et al. Adheren
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="frel_desethylamodiaquine kabs_desethylamodiaquine clm_f_desethylamodiaquine vm_f_desethylamodiaquine q_f_desethylamodiaquine v2_f_desethylamodiaquine clm_f_desethylamodiaquine_2 v1_f_desethylamodiaquine q_f_desethylamodiaquine_2 v2_f_desethylamodiaquine_2 q2_f_desethylamodiaquine v3_f_desethylamodiaquine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | F AQ (%) | Frel | 100 |  |  |  |
@@ -45,6 +47,8 @@ Ding J, Coldiron ME, Assao B, Guindo O, Blessborn D, Winterberg M et al. Adheren
 | V P1/F DEAQ (L) | V2/F | 363 | L | 16.9 |  |
 | Q 2/F DEAQ (L/hour) | Q2/F | 4.34 | L/hour | 47.2 |  |
 | V P2/F DEAQ (L) | V3/F | 98.1 | L | 42.9 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amodiaquine/Amodiaquine_Ding2020_reference/Amodiaquine_Ding2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Hech B, Knych H, Desprez I, Weiner D, Ambros B. Pharmacokinetics of hydrorphone 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_hydromorphone cl_hydromorphone vss_hydromorphone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | effective half-life was (t1/2) | t1/2z | 45 | min-1 |
 | Systemic clearance (Cls) | CL | 84.8 | mL kg-1 min-1 |
 | the volume of distribution (Vdss) | Vss | 5.59 | L kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydromorphone/Hydromorphone_Hech2024_reference/Hydromorphone_Hech2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Clements JA, Heading RC, Nimmo WS, Prescott LF. Kinetics of acetaminophen absorp
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_acetaminophen tmax_acetaminophen kabs_acetaminophen cl_acetaminophen v_acetaminophen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Peak plasma concentration μg ml−1 | Cmax | 27.9 | μg/ml |
@@ -38,6 +40,8 @@ Clements JA, Heading RC, Nimmo WS, Prescott LF. Kinetics of acetaminophen absorp
 | Apparent absorption rate constant* (KA), min−1 | kabs | 0.054 | min−1 |
 | former 27 weeks postmenstrual age with a postnatal age of 10 days | CL | 0.035 | l.min−1 |
 | V | V | 6.35 | liters |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paracetamol/Paracetamol_Clements1978_reference/Paracetamol_Clements1978_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

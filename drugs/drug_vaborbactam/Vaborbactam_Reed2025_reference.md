@@ -33,6 +33,8 @@ Reed G, Valadez A, Smith BJ, McCreary EK, Kline EG, Neely MN et al. Population p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k12_vaborbactam ki0_vaborbactam kcomp_vaborbactam k31_vaborbactam v_vaborbactam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K12 (h−1) | k12 | 1.45 | h−1 |
@@ -40,6 +42,8 @@ Reed G, Valadez A, Smith BJ, McCreary EK, Kline EG, Neely MN et al. Population p
 | K23 (h−1) | kcomp | 22.2 | h−1 |
 | K31 (h−1) | k31 | 4.31 | h−1 |
 | Vd (L): | V | 24.3 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vaborbactam/Vaborbactam_Reed2025_reference/Vaborbactam_Reed2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,6 +32,8 @@ Scott RK, Yu Y, Marzinke MA, Coleman JS, Hendrix CW, Bies R. Clinical trial simu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_tenofovir_tfv v1_f_tenofovir_tfv q_f_tenofovir_tfv v2_f_tenofovir_tfv kabs_tenofovir_tfv"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CLm/F | 16.7 | L/h | 9 | None (9% RSE) |
@@ -39,6 +41,8 @@ Scott RK, Yu Y, Marzinke MA, Coleman JS, Hendrix CW, Bies R. Clinical trial simu
 | Q/F (L/h) | Q/F | 13.8 | L/h | 22 | None (43% RSE) |
 | V3/F (L/h) | V2/F | 190 | L/h | 18 | None (145% RSE) |
 | KA (/h) | kabs | 0.616 | /h | 56 | None (26% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tenofovir_disoproxil/TenofovirDisoproxil_Scott2023_reference/TenofovirDisoproxil_Scott2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

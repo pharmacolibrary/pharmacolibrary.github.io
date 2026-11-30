@@ -31,6 +31,8 @@ Tseng CY, Wang SL, Lai MD, Lai ML, Huang JD. Formation of morphine from codeine 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_codeine t1_2z_codeine cmax_codeine tmax_codeine cl_codeine v_codeine tlag_codeine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC (nmol · hr/L) | AUC | 998 | nmol · hr/L |
@@ -40,6 +42,8 @@ Tseng CY, Wang SL, Lai MD, Lai ML, Huang JD. Formation of morphine from codeine 
 | partial clearance of codeine O-demethylation | CL | 132 | ml/min |
 | mean volume of distribution | V | 6.0 | L/kg |
 | tlapo | tlag | 2.35 | (h) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_codeine/Codeine_Tseng1996_t_t188/Codeine_Tseng1996_t_t188_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

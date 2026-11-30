@@ -30,9 +30,13 @@ Bluck LJ, Izzard AP, Bates CJ. Measurement of ascorbic acid kinetics in man usin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_ext_ascorbic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 5% (f) + 95% (e) | AUC%ext | 150.4 | e |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ascorbic_acid/AscorbicAcid_Bluck1996_reference/AscorbicAcid_Bluck1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

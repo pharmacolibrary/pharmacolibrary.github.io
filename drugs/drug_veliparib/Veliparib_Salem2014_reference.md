@@ -31,10 +31,14 @@ Salem AH, Giranda VL, Mostafa NM. Population pharmacokinetic modeling of velipar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_veliparib v_f_veliparib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 20.9 | L/h |
 | V d/F | V/F | 173 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_veliparib/Veliparib_Salem2014_reference/Veliparib_Salem2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

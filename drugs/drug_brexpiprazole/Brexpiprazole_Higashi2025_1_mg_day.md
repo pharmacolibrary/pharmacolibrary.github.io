@@ -31,12 +31,16 @@ Higashi K, Sasaki T, Aoki K, Sekine D, Maeda K, Shiomi Y et al. Population pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="aucss_brexpiprazole cmax_brexpiprazole ctrough_brexpiprazole v_brexpiprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC 0-24,ss | AUCSS | 1084 | ng*h/mL |
 | C max,ss | Cmax | 66.9 | ng/mL |
 | C trough,ss | Ctrough | 38.5 | ng/mL |
 | volume of distribution | V | 1.1 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brexpiprazole/Brexpiprazole_Higashi2025_1_mg_day/Brexpiprazole_Higashi2025_1_mg_day_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

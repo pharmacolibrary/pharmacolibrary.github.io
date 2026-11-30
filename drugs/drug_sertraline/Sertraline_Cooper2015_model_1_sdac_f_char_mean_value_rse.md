@@ -31,6 +31,8 @@ Cooper JM, Duffull SB, Saiao AS, Isbister GK. The pharmacokinetics of sertraline
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_sertraline kabs_sertraline v_sertraline cl_sertraline f_sertraline"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | t_s,lag (h) | tlag | 1 | h |  |  |
@@ -38,6 +40,8 @@ Cooper JM, Duffull SB, Saiao AS, Isbister GK. The pharmacokinetics of sertraline
 | V (l) | V | 4730 | l | 14 | 0.146 (80% RSE) |
 | CL (l h^-1) | CL | 144 | l h^-1 | 19 | 0.109 (134% RSE) |
 | θ_F | θ_F | 1.0 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sertraline/Sertraline_Cooper2015_model_1_sdac_f_char_mean_value_rse/Sertraline_Cooper2015_model_1_sdac_f_char_mean_value_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

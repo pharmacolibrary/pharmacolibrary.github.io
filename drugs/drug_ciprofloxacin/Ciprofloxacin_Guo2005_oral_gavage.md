@@ -35,6 +35,8 @@ Guo L, Xie Z, Lin X, Wu X, Qiu B, Zhang Y et al. Pharmacokinetics of ciprofloxac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_ciprofloxacin kabs_ciprofloxacin tlag_ciprofloxacin t1_2ka_ciprofloxacin t1_2z_ciprofloxacin tmax_ciprofloxacin cmax_ciprofloxacin v_ciprofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K e | kel | 0.01345 | 1/h |
@@ -45,6 +47,8 @@ Guo L, Xie Z, Lin X, Wu X, Qiu B, Zhang Y et al. Pharmacokinetics of ciprofloxac
 | T max | tmax | 0.87779 | h |
 | C max | Cmax | 0.4552 | lg/mL |
 | total volume of distribution (V1 + V2) | V | 117.2 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Guo2005_oral_gavage/Ciprofloxacin_Guo2005_oral_gavage_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -35,10 +35,14 @@ Sukeishi A, Itohara K, Yonezawa A, Sato Y, Matsumura K, Katada Y et al. Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_gs_441524 v_gs_441524"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θCL (L/h) | CLm/F | 11.8 | L/h |
 | θv (L) | V | 382 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_remdesivir/Remdesivir_Sukeishi2022_final_model_1485/Remdesivir_Sukeishi2022_final_model_1485_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

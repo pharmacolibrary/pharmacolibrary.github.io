@@ -30,11 +30,15 @@ Oishi M, Maeda S, Hashida N, Ohguro N, Tano Y, Kurokawa N. Pharmacokinetic behav
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_triamcinolone_acetonide cl_triamcinolone_acetonide v_triamcinolone_acetonide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life | t1/2z | 6.08 | days |
 | GM clearance | CL | 0.0001 | mL/h/kg |
 | V (ss) (Observed) (mL/kg) | V | 0.0497 | mL/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_triamcinolone/Triamcinolone_Oishi2008_reference/Triamcinolone_Oishi2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

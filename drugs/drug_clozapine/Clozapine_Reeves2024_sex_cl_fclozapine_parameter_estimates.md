@@ -29,11 +29,15 @@ Reeves S, Bertrand J, Obee SJ, Hunter S, Howard R, Flanagan RJ. A population pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_norclozapine v_f_clozapine kabs_clozapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | α-slope Norclozapine | λ1 | 0.31 | unit |
 | k f , the fraction of V/F clozapine converted to V/F norclozapine , was fixed to a value of | V/F | 0.66 |  |
 | k a | kabs | 0.69 | h À1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clozapine/Clozapine_Reeves2024_sex_cl_fclozapine_parameter_estimates/Clozapine_Reeves2024_sex_cl_fclozapine_parameter_estimates_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

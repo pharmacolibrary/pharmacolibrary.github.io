@@ -29,6 +29,8 @@ Loughnan PM, Sitar DS, Ogilvie RI, Eisen A, Fox Z, Neims AH. Pharmacokinetic ana
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_theophylline kel_theophylline t1_2_theophylline t1_2_theophylline_2 v_theophylline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | plasma theophylline clearance | CL | 0.1 | l/kg/hr |
@@ -36,6 +38,8 @@ Loughnan PM, Sitar DS, Ogilvie RI, Eisen A, Fox Z, Neims AH. Pharmacokinetic ana
 | betat1/2 | t1/2β | 3.38 | hr |
 | alphat1/2 | t1/2α | 0.13 | hr |
 | V1 | V | 0.25 | 1/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aminophylline/Aminophylline_Loughnan1976_reference/Aminophylline_Loughnan1976_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

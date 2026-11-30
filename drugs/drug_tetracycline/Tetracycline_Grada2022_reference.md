@@ -29,12 +29,16 @@ Grada A, Del Rosso JQ, Graber E, Bunick CG, Stein Gold L, Moore AY et al. Sarecy
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tetracycline v1_f_tetracycline v2_f_tetracycline kabs_tetracycline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 3.15 | L/h |
 | V1/F | V1/F | 54.2 | L |
 | V2/F | V2/F | 15.1 | L |
 | ka | kabs | 3.45 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tetracycline/Tetracycline_Grada2022_reference/Tetracycline_Grada2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

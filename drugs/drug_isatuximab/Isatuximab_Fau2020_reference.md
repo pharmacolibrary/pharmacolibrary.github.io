@@ -30,10 +30,14 @@ Fau JB, El-Cheikh R, Brillac C, Koiwai K, Mace N, Campana F et al. Drug-Disease 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_isatuximab v2_isatuximab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution of the central compartment | V1 | 5.13 | L |
 | volume of distribution of the central compartment and peripheral | V2 | 3.62 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_isatuximab/Isatuximab_Fau2020_reference/Isatuximab_Fau2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

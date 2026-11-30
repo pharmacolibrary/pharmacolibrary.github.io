@@ -28,10 +28,14 @@ Borghardt JM, Weber B, Staab A, Kunz C, Formella S, Kloft C. Investigating pulmo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="frel_olodaterol t1_2z_olodaterol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The dose reaching the lung (pulmonary bioavailable fraction) was estimated to be | Frel | 49.4 |  |
 | half-life | t1/2z | 21.8 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_olodaterol/Olodaterol_Borghardt2016_reference/Olodaterol_Borghardt2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

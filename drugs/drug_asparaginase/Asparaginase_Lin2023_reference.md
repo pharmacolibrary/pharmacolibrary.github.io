@@ -33,6 +33,8 @@ Lin T, Whigham T, Fernando I, Choi MR, Wang Q, Silverman JA. Population pharmaco
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_jzp458 v_jzp458 kabs_jzp458 frel_jzp458 black_african_american_race_on_cl_jzp458"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (mL/h) | CL | 146 | mL/h | 3.38 | 0.125 (13.8% RSE) |
@@ -40,6 +42,8 @@ Lin T, Whigham T, Fernando I, Choi MR, Wang Q, Silverman JA. Population pharmaco
 | Absorption rate constant (l/h) | kabs | 0.0369 | l/h |  |  |
 | Relative bioavailability (%) | Frel | 0.359 |  |  |  |
 | black_african_american_race_on_cl | black_african_american_race_on_cl | 0.674 |  | 10.6 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_asparaginase/Asparaginase_Lin2023_reference/Asparaginase_Lin2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

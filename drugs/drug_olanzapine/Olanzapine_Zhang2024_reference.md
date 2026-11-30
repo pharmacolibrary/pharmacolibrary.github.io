@@ -27,11 +27,15 @@ Zhang C, Jiang L, Hu K, Chen L, Zhang YJ, Shi HZ et al. Effects of Aripiprazole 
 <figure class="pk-models-diagram"><img src="drugs/drug_olanzapine/Olanzapine_Zhang2024_reference/Olanzapine_Zhang2024_reference.svg" alt="Olanzapine_Zhang2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_olanzapine v_f_olanzapine kabs_olanzapine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CL/F | 27.6 | L/h | 5.6 | 0.316 (13.4% RSE) |
 | V/F (L) | V/F | 854 | L | 25.5 |  |
 | Ka (h−1) | kabs | 0.861 | h−1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_olanzapine/Olanzapine_Zhang2024_reference/Olanzapine_Zhang2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

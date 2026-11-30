@@ -32,6 +32,8 @@ Vorontsova Y, Haas DM, Flannery K, Masters AR, Silva LL, Pierson RC et al. Pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_misoprostol_acid v_misoprostol_acid kabs_misoprostol_acid vmax_misoprostol_acid km_misoprostol_acid"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/Fb, L/h | CLm/F | 730 | L/h | 22.5 |
@@ -39,6 +41,8 @@ Vorontsova Y, Haas DM, Flannery K, Masters AR, Silva LL, Pierson RC et al. Pharm
 | ka, 1/h (buccal, 25 μg) | kabs | 0.709 | 1/h | 15.7 |
 | Vmax/Fb, pg/ml | Vmax | 5.45 | pg/ml | 12.8 |
 | Km, pg | Km | 2.5 | pg | 41.2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_misoprostol/Misoprostol_Vorontsova2022_reference/Misoprostol_Vorontsova2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

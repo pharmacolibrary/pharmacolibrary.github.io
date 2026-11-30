@@ -28,12 +28,16 @@ Hilke H, Kanto J, Mäntylä R, Kleimola T, Syvälahti E. Dihydroergotamine: phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_dihydroergotamine t1_2_dihydroergotamine_2 v_dihydroergotamine cl_dihydroergotamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean alpha-phase half-life | t1/2α | 1.35 | min |
 | Beta-phase half-life | t1/2β | 23.2 | min |
 | volume of distribution at beta-phase | V | 0.25 | I/kg |
 | total plasma clearance | CL | 1562.8 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dihydroergotamine/Dihydroergotamine_Hilke1978_reference/Dihydroergotamine_Hilke1978_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

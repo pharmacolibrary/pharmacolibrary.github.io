@@ -31,6 +31,8 @@ Himstedt A, Braun C, Wicha SG, Borghardt JM. Towards a Quantitative Mechanistic 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_salmeterol v1_salmeterol q_salmeterol v2_salmeterol kp_salmeterol qb_salmeterol kabs_salmeterol tlag_salmeterol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 3.86 | L/h/kg |
@@ -41,6 +43,8 @@ Himstedt A, Braun C, Wicha SG, Borghardt JM. Towards a Quantitative Mechanistic 
 | QB 1 | Qb | 0.777 | L/h/kg |
 | KA | kabs | -0.89 | h−1 |
 | Absorption lag gut | tlag | 1.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_salmeterol/Salmeterol_Himstedt2020_salmeterol/Salmeterol_Himstedt2020_salmeterol_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,10 +29,14 @@ Crass RL, Prem K, Gaudreault F, Lusk E, Ribeiro R, Chapel S et al. Pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pegcetacoplan v_pegcetacoplan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance for pegcetacoplan | CL | 0.36 | L/day |
 | volume | V | 4.0 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pegcetacoplan/Pegcetacoplan_Crass2025v2_reference/Pegcetacoplan_Crass2025v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

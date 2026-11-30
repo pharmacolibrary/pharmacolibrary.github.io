@@ -32,6 +32,8 @@ Naageshwaran V, Ranta VP, Gum G, Bhoopathy S, Urtti A, Del Amo EM. Comprehensive
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_brinzolamide tmax_brinzolamide t1_2z_brinzolamide auct_brinzolamide auc_brinzolamide auc_dose_brinzolamide cl_brinzolamide v_f_brinzolamide v_brinzolamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (ng/mL, ng/g) | Cmax | 1964 | ng/g |
@@ -43,6 +45,8 @@ Naageshwaran V, Ranta VP, Gum G, Bhoopathy S, Urtti A, Del Amo EM. Comprehensive
 | The estimated clearance after intracameral injection | CL | 4.12 | µL/min |
 | apparent volume of distribution at steady-state | V/F | 673 | µL |
 | volume of distribution | V | 687 | µl |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brinzolamide/Brinzolamide_Naageshwaran2021_iris_ciliary_body/Brinzolamide_Naageshwaran2021_iris_ciliary_body_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

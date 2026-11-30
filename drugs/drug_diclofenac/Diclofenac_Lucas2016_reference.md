@@ -28,10 +28,14 @@ The Pharmacology of Indomethacin (2016).
 <figure class="pk-models-diagram"><img src="drugs/drug_diclofenac/Diclofenac_Lucas2016_reference/Diclofenac_Lucas2016_reference.svg" alt="Diclofenac_Lucas2016_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_diclofenac v_diclofenac"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 14.5 | L/h |
 | V (derived from CL·t½/ln2) | V | 20.9191 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diclofenac/Diclofenac_Lucas2016_reference/Diclofenac_Lucas2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

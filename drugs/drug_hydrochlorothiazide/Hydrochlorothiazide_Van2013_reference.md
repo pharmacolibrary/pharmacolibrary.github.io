@@ -31,6 +31,8 @@ Van Wart SA, Shoaf SE, Mallikaarjun S, Mager DE. Population-based meta-analysis 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_hydrochlorothiazide clr_hydrochlorothiazide clnr_hydrochlorothiazide v1_hydrochlorothiazide q_hydrochlorothiazide v2_hydrochlorothiazide theta_clr_weight_power_hydrochlorothiazide"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | k_a (h⁻¹) | kabs | 1.34 | h⁻¹ | 17.0 | 0.321 (60.5% RSE) |
@@ -40,6 +42,8 @@ Van Wart SA, Shoaf SE, Mallikaarjun S, Mager DE. Population-based meta-analysis 
 | CL_d (1/h) | Q | 17.2 | 1/h | 2.79 |  |
 | V_p (l) | V2 | 178 | l | 24.1 | 0.428 (41.4% RSE) |
 | theta_clr_weight_power | theta_clr_weight_power | 1.38 |  | 8.65 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Van2013_reference/Hydrochlorothiazide_Van2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

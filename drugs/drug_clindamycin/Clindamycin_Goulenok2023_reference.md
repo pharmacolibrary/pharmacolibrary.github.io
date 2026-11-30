@@ -29,9 +29,13 @@ Goulenok T, Seurat J, Selle A, Jullien V, Leflon-Guibout V, Grall N et al. Pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_clindamycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | reduced the AUC0-8h/MIC by a factor | AUCt | 15 | factor |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clindamycin/Clindamycin_Goulenok2023_reference/Clindamycin_Goulenok2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

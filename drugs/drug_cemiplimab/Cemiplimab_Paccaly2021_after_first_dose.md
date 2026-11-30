@@ -31,6 +31,8 @@ Paccaly AJ, Migden MR, Papadopoulos KP, Yang F, Davis JD, Rippley RK et al. Fixe
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_cemiplimab ctrough_cemiplimab auct_cemiplimab v_cemiplimab cl_cemiplimab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax,2wk, mg/L | Cmax | 69.5 | mg/L |
@@ -38,6 +40,8 @@ Paccaly AJ, Migden MR, Papadopoulos KP, Yang F, Davis JD, Rippley RK et al. Fixe
 | AUC0–6wk, day × mg/L | AUCt | 1880 |  |
 | volume of distribution | V | 5.20 | L |
 | Cemiplimab clearance after the first dose | CL | 0.33 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cemiplimab/Cemiplimab_Paccaly2021_after_first_dose/Cemiplimab_Paccaly2021_after_first_dose_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

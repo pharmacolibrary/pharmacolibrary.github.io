@@ -35,6 +35,8 @@ Yao X, Yan X, Wang X, Cai T, Zhang S, Cui C et al. Population-based meta-analysi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_chloroquine v2_f_chloroquine q_f_chloroquine v3_f_chloroquine kabs_chloroquine tlag_chloroquine theta_q314_weight_chloroquine theta_v2_f_weight_chloroquine v_f_chloroquine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (l/h) | CL/F | 33.3 | l/h | 8.00 | 48.8 (8.50% RSE) |
@@ -46,6 +48,8 @@ Yao X, Yan X, Wang X, Cai T, Zhang S, Cui C et al. Population-based meta-analysi
 | theta_q314_weight | theta_q314_weight | 0.75 |  |  |  |
 | theta_v2_f_weight | theta_v2_f_weight | 1 |  |  |  |
 | V/FPRQ (L) | V/F | 156.0 | L |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_chloroquine/Chloroquine_Yao2021_reference/Chloroquine_Yao2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

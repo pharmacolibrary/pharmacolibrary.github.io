@@ -31,10 +31,14 @@ Hempel G, Relling MV, de Rossi G, Stary J, De Lorenzo P, Valsecchi MG et al. Pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_daunorubicin v_f_daunorubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance | CL/F | 19.0 | L/h/m2 |
 | apparent volume of distribution | V/F | 226 | L/m2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_daunorubicin/Daunorubicin_Hempel2010_reference/Daunorubicin_Hempel2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

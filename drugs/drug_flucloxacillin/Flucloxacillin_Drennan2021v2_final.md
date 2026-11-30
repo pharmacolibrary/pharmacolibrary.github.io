@@ -32,6 +32,8 @@ Drennan PG, Green JK, Gardiner SJ, Metcalf SCL, Kirkpatrick CMJ, Everts RJ et al
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_flucloxacillin kabs_flucloxacillin v_flucloxacillin cl_flucloxacillin clint_flucloxacillin fab_flucloxacillin equation_variable_flucloxacillin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Tlag,abs (h) | tlag | 52.6 | h |  |
@@ -41,6 +43,8 @@ Drennan PG, Green JK, Gardiner SJ, Metcalf SCL, Kirkpatrick CMJ, Everts RJ et al
 | βCL fasting | CLint | -0.653 |  |  |
 | βFferrite | Fab | 51.3 |  |  |
 | a (mg/L) | equation variable | 6.66 | mg/L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flucloxacillin/Flucloxacillin_Drennan2021v2_final/Flucloxacillin_Drennan2021v2_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

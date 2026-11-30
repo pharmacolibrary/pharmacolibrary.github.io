@@ -28,6 +28,8 @@ Stevens RC, Reed MD, Shenep JL, Baker DK, Foulds G, Luke DR et al. Pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_azithromycin t1_2z_azithromycin cmax_azithromycin tmax_azithromycin kabs_azithromycin tlag_azithromycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | oral clearance | CL/F | 4.83 | L/hour/kg |
@@ -36,6 +38,8 @@ Stevens RC, Reed MD, Shenep JL, Baker DK, Foulds G, Luke DR et al. Pharmacokinet
 | time to achieve Cmax | tmax | 2.4 | hours |
 | Ka | kabs | 0.71 | 1/h |
 | Tlag | tlag | 0.75 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azithromycin/Azithromycin_Stevens1997_reference/Azithromycin_Stevens1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

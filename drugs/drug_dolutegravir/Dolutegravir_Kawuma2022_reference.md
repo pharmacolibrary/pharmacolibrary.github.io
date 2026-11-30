@@ -29,12 +29,16 @@ Kawuma AN, Wasmann RE, Dooley KE, Boffito M, Maartens G, Denti P. Population Pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dolutegravir kabs_dolutegravir v1_dolutegravir v2_dolutegravir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 1.03 | L/h |
 | absorption rate constant | kabs | 1.61 | h-1 |
 | central volume | V1 | 12.7 | L |
 | peripheral volume | V2 | 3.85 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dolutegravir/Dolutegravir_Kawuma2022_reference/Dolutegravir_Kawuma2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

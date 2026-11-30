@@ -27,10 +27,14 @@ Cojutti PG, Rinaldi M, Zamparini E, Rossi N, Tedeschi S, Conti M et al. Populati
 <figure class="pk-models-diagram"><img src="drugs/drug_dalbavancin/Dalbavancin_Cojutti2023_reference/Dalbavancin_Cojutti2023_reference.svg" alt="Dalbavancin_Cojutti2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_dalbavancin vss_dalbavancin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.106 | L/h |
 | Vss | Vss | 36.4 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dalbavancin/Dalbavancin_Cojutti2023_reference/Dalbavancin_Cojutti2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

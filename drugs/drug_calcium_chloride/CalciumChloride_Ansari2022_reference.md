@@ -33,10 +33,14 @@ Ansari JR, Kalariya N, Carvalho B, Flood P, Guo N, Riley E. Calcium chloride for
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_calcium v_calcium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 0.93 | L/min |
 | volume of distribution | V | 76 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_calcium_chloride/CalciumChloride_Ansari2022_reference/CalciumChloride_Ansari2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

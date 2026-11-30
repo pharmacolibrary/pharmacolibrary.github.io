@@ -31,6 +31,8 @@ Sinha J, Zimmerman K, Balevic SJ, Hornik C, Muller WJ, Rathore M et al. Populati
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_10_monohydroxy_derivative km_10_monohydroxy_derivative cl_oxcarbazepine equation_variable_oxcarbazepine v_10_monohydroxy_derivative v1_oxcarbazepine kabs_oxcarbazepine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${\mathrm{CL}}_{\mathrm{MHD}}$$\end{document}CLMHD | CL | 3.05 | L/h |
@@ -40,6 +42,8 @@ Sinha J, Zimmerman K, Balevic SJ, Hornik C, Muller WJ, Rathore M et al. Populati
 | \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${V}_{\mathrm{MHD}}$$\end{document}VMHD | V | 50 | L |
 | \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${V}_{\mathrm{OXZ}}$$\end{document}VOXZ | V1 | 33.1 | L |
 | \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${K}_{a}$$\end{document}Ka | kabs | 0.269 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxcarbazepine/Oxcarbazepine_Sinha2026_population_estimates/Oxcarbazepine_Sinha2026_population_estimates_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

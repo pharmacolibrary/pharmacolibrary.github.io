@@ -31,10 +31,14 @@ Gaudinski MR, Coates EE, Houser KV, Chen GL, Yamshchikov G, Saunders JG et al. S
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_arginine_hydrochloride v_arginine_hydrochloride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 36.0 | mL/d |
 | V (derived from CL·t½/ln2) | V | 0.7791 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_arginine_hydrochloride/ArginineHydrochloride_Gaudinski2018_reference/ArginineHydrochloride_Gaudinski2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

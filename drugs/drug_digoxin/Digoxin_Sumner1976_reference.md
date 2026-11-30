@@ -29,11 +29,15 @@ Sumner DJ, Russell AJ. Digoxin pharmacokinetics: multicompartmental analysis and
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_digoxin v_digoxin kabs_digoxin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The renal clearance of digoxin (mean +/- s.d.) | CLR | 119 | ml/min |
 | Vd threshold | V | 5.0 | L/kg |
 | apparent Ka | kabs | 2.29 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_digoxin/Digoxin_Sumner1976_reference/Digoxin_Sumner1976_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -35,6 +35,8 @@ Ekstrand C, Nostell K, Gehring R, Bondesson U, Bröjer J. The disposition of tri
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_trimethoprim v_trimethoprim cl_trimethoprim q_trimethoprim 1_trimethoprim kel_trimethoprim t1_2_trimethoprim t1_2_trimethoprim_2 vss_trimethoprim auct_trimethoprim"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc | V1 | 1.38 | L/kg |
@@ -47,6 +49,8 @@ Ekstrand C, Nostell K, Gehring R, Bondesson U, Bröjer J. The disposition of tri
 | t 1/2 β | t1/2β | 4.2 | h |
 | Vss | Vss | 1.99 | L/kg |
 | 24 h fAUC | AUCt | 11.5 | μg·h/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trimethoprim/Trimethoprim_Ekstrand2022_reference/Trimethoprim_Ekstrand2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

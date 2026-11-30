@@ -32,6 +32,8 @@ Chang LW, Hou ML, Tsai TH. Pharmacokinetics of dibutyl phthalate (DBP) in the ra
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ct_dibutyl_phthalate 1_dibutyl_phthalate kel_dibutyl_phthalate auc_dibutyl_phthalate t1_2_dibutyl_phthalate t1_2_dibutyl_phthalate_2 cl_dibutyl_phthalate mrt_dibutyl_phthalate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | B (μg/mL) | Ct | 0.18 | μg/mL |
@@ -42,6 +44,8 @@ Chang LW, Hou ML, Tsai TH. Pharmacokinetics of dibutyl phthalate (DBP) in the ra
 | t1/2,β (min) | t1/2β | 217 | min |
 | CL(mL/min/kg) | CL | 551 | mL/min/kg |
 | MRT (min) | MRT | 123 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dibutylphthalate/Dibutylphthalate_Chang2013_reference/Dibutylphthalate_Chang2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

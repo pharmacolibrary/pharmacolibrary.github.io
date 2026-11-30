@@ -31,6 +31,8 @@ Oosten AW, Abrantes JA, Jönsson S, Matic M, van Schaik RHN, de Bruijn P et al. 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_morphine kabs_morphine fab_morphine cl_morphine v1_morphine fm_morphine_3_glucuronide fm_morphine_6_glucuronide equation_variable_morphine q2_morphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t lag, ER (h) | tlag | 0.25 | h |
@@ -42,6 +44,8 @@ Oosten AW, Abrantes JA, Jönsson S, Matic M, van Schaik RHN, de Bruijn P et al. 
 | F m, M6G | fm | 0.104 |  |
 | θ 1 b | equation variable | 0.170 |  |
 | θ 2 b | Q2 | 0.953 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_morphine/Morphine_Oosten2017_reference/Morphine_Oosten2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

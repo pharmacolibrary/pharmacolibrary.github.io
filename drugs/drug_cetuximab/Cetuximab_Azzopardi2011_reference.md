@@ -27,12 +27,16 @@ Azzopardi N, Lecomte T, Ternant D, Boisdron-Celle M, Piller F, Morel A et al. Ce
 <figure class="pk-models-diagram"><img src="drugs/drug_cetuximab/Cetuximab_Azzopardi2011_reference/Cetuximab_Azzopardi2011_reference.svg" alt="Cetuximab_Azzopardi2011_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v1_cetuximab v2_cetuximab cl_cetuximab q_cetuximab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | central volume of distribution V(1) | V1 | 2.96 | L |
 | peripheral volume of distribution V(2) | V2 | 4.65 | L |
 | elimination clearance CL | CL | 0.497 | L/d |
 | distribution clearance Q | Q | 0.836 | L/d |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cetuximab/Cetuximab_Azzopardi2011_reference/Cetuximab_Azzopardi2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

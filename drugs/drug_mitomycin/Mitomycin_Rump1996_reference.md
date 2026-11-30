@@ -29,6 +29,8 @@ Rump AF, Botvinik-Helling S, Theisohn M, Biederbick W, Schierholz JM, Stemmler M
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_mitomycin_c vss_mitomycin_c cl_mitomycin_c t1_2_mitomycin_c t1_2_mitomycin_c_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tmax | tmax | 7.0 | min |
@@ -36,6 +38,8 @@ Rump AF, Botvinik-Helling S, Theisohn M, Biederbick W, Schierholz JM, Stemmler M
 | C1 | CL | 8.9 | ml/min.kg |
 | T1/2 alpha | t1/2α | 8.3 | min |
 | T1/2 beta | t1/2β | 58.6 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mitomycin/Mitomycin_Rump1996_reference/Mitomycin_Rump1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

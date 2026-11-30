@@ -31,6 +31,8 @@ Du L, Wenning L, Migoya E, Xu Y, Carvalho B, Brookfield K et al. Population Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_magnesium_sulfate v1_magnesium_sulfate q_magnesium_sulfate v2_magnesium_sulfate serum_creatinine_exponent_for_cl_magnesium_sulfate theta_q319_wt_power_magnesium_sulfate theta_q319_wt_power_magnesium_sulfate_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 3.72 | L/h |
@@ -40,6 +42,8 @@ Du L, Wenning L, Migoya E, Xu Y, Carvalho B, Brookfield K et al. Population Phar
 | serum_creatinine_exponent_for_cl | serum_creatinine_exponent_for_cl | -0.731 |  |
 | theta_q319_wt_power | theta_q319_wt_power | 0.75 |  |
 | theta_q319_wt_power | theta_q319_wt_power | 1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_magnesium_sulfate/MagnesiumSulfate_Du2019_reference/MagnesiumSulfate_Du2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

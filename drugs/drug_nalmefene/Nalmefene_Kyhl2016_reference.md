@@ -27,11 +27,15 @@ Kyhl LE, Li S, Faerch KU, Soegaard B, Larsen F, Areberg J. Population pharmacoki
 <figure class="pk-models-diagram"><img src="drugs/drug_nalmefene/Nalmefene_Kyhl2016_reference/Nalmefene_Kyhl2016_reference.svg" alt="Nalmefene_Kyhl2016_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_nalmefene v_nalmefene fab_nalmefene"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | systemic clearance | CL | 60.4 | l h(-1) |
 | central volume of distribution | V | 266 | l |
 | Absolute oral bioavailability | Fab | 41 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nalmefene/Nalmefene_Kyhl2016_reference/Nalmefene_Kyhl2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

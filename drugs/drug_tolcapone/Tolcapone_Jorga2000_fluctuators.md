@@ -31,10 +31,14 @@ Jorga K, Fotteler B, Banken L, Snell P, Steimer JL. Population pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_tolcapone t1_2z_tolcapone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC (µg ml⁻¹ h) | AUC | 6.7 | µg ml⁻¹ h |
 | t1/2,ze (h) | t1/2z | 2.9 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolcapone/Tolcapone_Jorga2000_fluctuators/Tolcapone_Jorga2000_fluctuators_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

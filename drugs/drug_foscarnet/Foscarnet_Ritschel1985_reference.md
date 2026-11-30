@@ -29,6 +29,8 @@ Ritschel WA, Grummich KW, Hussain SA. Pharmacokinetics of PFA (trisodium phospho
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_foscarnet vss_foscarnet v_foscarnet fab_foscarnet v_f_foscarnet"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc | V1 | 0.15 | L/kg |
@@ -36,6 +38,8 @@ Ritschel WA, Grummich KW, Hussain SA. Pharmacokinetics of PFA (trisodium phospho
 | Vz | V | 1.32 | L/kg |
 | absolute bioavailability | Fab | 10 |  |
 | apparent volume of distribution | V/F | 1.2 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_foscarnet/Foscarnet_Ritschel1985_reference/Foscarnet_Ritschel1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Dunn A, Felfeli M, Seifert SM, Gilliot S, Ducloy-Bouthors AS, Shakur-Still H et 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clb_tranexamic_acid v1_tranexamic_acid qb_tranexamic_acid v2_tranexamic_acid tlag_tranexamic_acid weight_on_cl_and_q_tranexamic_acid weight_on_vc_and_vp_tranexamic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL b | CLb | 8.59 | L/h |
@@ -40,6 +42,8 @@ Dunn A, Felfeli M, Seifert SM, Gilliot S, Ducloy-Bouthors AS, Shakur-Still H et 
 | Tlagoral | tlag | 0.16 | h |
 | weight_on_cl_and_q | weight_on_cl_and_q | 0.89 |  |
 | weight_on_vc_and_vp | weight_on_vc_and_vp | 0.44 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tranexamic_acid/TranexamicAcid_Dunn2025_reference/TranexamicAcid_Dunn2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

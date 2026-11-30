@@ -27,10 +27,14 @@ Rantanen M, Keski-Nisula J, Olkkola KT, Neuvonen PJ, Pesonen E, Suominen P et al
 <figure class="pk-models-diagram"><img src="drugs/drug_methylprednisolone/Methylprednisolone_Rantanen2026_reference/Methylprednisolone_Rantanen2026_reference.svg" alt="Methylprednisolone_Rantanen2026_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_methylprednisolone v_methylprednisolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | THETA(1): Typical CL (L/min) | CL | 0.0761 | L/min |
 | THETA(2): Typical V (L) | V | 27.1 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methylprednisolone/Methylprednisolone_Rantanen2026_reference/Methylprednisolone_Rantanen2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

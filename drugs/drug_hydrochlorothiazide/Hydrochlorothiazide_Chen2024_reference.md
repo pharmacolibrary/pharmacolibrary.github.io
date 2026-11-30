@@ -31,10 +31,14 @@ Chen Q, Yu C, Wu Q, Song R, Liu Y, Feng S et al. Evaluation of Drug-Drug Interac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_hydrochlorothiazide v_f_hydrochlorothiazide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLss/F(L/h) Henagliflozin | CL/F | 10.0 | L/h |
 | V/F (derived from CL·t½/ln2) | V/F | 132.4394 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Chen2024_reference/Hydrochlorothiazide_Chen2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

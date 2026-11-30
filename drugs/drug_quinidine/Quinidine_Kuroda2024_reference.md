@@ -33,6 +33,8 @@ Kuroda T, Minamijima Y, Kinman CK, Takahashi Y, Ebisuda Y, Inoue K et al. Ration
 <figure class="pk-models-diagram"><img src="drugs/drug_quinidine/Quinidine_Kuroda2024_reference/Quinidine_Kuroda2024_reference.svg" alt="Quinidine_Kuroda2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v1_quinidine v2_quinidine v3_quinidine cl_quinidine q_quinidine kabs_quinidine fab_quinidine t1_2_quinidine t1_2_quinidine_2 t1_2_quinidine_3 t1_2ka_quinidine vss_quinidine mrt_quinidine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | V1 | V1 | 0.63 | L | 12.4 | 40.5 (None% RSE) |
@@ -48,6 +50,8 @@ Kuroda T, Minamijima Y, Kinman CK, Takahashi Y, Ebisuda Y, Inoue K et al. Ration
 | Absorption_Half_life | t1/2ka | 0.69 | h | 23.1 |  |
 | Vss (steady-state volume of distribution) | Vss | 4.90 | L | 5.1 |  |
 | MRT (Mean residence time) | MRT | 10.12 | h | 9.3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quinidine/Quinidine_Kuroda2024_reference/Quinidine_Kuroda2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

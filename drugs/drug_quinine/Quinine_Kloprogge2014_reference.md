@@ -31,6 +31,8 @@ Kloprogge F, Jullien V, Piola P, Dhorda M, Muwanga S, Nosten F et al. Population
 <figure class="pk-models-diagram"><img src="drugs/drug_quinine/Quinine_Kloprogge2014_reference/Quinine_Kloprogge2014_reference.svg" alt="Quinine_Kloprogge2014_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_quinine cl_f_quinine v1_f_quinine q_f_quinine v2_f_quinine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka | kabs | 0.817 | (1/h) |
@@ -38,6 +40,8 @@ Kloprogge F, Jullien V, Piola P, Dhorda M, Muwanga S, Nosten F et al. Population
 | Vc/F | V1/F | 174 | (L) |
 | Q/F | Q/F | 10.7 | (L/h) |
 | Vp/F | V2/F | 54.3 | (L) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quinine/Quinine_Kloprogge2014_reference/Quinine_Kloprogge2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Barzel I, van der Ploeg AT, Pijnappel WWMP, van der Kuy PHM, van den Hout JMP, P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_alglucosidase_alfa ktr_alglucosidase_alfa"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc/V1 (L) | V | 69.1 | L |
 | Ktrans (h−1) | ktr | 0.581 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alglucosidase_alfa/AlglucosidaseAlfa_Barzel2026_tiraboschi_et_al_2023_22_plasma/AlglucosidaseAlfa_Barzel2026_tiraboschi_et_al_2023_22_plasma_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

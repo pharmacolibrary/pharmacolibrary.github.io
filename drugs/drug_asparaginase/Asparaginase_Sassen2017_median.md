@@ -33,12 +33,16 @@ Sassen SD, Mathôt RA, Pieters R, Kloos RQ, de Haas V, Kaspers GJ et al. Populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_erwinia_asparaginase v1_erwinia_asparaginase q_erwinia_asparaginase v2_erwinia_asparaginase"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h/70kg) | CL | 0.42 | L/h/70kg | 30 (None% RSE) |
 | Vc (L/70kg) | V1 | 3.3 | L/70kg |  |
 | Q (L/h/70kg) | Q | 0.13 | L/h/70kg |  |
 | Vp (L/70kg) | V2 | 2.7 | L/70kg |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_asparaginase/Asparaginase_Sassen2017_median/Asparaginase_Sassen2017_median_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

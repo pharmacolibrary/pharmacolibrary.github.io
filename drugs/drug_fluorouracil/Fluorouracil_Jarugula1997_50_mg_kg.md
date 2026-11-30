@@ -35,6 +35,8 @@ Jarugula VR, Lam SS, Boudinot FD. Nonlinear pharmacokinetics of 5-fluorouracil i
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_fluorouracil cl_fluorouracil clnr_fluorouracil clr_fluorouracil fe_fluorouracil vss_fluorouracil v_fluorouracil kabs_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC (mg·h/L) | AUC | 25.1 | mg·h/L |
@@ -45,6 +47,8 @@ Jarugula VR, Lam SS, Boudinot FD. Nonlinear pharmacokinetics of 5-fluorouracil i
 | V SS (L/kg) | Vss | 1.09 | L/kg |
 | total volume of distribution (V1 + V2) minimum | V | 160.9 | L |
 | absorption rate | kabs | 0.13 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Jarugula1997_50_mg_kg/Fluorouracil_Jarugula1997_50_mg_kg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

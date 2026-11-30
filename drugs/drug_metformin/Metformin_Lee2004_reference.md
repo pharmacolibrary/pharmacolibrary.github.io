@@ -31,10 +31,14 @@ Lee SH, Kwon KI. Pharmacokinetic-pharmacodynamic modeling for the relationship b
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_metformin v_f_metformin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLt/F(L/h) | CL/F | 66.12 | L/h |
 | V/F (L) | V/F | 26.63 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Lee2004_reference/Metformin_Lee2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Wang X, Raoufinia A, Bihorel S, Passarell J, Mallikaarjun S, Phillips L. Populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_aripiprazole v1_f_aripiprazole q3_f_aripiprazole v2_f_aripiprazole q2_f_aripiprazole v3_f_aripiprazole r1_aripiprazole frel_aripiprazole theta_q27_em_aripiprazole theta_q27_pm_aripiprazole theta_q27_cyp2d6_aripiprazole theta_q27_cyp3a4_aripiprazole theta_kabs_im_aripiprazole theta_kabs_bmi_power_aripiprazole"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Ka: oral first‐order absorption rate (1/h) | kabs | 0.540 | 1/h | 65.88 (None% RSE) |
@@ -47,6 +49,8 @@ Wang X, Raoufinia A, Bihorel S, Passarell J, Mallikaarjun S, Phillips L. Populat
 | theta_q27_cyp3a4 | theta_q27_cyp3a4 | -0.237 |  |  |
 | theta_kabs_im | theta_kabs_im | 5.3 |  |  |
 | theta_kabs_bmi_power | theta_kabs_bmi_power | 11.5 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aripiprazole/Aripiprazole_Wang2022_reference/Aripiprazole_Wang2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

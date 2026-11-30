@@ -27,9 +27,13 @@ Mariño EL, Dominguez-Gil A. The pharmacokinetics of cefadroxil associated with 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_cefadroxil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The half-life of cefadroxil in serum | t1/2z | 1.13 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefadroxil/Cefadroxil_Mario1981_reference/Cefadroxil_Mario1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Jonsson EN, Xie R, Marshall SF, Arends RH. Population pharmacokinetics of tanezu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tanezumab v1_tanezumab q_tanezumab v2_tanezumab km_tanezumab vmax_tanezumab gender_on_cl_tanezumab theta_cl_wt_tanezumab theta_q3_wt_tanezumab theta_q314_wt_tanezumab theta_v1_gender_tanezumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL † (l day –1) | CL | 0.135 | l day –1 |
@@ -43,6 +45,8 @@ Jonsson EN, Xie R, Marshall SF, Arends RH. Population pharmacokinetics of tanezu
 | theta_q3_wt | theta_q3_wt | 0.554 |  |
 | theta_q314_wt | theta_q314_wt | 0.302 |  |
 | theta_v1_gender | theta_v1_gender | 0.175 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tanezumab/Tanezumab_Jonsson2016_reference/Tanezumab_Jonsson2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,9 +29,13 @@ Okada A, Sera S, Nagai N. Appropriate use of triazolam in elderly patients consi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_triazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ1 (1/hr) | equation variable | 3.16 | 1/hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_triazolam/Triazolam_Okada2024_reference/Triazolam_Okada2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

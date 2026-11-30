@@ -33,11 +33,15 @@ Tsuda Y, Tatami S, Yamamura N, Tadayasu Y, Sarashina A, Liesenfeld KH et al. Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tamsulosin v_f_tamsulosin kabs_tamsulosin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (l h -1 ) | CL/F | 2.28 | l h -1 |
 | V/F (l) | V/F | 37.5 | l |
 | Ka (h -1 ) | kabs | 0.368 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tamsulosin/Tamsulosin_Tsuda2010_reference/Tamsulosin_Tsuda2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

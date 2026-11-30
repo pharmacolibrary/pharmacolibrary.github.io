@@ -33,9 +33,13 @@ Lakota EA, Landersdorfer CB, Nation RL, Li J, Kaye KS, Rao GG et al. Personalizi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_polymyxin_b"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | population average polymyxin B clearance | CL | 0.0276 | liters/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_polymyxin_b/PolymyxinB_Lakota2018_reference/PolymyxinB_Lakota2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

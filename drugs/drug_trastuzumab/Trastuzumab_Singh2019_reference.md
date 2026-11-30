@@ -33,9 +33,13 @@ Singh AP, Guo L, Verma A, Wong GG, Shah DK. A Cell-Level Systems PK-PD Model to 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="koff_mmae"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | KoffTub | koff | 0.545 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trastuzumab/Trastuzumab_Singh2019_reference/Trastuzumab_Singh2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

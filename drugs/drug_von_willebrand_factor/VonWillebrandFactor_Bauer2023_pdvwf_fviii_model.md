@@ -33,6 +33,8 @@ Bauer A, Friberg-Hietala S, Smania G, Wolfsegger M. Pharmacokinetic-Pharmacodyna
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_von_willebrand_factor v1_von_willebrand_factor q_von_willebrand_factor v2_von_willebrand_factor wt_effect_on_cl_and_q_von_willebrand_factor wt_effect_on_vc_and_vp_von_willebrand_factor kabs_von_willebrand_factor"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL, dL/h | CL | 4.14 | dL/h | 0.235 (None% RSE) |
@@ -42,6 +44,8 @@ Bauer A, Friberg-Hietala S, Smania G, Wolfsegger M. Pharmacokinetic-Pharmacodyna
 | wt_effect_on_cl_and_q | wt_effect_on_cl_and_q | 0.750 |  |  |
 | wt_effect_on_vc_and_vp | wt_effect_on_vc_and_vp | 1.00 |  |  |
 | Absorption rate constant (kapop) [h−1] | kabs | 0.5 | h−1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_von_willebrand_factor/VonWillebrandFactor_Bauer2023_pdvwf_fviii_model/VonWillebrandFactor_Bauer2023_pdvwf_fviii_model_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,11 +30,15 @@ Götz KM, Kreuer S, Volz A-K, Parker SL, Roberts JA, Dimopoulos G et al. Populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_fosfomycin q_fosfomycin qd_fosfomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Central (ΘVC) | V | 23.1 | ΘVC |
 | Intercompartmental clearance (ΘQ), L/h | Q | 12.0 | L/h |
 | QD (ΘQD), mL/min | Qd | 0.587 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fosfomycin/Fosfomycin_Gtz2025_reference/Fosfomycin_Gtz2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

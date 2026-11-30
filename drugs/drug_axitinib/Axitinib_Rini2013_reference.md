@@ -27,10 +27,14 @@ Rini BI, Garrett M, Poland B, Dutcher JP, Rixe O, Wilding G et al. Axitinib in m
 <figure class="pk-models-diagram"><img src="drugs/drug_axitinib/Axitinib_Rini2013_reference/Axitinib_Rini2013_reference.svg" alt="Axitinib_Rini2013_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_axitinib v_axitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean systemic clearance (CL) | CL | 14.6 | L/h |
 | central volume of distribution (V(c)) | V | 47.3 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_axitinib/Axitinib_Rini2013_reference/Axitinib_Rini2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

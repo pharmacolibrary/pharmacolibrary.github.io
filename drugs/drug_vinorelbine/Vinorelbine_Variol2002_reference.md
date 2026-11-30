@@ -29,9 +29,13 @@ Variol P, Nguyen L, Tranchand B, Puozzo C. A simultaneous oral/intravenous popul
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_vinorelbine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean absolute bioavailability | Fab | 36 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vinorelbine/Vinorelbine_Variol2002_reference/Vinorelbine_Variol2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

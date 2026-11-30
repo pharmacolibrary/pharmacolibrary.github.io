@@ -28,10 +28,14 @@ Dosne AG, Valade E, Stuyckens K, Li LY, Ouellet D, Perez-Ruixo JJ. Population Ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_erdafitinib t1_2z_erdafitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | erdfitinib total apparent oral clearance | CL/F | 0.2 | L/h |
 | effective terminal half-life of total drug | t1/2z | 76.4 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_erdafitinib/Erdafitinib_Dosne2020_reference/Erdafitinib_Dosne2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

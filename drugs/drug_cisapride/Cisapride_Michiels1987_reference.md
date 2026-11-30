@@ -30,11 +30,15 @@ Michiels M, Monbaliu J, Hendriks R, Geerts R, Woestenborghs R, Heykants J. Pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cisapride v_cisapride fab_cisapride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | plasma clearance (ClT) | CL | 91 | ml/min.kg |
 | volume of distribution (Vdss) | V | 4.7 | l/kg |
 | absolute bioavailability of oral cisapride | Fab | 23 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cisapride/Cisapride_Michiels1987_reference/Cisapride_Michiels1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

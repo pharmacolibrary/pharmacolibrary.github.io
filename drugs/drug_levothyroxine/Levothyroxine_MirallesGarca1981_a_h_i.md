@@ -33,6 +33,8 @@ Miralles-García JM, García-Iglesias C, Garcá-Díez LC, De Pablo-Dávilà F. T
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_triiodothyronine_t3_or_thyroxine_t4 t1_2_triiodothyronine_t3_or_thyroxine_t4 t1_2_triiodothyronine_t3_or_thyroxine_t4_2 k12_triiodothyronine_t3_or_thyroxine_t4 k21_triiodothyronine_t3_or_thyroxine_t4 k13_triiodothyronine_t3_or_thyroxine_t4 v1_triiodothyronine_t3_or_thyroxine_t4 v2_triiodothyronine_t3_or_thyroxine_t4 vss_triiodothyronine_t3_or_thyroxine_t4 ct_triiodothyronine_t3_or_thyroxine_t4 1_triiodothyronine_t3_or_thyroxine_t4"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | β | kel | 0.031 | 1/h |
@@ -46,6 +48,8 @@ Miralles-García JM, García-Iglesias C, Garcá-Díez LC, De Pablo-Dávilà F. T
 | Vdss | Vss | 12.8 | L |
 | t | Ct | 0.46 |  |
 | α | λ1 | 0 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levothyroxine/Levothyroxine_MirallesGarca1981_a_h_i/Levothyroxine_MirallesGarca1981_a_h_i_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

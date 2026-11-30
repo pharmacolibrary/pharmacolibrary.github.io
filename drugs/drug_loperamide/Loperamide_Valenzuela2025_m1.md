@@ -33,6 +33,8 @@ Valenzuela B, Gisleskog PO, Cirillo I, Coenen E, Ariyawansa J, Ali SR et al. Eva
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_loperamide v1_f_loperamide v2_f_loperamide q_f_loperamide frel_loperamide kabs_loperamide tlag_loperamide d1_loperamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 52.4 | L/h |
@@ -43,6 +45,8 @@ Valenzuela B, Gisleskog PO, Cirillo I, Coenen E, Ariyawansa J, Ali SR et al. Eva
 | k a 8 mg (h−1) | kabs | 0.258 | h−1 |
 | Alag 8 mg (h) | tlag | 0.162 | h |
 | D1 (h) | D1 | 0.714 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_loperamide/Loperamide_Valenzuela2025_m1/Loperamide_Valenzuela2025_m1_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

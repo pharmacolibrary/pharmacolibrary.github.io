@@ -29,10 +29,14 @@ Martínez MA, Ares I, Rodríguez JL, Martínez M, Martínez-Larrañaga MR, Isea 
 <figure class="pk-models-diagram"><img src="drugs/drug_norfloxacin/Norfloxacin_Martnez2017_reference/Norfloxacin_Martnez2017_reference.svg" alt="Norfloxacin_Martnez2017_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_norfloxacin v_norfloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.19 | L/h/kg |
 | Vd(area) | V | 2.36 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_norfloxacin/Norfloxacin_Martnez2017_reference/Norfloxacin_Martnez2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

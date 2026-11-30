@@ -27,10 +27,14 @@ Sherwin CM, Broadbent RS, Medlicott NJ, Reith DM. Individualising netilmicin dos
 <figure class="pk-models-diagram"><img src="drugs/drug_netilmicin/Netilmicin_Sherwin2008_reference/Netilmicin_Sherwin2008_reference.svg" alt="Netilmicin_Sherwin2008_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_netilmicin v_netilmicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.192 | L/h |
 | V | V | 1.5 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_netilmicin/Netilmicin_Sherwin2008_reference/Netilmicin_Sherwin2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

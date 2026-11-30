@@ -33,6 +33,8 @@ Shemesh CS, Chanu P, Jamsen K, Wada R, Rossato G, Donaldson F et al. Population 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_atezolizumab v1_atezolizumab v2_atezolizumab q_atezolizumab sex_female_on_v1_atezolizumab sex_female_on_v2_atezolizumab theta_q319_weight_atezolizumab theta_q314_albumin_atezolizumab theta_q314_ada_atezolizumab theta_q319_weight_atezolizumab_2 theta_v1_albumin_atezolizumab"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/day) | CL | 0.200 | L/day | 0.0867 (None% RSE) |
@@ -46,6 +48,8 @@ Shemesh CS, Chanu P, Jamsen K, Wada R, Rossato G, Donaldson F et al. Population 
 | theta_q314_ada | theta_q314_ada | 1.16 |  |  |
 | theta_q319_weight | theta_q319_weight | 0.559 |  |  |
 | theta_v1_albumin | theta_v1_albumin | -0.350 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atezolizumab/Atezolizumab_Shemesh2019_adult_model/Atezolizumab_Shemesh2019_adult_model_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

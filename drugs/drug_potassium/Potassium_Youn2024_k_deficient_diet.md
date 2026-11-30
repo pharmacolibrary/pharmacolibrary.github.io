@@ -33,6 +33,8 @@ Youn JH, Gili S, Oh Y, McDonough AA, Higgins J. Kinetic Modeling of In Vivo K+ D
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k21_potassium k31_potassium kic_potassium v_potassium kabs_potassium tlag_potassium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k21 | k21 | 0.298 | 1/min |
@@ -41,6 +43,8 @@ Youn JH, Gili S, Oh Y, McDonough AA, Higgins J. Kinetic Modeling of In Vivo K+ D
 | V (mL/kg) | V | 1.3 | mL/kg |
 | KG | kabs | 1.4 | h−1 |
 | TVDT | tlag | 2.17 | days |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_potassium/Potassium_Youn2024_k_deficient_diet/Potassium_Youn2024_k_deficient_diet_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

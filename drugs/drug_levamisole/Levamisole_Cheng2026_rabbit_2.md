@@ -33,6 +33,8 @@ Cheng C, Jeong YS, Jusko WJ. Meta-analysis of levamisole absorption and disposit
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnorm_levamisole cl_levamisole clb_levamisole q_levamisole kabs_levamisole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Reported CL | CLnorm | 2.89 | L/h/kg |
@@ -40,6 +42,8 @@ Cheng C, Jeong YS, Jusko WJ. Meta-analysis of levamisole absorption and disposit
 | mPBPK individual CLb | CLb | 2.22 | L/h/kg |
 | Joint mPBPK CLd | Q | 1.46 | L/h/kg |
 | K a | kabs | 0.8 | h À1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levamisole/Levamisole_Cheng2026_rabbit_2/Levamisole_Cheng2026_rabbit_2_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

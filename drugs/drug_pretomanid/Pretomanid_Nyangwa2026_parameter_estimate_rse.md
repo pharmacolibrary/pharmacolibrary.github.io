@@ -33,11 +33,15 @@ Nyang'wa BT, Motta I, Moodliar R, Solodovnikova V, Rajaram S, Rasool M et al. Po
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_pretomanid cl_f_pretomanid v_f_pretomanid"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | ka (hr− 1) | kabs | 0.316 | hr− 1 | 19.6 |
 | CL/F (L/hr) | CL/F | 3.10 | L/hr | 3.35 |
 | V/F (L) | V/F | 102 | L | 2.45 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pretomanid/Pretomanid_Nyangwa2026_parameter_estimate_rse/Pretomanid_Nyangwa2026_parameter_estimate_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

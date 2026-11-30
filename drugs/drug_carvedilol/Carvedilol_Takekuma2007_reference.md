@@ -31,12 +31,16 @@ Takekuma Y, Takenaka T, Kiyokawa M, Yamazaki K, Okamoto H, Kitabatake A et al. E
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_carvedilol cl_f_carvedilol q_9_effect_of_ugt2b7_3_allele_carvedilol q_11_effect_of_cyp2d6_mutant_allele_carvedilol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | ka (h Ϫ1 ) | kabs | 11.4 | h Ϫ1 | 738.3 |
 | CL/F (l/h) q 4 | CL/F | 0.89 | L/h |  |
 | q_9_effect_of_ugt2b7_3_allele | q_9_effect_of_ugt2b7_3_allele | 0.63 |  |  |
 | q_11_effect_of_cyp2d6_mutant_allele | q_11_effect_of_cyp2d6_mutant_allele | 0.61 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carvedilol/Carvedilol_Takekuma2007_reference/Carvedilol_Takekuma2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

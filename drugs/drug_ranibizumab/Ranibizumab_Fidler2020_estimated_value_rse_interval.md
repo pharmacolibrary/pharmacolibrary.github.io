@@ -33,11 +33,15 @@ Fidler M, Fleck BW, Stahl A, Marlow N, Chastain JE, Li J et al. Ranibizumab Popu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ranibizumab kabs_ranibizumab v_f_ranibizumab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F, L/day | CL/F | 28.48 | L/day | 3.96 |
 | Ka, day−1 | kabs | 0.12 | day−1 | 2.56 |
 | V/F, L | V/F | 27.58 | L | 3.35 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ranibizumab/Ranibizumab_Fidler2020_estimated_value_rse_interval/Ranibizumab_Fidler2020_estimated_value_rse_interval_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

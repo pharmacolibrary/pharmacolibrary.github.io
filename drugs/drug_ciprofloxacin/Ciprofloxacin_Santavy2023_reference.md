@@ -31,6 +31,8 @@ Santavy P, Kubickova V, Sima M, Urbanek K. Population pharmacokinetics of three 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ciprofloxacin theta_cl_egfr_ciprofloxacin v1_ciprofloxacin q_ciprofloxacin v2_ciprofloxacin v1_f_ciprofloxacin kabs_ciprofloxacin tlag_ciprofloxacin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL_pop (L/h) | CL | 0.65 | L/h | 7.62 |
@@ -41,6 +43,8 @@ Santavy P, Kubickova V, Sima M, Urbanek K. Population pharmacokinetics of three 
 | Ω_V1 | V1/F | 0.36 |  | 67.0 |
 | Ka (h−1) | kabs | 1.0 | h−1 |  |
 | t LAG | tlag | 0.33 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Santavy2023_reference/Ciprofloxacin_Santavy2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

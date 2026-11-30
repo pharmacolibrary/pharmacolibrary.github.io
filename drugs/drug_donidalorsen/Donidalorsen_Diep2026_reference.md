@@ -30,6 +30,8 @@ Diep JK, Liu M, Singh P, Dorow S, Cohn DM, Bordone L et al. Population Pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_donidalorsen covariate_of_weight_on_cl_f_donidalorsen v1_f_donidalorsen q_f_donidalorsen covariate_of_weight_on_q_f_donidalorsen v_f_donidalorsen kabs_donidalorsen theta_q314_weight_donidalorsen theta_q319_weight_donidalorsen"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) a | CL/F | 12.8 |  | 2.83 | 19.6 (13.9% RSE) |
@@ -41,6 +43,8 @@ Diep JK, Liu M, Singh P, Dorow S, Cohn DM, Bordone L et al. Population Pharmacok
 | k a (1/h) e | kabs | 0.952 |  | 8.26 |  |
 | theta_q314_weight | theta_q314_weight | 2.34 |  | 7.86 |  |
 | theta_q319_weight | theta_q319_weight | 1.60 |  | 17.6 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_donidalorsen/Donidalorsen_Diep2026_reference/Donidalorsen_Diep2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

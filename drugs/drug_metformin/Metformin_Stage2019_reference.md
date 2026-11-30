@@ -33,6 +33,8 @@ Stage TB, Wellhagen G, Christensen MMH, Guiastrennec B, Brøsen K, Kjellsson MC.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_metformin v1_metformin q_metformin v2_metformin q2_metformin v3_metformin mtt_metformin kabs_metformin fab_metformin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CLnet secr | CL | 25.5 | L/h | 2.8 | 14 (None% RSE) |
@@ -44,6 +46,8 @@ Stage TB, Wellhagen G, Christensen MMH, Guiastrennec B, Brøsen K, Kjellsson MC.
 | MTT | MTT | 0.272 | h | 25 |  |
 | ka | kabs | 0.322 | h-1 | 5.5 | 11 (None% RSE) |
 | Absolute bioavailability | Fab | 53 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Stage2019_reference/Metformin_Stage2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

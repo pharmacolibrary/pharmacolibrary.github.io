@@ -31,10 +31,14 @@ Bardol M, Sheng Y, Baarslag M, Ceci A, Dörje F, Ilmoja ML et al. Pharmacokineti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_morphine v_morphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination clearance for clonidine | CL | 14.6 | L/h/70 kg |
 | V (derived from CL·t½/ln2) | V | 358.0769 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_morphine/Morphine_Bardol2025_reference/Morphine_Bardol2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

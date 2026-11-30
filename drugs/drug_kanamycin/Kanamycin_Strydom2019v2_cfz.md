@@ -31,11 +31,15 @@ Strydom N, Gupta SV, Fox WS, Via LE, Bang H, Lee M et al. Tuberculosis drugs' di
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_kanamycin cl_kanamycin v_kanamycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Rate of absorption (h−1) | kabs | 0.100 | h−1 |
 | Clearance (L/h) | CL | 16.3 | L/h |
 | Central volume (L) | V | 280 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_kanamycin/Kanamycin_Strydom2019v2_cfz/Kanamycin_Strydom2019v2_cfz_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

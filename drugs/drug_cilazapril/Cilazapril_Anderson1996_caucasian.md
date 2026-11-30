@@ -33,6 +33,8 @@ Anderson PJ, Critchley JA, Tomlinson B. A comparison of the pharmacokinetics and
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_cilazaprilat auc_cilazaprilat t1_2z_cilazaprilat cl_cilazaprilat v_cilazaprilat tlag_cilazaprilat"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max (µg • l 91 ) | Cmax | 28.4 | 0.014 |
@@ -41,6 +43,8 @@ Anderson PJ, Critchley JA, Tomlinson B. A comparison of the pharmacokinetics and
 | Cilazaprilat 1 Chinese Single dose 28 2.5 mg | CL | 270.0 | mL/kg/h |
 | Vd | V | 8.7 | L |
 | Ego-onset ( h) | tlag | -1.6 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cilazapril/Cilazapril_Anderson1996_caucasian/Cilazapril_Anderson1996_caucasian_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

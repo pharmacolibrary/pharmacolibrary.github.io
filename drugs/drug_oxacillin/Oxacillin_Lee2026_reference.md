@@ -33,10 +33,14 @@ Lee A, Liu C, Tran MT, Phal S, Peloquin CA, Nieves D et al. Population pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_oxacillin v_oxacillin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (Θ1) | CL | 1.01 | L/h | 0.568 (None% RSE) |
 | V (Θ2) | V | 1.87 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxacillin/Oxacillin_Lee2026_reference/Oxacillin_Lee2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

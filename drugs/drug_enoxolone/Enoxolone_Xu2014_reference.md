@@ -34,6 +34,8 @@ Xu R, Liu X, Yang J. A semi-physiologically based pharmacokinetic pharmacodynami
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k12_glycyrrhizin_gl k21_glycyrrhizin_gl fu_glycyrrhetic_acid_ga_enoxolone fu_tissue_glycyrrhetic_acid_ga_enoxolone vmax_glycyrrhizin_gl km_glycyrrhizin_gl clfm_3mga kp_glycyrrhetic_acid_ga_enoxolone equation_variable_glycyrrhetic_acid_ga_enoxolone kfm_glycyrrhetic_acid_ga_enoxolone cl_glycyrrhetic_acid_ga_enoxolone kabs_glycyrrhetic_acid_ga_enoxolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K12_r | k12 | 20 | 1/h |
@@ -48,6 +50,8 @@ Xu R, Liu X, Yang J. A semi-physiologically based pharmacokinetic pharmacodynami
 | KHce | kfm | 0.29 | 1/h |
 | CLup | CL | 431 | L/h |
 | Kabs,si | kabs | 0.13 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_enoxolone/Enoxolone_Xu2014_reference/Enoxolone_Xu2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Bartels C, Looby M, Sechaud R, Kaiser G. Determination of the pharmacokinetics o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_glycopyrronium v1_glycopyrronium q_glycopyrronium v2_glycopyrronium fab_glycopyrronium kabs_glycopyrronium vss_glycopyrronium t1_2z_glycopyrronium"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Systemic clearance | CL | 44.9 | L/h | 3.1 |
@@ -43,6 +45,8 @@ Bartels C, Looby M, Sechaud R, Kaiser G. Determination of the pharmacokinetics o
 | Slow lung absorption rate | kabs | 0.009 | 1/h | 10.1 |
 | Volume of distribution at steady state ‡ | Vss | 102 | L |  |
 | Intermediate lung absorption half-life | t1/2z | 0.45 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glycopyrronium_bromide/GlycopyrroniumBromide_Bartels2013_population_mean_cv/GlycopyrroniumBromide_Bartels2013_population_mean_cv_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

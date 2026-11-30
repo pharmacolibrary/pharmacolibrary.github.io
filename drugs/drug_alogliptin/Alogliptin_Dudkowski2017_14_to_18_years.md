@@ -31,6 +31,8 @@ Dudkowski C, Tsai M, Liu J, Zhao Z, Schmidt E, Xie J. The pharmacokinetics and p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_alogliptin auct_alogliptin auc_alogliptin cl_f_alogliptin v_f_alogliptin t1_2z_alogliptin clr_alogliptin v1_alogliptin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Time to Emax (hr) | tmax | 81.6 | hr |
@@ -41,6 +43,8 @@ Dudkowski C, Tsai M, Liu J, Zhao Z, Schmidt E, Xie J. The pharmacokinetics and p
 | T1/2 (hr) | t1/2z | 14.433 | hr |
 | CLr (L/hr) | CLR | 54.520 | L/hr |
 | Central volume of distribution [V2/F] (L) | V1 | 27.6 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alogliptin/Alogliptin_Dudkowski2017_14_to_18_years/Alogliptin_Dudkowski2017_14_to_18_years_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

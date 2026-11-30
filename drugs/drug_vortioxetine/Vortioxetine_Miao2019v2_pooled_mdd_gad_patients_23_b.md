@@ -31,11 +31,15 @@ Miao J, Wang G, Hou J, Areberg J, Zhao Y, Højer AM et al. Pharmacokinetics and 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_vortioxetine cl_f_vortioxetine v2_vortioxetine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Absorption rate constant (ka), L/h | kabs | 0.14 | L/h |
 | Oral clearance (CL/F), L/h | CL/F | 39 | L/h |
 | \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\varpi^2_{\text{V2}}$$\end{document}ϖV22 d | V2 | 0.95 | N = 3183b |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vortioxetine/Vortioxetine_Miao2019v2_pooled_mdd_gad_patients_23_b/Vortioxetine_Miao2019v2_pooled_mdd_gad_patients_23_b_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

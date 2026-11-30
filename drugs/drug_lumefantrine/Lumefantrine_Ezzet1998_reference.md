@@ -31,12 +31,16 @@ Ezzet F, Mull R, Karbwang J. Population pharmacokinetics and therapeutic respons
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_lumefantrine_benflumetol tmax_lumefantrine_benflumetol t1_2z_lumefantrine_benflumetol t1_2z_artemether"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | median absorption half-life of benflumetol | t1/2ka | 5.3 | h |
 | tmax | tmax | 10 | h |
 | terminal elimination half-life | t1/2z | 4.5 | days |
 | For artemether (and its metabolite, dihydroartemisinin), the corresponding values | t1/2z | 1.9 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lumefantrine/Lumefantrine_Ezzet1998_reference/Lumefantrine_Ezzet1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

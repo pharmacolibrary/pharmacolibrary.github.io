@@ -32,10 +32,14 @@ Alvarez-Bujidos ML, Ortiz AI, Negro A, Cubría JC, Ordóñez D. Pharmacokinetics
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_triclabendazole_sulphoxide_tcbz_so auc_triclabendazole_sulphone_tcbz_so2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC (sulphoxide) | AUC | 240 | µg·h/mL |
 | AUC (sulphone) | AUC | 185 | µg·h/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_triclabendazole/Triclabendazole_AlvarezBujidos1993_reference/Triclabendazole_AlvarezBujidos1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

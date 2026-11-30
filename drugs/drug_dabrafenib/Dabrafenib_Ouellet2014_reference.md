@@ -28,6 +28,8 @@ Ouellet D, Gibiansky E, Leonowens C, O'Hagan A, Haney P, Switzky J et al. Popula
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_dabrafenib t1_2z_dabrafenib auc_ratio_dabrafenib css_dabrafenib ctrough_hydroxy_dabrafenib cmin_carboxy_dabrafenib ctrough_desmethyl_dabrafenib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Total steady-state clearance (CL/F) at 150 mg BID dose | CL/F | 34.3 | L/h |
@@ -37,6 +39,8 @@ Ouellet D, Gibiansky E, Leonowens C, O'Hagan A, Haney P, Switzky J et al. Popula
 | Steady-state pre-dose concentration of hydroxy-dabrafenib at 150 mg BID | Ctrough | 69.3 | ng/mL |
 | Steady-state pre-dose concentration of carboxy-dabrafenib at 150 mg BID | Cmin | 3608 | ng/mL |
 | Steady-state pre-dose concentration of desmethyl-dabrafenib at 150 mg BID | Ctrough | 291 | ng/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dabrafenib/Dabrafenib_Ouellet2014_reference/Dabrafenib_Ouellet2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

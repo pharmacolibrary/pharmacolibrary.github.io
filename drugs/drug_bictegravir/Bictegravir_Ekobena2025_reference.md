@@ -33,11 +33,15 @@ Ekobena P, Briki M, Dao K, Marzolini C, Andre P, Buclin T et al. Population phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_bictegravir v_bictegravir cl_bictegravir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka (h−1) | kabs | 0.64 | h−1 |
 | V (L) | V | 10.9 | L |
 | CL (L/h) | CL | 0.46 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bictegravir/Bictegravir_Ekobena2025_reference/Bictegravir_Ekobena2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

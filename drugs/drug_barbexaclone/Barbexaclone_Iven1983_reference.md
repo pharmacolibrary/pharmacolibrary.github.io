@@ -32,6 +32,8 @@ Iven H, Feldbusch E. Pharmacokinetics of phenobarbital and propylhexedrine after
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_phenobarbital v_phenobarbital t1_2_phenobarbital t1_2_phenobarbital_2 v2_phenobarbital fab_phenobarbital"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | half-life | t1/2z | 7.5 | h |
@@ -40,6 +42,8 @@ Iven H, Feldbusch E. Pharmacokinetics of phenobarbital and propylhexedrine after
 | t0.5 beta | t1/2β | 2.5 | h |
 | Vd beta | V2 | 19.3 | l/kg |
 | bioavailability (AUC oral/AUC i.v.) | Fab | 0.37 | monoexponentially |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_barbexaclone/Barbexaclone_Iven1983_reference/Barbexaclone_Iven1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

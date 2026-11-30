@@ -33,6 +33,8 @@ Bilal M, El Tabei L, Büsker S, Krauss C, Fuhr U, Taubert M. Clinical Pharmacoki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cefiderocol v1_cefiderocol q_cefiderocol v2_cefiderocol q3_cefiderocol v3_cefiderocol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 4.83 | L/h |
@@ -41,6 +43,8 @@ Bilal M, El Tabei L, Büsker S, Krauss C, Fuhr U, Taubert M. Clinical Pharmacoki
 | V2 (L) | V2 | 5.54 | L |
 | Q3 (L/h) | Q3 | 0.0969 | L/h |
 | V3 (L) | V3 | 0.681 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefiderocol/Cefiderocol_Bilal2021_final_final_model_with_crcla/Cefiderocol_Bilal2021_final_final_model_with_crcla_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

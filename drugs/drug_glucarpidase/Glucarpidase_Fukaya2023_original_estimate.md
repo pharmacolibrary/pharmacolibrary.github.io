@@ -32,6 +32,8 @@ Fukaya Y, Kimura T, Hamada Y, Yoshimura K, Hiraga H, Yuza Y et al. Development o
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_methotrexate v_methotrexate q_methotrexate km_methotrexate theta_q26_body_weight_clrmtx_l_h_tvclrmtx_x_scr_60_cv_33_5_methotrexate theta_q63_body_weight_vcmtx_l_tvvcmtx_x_bsa_cv_29_1_methotrexate theta_q64_body_weight_vpmtx_l_tvvpmtx_x_60_cv_90_6_methotrexate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLCPG2 (L/h)=tvCLCPG2 x BSAθ 1 (CV: 3.2%) | CL | 0.0590 | L/h |
@@ -41,6 +43,8 @@ Fukaya Y, Kimura T, Hamada Y, Yoshimura K, Hiraga H, Yuza Y et al. Development o
 | theta_q26_body_weight_clrmtx_l_h_tvclrmtx_x_scr_60_cv_33.5 | theta_q26_body_weight_clrmtx_l_h_tvclrmtx_x_scr_60_cv_33.5 | 3.248 |  |
 | theta_q63_body_weight_vcmtx_l_tvvcmtx_x_bsa_cv_29.1 | theta_q63_body_weight_vcmtx_l_tvvcmtx_x_bsa_cv_29.1 | 0.386 |  |
 | theta_q64_body_weight_vpmtx_l_tvvpmtx_x_60_cv_90.6 | theta_q64_body_weight_vpmtx_l_tvvpmtx_x_60_cv_90.6 | 3.052 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glucarpidase/Glucarpidase_Fukaya2023_original_estimate/Glucarpidase_Fukaya2023_original_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

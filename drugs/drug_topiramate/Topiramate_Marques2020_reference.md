@@ -29,11 +29,15 @@ Marques MR, Garcia-Robles A, Usach I, Vento M, Poveda JL, Peris JE et al. Topira
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_topiramate kabs_topiramate cl_topiramate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V (L) | V | 3.22 | L |
 | ka (%) | kabs | 127 | % |
 | CL and CL (%) | CL | 65 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_topiramate/Topiramate_Marques2020_reference/Topiramate_Marques2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

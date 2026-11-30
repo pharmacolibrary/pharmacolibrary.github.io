@@ -31,6 +31,8 @@ Nguyen JH, Epling D, Dolphin N, Paccaly A, Conrado D, Davis JD et al. Population
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cemiplimab q_cemiplimab v1_cemiplimab v2_cemiplimab equation_variable_cemiplimab vss_cemiplimab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | TVCL0, L/day | CL | 0.254 | L/day |
@@ -39,6 +41,8 @@ Nguyen JH, Epling D, Dolphin N, Paccaly A, Conrado D, Davis JD et al. Population
 | TVV2, L | V2 | 2.52 | L |
 | TVT50, days | equation variable | 73.7 | days |
 | VssWGTBL | Vss | 0.499 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cemiplimab/Cemiplimab_Nguyen2022_final_poppk_model/Cemiplimab_Nguyen2022_final_poppk_model_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Deng J, Peng L, Wang Y, Li J, Tang L, Yu Y. Population pharmacokinetics and dose
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_magnesium_sulfate cl_magnesium_sulfate clnorm_f_magnesium_sulfate"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | tvV(L) | V | 25.07 | L |  |
 | tvCL (L/h) | CL | 2.98 | L/h | 0.082 (13.05% RSE) |
 | dCLdBMI | CLnorm/F | -0.54 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_magnesium_sulfate/MagnesiumSulfate_Deng2024_reference/MagnesiumSulfate_Deng2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,6 +32,8 @@ Cho A, Jeong HC, Kim M, Cho I, Na HJ, Ko KC et al. Development of Integrated Par
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_alverine kp_alverine v1_alverine v2_alverine q_alverine kfm_m1 kfm_m3 kabs_alverine kabs_m1 kabs_m3 fm_m1 fm_m3 v_m1 kfm_m2 kel_m1 kel_m2 v_m3 kel_m3"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.512 | L/h |
@@ -52,6 +54,8 @@ Cho A, Jeong HC, Kim M, Cho I, Na HJ, Ko KC et al. Development of Integrated Par
 | km2,total | kel | 1874.08 | 1/h |
 | Vm3 | V | 2.287 | L |
 | km3,total | kel | 1.683 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alverine/Alverine_Cho2026_estimate/Alverine_Cho2026_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -27,11 +27,15 @@ Khan-Asa B, Punyawudho B, Singkham N, Chaivichacharn P, Karoopongse E, Montakant
 <figure class="pk-models-diagram"><img src="drugs/drug_omeprazole/Omeprazole_KhanAsa2020_reference/Omeprazole_KhanAsa2020_reference.svg" alt="Omeprazole_KhanAsa2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_omeprazole v_f_omeprazole kabs_omeprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 3.43 | L/h |
 | V/F | V/F | 47.6 | L |
 | Ka | kabs | 1.1 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omeprazole/Omeprazole_KhanAsa2020_reference/Omeprazole_KhanAsa2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

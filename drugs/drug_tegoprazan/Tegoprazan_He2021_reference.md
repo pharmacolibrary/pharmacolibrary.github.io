@@ -29,6 +29,8 @@ He J, Cao G, Yu J, Wang J, Cheng N, Wu J et al. Safety, Tolerability and Pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_tegoprazan cmax_tegoprazan auc_tegoprazan v_tegoprazan kabs_tegoprazan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tmax | tmax | 0.5 | h |
@@ -36,6 +38,8 @@ He J, Cao G, Yu J, Wang J, Cheng N, Wu J et al. Safety, Tolerability and Pharmac
 | AUC0-inf | AUC∞ | 2761.0 | ng∙h/mL |
 | V d (L) | V | 56.6 | L |
 | K a (1/h) | kabs | 0.156 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tegoprazan/Tegoprazan_He2021_reference/Tegoprazan_He2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

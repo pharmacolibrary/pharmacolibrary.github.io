@@ -31,12 +31,16 @@ Dickinson L, Boffito M, Back D, Waters L, Else L, Davies G et al. Population pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_saquinavir v_f_saquinavir tlag_saquinavir kabs_saquinavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) Basic model estimate | CL/F | 7.6 | L/h |
 | V/F (L) Basic model estimate | V/F | 103.0 | L |
 | Lag-time (h) Basic model estimate | tlag | 0.96 | h |
 | ka (h−1) Basic model estimate | kabs | 3.5 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_saquinavir/Saquinavir_Dickinson2009_reference/Saquinavir_Dickinson2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

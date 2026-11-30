@@ -33,6 +33,8 @@ Chen N, Kassir N, Laadem A, Giuseppi AC, Shetty J, Maxwell SE et al. Population 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_luspatercept v_f_luspatercept kabs_luspatercept weight_kg_on_cl_f_luspatercept albumin_g_l_on_cl_f_luspatercept weight_kg_on_v1_f_luspatercept"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F, L/day | CL/F | 0.532 | L/day |
@@ -41,6 +43,8 @@ Chen N, Kassir N, Laadem A, Giuseppi AC, Shetty J, Maxwell SE et al. Population 
 | weight_kg_on_cl_f | weight_kg_on_cl_f | 0.809 |  |
 | albumin_g_l_on_cl_f | albumin_g_l_on_cl_f | -0.886 |  |
 | weight_kg_on_v1_f | weight_kg_on_v1_f | 0.718 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_luspatercept/Luspatercept_Chen2021_reference/Luspatercept_Chen2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

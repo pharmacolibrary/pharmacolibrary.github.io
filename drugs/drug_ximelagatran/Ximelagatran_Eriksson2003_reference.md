@@ -33,6 +33,8 @@ Eriksson UG, Mandema JW, Karlsson MO, Frison L, Gisleskog PO, Wählby U et al. P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_melagatran cl_ximelagatran fab_melagatran v_melagatran v_f_ximelagatran"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | median population clearance (creatinine clearance 70 mL/min) ... subcutaneous | CLm/F | 5.3 | L/h |
@@ -40,6 +42,8 @@ Eriksson UG, Mandema JW, Karlsson MO, Frison L, Gisleskog PO, Wählby U et al. P
 | bioavailability of melagatran after oral ximelagatran relative to subcutaneous melagatran | Fab | 23 | % |
 | median population estimates ... subcutaneous | V | 15.5 | L |
 | median population estimates ... oral | V/F | 159 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ximelagatran/Ximelagatran_Eriksson2003_reference/Ximelagatran_Eriksson2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

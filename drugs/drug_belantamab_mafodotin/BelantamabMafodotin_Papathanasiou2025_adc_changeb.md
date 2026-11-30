@@ -33,11 +33,15 @@ Papathanasiou T, Kaullen J, Polireddy K, Chen X, Ho YL, Taylor A et al. Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="race_belantamab_mafodotin_adc v_belantamab_mafodotin_adc_and_cys_mcmmaf initial_systemic_cl_belantamab_mafodotin_adc_and_cys_mcmmaf"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | race | race | 15.6 |  |
 | steady-state volume of distribution | V | 10.8 | L |
 | initial systemic CL | initial systemic CL | 0.926 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Papathanasiou2025_adc_changeb/BelantamabMafodotin_Papathanasiou2025_adc_changeb_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

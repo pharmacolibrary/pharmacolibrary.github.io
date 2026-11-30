@@ -29,6 +29,8 @@ Pea F, Damiani D, Michieli M, Ermacora A, Baraldo M, Russo D et al. Multidrug re
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_idarubicin cl_idarubicin auc_idarubicin_2 auc_idarubicinol auct_idarubicinol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC of both IDA [558.26 (197.25) | AUC | 558.26 | microg x h x l(-1) |
@@ -36,6 +38,8 @@ Pea F, Damiani D, Michieli M, Ermacora A, Baraldo M, Russo D et al. Multidrug re
 | IDA exposure was essentially the same as in those of the no inhibitor group [331.29 (95.49) | AUC | 331.29 | microg x h x l(-1) |
 | IDAOL total body exposure was greater than in the no inhibitor group [2030.32 (401.11) | AUC | 2030.32 | microg x h x l(-1) |
 | AUC 2030.32 (401.11) | AUCt | 2030.32 | microg x h x l(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_idarubicin/Idarubicin_Pea1999_reference/Idarubicin_Pea1999_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

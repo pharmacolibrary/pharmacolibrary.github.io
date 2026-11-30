@@ -29,9 +29,13 @@ Gallo JM, Laub PB, Rowinsky EK, Grochow LB, Baker SD. Population pharmacokinetic
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_topotecan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | n | equation variable | 899 | patients |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_topotecan/Topotecan_Gallo2000_reference/Topotecan_Gallo2000_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

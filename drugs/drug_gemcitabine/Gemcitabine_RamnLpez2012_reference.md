@@ -31,11 +31,15 @@ Ramón-López A, Escudero-Ortiz V, Duart-Duart MJ, Pérez-Ruixo JJ, Valenzuela B
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_gemcitabine cl_2_2_difluorodeoxyuridine vss_gemcitabine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 2.7 | L/min |
 | dFdU clearance | CL | 0.0515 | L/min |
 | distribution volume at steady state | Vss | 30 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gemcitabine/Gemcitabine_RamnLpez2012_reference/Gemcitabine_RamnLpez2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

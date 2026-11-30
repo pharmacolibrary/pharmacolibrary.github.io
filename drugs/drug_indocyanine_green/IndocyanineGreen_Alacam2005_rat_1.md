@@ -33,12 +33,16 @@ Alacam B, Yazici B, Intes X, Chance B. Analysis of ICG Pharmacokinetics in Cance
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_indocyanine_green kel_indocyanine_green v1_indocyanine_green v2_indocyanine_green"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k_a(sec^{-1}) (10^{-2}) | kabs | 2.47 | 1/s |
 | k_b(sec^{-1}) (10^{-2}) | kel | 1.06 | 1/s |
 | v_i (10^{-2}) | V1 | 21.8 | L |
 | v_p (10^{-2}) | V2 | 1.41 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_indocyanine_green/IndocyanineGreen_Alacam2005_rat_1/IndocyanineGreen_Alacam2005_rat_1_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

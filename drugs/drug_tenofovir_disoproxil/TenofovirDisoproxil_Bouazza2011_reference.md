@@ -30,12 +30,16 @@ Bouazza N, Urien S, Hirt D, Frange P, Rey E, Benaboud S et al. Population pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_tenofovir v2_tenofovir q_tenofovir kabs_tenofovir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance | CLm/F | 59.8 | L·h⁻¹ |
 | central and peripheral volume of distribution | V2 | 386 | L |
 | intercompartmental clearance | Q | 666 | L |
 | absorption rate constant | kabs | 92.8 | L·h⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tenofovir_disoproxil/TenofovirDisoproxil_Bouazza2011_reference/TenofovirDisoproxil_Bouazza2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

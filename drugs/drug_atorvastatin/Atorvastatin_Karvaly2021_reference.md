@@ -31,11 +31,15 @@ Karvaly GB, Karádi I, Vincze I, Neely MN, Trojnár E, Prohászka Z et al. A pha
 <figure class="pk-models-diagram"><img src="drugs/drug_atorvastatin/Atorvastatin_Karvaly2021_reference/Atorvastatin_Karvaly2021_reference.svg" alt="Atorvastatin_Karvaly2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_atorvastatin_atorvastatin_lactone kel_atorvastatin_atorvastatin_lactone v_f_atorvastatin_atorvastatin_lactone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Median Ka (range, 1/h) | kabs | 1.74 | 1/h |
 | Median Ke (range, 1/h) | kel | 0.135 | 1/h |
 | Median V/F (range, L) | V/F | 358 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atorvastatin/Atorvastatin_Karvaly2021_reference/Atorvastatin_Karvaly2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

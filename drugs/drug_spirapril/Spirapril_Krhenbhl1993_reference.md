@@ -32,6 +32,8 @@ Krähenbühl S, Grass P, Surve A, Kutz K, Reichen J. Pharmacokinetics and haemod
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_spiraprilat auc_spiraprilat clm_f_spiraprilat vm_f_spiraprilat kd_spiraprilat c0_spiraprilat t1_2z_spiraprilat auct_spiraprilat kfm_spiraprilat t1_2z_spiraprilat_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cma x | Cmax | 572 | ng/ml |
@@ -44,6 +46,8 @@ Krähenbühl S, Grass P, Surve A, Kutz K, Reichen J. Pharmacokinetics and haemod
 | AUC (0-t) a | AUCt | 611 | ng.h/ml |
 | km b | kfm | 1.03 | 1/h |
 | tz/2 b | t1/2z | 1.29 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_spirapril/Spirapril_Krhenbhl1993_reference/Spirapril_Krhenbhl1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

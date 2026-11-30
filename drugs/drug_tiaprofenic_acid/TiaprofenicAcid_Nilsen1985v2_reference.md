@@ -30,6 +30,8 @@ Nilsen OG, Jacobsen G, Walstad RA. Steady state pharmacokinetics of tiaprofenic 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_tiaprofenic_acid kabs_tiaprofenic_acid kcomp_tiaprofenic_acid t1_2z_tiaprofenic_acid cl_tiaprofenic_acid v_f_tiaprofenic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption lag time | tlag | 0.23 | h |
@@ -38,6 +40,8 @@ Nilsen OG, Jacobsen G, Walstad RA. Steady state pharmacokinetics of tiaprofenic 
 | elimination half-life | t1/2z | 4.66 | h |
 | total body clearance | CL | 30.0 | ml/min |
 | apparent volume of distribution | V/F | 11.8 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tiaprofenic_acid/TiaprofenicAcid_Nilsen1985v2_reference/TiaprofenicAcid_Nilsen1985v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

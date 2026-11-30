@@ -31,10 +31,14 @@ Vivian Rodriguez-Cruz, Tianjing Ren, Marilyn E Morris. Drug-drug interaction bet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_diclofenac v_diclofenac"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (mL/min/kg) | CL | 6.0 | mL/min/kg |
 | Minute Volume Emax (mL/min) | V | 64.6 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diclofenac/Diclofenac_RodriguezCruz2021_reference/Diclofenac_RodriguezCruz2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

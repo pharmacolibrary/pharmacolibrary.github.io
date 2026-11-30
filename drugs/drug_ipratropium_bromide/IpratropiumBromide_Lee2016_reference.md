@@ -28,11 +28,15 @@ Lee YH, Kwon GY, Park DY, Bang JY, Jang DM, Lee SH et al. Efficiency of a New Me
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_dose_ipratropium_bromide v_f_ipratropium_bromide clm_f_ipratropium_bromide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | dose-normalized AUC(last) | AUC/dose | 0.1 | min/L |
 | apparent volume of distribution | V/F | 1340 | L |
 | metabolic clearance | CLm/F | 6.78 | L/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ipratropium_bromide/IpratropiumBromide_Lee2016_reference/IpratropiumBromide_Lee2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

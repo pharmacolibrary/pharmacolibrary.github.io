@@ -31,9 +31,13 @@ Podranski T, Bouillon TW, Riva T, Kurz AM, Oehmke MJ. Compartmental pharmacokine
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pd_nefopam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | NPD | CL_PD | 4481 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nefopam/Nefopam_Podranski2012_reference/Nefopam_Podranski2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

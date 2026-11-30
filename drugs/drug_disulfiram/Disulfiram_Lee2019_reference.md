@@ -30,11 +30,15 @@ Lee SA, Elliott JH, McMahon J, Hartogenesis W, Bumpus NN, Lifson JD et al. Popul
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_disulfiram v_disulfiram kabs_disulfiram"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 0.53 | L/hr |
 | volume of distribution | V | 1.3 | L |
 | absorption constant | kabs | 0.08 | hr−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_disulfiram/Disulfiram_Lee2019_reference/Disulfiram_Lee2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

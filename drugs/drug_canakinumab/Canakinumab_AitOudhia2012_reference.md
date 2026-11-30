@@ -31,6 +31,8 @@ Ait-Oudhia S, Lowe PJ, Mager DE. Bridging Clinical Outcomes of Canakinumab Treat
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_canakinumab v1_canakinumab v_canakinumab cl_canakinumab km_canakinumab equation_variable_canakinumab t1_2_canakinumab v2_canakinumab q_canakinumab kabs_canakinumab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θ_ka (day⁻¹) | t1/2ka | 0.266 | day⁻¹ | 5 |
@@ -43,6 +45,8 @@ Ait-Oudhia S, Lowe PJ, Mager DE. Bridging Clinical Outcomes of Canakinumab Treat
 | VP | V2 | 2.71 | L |  |
 | CLD | Q | 0.174 | L/day |  |
 | Ka (h-1) | kabs | 0.38 | h-1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_canakinumab/Canakinumab_AitOudhia2012_reference/Canakinumab_AitOudhia2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

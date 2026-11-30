@@ -28,10 +28,14 @@ Basu S, Lien YTK, Vozmediano V, Schlender JF, Eissing T, Schmidt S et al. Physio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_palivizumab v_palivizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL reported in a population PK analysis for adults | CL | 198.0 | ml/day |
 | V (derived from CL·t½/ln2) | V | 5.7131 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_palivizumab/Palivizumab_Basu2020_reference/Palivizumab_Basu2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

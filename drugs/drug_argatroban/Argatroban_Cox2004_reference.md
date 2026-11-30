@@ -33,12 +33,16 @@ Cox DS, Kleiman NS, Boyle DA, Aluri J, Parchman LG, Holdbrook F et al. Pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clb_argatroban v1_argatroban v2_argatroban q_argatroban"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Clearanceb (CL), L/h | CLb | 22 | L/h | 4 |  |
 | Volume in central compartment (V1), L | V1 | 11 | L | 4 | 36 (17% RSE) |
 | Volume in peripheral compartment (V2), L | V2 | 13 | L | 10 | 45 (34% RSE) |
 | Intercompartmental clearance (Q), L/h | Q | 10 | L/h | 9 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_argatroban/Argatroban_Cox2004_reference/Argatroban_Cox2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Wang X, Vilchez RA. Population Pharmacokinetic Analysis to Assist Dose Selection
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_sodium_phenylbutyrate v_sodium_phenylbutyrate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance for PAGN representing the population with normal renal function was | CL/F | 14.9 | L/h |
 | volume of distribution was | V | 33.2 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_phenylbutyrate/SodiumPhenylbutyrate_Wang2022_reference/SodiumPhenylbutyrate_Wang2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

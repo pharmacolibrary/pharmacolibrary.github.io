@@ -35,6 +35,8 @@ Xiao X, Jiang L, Lan W, Jiang Y, Wang Z. In vivo pharmacokinetic/Pharmacodynamic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="theta_q88_category_ciprofloxacin theta_q19_category_ciprofloxacin clm_norm_f_ciprofloxacin cl_f_ciprofloxacin v_f_ciprofloxacin kabs_ciprofloxacin tlag_ciprofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | theta_q88_category | theta_q88_category | 14.01 |  |
@@ -44,6 +46,8 @@ Xiao X, Jiang L, Lan W, Jiang Y, Wang Z. In vivo pharmacokinetic/Pharmacodynamic
 | V d /F (L/kg) | V/F | 5.75 | L/kg |
 | Ka (h−1) | kabs | 1.0 | h−1 |
 | t LAG | tlag | 0.33 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Xiao2018_liver/Ciprofloxacin_Xiao2018_liver_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

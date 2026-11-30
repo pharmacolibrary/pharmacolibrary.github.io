@@ -33,11 +33,15 @@ Diepstraten J, van Rongen A, Zijlstra MP, Kruip MJHA, van der Heiden PLJ, Ter He
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_anti_xa v_anti_xa cl_anti_xa"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Absorption rate (min−1) | kabs | 0.00483 | min−1 |
 | Volume of distribution (mL)a | V | 17 | mL |
 | Base clearance in patients [not undergoing CVVHD in final model] (mL/min)a | CL | 44.7 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nadroparin/Nadroparin_Diepstraten2023_reference/Nadroparin_Diepstraten2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

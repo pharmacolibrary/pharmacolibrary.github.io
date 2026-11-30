@@ -30,6 +30,8 @@ Rumpler MJ, Colahan P, Sams RA. The pharmacokinetics of methocarbamol and guaife
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_methocarbamol vss_methocarbamol mrt_methocarbamol cl_methocarbamol mtt_methocarbamol mat_methocarbamol cl_f_methocarbamol fab_methocarbamol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Terminal half-life | t1/2z | 2.96 | h |
@@ -40,6 +42,8 @@ Rumpler MJ, Colahan P, Sams RA. The pharmacokinetics of methocarbamol and guaife
 | mean absorption time | MAT | 0.41 | h |
 | apparent oral clearance | CL/F | 16.5 | mL/min/kg |
 | Bioavailability of orally administered MCBL | Fab | 54.4 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methocarbamol/Methocarbamol_Rumpler2014_reference/Methocarbamol_Rumpler2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

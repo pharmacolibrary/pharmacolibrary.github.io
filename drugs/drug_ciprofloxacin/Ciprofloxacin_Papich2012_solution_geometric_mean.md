@@ -33,6 +33,8 @@ Papich MG. Ciprofloxacin pharmacokinetics and oral absorption of generic ciprofl
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_ciprofloxacin cmax_ciprofloxacin kabs_ciprofloxacin t1_2ka_ciprofloxacin kel_ciprofloxacin t1_2z_ciprofloxacin tlag_ciprofloxacin tmax_ciprofloxacin fab_ciprofloxacin v_ciprofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC (h•μg/mL) | AUC | 24.76 | h•μg/mL |
@@ -45,6 +47,8 @@ Papich MG. Ciprofloxacin pharmacokinetics and oral absorption of generic ciprofl
 | Tmax (h) | tmax | 0.80 | h |
 | F (%) | Fab | 70.68 | % |
 | total volume of distribution (V1 + V2) | V | 117.2 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciprofloxacin/Ciprofloxacin_Papich2012_solution_geometric_mean/Ciprofloxacin_Papich2012_solution_geometric_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

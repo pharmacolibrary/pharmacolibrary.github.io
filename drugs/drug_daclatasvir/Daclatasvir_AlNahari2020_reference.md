@@ -31,12 +31,16 @@ Al-Nahari MM, Abbassi MM, Ebeid FS, Hassany M, El-Sayed MH, Farid SF. Pharmacoki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_daclatasvir cl_f_daclatasvir t1_2z_daclatasvir kabs_daclatasvir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent oral volume of distribution (V/F) | V/F | 55 | l |
 | apparent oral clearance (CL/F) | CL/F | 4.5 | l/h |
 | half-life (T1/2) | t1/2z | 8.5 | h |
 | The absorption rate constant (K0) | kabs | 1.5 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_daclatasvir/Daclatasvir_AlNahari2020_reference/Daclatasvir_AlNahari2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

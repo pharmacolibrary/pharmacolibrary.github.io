@@ -31,6 +31,8 @@ Kauv J, Feuillet S, Barrail-Tran A, Delemos A, Legrand T, Verstuyft C et al. Pop
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ciclosporin v1_ciclosporin v2_ciclosporin q_ciclosporin kabs_ciclosporin tlag_ciclosporin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) (a) | CL/F | 14.3 | L/h |
@@ -39,6 +41,8 @@ Kauv J, Feuillet S, Barrail-Tran A, Delemos A, Legrand T, Verstuyft C et al. Pop
 | flow rate | Q | 1.2 | mL/min |
 | ka (h -1 ) | kabs | 1.21 | h -1 |
 | t lag (h) | tlag | 0.25 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciclosporin/Ciclosporin_Kauv2025_reference/Ciclosporin_Kauv2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

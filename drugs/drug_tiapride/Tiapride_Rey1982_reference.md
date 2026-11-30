@@ -27,10 +27,14 @@ Rey E, d'Athis P, Richard MO, de Lauture D, Olive G. Pharmacokinetics of tiaprid
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_tiapride kabs_tiapride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | half-life in the disposition phase | t1/2z | 3.23 | h |
 | Ka | kabs | 0.219 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tiapride/Tiapride_Rey1982_reference/Tiapride_Rey1982_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

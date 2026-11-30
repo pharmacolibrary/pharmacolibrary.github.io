@@ -28,10 +28,14 @@ Maronde RF, Robinson D, Vlachakis ND, Barr JW, Chung M, Zampaglione N et al. Stu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_labetalol cl_labetalol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half life | t1/2z | 7.65 | hours |
 | t12 ,Z | CL | 947.0 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_labetalol/Labetalol_Maronde1983_reference/Labetalol_Maronde1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

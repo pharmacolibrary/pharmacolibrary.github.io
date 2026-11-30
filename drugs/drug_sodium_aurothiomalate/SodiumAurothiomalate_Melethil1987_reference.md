@@ -32,10 +32,14 @@ Melethil S, Schoepp D. Pharmacokinetics of gold sodium thiomalate in rabbits. Ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_gold cmax_gold"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean (harmonic) absorption half-life | t1/2ka | 9.0 | min |
 | peak concentration | Cmax | 6.0 | micrograms/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_aurothiomalate/SodiumAurothiomalate_Melethil1987_reference/SodiumAurothiomalate_Melethil1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

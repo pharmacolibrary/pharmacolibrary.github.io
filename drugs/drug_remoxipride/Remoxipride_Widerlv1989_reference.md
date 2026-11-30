@@ -28,11 +28,15 @@ Widerlöv E, Termander B, Nilsson MI. Effect of urinary pH on the plasma and uri
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_remoxipride cl_remoxipride clr_remoxipride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean plasma elimination half-life (t1/2) ... ammonium chloride experiment | t1/2z | 3.6 | h |
 | mean plasma clearance of remoxipride ... acidic ... conditions | CL | 141 | ml.min-1 |
 | mean renal clearances ... acidic ... conditions | CLR | 58.5 | ml.min-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_remoxipride/Remoxipride_Widerlv1989_reference/Remoxipride_Widerlv1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -28,10 +28,14 @@ Jiao Y, Kim TH, Tao X, Kinzig M, Landersdorfer CB, Drescher SK et al. First popu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clfm_n_oxide_fleroxacin clfm_n_demethylfleroxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | formation clearances of N‑oxide fleroxacin in healthy volunteers | CLfm | 0.378 | L/h |
 | formation clearances of N‑demethylfleroxacin in healthy volunteers | CLfm | 0.353 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fleroxacin/Fleroxacin_Jiao2018_reference/Fleroxacin_Jiao2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

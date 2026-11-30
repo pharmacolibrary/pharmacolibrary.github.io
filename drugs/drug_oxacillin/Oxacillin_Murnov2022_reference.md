@@ -31,10 +31,14 @@ Murínová I, Švidrnoch M, Gucký T, Hlaváč J, Michálek P, Slanař O et al. 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_oxacillin kel_oxacillin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Vd_pop (L) | V | 11.2 | L | 30.4 |
 | Ke_pop (h−1) | kel | 0.73 | h−1 | 26.1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxacillin/Oxacillin_Murnov2022_reference/Oxacillin_Murnov2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

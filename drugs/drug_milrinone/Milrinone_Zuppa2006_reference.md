@@ -29,10 +29,14 @@ Zuppa AF, Nicolson SC, Adamson PC, Wernovsky G, Mondick JT, Burnham N et al. Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_milrinone v_milrinone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | modified ultrafiltration drug clearance | CL | 3.3 | L/h |
 | Volume of distribution (L) | V | 314.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_milrinone/Milrinone_Zuppa2006_reference/Milrinone_Zuppa2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

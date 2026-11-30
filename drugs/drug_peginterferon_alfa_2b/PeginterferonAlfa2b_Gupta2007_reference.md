@@ -30,12 +30,16 @@ Gupta S, Jen J, Kolz K, Cutler D. Dose selection and population pharmacokinetics
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_peginterferon_alfa_2b kel_peginterferon_alfa_2b kabs_peginterferon_alfa_2b v_peginterferon_alfa_2b"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θCL0 (l day -1 ) | CL | 44.1 | l day -1 | 2.3 |
 | β | kel | 1.00 |  |  |
 | K a (day -1 ) | kabs | 1.90 | day -1 |  |
 | V (l) | V | 149.0 | l | 12.1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_peginterferon_alfa_2b/PeginterferonAlfa2b_Gupta2007_reference/PeginterferonAlfa2b_Gupta2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

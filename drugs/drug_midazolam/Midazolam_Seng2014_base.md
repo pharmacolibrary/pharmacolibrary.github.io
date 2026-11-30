@@ -31,6 +31,8 @@ Seng KY, Hee KH, Soon GH, Sapari NS, Soong R, Goh BC et al. CYP3A5*3 and bilirub
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_midazolam v_midazolam q_midazolam 1_midazolam fm_1_hydroxymidazolam cl_1_hydroxymidazolam v_1_hydroxymidazolam kfm_1_hydroxymidazolam_glucuronide cl_1_hydroxymidazolam_glucuronide v_1_hydroxymidazolam_glucuronide kabs_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLMDZ (L h-1) | CL | 13.1 | L h-1 |
@@ -44,6 +46,8 @@ Seng KY, Hee KH, Soon GH, Sapari NS, Soong R, Goh BC et al. CYP3A5*3 and bilirub
 | CLHMG (L h-1) | CL | 2.04 | L h-1 |
 | VHMG (L) | V | 1 | L |
 | ka (h-1) | kabs | 0.52 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Seng2014_base/Midazolam_Seng2014_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

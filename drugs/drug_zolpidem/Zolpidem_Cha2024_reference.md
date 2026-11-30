@@ -33,12 +33,16 @@ Cha HJ, Han S, Pak KC, Kim H. Development of a Web Application for Simulating Pl
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_zolpidem v_f_zolpidem cl_f_zolpidem tlag_zolpidem"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Ka (1/h) | kabs | 5.41 | 1/h | 45.47 | 158.91 (43.65% RSE) |
 | Vd/F (L) | V/F | 61.70 | L | 5.82 |  |
 | CL/F (L/h) | CL/F | 16.90 | L/h | 8.40 |  |
 | ALAG (h) | tlag | 0.394 | h | 6.24 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zolpidem/Zolpidem_Cha2024_reference/Zolpidem_Cha2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

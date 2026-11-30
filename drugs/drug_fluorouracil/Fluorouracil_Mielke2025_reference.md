@@ -29,6 +29,8 @@ Mielke H, Algharably EAE, Gundert-Remy U. 5-Fluorouracil Toxicity: Revisiting th
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_5_fluorouracil fu_5_fluorouracil vmax_5_fluorouracil km_5_fluorouracil cl_5_fluorouracil v_5_fluorouracil kabs_5_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cardiac output (Qc) (L/h) [47] | Q | 401.7 | L/h |
@@ -38,6 +40,8 @@ Mielke H, Algharably EAE, Gundert-Remy U. 5-Fluorouracil Toxicity: Revisiting th
 | CL5FU (L/h) | CL | 256.0 | L/h |
 | total volume of distribution (V1 + V2) minimum | V | 160.9 | L |
 | absorption rate | kabs | 0.13 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Mielke2025_reference/Fluorouracil_Mielke2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

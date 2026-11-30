@@ -27,12 +27,16 @@ James NT, Breeyear JH, Caprioli R, Edwards T, Hachey B, Kannankeril PJ et al. Po
 <figure class="pk-models-diagram"><img src="drugs/drug_dexmedetomidine/Dexmedetomidine_James2022_reference/Dexmedetomidine_James2022_reference.svg" alt="Dexmedetomidine_James2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_dexmedetomidine v1_dexmedetomidine q_dexmedetomidine v2_dexmedetomidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total clearance | CL | 27.3 | L/h |
 | central compartment volume of distribution | V1 | 161 | L |
 | intercompartmental clearance | Q | 26.0 | L/h |
 | peripheral compartment volume of distribution | V2 | 7903 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexmedetomidine/Dexmedetomidine_James2022_reference/Dexmedetomidine_James2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

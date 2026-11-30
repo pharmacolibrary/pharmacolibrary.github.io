@@ -29,12 +29,16 @@ Zhou D, Bui KH, Li J, Al-Huniti N. Population pharmacokinetic modeling of quetia
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_quetiapine kabs_quetiapine aucss_quetiapine auc_dose_quetiapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The typical apparent volume of distribution and elimination rate constant of quetiapine | V/F | 574 | L |
 | The estimated population absorption rate constants | kabs | 1.46 | h(-1) |
 | administration of a 200-mg twice-daily dose of quetiapine IR in Chinese patients would achieve a steady-state AUC (AUCss ) | AUCSS | 3087 | ng · h/mL |
 | reported value | AUC/dose | 3538 | ng · h/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quetiapine/Quetiapine_Zhou2015_reference/Quetiapine_Zhou2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

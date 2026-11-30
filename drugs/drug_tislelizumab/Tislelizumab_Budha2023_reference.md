@@ -31,6 +31,8 @@ Budha N, Wu CY, Tang Z, Yu T, Liu L, Xu F et al. Model-based population pharmaco
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_tislelizumab k12_tislelizumab v1_tislelizumab v2_tislelizumab v3_tislelizumab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | exp(θ 1 )*24 | equation variable | 0.153 |  | 0.816 |
@@ -38,6 +40,8 @@ Budha N, Wu CY, Tang Z, Yu T, Liu L, Xu F et al. Model-based population pharmaco
 | V c | V1 | 16.7 |  |  |
 | V 2 | V2 | 74.7 |  |  |
 | V 3 | V3 | 99.9 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tislelizumab/Tislelizumab_Budha2023_reference/Tislelizumab_Budha2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

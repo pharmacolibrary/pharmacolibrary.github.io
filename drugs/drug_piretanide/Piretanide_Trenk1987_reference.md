@@ -27,6 +27,8 @@ Trenk D, Wagner F, Jähnchen E, Spahn H, Mutschler E. Pharmacokinetics and bioav
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_piretanide cl_piretanide vss_piretanide cmax_piretanide fab_piretanide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal half-life of elimination | t1/2z | 1.29 | h |
@@ -34,6 +36,8 @@ Trenk D, Wagner F, Jähnchen E, Spahn H, Mutschler E. Pharmacokinetics and bioav
 | steady state volume of distribution | Vss | 12.4 | l |
 | peak plasma concentrations | Cmax | 366 | mg/ml |
 | bioavailability of piretanide following intramuscular administration | Fab | 0.88 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_piretanide/Piretanide_Trenk1987_reference/Piretanide_Trenk1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

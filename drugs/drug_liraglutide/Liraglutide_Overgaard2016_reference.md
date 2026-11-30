@@ -29,12 +29,16 @@ Overgaard RV, Petri KC, Jacobsen LV, Jensen CB. Liraglutide 3.0 mg for Weight M
 <figure class="pk-models-diagram"><img src="drugs/drug_liraglutide/Liraglutide_Overgaard2016_reference/Liraglutide_Overgaard2016_reference.svg" alt="Liraglutide_Overgaard2016_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_liraglutide cl_f_liraglutide v_f_liraglutide theta_q314_weight_power_liraglutide"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | K A, Lira | kabs | 0.09 | 1/h |  |  |
 | CL/F Lira | CL/F | 0.86 | L/h | 2 | 24.70 (23.90% RSE) |
 | V/F Lira | V/F | 24.60 | L | 9 | 34.70 (83.20% RSE) |
 | theta_q314_weight_power | theta_q314_weight_power | 0.68 |  | 5 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_liraglutide/Liraglutide_Overgaard2016_reference/Liraglutide_Overgaard2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

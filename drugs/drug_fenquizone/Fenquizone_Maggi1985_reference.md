@@ -27,6 +27,8 @@ Maggi GC, Donati C, Gueli Alletti D. Single-dose pharmacokinetics of fenquizone 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_fenquizone t1_2_fenquizone_2 t1_2z_fenquizone clr_fenquizone kabs_fenquizone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Plasma half-life values ... phase alpha | t1/2α | 1 | h |
@@ -34,6 +36,8 @@ Maggi GC, Donati C, Gueli Alletti D. Single-dose pharmacokinetics of fenquizone 
 | half-life calculated from urinary concentrations | t1/2z | 18 | h |
 | renal clearance | CLR | 220 | ml/min |
 | absorption constant (Ka) | kabs | 1055 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fenquizone/Fenquizone_Maggi1985_reference/Fenquizone_Maggi1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

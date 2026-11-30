@@ -27,6 +27,8 @@ Cella M, Zhao W, Jacqz-Aigrain E, Burger D, Danhof M, Della Pasqua O. Paediatric
 <figure class="pk-models-diagram"><img src="drugs/drug_abacavir/Abacavir_Cella2011_model_1_mean/Abacavir_Cella2011_model_1_mean.svg" alt="Abacavir_Cella2011_model_1_mean diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_abacavir v_abacavir kabs_abacavir fab_abacavir exponent_on_cl_abacavir theta_q319_weight_power_abacavir"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (l h⁻¹) | CL | 40.6 | l h⁻¹ | 27 (None% RSE) |
@@ -35,6 +37,8 @@ Cella M, Zhao W, Jacqz-Aigrain E, Burger D, Danhof M, Della Pasqua O. Paediatric
 | F (%) | Fab | 0.83 | % | 37 (None% RSE) |
 | exponent_on_cl | exponent_on_cl | 0.722 |  |  |
 | theta_q319_weight_power | theta_q319_weight_power | 0.810 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abacavir/Abacavir_Cella2011_model_1_mean/Abacavir_Cella2011_model_1_mean_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

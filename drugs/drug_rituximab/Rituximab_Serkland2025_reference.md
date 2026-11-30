@@ -29,9 +29,13 @@ Serkland TT, Skrede S, Hallin EI, Myhr KM, Torkildsen Ø, Röblitz S. Pharmacoki
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_rituximab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.075 | 1/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rituximab/Rituximab_Serkland2025_reference/Rituximab_Serkland2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

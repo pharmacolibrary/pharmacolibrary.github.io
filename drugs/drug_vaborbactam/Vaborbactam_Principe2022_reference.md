@@ -27,10 +27,14 @@ Principe L, Lupia T, Andriani L, Campanile F, Carcione D, Corcione S et al. Micr
 <figure class="pk-models-diagram"><img src="drugs/drug_vaborbactam/Vaborbactam_Principe2022_reference/Vaborbactam_Principe2022_reference.svg" alt="Vaborbactam_Principe2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_vaborbactam v_vaborbactam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl | CL | 6.4 | L/h |
 | Vd | V | 20.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vaborbactam/Vaborbactam_Principe2022_reference/Vaborbactam_Principe2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

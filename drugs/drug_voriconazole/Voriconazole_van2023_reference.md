@@ -29,6 +29,8 @@ van den Born DA, Märtson AG, Veringa A, Punt NC, van der Werf TS, Alffenaar JC 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_voriconazole km_voriconazole vmax_voriconazole fab_voriconazole cl_voriconazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean volume of distribution | V | 145 | L |
@@ -36,6 +38,8 @@ van den Born DA, Märtson AG, Veringa A, Punt NC, van der Werf TS, Alffenaar JC 
 | mean Vmax | Vmax | 86.4 | mg/h |
 | mean bioavailability | Fab | 0.83 |  |
 | CL | CL | 9.16 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_voriconazole/Voriconazole_van2023_reference/Voriconazole_van2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,9 +32,13 @@ Falloon J, Lavelle J, Ogata-Arakaki D, Byrne A, Graziani A, Morgan A et al. Phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mrt_pyrimethamine_and_dapsone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean | MRT | 0.579 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pyrimethamine/Pyrimethamine_Falloon1994_reference/Pyrimethamine_Falloon1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

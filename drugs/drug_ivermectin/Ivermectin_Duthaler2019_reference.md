@@ -31,10 +31,14 @@ Duthaler U, Suenderhauf C, Karlsson MO, Hussner J, Meyer Zu Schwabedissen H, Kr�
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ivermectin v_ivermectin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent population clearance | CL/F | 7.7 | l h-1 |
 | central and peripheral volumes of distribution | V | 89 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ivermectin/Ivermectin_Duthaler2019_reference/Ivermectin_Duthaler2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

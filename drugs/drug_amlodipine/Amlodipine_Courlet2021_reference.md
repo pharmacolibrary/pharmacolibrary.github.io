@@ -29,6 +29,8 @@ Courlet P, Guidi M, Alves Saldanha S, Cavassini M, Stoeckle M, Buclin T et al. P
 <figure class="pk-models-diagram"><img src="drugs/drug_amlodipine/Amlodipine_Courlet2021_reference/Amlodipine_Courlet2021_reference.svg" alt="Amlodipine_Courlet2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_amlodipine tlag_amlodipine v_f_amlodipine cl_f_amlodipine equation_variable_amlodipine 2_5_mg_qd_with_cyp3a4_inhibitors_amlodipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka (h−1) | kabs | 0.69 | h−1 |
@@ -37,6 +39,8 @@ Courlet P, Guidi M, Alves Saldanha S, Cavassini M, Stoeckle M, Buclin T et al. P
 | CL/F (L/h) | CL/F | 17.0 | L/h |
 | θCYP3A4 inhibitors | equation variable | -0.49 |  |
 | 2.5_mg_qd_with_cyp3a4_inhibitors | 2.5_mg_qd_with_cyp3a4_inhibitors | 0.98 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amlodipine/Amlodipine_Courlet2021_reference/Amlodipine_Courlet2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

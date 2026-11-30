@@ -31,12 +31,16 @@ Russo H, Bressolle F, Duboin MP. Pharmacokinetics of high-dose thiopental in ped
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_thiopental cl_thiopental v_thiopental kabs_thiopental"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life in children | t1/2z | 11.7 | h |
 | total clearance | CL | 2.42 | ml/min/kg |
 | Vd | V | 2.18 | L/kg |
 | KA | kabs | 1.68 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_thiopental/Thiopental_Russo1997v3_reference/Thiopental_Russo1997v3_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

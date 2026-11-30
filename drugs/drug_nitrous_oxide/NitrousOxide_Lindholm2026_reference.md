@@ -29,6 +29,8 @@ Lindholm AØ, Nielsen MKK, Kristensen M, Larsen MH, Heiberg J, Rasmussen BS. Con
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_nitrous_oxide d1_nitrous_oxide e_nitrous_oxide fab_nitrous_oxide cmax_nitrous_oxide kel_nitrous_oxide kabs_nitrous_oxide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A | equation variable | 15.1 | mL/L |
@@ -38,6 +40,8 @@ Lindholm AØ, Nielsen MKK, Kristensen M, Larsen MH, Heiberg J, Rasmussen BS. Con
 | G | Cmax | 49.7 | mL/L |
 | K | kel | 8.2 | mL/L |
 | first-order absorption constant rate (Ka, 0.156 1/day, 12.3% relative standard error (RSE)) | kabs | 0.156 | 1/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nitrous_oxide/NitrousOxide_Lindholm2026_reference/NitrousOxide_Lindholm2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,12 +33,16 @@ Zhang J, Zhang H, Zhao L, Gu J, Feng Y, An H. Population pharmacokinetic modelin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_flurbiprofen v_flurbiprofen clm_f_flurbiprofen height_flurbiprofen"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | θKe (L/h) | kel | 0.0015 | L/h | 0.0001 | 0.0220 (None% RSE) |
 | θVd (L) | V | 7.91 | L | 0.5159 |  |
 | θCL (L/h) | CLm/F | 1.55 | L/h | 0.1068 | 0.8275 (None% RSE) |
 | θheight | θheight | -0.0162 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flurbiprofen/Flurbiprofen_Zhang2018_reference/Flurbiprofen_Zhang2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,12 +32,16 @@ Yang B, Lu Y, Zheng J, Zhu J, He J, Zhao D et al. Pharmacokinetics of the prodru
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_thiamphenicol auc_thiamphenicol_glycinate cl_thiamphenicol_glycinate cl_thiamphenicol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC(0-∞) of TAP | AUC∞ | 16328 | µg·min/mL |
 | AUC(0-∞) of TG | AUC∞ | 3943 | µg·min/mL |
 | The total plasma clearance (CL) of TG | CL | 12.7 | mL/min/kg |
 | The total plasma clearance (CL) of TAP | CL | 2.5 | mL/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_thiamphenicol/Thiamphenicol_Yang2011_reference/Thiamphenicol_Yang2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

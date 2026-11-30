@@ -31,6 +31,8 @@ Ogasawara K, Newhall K, Maxwell SE, Dell'Aringa J, Komashko V, Kilavuz N et al. 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_durvalumab v1_durvalumab q_durvalumab v2_durvalumab clb_durvalumab theta_q319_wt_durvalumab theta_clb_sex_durvalumab theta_q319_wt_durvalumab_2 theta_v1_sex_durvalumab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | TVCL, L/h | CL | 0.0107 | L/h | 3.1 |
@@ -42,6 +44,8 @@ Ogasawara K, Newhall K, Maxwell SE, Dell'Aringa J, Komashko V, Kilavuz N et al. 
 | theta_clb_sex | theta_clb_sex | 0.791 |  | 4.2 |
 | theta_q319_wt | theta_q319_wt | 0.451 |  | 18.9 |
 | theta_v1_sex | theta_v1_sex | 0.790 |  | 4.2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_durvalumab/Durvalumab_Ogasawara2020_reference/Durvalumab_Ogasawara2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

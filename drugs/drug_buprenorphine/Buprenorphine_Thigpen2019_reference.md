@@ -31,10 +31,14 @@ Thigpen JC, Odle BL, Harirforoosh S. Opioids: A Review of Pharmacokinetics and P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_buprenorphine v1_buprenorphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 8.0 | mL/kg/ min |
 | volume of the central compartment | V1 | 2.4 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_buprenorphine/Buprenorphine_Thigpen2019_reference/Buprenorphine_Thigpen2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

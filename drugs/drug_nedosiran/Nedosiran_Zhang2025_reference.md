@@ -30,6 +30,8 @@ Zhang S, Gamallo P, Rawson V. Population Pharmacokinetic and Pharmacodynamic Mod
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_nedosiran v1_f_nedosiran kabs_nedosiran fr_nedosiran v2_f_nedosiran q_f_nedosiran vmax_nedosiran km_nedosiran cl_nedosiran v_nedosiran"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F | CL/F | 6.10 | L/h | 11.4 |
@@ -42,6 +44,8 @@ Zhang S, Gamallo P, Rawson V. Population Pharmacokinetic and Pharmacodynamic Mod
 | KM | Km | 248 | ng/mL | 26.7 |
 | CL.EGFR | CL | 0.969 |  | 11.6 |
 | Vc.EGFR | V | 0.174 |  | 18.1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nedosiran/Nedosiran_Zhang2025_reference/Nedosiran_Zhang2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

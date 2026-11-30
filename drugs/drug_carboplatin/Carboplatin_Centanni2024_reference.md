@@ -31,6 +31,8 @@ Centanni M, van de Velde ME, Uittenboogaard A, Kaspers GJL, Karlsson MO, Friberg
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_carboplatin v1_carboplatin v2_carboplatin q_carboplatin tlag_carboplatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 45.2 | L/h |
@@ -38,6 +40,8 @@ Centanni M, van de Velde ME, Uittenboogaard A, Kaspers GJL, Karlsson MO, Friberg
 | Vp | V2 | 576.0 | L |
 | Q | Q | 114.0 | L/h |
 | LAGT | tlag | 0.058 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carboplatin/Carboplatin_Centanni2024_reference/Carboplatin_Centanni2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

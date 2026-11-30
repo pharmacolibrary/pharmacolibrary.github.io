@@ -31,6 +31,8 @@ Karunajeewa HA, Salman S, Mueller I, Baiwog F, Gomorrai S, Law I et al. Pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_chloroquine q_f_chloroquine cl_f_chloroquine cl_f_desethylchloroquine v1_f_desethylchloroquine q_f_desethylchloroquine v2_f_desethylchloroquine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka (h–1) | kabs | 1.4 | h–1 |
@@ -40,6 +42,8 @@ Karunajeewa HA, Salman S, Mueller I, Baiwog F, Gomorrai S, Law I et al. Pharmaco
 | VC DECQ/F (liters) | V1/F | 40.0 | liters |
 | QDECQ/F (liters/h) | Q/F | 3.6 | liters/h |
 | VP DECQ/F (liters) | V2/F | 840 | liters |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_chloroquine/Chloroquine_Karunajeewa2010_final/Chloroquine_Karunajeewa2010_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Arancibia A, Guttmann J, González G, González C. Absorption and disposition ki
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_amoxicillin k21_amoxicillin kel_amoxicillin k12_amoxicillin q_amoxicillin v_amoxicillin vss_amoxicillin auc_amoxicillin fab_amoxicillin kabs_amoxicillin tlag_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | tI/2 (h) | t1/2z | 0.27 | h |
@@ -44,6 +46,8 @@ Arancibia A, Guttmann J, González G, González C. Absorption and disposition ki
 | (mg) F (%)-(using serum data) | Fab | 77.4 | using serum data |
 | ka (h−1) | kabs | 0.17 | h−1 |
 | tlag [h] | tlag | 0.125 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Arancibia1980_reference/Amoxicillin_Arancibia1980_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

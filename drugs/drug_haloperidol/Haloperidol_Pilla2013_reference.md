@@ -31,6 +31,8 @@ Pilla Reddy V, Kozielska M, Johnson M, Mafirakureva N, Vermeulen A, Liu J et al.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_haloperidol q_f_haloperidol v1_f_haloperidol v2_f_haloperidol kabs_haloperidol sigma_haloperidol e0_haloperidol cmax_haloperidol emax_haloperidol ec50_haloperidol kel_haloperidol tlag_haloperidol placebo_emax_haloperidol"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 86 | L/h |  |
@@ -46,6 +48,8 @@ Pilla Reddy V, Kozielska M, Johnson M, Mafirakureva N, Vermeulen A, Liu J et al.
 | KT (1/d) | kel | 6 |  |  |
 | t 2 (delay in drug effect in days)* | tlag | 6 |  |  |
 | BHAZ: placebo (1/d) | placebo_Emax | 0.1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_haloperidol/Haloperidol_Pilla2013_reference/Haloperidol_Pilla2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

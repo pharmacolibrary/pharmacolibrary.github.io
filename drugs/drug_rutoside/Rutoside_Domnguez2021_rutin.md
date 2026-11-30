@@ -33,6 +33,8 @@ Domínguez Moré GP, Cardona MI, Sepúlveda PM, Echeverry SM, Oliveira Simões C
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_rutin vss_rutin cl_rutin kel_rutin t1_2z_rutin mrt_rutin vnorm_rutin auc_dose_rutin cmax_rutin tmax_rutin vnorm_f_rutin cl_f_rutin frel_rutin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0-INF(ng*h/mL) | AUC∞ | 14853.11 | ng*h/mL |
@@ -48,6 +50,8 @@ Domínguez Moré GP, Cardona MI, Sepúlveda PM, Echeverry SM, Oliveira Simões C
 | Vdz/F (L/kg) | Vnorm/F | 86.08 | L/kg |
 | Cl/F (L/h/kg) | CL/F | 18.36 | L/h/kg |
 | Frel | Frel | 1.0 | mg/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rutoside/Rutoside_Domnguez2021_rutin/Rutoside_Domnguez2021_rutin_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

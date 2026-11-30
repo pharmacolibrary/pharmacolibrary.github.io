@@ -31,10 +31,14 @@ Sabo AN, Nazon C, Paillard C, Kemmel V. The Hydroxyurea Absorption Phenotype: A 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_potassium v_f_potassium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl/F | CL/F | 9.1 | L/h |
 | Vd/F | V/F | 52.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_potassium/Potassium_Sabo2026_reference/Potassium_Sabo2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

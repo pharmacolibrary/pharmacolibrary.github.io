@@ -30,6 +30,8 @@ Tham LS, Schneck K, Ertekin A, Reviriego J. Modeling Pharmacokinetic Profiles of
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_insulin_glargine kabs_insulin_glargine tlag_insulin_glargine v_f_insulin_glargine cl_f_insulin_glargine cl_insulin_glargine covariate_of_body_weight_on_baseline_endogenous_insulin_insulin_glargine theta_q61_body_weight_insulin_glargine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Bioavailability, FGlar | Fab | 1 |  |
@@ -40,6 +42,8 @@ Tham LS, Schneck K, Ertekin A, Reviriego J. Modeling Pharmacokinetic Profiles of
 | Covariate effect of dose on clearance | CL | -0.282 |  |
 | covariate_of_body_weight_on_baseline_endogenous_insulin | covariate_of_body_weight_on_baseline_endogenous_insulin | 0.739 |  |
 | theta_q61_body_weight | theta_q61_body_weight | 2.48 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_insulin_glargine/InsulinGlargine_Tham2017_reference/InsulinGlargine_Tham2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

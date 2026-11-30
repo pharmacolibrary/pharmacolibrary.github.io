@@ -33,11 +33,15 @@ Ozaksun NT, Incecayir T. Developing In Vitro-In Vivo Correlation for Bicalutamid
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_bicalutamide kel_bicalutamide v_f_bicalutamide"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | ka (h−1) 1,# | kabs | 0.0485 | 1/h | 95.1 |
 | kd (h−1) 2,# | kel | 0.00910 | 1/h | 20.5 |
 | Vd/FF* 3,# (mL) | V/F | 55948 | mL | 15.0 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bicalutamide/Bicalutamide_Ozaksun2025_reference/Bicalutamide_Ozaksun2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

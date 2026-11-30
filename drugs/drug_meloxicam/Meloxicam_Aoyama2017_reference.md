@@ -33,6 +33,8 @@ Aoyama T, Ishida Y, Kaneko M, Miyamoto A, Saito Y, Tohkin M et al. Pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_meloxicam cyp2c9_2_on_cl_meloxicam v1_meloxicam q_meloxicam v2_meloxicam kabs_meloxicam fab_meloxicam theta_cl_cyp2c9_meloxicam"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 0.391 | L/h |  |
@@ -43,6 +45,8 @@ Aoyama T, Ishida Y, Kaneko M, Miyamoto A, Saito Y, Tohkin M et al. Pharmacokinet
 | Ka (/h) | kabs | 2.00 | /h | 0.243 (None% RSE) |
 | F | Fab | 0.425 |  |  |
 | theta_cl_cyp2c9 | theta_cl_cyp2c9 | -0.400 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_meloxicam/Meloxicam_Aoyama2017_reference/Meloxicam_Aoyama2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

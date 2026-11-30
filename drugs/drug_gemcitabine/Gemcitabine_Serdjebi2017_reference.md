@@ -27,12 +27,16 @@ Serdjebi C, Gattacceca F, Seitz JF, Fein F, Gagnière J, François E et al. Popu
 <figure class="pk-models-diagram"><img src="drugs/drug_gemcitabine/Gemcitabine_Serdjebi2017_reference/Gemcitabine_Serdjebi2017_reference.svg" alt="Gemcitabine_Serdjebi2017_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v1_gemcitabine cl_gemcitabine v2_gemcitabine q_gemcitabine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1 | V1 | 45 | L |
 | CL1 | CL | 4.03 | L/min |
 | V2 | V2 | 36 | L |
 | CL2 | Q | 0.226 | L/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gemcitabine/Gemcitabine_Serdjebi2017_reference/Gemcitabine_Serdjebi2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

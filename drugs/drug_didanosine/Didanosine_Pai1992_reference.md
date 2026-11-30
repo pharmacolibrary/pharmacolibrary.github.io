@@ -27,6 +27,8 @@ Pai SM, Shukla UA, Grasela TH, Knupp CA, Dolin R, Valentine FT et al. Population
 <figure class="pk-models-diagram"><img src="drugs/drug_didanosine/Didanosine_Pai1992_reference/Didanosine_Pai1992_reference.svg" alt="Didanosine_Pai1992_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_didanosine v_didanosine vss_didanosine kabs_didanosine fab_didanosine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | systemic clearance, CL | CL | 0.70 | L/h/kg |
@@ -34,6 +36,8 @@ Pai SM, Shukla UA, Grasela TH, Knupp CA, Dolin R, Valentine FT et al. Population
 | steady-state distribution volume, Vdss | Vss | 0.84 | L/kg |
 | first-order absorption rate constant, Ka | kabs | 1.3 | hr-1 |
 | bioavailable fraction, F | Fab | 0.34 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_didanosine/Didanosine_Pai1992_reference/Didanosine_Pai1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

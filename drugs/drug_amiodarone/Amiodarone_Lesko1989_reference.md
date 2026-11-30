@@ -27,10 +27,14 @@ Lesko LJ. Pharmacokinetic drug interactions with amiodarone. Clinical pharmacoki
 <figure class="pk-models-diagram"><img src="drugs/drug_amiodarone/Amiodarone_Lesko1989_reference/Amiodarone_Lesko1989_reference.svg" alt="Amiodarone_Lesko1989_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_amiodarone v_amiodarone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The mean plasma clearance of procainamide was significantly reduced from | CL | 0.43 | L/h/kg |
 | V (derived from CL·t½/ln2) | V | 165.0155 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amiodarone/Amiodarone_Lesko1989_reference/Amiodarone_Lesko1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -28,6 +28,8 @@ Chen IJ, Yang JM, Ding NC, Jang HR, Tsay YS. [Comparative pharmacokinetics of tw
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_sulpiride tmax_sulpiride t1_2z_sulpiride auc_sulpiride auct_sulpiride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 1.468 | mcg/ml |
@@ -35,6 +37,8 @@ Chen IJ, Yang JM, Ding NC, Jang HR, Tsay YS. [Comparative pharmacokinetics of tw
 | T 1/2 | t1/2z | 8.369 | hours |
 | AUC0-24 hr | AUC | 11.03 | mcghr/ml |
 | AUC0-hr | AUCt | 13.56 | mcghr/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulpiride/Sulpiride_Chen1989_reference/Sulpiride_Chen1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

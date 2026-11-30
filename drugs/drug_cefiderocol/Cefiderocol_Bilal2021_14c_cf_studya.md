@@ -33,6 +33,8 @@ Bilal M, El Tabei L, Büsker S, Krauss C, Fuhr U, Taubert M. Clinical Pharmacoki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_cefiderocol auclast_cefiderocol auc_cefiderocol t1_2z_cefiderocol cl_cefiderocol v_cefiderocol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (mg/L) | Cmax | 72.9 | mg/L |
@@ -41,6 +43,8 @@ Bilal M, El Tabei L, Büsker S, Krauss C, Fuhr U, Taubert M. Clinical Pharmacoki
 | t1/2,z (h) | t1/2z | 2.30 | h |
 | CL (L/h) | CL | 4.78 | L/h |
 | Vz (L) | V | 15.8 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefiderocol/Cefiderocol_Bilal2021_14c_cf_studya/Cefiderocol_Bilal2021_14c_cf_studya_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

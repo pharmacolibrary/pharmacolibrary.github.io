@@ -31,6 +31,8 @@ Zhao W, Piana C, Danhof M, Burger D, Della Pasqua O, Jacqz-Aigrain E. Population
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_abacavir cl_f_abacavir equation_variable_abacavir v2_f_abacavir q_f_abacavir apparent_central_volume_of_distribution_v1_f_l_v1_f_v1_fref_wti_17_6_2_v1_fref_abacavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Absorption rate constant, Ka (h–1) | kabs | 0.913 | h–1 |
@@ -39,6 +41,8 @@ Zhao W, Piana C, Danhof M, Burger D, Della Pasqua O, Jacqz-Aigrain E. Population
 | Apparent peripheral volume of distribution, V2/F (l) | V2/F | 13.5 | l |
 | Intercompartment clearance, Q/F (l h–1) | Q/F | 2.0 | l h–1 |
 | Apparent central volume of distribution, V1/F (l) V1/F = V1/Fref × (WTi/17.6)θ2 V1/Fref | Apparent central volume of distribution, V1/F (l) V1/F = V1/Fref × (WTi/17.6)θ2 V1/Fref | 13.0 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abacavir/Abacavir_Zhao2013_reference/Abacavir_Zhao2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

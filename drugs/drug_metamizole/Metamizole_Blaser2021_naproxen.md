@@ -33,6 +33,8 @@ Blaser LS, Duthaler U, Bouitbir J, Leuppi-Taegtmeyer AB, Liakoni E, Dolf R et al
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_4_methylaminoantipyrine v1_f_4_methylaminoantipyrine q_4_methylaminoantipyrine kel_4_methylaminoantipyrine t1_2z_4_methylaminoantipyrine t1_2z_4_aminoantipyrine t1_2z_4_acetylaminoantipyrine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (1/h) | kabs | 0.538 | n = 7 |
@@ -42,6 +44,8 @@ Blaser LS, Duthaler U, Bouitbir J, Leuppi-Taegtmeyer AB, Liakoni E, Dolf R et al
 | T1/2 K01 (h) | t1/2z | 1.708 | h |
 | T1/2 4-AA (h) | t1/2z | 2.14 | h |
 | T1/2 4-AAA (h) | t1/2z | 1.00 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metamizole/Metamizole_Blaser2021_naproxen/Metamizole_Blaser2021_naproxen_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

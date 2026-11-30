@@ -31,12 +31,16 @@ Chen N, Wang X, Li Y, Yang P, Huang M, Lu X. Population Pharmacokinetics of Isav
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_isavuconazole q_isavuconazole v2_isavuconazole total_clearance_isavuconazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | median volume of central compartment distribution | V1 | 50.3 | L |
 | distribution clearance | Q | 33.7 | L/h |
 | Vp | V2 | 263.0 | L |
 | total clearance | total clearance | 1.99 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_isavuconazole/Isavuconazole_Chen2023_reference/Isavuconazole_Chen2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

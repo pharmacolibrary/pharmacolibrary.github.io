@@ -28,11 +28,15 @@ Borghardt JM, Weber B, Staab A, Kunz C, Kloft C. Model-based evaluation of pulmo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_olodaterol t1_2ka_olodaterol t1_2z_olodaterol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The pulmonary bioavailable fraction (PBIO) ... in asthma | Fab | 48.7 |  |
 | In asthma ... of PBIO was slowly absorbed | t1/2ka | 87.2 | h |
 | half-life | t1/2z | 37.8 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_olodaterol/Olodaterol_Borghardt2016v2_reference/Olodaterol_Borghardt2016v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

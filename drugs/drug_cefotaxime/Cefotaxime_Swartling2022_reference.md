@@ -31,12 +31,16 @@ Swartling M, Smekal AK, Furebring M, Lipcsey M, Jönsson S, Nielsen EI. Populati
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cefotaxime v1_cefotaxime v2_cefotaxime qd_cefotaxime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h)a | CL | 8.5 | L/h |
 | Vc (L)b | V1 | 1.5 | L |
 | Vp (L)c | V2 | 8.0 | L |
 | Q (L/h)d | Qd | 3.1 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefotaxime/Cefotaxime_Swartling2022_reference/Cefotaxime_Swartling2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,12 +33,16 @@ Stott KE, Ahmadu A, Kajanga C, Moyo M, Gondwe E, Chimang'anga W et al. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_flucytosine cl_f_flucytosine v_f_flucytosine kcomp_flucytosine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (h−1) | kabs | 1.77 | h−1 |
 | CL/F (L/h) | CL/F | 5.88 | L/h |
 | V/F (L) | V/F | 17.50 | L |
 | K23 (h−1) | kcomp | 15.55 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flucytosine/Flucytosine_Stott2023_mean/Flucytosine_Stott2023_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

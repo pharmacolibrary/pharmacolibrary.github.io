@@ -31,6 +31,8 @@ Liang X, Shi H, Bi K, Feng S, Chen S, Zhao W et al. Population pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_lenalidomide cl_f_lenalidomide v1_f_lenalidomide v_f_lenalidomide equation_variable_lenalidomide chfy_lenalidomide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θKa(h−1) | kabs | 6.55 | h−1 |
@@ -39,6 +41,8 @@ Liang X, Shi H, Bi K, Feng S, Chen S, Zhao W et al. Population pharmacokinetics 
 | ηV/F(%) | V/F | 55.4 |  |
 | ε(ng/mL) | equation variable | 38.5 | ng/mL |
 | θCHFY | θCHFY | 0.558 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lenalidomide/Lenalidomide_Liang2024_reference/Lenalidomide_Liang2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

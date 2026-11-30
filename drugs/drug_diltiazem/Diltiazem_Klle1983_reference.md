@@ -26,6 +26,8 @@ Kölle EU, Ochs HR, Vollmer KO. Pharmacokinetic model of diltiazem. Arzneimittel
 <figure class="pk-models-diagram"><img src="drugs/drug_diltiazem/Diltiazem_Klle1983_reference/Diltiazem_Klle1983_reference.svg" alt="Diltiazem_Klle1983_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2_diltiazem t1_2_diltiazem_2 t1_2_diltiazem_3 v_diltiazem vss_diltiazem cl_diltiazem eh_diltiazem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 alpha | t1/2α | 0.1 | h |
@@ -35,6 +37,8 @@ Kölle EU, Ochs HR, Vollmer KO. Pharmacokinetic model of diltiazem. Arzneimittel
 | Vss | Vss | 5.2 | l/kg |
 | Cltot | CL | 11.5 | ml/min/kg |
 | mean hepatic extraction ratio | EH | 0.54 | mean |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diltiazem/Diltiazem_Klle1983_reference/Diltiazem_Klle1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

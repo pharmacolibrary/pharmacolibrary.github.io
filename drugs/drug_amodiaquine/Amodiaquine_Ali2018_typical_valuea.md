@@ -33,6 +33,8 @@ Ali AM, Penny MA, Smith TA, Workman L, Sasi P, Adjei GO et al. Population Pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_desethylamodiaquine mtt_desethylamodiaquine n_transit_desethylamodiaquine fab_desethylamodiaquine clm_f_desethylamodiaquine v1_desethylamodiaquine q_desethylamodiaquine v2_desethylamodiaquine clm_f_desethylamodiaquine_2 v1_desethylamodiaquine_2 q_desethylamodiaquine_2 v2_desethylamodiaquine_2 q2_desethylamodiaquine v3_desethylamodiaquine frel_desethylamodiaquine theta_q325_category_desethylamodiaquine theta_q325_category_desethylamodiaquine_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (1/h) | kabs | 0.589 | 1/h |
@@ -52,6 +54,8 @@ Ali AM, Penny MA, Smith TA, Workman L, Sasi P, Adjei GO et al. Population Pharma
 | Effect of first dose on F (%) | Frel | -22.4 |  |
 | theta_q325_category | theta_q325_category | 3.6 |  |
 | theta_q325_category | theta_q325_category | 3.22 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amodiaquine/Amodiaquine_Ali2018_typical_valuea/Amodiaquine_Ali2018_typical_valuea_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Jung W, Jung H, Vu NT, Kim GY, Kim GW, Chae JW et al. Model-Based Equivalent Dos
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_donepezil v_donepezil kabs_donepezil tlag_donepezil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 10 | L/h |
 | Propofol Vd | V | 300.0 | L |
 | Absorption rate constant, /hour | kabs | 2.73 | /hour |
 | Lag time, hours | tlag | 0.54 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_donepezil/Donepezil_Jung2022_reference/Donepezil_Jung2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,6 +29,8 @@ Gupta N, Diderichsen PM, Hanley MJ, Berg D, van de Velde H, Harvey RD et al. Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_ixazomib cl_ixazomib v1_ixazomib fab_ixazomib q3_ixazomib v2_ixazomib q_ixazomib v3_ixazomib tlag_ixazomib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Absorption rate constant (log K a) | kabs | -1.09 | 1/h | 8 |
@@ -40,6 +42,8 @@ Gupta N, Diderichsen PM, Hanley MJ, Berg D, van de Velde H, Harvey RD et al. Pop
 | Second inter-compartmental clearance (log Q4) | Q | 3.26 | L/h | 2 |
 | Volume of the second peripheral compartment (log V 4) | V3 | 5.32 | L | 1 |
 | Absorption lag time (log T LAG) | tlag | -1.52 | h | 0 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ixazomib/Ixazomib_Gupta2017_reference/Ixazomib_Gupta2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

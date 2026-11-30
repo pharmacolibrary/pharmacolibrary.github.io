@@ -29,10 +29,14 @@ Kim TM. Decoding the EPAR scientific assessment for clinical practice: a tutoria
 <figure class="pk-models-diagram"><img src="drugs/drug_tislelizumab/Tislelizumab_Kim2025_reference/Tislelizumab_Kim2025_reference.svg" alt="Tislelizumab_Kim2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v_tislelizumab cl_tislelizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | steady-state volume of distribution | V | 6.42 | L |
 | mean clearance | CL | 0.153 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tislelizumab/Tislelizumab_Kim2025_reference/Tislelizumab_Kim2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,10 +33,14 @@ Irie K. [Pharmacokinetic Study of Antiviral Drugs in Patients with COVID-19]. Ya
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_favipiravir v_f_favipiravir"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F [L/h] | CL/F | 5.1 | L/h | 24.1 |
 | V/F [L] | V/F | 41.6 | L | 29.6 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_favipiravir/Favipiravir_Irie2023_reference/Favipiravir_Irie2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

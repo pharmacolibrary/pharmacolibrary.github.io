@@ -31,12 +31,16 @@ Sutjandra L, Rodriguez RD, Doshi S, Ma M, Peterson MC, Jang GR et al. Population
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_denosumab kel_denosumab v_denosumab clnorm_denosumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | subcutaneous bioavailability of denosumab | Fab | 64 | % |
 | k(a) | kel | 0.00883 | h-1 |
 | central volume of distribution | V | 2.49 | L/66 kg |
 | linear clearance | CLnorm | 3.06 | mL/h/66 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_denosumab/Denosumab_Sutjandra2011_reference/Denosumab_Sutjandra2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

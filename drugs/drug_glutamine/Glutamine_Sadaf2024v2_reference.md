@@ -30,12 +30,16 @@ Sadaf A, Dong M, Pfeiffer A, Latham T, Kalfa T, Vinks AA et al. A Population Pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q2_glutamine equation_variable_glutamine kabs_glutamine v_glutamine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Ɵ2 | Q2 | -0.96 | L/h | 19.8 |
 | ϴ3 | equation variable | 52.3 |  | 19.5 |
 | KA | kabs | 0.91 | 1/h | 6.4 |
 | V | V | 0.0636 | L/kg |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glutamine/Glutamine_Sadaf2024v2_reference/Glutamine_Sadaf2024v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

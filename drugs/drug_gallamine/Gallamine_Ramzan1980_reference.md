@@ -33,12 +33,16 @@ Ramzan MI, Triggs EJ, Shanks CA. Pharmacokinetic studies in man with gallamine t
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_gallamine t1_2_gallamine_2 cl_gallamine v_f_gallamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 alpha | t1/2α | 6.7 | min |
 | t1/2 beta | t1/2β | 134.58 | min |
 | Clp | CL | 1.2 | ml/min/kg |
 | Vd beta | V/F | 225.28 | ml/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gallamine/Gallamine_Ramzan1980_reference/Gallamine_Ramzan1980_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

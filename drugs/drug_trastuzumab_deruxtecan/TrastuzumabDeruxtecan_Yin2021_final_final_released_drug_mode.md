@@ -31,6 +31,8 @@ Yin O, Xiong Y, Endo S, Yoshihara K, Garimella T, AbuTarif M et al. Population P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_released_drug v_released_drug kfm_released_drug total_bilirubin_on_cldrug_released_drug body_weight_on_cldrug_released_drug age_on_vdrug_released_drug fl_dp2_formulation_on_vdrug_released_drug fl_dp1_formulation_on_vdrug_released_drug"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Released‐drug clearance (CLdrug, L/h) | CL | 19.2 | L/h |
@@ -41,6 +43,8 @@ Yin O, Xiong Y, Endo S, Yoshihara K, Garimella T, AbuTarif M et al. Population P
 | age_on_vdrug | age_on_vdrug | 0.562 |  |
 | fl_dp2_formulation_on_vdrug | fl_dp2_formulation_on_vdrug | 0.255 |  |
 | fl_dp1_formulation_on_vdrug | fl_dp1_formulation_on_vdrug | -0.212 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trastuzumab_deruxtecan/TrastuzumabDeruxtecan_Yin2021_final_final_released_drug_mode/TrastuzumabDeruxtecan_Yin2021_final_final_released_drug_mode_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

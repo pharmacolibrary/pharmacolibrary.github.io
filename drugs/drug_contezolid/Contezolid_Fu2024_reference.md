@@ -31,10 +31,14 @@ Fu G, Sun W, Tan Z, Liang B, Cai Y. An insight into pharmacokinetics and dose op
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_contezolid v_contezolid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 5.28 | L h−1 |
 | V (derived from CL·t½/ln2) | V | 10.8929 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_contezolid/Contezolid_Fu2024_reference/Contezolid_Fu2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

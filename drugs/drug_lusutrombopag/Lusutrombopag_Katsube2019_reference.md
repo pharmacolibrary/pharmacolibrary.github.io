@@ -30,6 +30,8 @@ Katsube T, Shimizu R, Fukuhara T, Kano T, Wajima T. Pharmacokinetic/Pharmacodyna
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_lusutrombopag q3_f_lusutrombopag v3_f_lusutrombopag q_f_lusutrombopag fab_lusutrombopag km_lusutrombopag kel_lusutrombopag kabs_lusutrombopag tlag_lusutrombopag"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Typical CL/F | CL/F | 0.874 | L/h | 3.9 |
@@ -41,6 +43,8 @@ Katsube T, Shimizu R, Fukuhara T, Kano T, Wajima T. Pharmacokinetic/Pharmacodyna
 | KL [/h] | kel | 0.00863 | /h | 10.2 |
 | KA Solution in the fed state | kabs | 0.166 | /h |  |
 | Lag time Solution in the fed state | tlag | 0.568 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lusutrombopag/Lusutrombopag_Katsube2019_reference/Lusutrombopag_Katsube2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

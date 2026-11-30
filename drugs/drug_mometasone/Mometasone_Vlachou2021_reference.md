@@ -31,11 +31,15 @@ Vlachou M, Karalis V. An In Vitro-In Vivo Simulation Approach for the Prediction
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_mometasone v1_f_mometasone kabs_mometasone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl/F (ml/min) | CL/F | 370.0 | ml/min |
 | V1/F (ml) | V1/F | 1300.0 | ml |
 | Ka (min−1) | kabs | 0.01417 | min−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mometasone/Mometasone_Vlachou2021_reference/Mometasone_Vlachou2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

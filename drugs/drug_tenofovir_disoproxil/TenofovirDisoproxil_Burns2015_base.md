@@ -32,6 +32,8 @@ Burns RN, Hendrix CW, Chaturvedula A. Population pharmacokinetics of tenofovir a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_tenofovir v1_f_tenofovir q_tenofovir q2_tenofovir kel_tenofovir kfm_tenofovir_diphosphate kel_tenofovir_diphosphate tlag_tenofovir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | KA (h−1) | kabs | 9.81 | h−1 |
@@ -42,6 +44,8 @@ Burns RN, Hendrix CW, Chaturvedula A. Population pharmacokinetics of tenofovir a
 | K24 (h−1) | kfm | 0.017 | h−1 |
 | K40 (h−1) | kel | 0.013 | h−1 |
 | Absorption lag (h) | tlag | 0.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tenofovir_disoproxil/TenofovirDisoproxil_Burns2015_base/TenofovirDisoproxil_Burns2015_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

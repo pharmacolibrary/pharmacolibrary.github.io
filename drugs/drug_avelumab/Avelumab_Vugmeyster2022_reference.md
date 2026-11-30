@@ -33,6 +33,8 @@ Vugmeyster Y, Grisic AM, Brockhaus B, Rueckert P, Ruisi M, Dai H et al. Avelumab
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_avelumab v_avelumab q_avelumab t1_2z_avelumab auct_avelumab ctrough_avelumab theta_q_weight_avelumab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Baseline CL, L/h | CL | 0.0274 | L/h |  |
@@ -42,6 +44,8 @@ Vugmeyster Y, Grisic AM, Brockhaus B, Rueckert P, Ruisi M, Dai H et al. Avelumab
 | AUC0–336, µg⋅h/mL | AUCt | 23.7 | µg⋅h/mL | 187.5 |
 | Ctrough, µg/mL | Ctrough | 97.5 | µg/mL | 148.3 |
 | theta_q_weight | theta_q_weight | 1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_avelumab/Avelumab_Vugmeyster2022_reference/Avelumab_Vugmeyster2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

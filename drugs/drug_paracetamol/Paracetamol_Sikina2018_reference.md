@@ -35,12 +35,16 @@ Sikina ER, Bach JF, Lin Z, Gehring R, KuKanich B. Bioavailability of suppository
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_acetaminophen v_f_acetaminophen kel_acetaminophen cl_f_acetaminophen"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Ka | kabs | 2.169 | 1/hr | 2.398 (None% RSE) |
 | V/F | V/F | 273.09 | L | 0.794 (None% RSE) |
 | Kel | kel | 0.327 | 1/hr | 0.251 (None% RSE) |
 | CI/F | CL/F | 1488 | ml/min |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paracetamol/Paracetamol_Sikina2018_reference/Paracetamol_Sikina2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

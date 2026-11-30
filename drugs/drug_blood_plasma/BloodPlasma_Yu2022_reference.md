@@ -33,6 +33,8 @@ Yu H, Graham G, David OJ, Kahn JM, Savelieva M, Pigeolet E et al. Population Pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_blood_plasma v1_blood_plasma v2_blood_plasma q_blood_plasma kabs_blood_plasma"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/day) | CL | 0.34 | L/day |
@@ -40,6 +42,8 @@ Yu H, Graham G, David OJ, Kahn JM, Savelieva M, Pigeolet E et al. Population Pha
 | Vp (L) | V2 | 2.8 | L |
 | Q (L/day) | Q | 0.358 | L/day |
 | ka (day−1) | kabs | 0.157 | day−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_blood_plasma/BloodPlasma_Yu2022_reference/BloodPlasma_Yu2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

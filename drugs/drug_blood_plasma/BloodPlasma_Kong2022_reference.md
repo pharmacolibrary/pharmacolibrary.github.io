@@ -31,11 +31,15 @@ Kong J, Su F, Liu Y, Yang Y, Cao Y, Qiu J et al. The pharmacokinetics of buserel
 <figure class="pk-models-diagram"><img src="drugs/drug_blood_plasma/BloodPlasma_Kong2022_reference/BloodPlasma_Kong2022_reference.svg" alt="BloodPlasma_Kong2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_blood_plasma v_f_blood_plasma kabs_blood_plasma"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 41.15 | L/h |
 | Vd/F | V/F | 80.49 | L |
 | ka(h−1) | kabs | 0.48 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_blood_plasma/BloodPlasma_Kong2022_reference/BloodPlasma_Kong2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

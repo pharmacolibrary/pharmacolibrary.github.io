@@ -31,6 +31,8 @@ Yu L, Mao F, Chen S, Yu K, Hu Y, Chen J et al. Development and validation of a p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_lacosamide v_lacosamide kabs_lacosamide sex_on_cl_f_lacosamide crcl_on_cl_f_lacosamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 1.86 | L/h |
@@ -38,6 +40,8 @@ Yu L, Mao F, Chen S, Yu K, Hu Y, Chen J et al. Development and validation of a p
 | Ka (h− 1) | kabs | 6.47 | h− 1 |
 | sex_on_cl_f | sex_on_cl_f | 0.875 |  |
 | crcl_on_cl_f | crcl_on_cl_f | 0.311 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lacosamide/Lacosamide_Yu2026_reference/Lacosamide_Yu2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -27,9 +27,13 @@ Fleishaker JC, Pearson LK, Pearson PG, Wienkers LC, Hopkins NK, Peters GR. Hormo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tirilazad"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tirilazad clearance was significantly higher in premenopausal women | CL | 0.51 | L/hr/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tirilazad/Tirilazad_Fleishaker1999v2_reference/Tirilazad_Fleishaker1999v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

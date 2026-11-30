@@ -29,10 +29,14 @@ Schäfer-Korting M. Skin blister fluid--an access to the peripheral compartment.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_bendroflumethiazide fu_bendroflumethiazide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal half-life | t1/2z | 152 | min |
 | Plasma protein binding of bft | fu | 84 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bendroflumethiazide/Bendroflumethiazide_SchferKorting1985_reference/Bendroflumethiazide_SchferKorting1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

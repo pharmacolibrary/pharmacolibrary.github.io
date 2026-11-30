@@ -32,6 +32,8 @@ Celardo A, Traina GL, Arboix M, Puigdemont A, Bonati M. Pharmacokinetic and phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_atenolol 2_atenolol t1_2_atenolol t1_2_atenolol_2 v_atenolol vss_atenolol cl_atenolol auc_atenolol k12_atenolol k21_atenolol kel_atenolol clb_atenolol q_atenolol clr_atenolol mrt_atenolol t1_2z_atenolol kabs_atenolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | λ1 | λ1 | 4.36 |  |
@@ -51,6 +53,8 @@ Celardo A, Traina GL, Arboix M, Puigdemont A, Bonati M. Pharmacokinetic and phar
 | MDRT | MRT | 3.33 | h |
 | T1/2λd | t1/2z | 2.53 | h |
 | ka (h -1 ) | kabs | 0.704 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atenolol/Atenolol_Celardo1987_before_renal_failure/Atenolol_Celardo1987_before_renal_failure_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

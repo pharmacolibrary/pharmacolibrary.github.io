@@ -31,6 +31,8 @@ Potocka E, Baughman RA, Derendorf H. Population pharmacokinetic model of human i
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_insulin_human v1_insulin_human q_insulin_human v2_insulin_human kabs_insulin_human"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 43.4 | L/h |
@@ -38,6 +40,8 @@ Potocka E, Baughman RA, Derendorf H. Population pharmacokinetic model of human i
 | intercompartmental clearance | Q | 23.9 | L/h |
 | volume of distribution in the peripheral compartment | V2 | 30.7 | L |
 | TI first-order absorption rate constant | kabs | 2.35 | h⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_insulin_human/InsulinHuman_Potocka2011_reference/InsulinHuman_Potocka2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

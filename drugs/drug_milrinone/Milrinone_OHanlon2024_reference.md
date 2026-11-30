@@ -29,10 +29,14 @@ O'Hanlon CJ, Sumpter A, Anderson BJ, Hannam JA. Time-Varying Clearance in Milrin
 <figure class="pk-models-diagram"><img src="drugs/drug_milrinone/Milrinone_OHanlon2024_reference/Milrinone_OHanlon2024_reference.svg" alt="Milrinone_OHanlon2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_milrinone v_milrinone"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL | CL | 17.8 | L/h/70 kg | 4.58 |
 | V | V | 20.4 | L/70 kg | 5.08 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_milrinone/Milrinone_OHanlon2024_reference/Milrinone_OHanlon2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

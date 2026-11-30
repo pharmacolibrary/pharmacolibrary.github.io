@@ -29,12 +29,16 @@ Nicoloff JT, Dowling JT. Studies of peripheral thyroxine distribution in thyroto
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clint_thyroxine equation_variable_thyroxine cl_thyroxine v_thyroxine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 2.60 | CLint | 33.0 |  |
 | 2.27 | equation variable | 39.5 |  |
 | plasma clearance | CL | 24.13 | mL/min/kg |
 | V* | V | 47.0 | liter |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levothyroxine/Levothyroxine_Nicoloff1968_reference/Levothyroxine_Nicoloff1968_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

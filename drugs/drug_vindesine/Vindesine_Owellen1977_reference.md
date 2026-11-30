@@ -27,6 +27,8 @@ Owellen RJ, Root MA, Hains FO. Pharmacokinetics of vindesine and vincristine in 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_vindesine t1_2_vindesine_2 t1_2_vindesine_3 v1_vindesine v2_vindesine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 alpha | t1/2α | 3.24 | min |
@@ -34,6 +36,8 @@ Owellen RJ, Root MA, Hains FO. Pharmacokinetics of vindesine and vincristine in 
 | t1/2gamma | t1/2γ | 1213 | min |
 | Vc (Valpha) | V1 | 4.81 | liters |
 | Vbeta | V2 | 58.2 | liters |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vindesine/Vindesine_Owellen1977_reference/Vindesine_Owellen1977_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

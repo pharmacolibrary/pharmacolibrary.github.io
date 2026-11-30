@@ -29,11 +29,15 @@ Egan TD. Remifentanil pharmacokinetics and pharmacodynamics. A preliminary appra
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fentanyl v1_fentanyl v2_fentanyl"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean central clearance | CL | 41.2 | ml/min/kg |
 | Volumes of distribution (L) Central | V1 | 7.1 | L |
 | Volumes of distribution (L) Peripheral 1 | V2 | 15.6 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fentanyl/Fentanyl_Egan1995_reference/Fentanyl_Egan1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

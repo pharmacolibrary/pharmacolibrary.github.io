@@ -29,12 +29,16 @@ Mack JM, Peterson EC, Crary SE, Moran JH, Neville K, Pierce CD et al. Pharmacoki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_bleomycin v_bleomycin auc_bleomycin cl_bleomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2λz | t1/2z | 88.51 | minutes |
 | Vd | V | 4.86 | L |
 | AUC | AUC | 53.9 | mg min/L |
 | creatinine clearance | CL | 70.0 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bleomycin/Bleomycin_Mack2022_reference/Bleomycin_Mack2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

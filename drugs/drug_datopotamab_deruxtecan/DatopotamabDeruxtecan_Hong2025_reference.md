@@ -30,6 +30,8 @@ Hong Y, Peigné S, Pan Υ, Friberg Hietala S, McLaughlin A, Tajima N et al. Popu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_datopotamab_deruxtecan equation_variable_datopotamab_deruxtecan q_datopotamab_deruxtecan v_datopotamab_deruxtecan km_datopotamab_deruxtecan vmax_datopotamab_deruxtecan wt_on_v_cdatodxd_datopotamab_deruxtecan wt_on_v_pdatodxd_datopotamab_deruxtecan age_on_cllindatodxd_datopotamab_deruxtecan albumin_on_cllindatodxd_datopotamab_deruxtecan region_japan_on_cllindatodxd_datopotamab_deruxtecan female_sex_on_cllindatodxd_datopotamab_deruxtecan qd_datopotamab_deruxtecan female_sex_on_v_cdatodxd_datopotamab_deruxtecan cl_dxd v_dxd equation_variable_dxd kel_dxd wt_on_cldxd_dxd wt_on_v_cdxd_dxd albumin_on_cldxd_dxd region_europe_on_cldxd_dxd female_sex_on_v_cdxd_dxd theta_equation_variable_wt_datopotamab_deruxtecan theta_q312_region_dxd"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CLlinDatoDXd | CL | 0.386 | L/h | 2.34 |  |
@@ -57,6 +59,8 @@ Hong Y, Peigné S, Pan Υ, Friberg Hietala S, McLaughlin A, Tajima N et al. Popu
 | female_sex_on_v_cdxd | female_sex_on_v_cdxd | -0.185 |  | 10.6 |  |
 | theta_equation_variable_wt | theta_equation_variable_wt | 0.750 |  |  |  |
 | theta_q312_region | theta_q312_region | 0.196 |  | 15.6 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_datopotamab_deruxtecan/DatopotamabDeruxtecan_Hong2025_reference/DatopotamabDeruxtecan_Hong2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

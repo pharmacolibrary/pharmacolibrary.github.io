@@ -29,6 +29,8 @@ Haslund-Krog S, Barry JM, Birnbaum AK, Dalhoff K, Brink Henriksen T, Sherwin CMT
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="css_paracetamol t1_2z_paracetamol cl_paracetamol v_paracetamol kabs_paracetamol tlag_paracetamol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Median steady-state concentration from the parent model | Css | 50.3 | μmol/L |
@@ -37,6 +39,8 @@ Haslund-Krog S, Barry JM, Birnbaum AK, Dalhoff K, Brink Henriksen T, Sherwin CMT
 | V | V | 6.35 | liters |
 | ka | kabs | 9.76 | h -1 |
 | Tlag | tlag | 4.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paracetamol/Paracetamol_HaslundKrog2023_reference/Paracetamol_HaslundKrog2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

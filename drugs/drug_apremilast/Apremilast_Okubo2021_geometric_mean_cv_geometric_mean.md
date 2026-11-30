@@ -31,12 +31,16 @@ Okubo Y, Ohtsuki M, Komine M, Imafuku S, Kassir N, Petric R et al. Population ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_apremilast cmax_apremilast cmin_apremilast kabs_apremilast"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | AUC0‐8 (ng·h/mL) | AUCt | 1967 | ng·h/mL | 36.9 |
 | Cmax (ng/mL) | Cmax | 374 | ng/mL | 30.8 |
 | Cmin (ng/mL) | Cmin | 104 | ng/mL | 50.1 |
 | Ka | kabs | 1.84 | 1/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_apremilast/Apremilast_Okubo2021_geometric_mean_cv_geometric_mean/Apremilast_Okubo2021_geometric_mean_cv_geometric_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

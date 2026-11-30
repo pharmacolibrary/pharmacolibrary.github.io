@@ -31,10 +31,14 @@ Hijazi Y, Klinger M, Kratzer A, Wu B, Baeuerle PA, Kufer P et al. Pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_blinatumomab v_blinatumomab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | average CL | CL | 2.25 | L/h |
 | V (derived from CL·t½/ln2) | V | 7.9204 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_blinatumomab/Blinatumomab_Hijazi2018_reference/Blinatumomab_Hijazi2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

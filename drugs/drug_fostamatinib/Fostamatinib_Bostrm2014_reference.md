@@ -30,9 +30,13 @@ Boström E, Öhrn F, Hanze E, Sandström M, Martin P, Wählby-Hamrén U. Exposur
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_r406"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CLm/F | 18.7 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fostamatinib/Fostamatinib_Bostrm2014_reference/Fostamatinib_Bostrm2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

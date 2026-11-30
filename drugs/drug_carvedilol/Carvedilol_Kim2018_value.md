@@ -33,11 +33,15 @@ Kim MS, Baek IH. Effect of dronedarone on the pharmacokinetics of carvedilol fol
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_carvedilol v_f_carvedilol cl_f_carvedilol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K a | kabs | 2.21 | h -1 |
 | V/F | V/F | 22.42 | L/kg |
 | apparent clearance | CL/F | 51.9 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carvedilol/Carvedilol_Kim2018_value/Carvedilol_Kim2018_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

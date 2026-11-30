@@ -29,11 +29,15 @@ Sugiarto SR, Singh B, Page-Sharp M, Davis WA, Salman S, Hii KC et al. The pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_lumefantrine cl_f_lumefantrine t1_2z_lumefantrine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0-∞ | AUC∞ | 1626 | μg.h/L |
 | clearance relative to bioavailability | CL/F | 25.2 | L/h |
 | lumefantrine terminal elimination half-life | t1/2z | 9.5 | days |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lumefantrine/Lumefantrine_Sugiarto2022_reference/Lumefantrine_Sugiarto2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

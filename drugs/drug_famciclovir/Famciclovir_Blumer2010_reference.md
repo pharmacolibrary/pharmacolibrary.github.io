@@ -33,9 +33,13 @@ Blumer J, Rodriguez A, Sánchez PJ, Sallas W, Kaiser G, Hamed K. Single-dose pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_penciclovir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F of penciclovir for a typical 20-kg child | CLm/F | 23.3 | liters/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_famciclovir/Famciclovir_Blumer2010_reference/Famciclovir_Blumer2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

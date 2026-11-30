@@ -33,6 +33,8 @@ Lanke S, Shoaf SE. Population Pharmacokinetic Analyses and Model Validation of T
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tolvaptan power_coefficient_egfr_on_cl_f_tolvaptan v_f_tolvaptan d1_tolvaptan theta_q319_wt_power_tolvaptan theta_v_f_wt_power_tolvaptan"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 12.6 | L/h | 0.40 (6.3% RSE) |
@@ -41,6 +43,8 @@ Lanke S, Shoaf SE. Population Pharmacokinetic Analyses and Model Validation of T
 | D1 (h) | D1 | 0.58 | h | 5.67 (12.7% RSE) |
 | theta_q319_wt_power | theta_q319_wt_power | -0.53 |  |  |
 | theta_v_f_wt_power | theta_v_f_wt_power | 0.23 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolvaptan/Tolvaptan_Lanke2019_final/Tolvaptan_Lanke2019_final_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

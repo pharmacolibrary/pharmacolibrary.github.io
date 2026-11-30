@@ -33,10 +33,14 @@ Shi Y, Yao Y, He X, Bian X, Yu X, Fang J et al. Vancomycin population pharmacoki
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_calcium v_calcium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | TVCL[L/h] | CL | 6.73 | L/h |
 | TVV[L] | V | 49.1 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_calcium/Calcium_Shi2026_reference/Calcium_Shi2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,12 +30,16 @@ Pharmacokinetics of methotrexate (1973).
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fh_methotrexate cl_methotrexate v_f_methotrexate tlag_methotrexate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F. H. | FH | 1.7 |  |
 | Clearance | CL | 82 | ml per minute |
 | apparent volume of distribution at steady state (V dss) | V/F | 73.3 | L |
 | t lag,oral | tlag | 0.36 | hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Huffman1973_of_dose_excreted_feces/Methotrexate_Huffman1973_of_dose_excreted_feces_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

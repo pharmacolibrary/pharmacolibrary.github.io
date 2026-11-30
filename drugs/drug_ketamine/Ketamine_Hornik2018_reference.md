@@ -29,12 +29,16 @@ Hornik CP, Gonzalez D, van den Anker J, Atz AM, Yogev R, Poindexter BB et al. Po
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_ketamine cl_ketamine v_ketamine kabs_ketamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability of intramuscular ketamine | Fab | 41 | % |
 | clearance | CL | 0.015 | L/h/kg |
 | V (idarucizumab) | V | 6.47 | L |
 | MET absorption rate in rats (ka) | kabs | 0.66 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketamine/Ketamine_Hornik2018_reference/Ketamine_Hornik2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

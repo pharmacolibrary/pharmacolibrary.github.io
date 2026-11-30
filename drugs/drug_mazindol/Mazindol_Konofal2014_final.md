@@ -30,12 +30,16 @@ Konofal E, Zhao W, Laouénan C, Lecendreux M, Kaguelidou F, Benadjaoud L et al. 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_mazindol kabs_mazindol cl_f_mazindol v_f_mazindol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Lag-time (h) | tlag | 0.3 | h |
 | Ka (h−1) | kabs | 1.02 | h−1 |
 | CL/F | CL/F | 27.9 | L h−1 |
 | V/F | V/F | 234 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mazindol/Mazindol_Konofal2014_final/Mazindol_Konofal2014_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

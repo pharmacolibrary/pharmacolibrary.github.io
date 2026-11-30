@@ -31,11 +31,15 @@ Rančić A, Milosavljević MN, Rosić N, Milovanović D, Folić M, Zečević DR 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_meropenem equation_variable_meropenem clearance_l_h_meropenem"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Volume of distribution (L) (θ 2) | V | 2.05 | L | 0.006 |
 | Effect of HTA (+ θ 8 × HTA) | equation variable | 0.0000 |  | 0.0000 |
 | Clearance (L/h) | Clearance (L/h) | 5.29 | L/h | 0.038 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_meropenem/Meropenem_Rani2024_reference/Meropenem_Rani2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

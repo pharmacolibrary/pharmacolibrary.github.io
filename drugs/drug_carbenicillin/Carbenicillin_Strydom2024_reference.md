@@ -33,6 +33,8 @@ Strydom N, Ernest JP, Imperial M, Solans BP, Wang Q, Tasneen R et al. Dose optim
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_carbenicillin v1_carbenicillin v2_carbenicillin q_carbenicillin kabs_carbenicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 32.8 L/h | CL/F | 32.8 | L/h |
@@ -40,6 +42,8 @@ Strydom N, Ernest JP, Imperial M, Solans BP, Wang Q, Tasneen R et al. Dose optim
 | Vp (L) | V2 | 14.0 | L |
 | Q (L/h) | Q | 0.8 | L/h |
 | ka (h−1) | kabs | 1.1 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carbenicillin/Carbenicillin_Strydom2024_reference/Carbenicillin_Strydom2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

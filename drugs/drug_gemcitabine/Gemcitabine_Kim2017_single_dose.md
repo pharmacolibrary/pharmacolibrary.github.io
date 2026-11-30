@@ -35,6 +35,8 @@ Kim TH, Shin S, Kim S, Bulitta JB, Weon KY, Joo SH et al. Alterations in Pharmac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="c0_gemcitabine auclast_gemcitabine auc_gemcitabine v_f_gemcitabine cl_f_gemcitabine vss_gemcitabine tmax_dfdu cmax_dfdu auc_ratio_dfdu tmax_erlotinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C0 (ng/mL) | C0 | 10562.9 | ng/mL |
@@ -47,6 +49,8 @@ Kim TH, Shin S, Kim S, Bulitta JB, Weon KY, Joo SH et al. Alterations in Pharmac
 | Cmax (ng/mL) | Cmax | 538.3 | ng/mL |
 | AUCmeta/AUCparent | AUC ratio | 0.67 |  |
 | Tmax (hr) | tmax | 3.3 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gemcitabine/Gemcitabine_Kim2017_single_dose/Gemcitabine_Kim2017_single_dose_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Toffoli G, Corona G, Sorio R, Robieux I, Basso B, Colussi AM et al. Population p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_etoposide v_etoposide k12_etoposide k21_etoposide fab_etoposide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (l h x1 ) | CL | 1.14 | L/h |
@@ -40,6 +42,8 @@ Toffoli G, Corona G, Sorio R, Robieux I, Basso B, Colussi AM et al. Population p
 | k 12 (h x1 ) | k12 | 0.14 | 1/h |
 | k 21 (h x1 ) | k21 | 0.07 | 1/h |
 | F | Fab | 0.44 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etoposide/Etoposide_Toffoli2001_mean_with_covariables/Etoposide_Toffoli2001_mean_with_covariables_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Ma Y, Wang Y, Wu X, Wang J, Pang Y, Jia Y et al. Optimizing Colistin Sulfate Dos
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_colistin_sulfate v_colistin_sulfate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Typical values of clearance (CL) | CL | 1.66 | L/h |
 | volume of distribution (V) | V | 10.1 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_colistin/Colistin_Ma2026_reference/Colistin_Ma2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

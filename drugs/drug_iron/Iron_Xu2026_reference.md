@@ -29,12 +29,16 @@ Xu C, Zhang M, Liu Y, Baret-Cormel L, De Benedetti F, Abdallah H et al. Modeling
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_iron v1_f_iron q_f_iron kabs_iron"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ4 (CLO/F, L/day) | CL/F | 0.218 | L/day |
 | θ3 (Vc/F, L) | V1/F | 1.54 | L |
 | θ6 (Q/F, L/day) | Q/F | 0.148 | L/day |
 | θ5 (Ka, day−1) | kabs | 0.117 | day−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_iron/Iron_Xu2026_reference/Iron_Xu2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

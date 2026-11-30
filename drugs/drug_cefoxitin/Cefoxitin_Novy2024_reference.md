@@ -31,11 +31,15 @@ Novy E, Liu X, Hernández-Mitre MP, Belveyre T, Scala-Bertola J, Roberts JA et a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cefoxitin v_cefoxitin kabs_cefoxitin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean clearance | CL | 10.9 | L/h |
 | volume of distribution | V | 23.4 | L |
 | Ka (h−1) | kabs | 9.78 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefoxitin/Cefoxitin_Novy2024_reference/Cefoxitin_Novy2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,12 +30,16 @@ Zheng J, Liang L, Wang Z, Peng B, Li S, Lai J. [Experimental study on concentrat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_cefoperazone t1_2z_cefoperazone cl_cefoperazone v_cefoperazone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | piperacillin C(max) | Cmax | 7950 | mg/L |
 | piperacillin T1/2 | t1/2z | 1.97 | h |
 | CL (L/h) | CL | 5.34 | L/h |
 | Vd | V | 20.9 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefoperazone/Cefoperazone_Zheng2014_reference/Cefoperazone_Zheng2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

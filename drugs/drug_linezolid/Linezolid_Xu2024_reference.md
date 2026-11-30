@@ -29,11 +29,15 @@ Xu J, Chen X, Zhang Q, Zhuang Z, Yuan Y, Duan L et al. Population Pharmacokineti
 <figure class="pk-models-diagram"><img src="drugs/drug_linezolid/Linezolid_Xu2024_reference/Linezolid_Xu2024_reference.svg" alt="Linezolid_Xu2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v_linezolid cl_linezolid age_linezolid"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | TVv(L) | V | 57.1 | L |  |
 | TVCL (L/h) | CL | 2.7 | L/h | 0.1 (23.3% RSE) |
 | θAge | θAge | -0.6 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_linezolid/Linezolid_Xu2024_reference/Linezolid_Xu2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

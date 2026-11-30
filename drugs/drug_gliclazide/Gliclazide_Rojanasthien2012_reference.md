@@ -27,10 +27,14 @@ Rojanasthien N, Autsavakitipong T, Kumsorn B, Manorot M, Teekachunhatean S. Bioe
 <figure class="pk-models-diagram"><img src="drugs/drug_gliclazide/Gliclazide_Rojanasthien2012_reference/Gliclazide_Rojanasthien2012_reference.svg" alt="Gliclazide_Rojanasthien2012_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_gliclazide v_gliclazide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Drug clearance | CL | 0.9 | L/h |
 | distribution volume | V | 19.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gliclazide/Gliclazide_Rojanasthien2012_reference/Gliclazide_Rojanasthien2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

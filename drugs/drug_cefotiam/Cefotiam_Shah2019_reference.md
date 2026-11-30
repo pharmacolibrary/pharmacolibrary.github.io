@@ -33,11 +33,15 @@ Shah NR, Bulitta JB, Kinzig M, Landersdorfer CB, Jiao Y, Sutaria DS et al. Novel
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clu_cefotiam v_cefotiam theta_q46_category_cefotiam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Unbound total clearance | CLu | 34.8 | L/h |
 | Unbound volume of distribution at steady-state | V | 27.1 | L |
 | theta_q46_category | theta_q46_category | 0.50 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefotiam/Cefotiam_Shah2019_reference/Cefotiam_Shah2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

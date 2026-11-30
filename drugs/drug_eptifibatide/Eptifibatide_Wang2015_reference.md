@@ -28,11 +28,15 @@ Wang XP, Zhou ZL, Yang M, Mai LP, Zheng ZJ, He GD et al. Population pharmacokine
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_eptifibatide v_eptifibatide v2_eptifibatide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance (CL) | CL | 0.128 | L/h |
 | distribution volume (V₁) | V | 0.175 | L x kg⁻¹ |
 | V₂ | V2 | 0.147 | L x kg⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eptifibatide/Eptifibatide_Wang2015_reference/Eptifibatide_Wang2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

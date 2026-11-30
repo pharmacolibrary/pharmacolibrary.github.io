@@ -30,10 +30,14 @@ Nielsen-Kudsk F, Askholt J, Jakobsen P. Bepridil, myocardial accumulation kineti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cavg_bepridil tss_bepridil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | average concentration of bepridil in the myocardium at steady state | Cavg | 489 | micrograms g-1 |
 | Apparent dynamic steady states developed within about | tss | 20 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bepridil/Bepridil_NielsenKudsk1988_reference/Bepridil_NielsenKudsk1988_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

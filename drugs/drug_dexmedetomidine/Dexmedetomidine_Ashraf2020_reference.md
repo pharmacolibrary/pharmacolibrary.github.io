@@ -31,6 +31,8 @@ Ashraf MW, Uusalo P, Scheinin M, Saari TI. Population Modelling of Dexmedetomidi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dexmedetomidine v1_dexmedetomidine v2_dexmedetomidine kabs_dexmedetomidine kcomp_dexmedetomidine fab_dexmedetomidine c0_dexmedetomidine equation_variable_dexmedetomidine kout_peripheral_dexmedetomidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${\text{Cl}}_{1}$$\end{document}Cl1 | CL | 8.74 | L/h |
@@ -42,6 +44,8 @@ Ashraf MW, Uusalo P, Scheinin M, Saari TI. Population Modelling of Dexmedetomidi
 | \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${C}_{\text{E}\text{0}}$$\end{document}CE | C0 | 20.5 |  |
 | \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${f}_{\text{S}\text{P}\text{I}\text{L}\text{L}}$$\end{document}fSPILL | equation variable | 0.15 |  |
 | \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${k}_{\text{O}\text{U}\text{T}, \text{P}}$$\end{document}kOUT,P | kout_peripheral | 7.53 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexmedetomidine/Dexmedetomidine_Ashraf2020_reference/Dexmedetomidine_Ashraf2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

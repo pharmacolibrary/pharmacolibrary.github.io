@@ -31,12 +31,16 @@ Song IK, Yi S, Lim HS, Lee JH, Kim EH, Cho JY et al. A Population Pharmacokineti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ropivacaine v1_ropivacaine v2_ropivacaine q_ropivacaine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Allometric clearance of central compartment c (CLpop, L/h) | CL | 81.0 | L/h |
 | Allometric volume of central compartment c (V1pop, L) | V1 | 64.2 | L |
 | Allometric volume of peripheral compartment c (V2pop, L) | V2 | 167.0 | L |
 | Allometric clearance of peripheral compartment c (Qpop, L/h) | Q | 116.4 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ropivacaine/Ropivacaine_Song2019_reference/Ropivacaine_Song2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

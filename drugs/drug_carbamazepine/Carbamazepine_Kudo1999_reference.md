@@ -31,10 +31,14 @@ Kudo S, Ishizaki T. Pharmacokinetics of haloperidol: an update. Clinical pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_carbamazepine v_f_carbamazepine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 141.65 | L/h |
 | V z /F | V/F | 52.58 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carbamazepine/Carbamazepine_Kudo1999_reference/Carbamazepine_Kudo1999_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

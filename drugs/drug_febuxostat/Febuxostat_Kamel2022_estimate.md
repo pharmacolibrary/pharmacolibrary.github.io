@@ -33,6 +33,8 @@ Kamel B, Abuhelwa AY, Foster D, Duong JK, Graham GG, Williams KM et al. Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_febuxostat v1_f_febuxostat q_febuxostat v2_f_febuxostat kabs_febuxostat covariate_food_on_oral_availability_febuxostat theta_kabs_food_febuxostat"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (ϴ 1) | CL/F | 6.91 | L/h | 13.6 (37.4% RSE) |
@@ -42,6 +44,8 @@ Kamel B, Abuhelwa AY, Foster D, Duong JK, Graham GG, Williams KM et al. Populati
 | ka (ϴ 5) | kabs | 3.62 | 1/h |  |
 | covariate_food_on_oral_availability | covariate_food_on_oral_availability | -0.667 |  |  |
 | theta_kabs_food | theta_kabs_food | -0.869 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_febuxostat/Febuxostat_Kamel2022_estimate/Febuxostat_Kamel2022_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

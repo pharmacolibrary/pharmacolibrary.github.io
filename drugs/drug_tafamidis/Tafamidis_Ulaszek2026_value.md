@@ -33,6 +33,8 @@ Ulaszek S, Lisowski B, Wiśniowska B, Polak S. Exploring Tafamidis Effects Throu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="koff_tafamidis kon_tafamidis theta_kon_category_tafamidis theta_kon_albumin_tafamidis theta_koff_albumin_tafamidis cl_tafamidis kabs_tafamidis"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Dissociation rate of unbound TTR | koff | 0.0024 | 1/h |
@@ -42,6 +44,8 @@ Ulaszek S, Lisowski B, Wiśniowska B, Polak S. Exploring Tafamidis Effects Throu
 | theta_koff_albumin | theta_koff_albumin | 1800 |  |
 | CL | CL | 0.12 | l/h/kg |
 | K A (oral) | kabs | 0.41 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tafamidis/Tafamidis_Ulaszek2026_value/Tafamidis_Ulaszek2026_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -26,11 +26,15 @@ Krupp A, Leuwer M, Schmidt H, Eberhardt B. [The effect of continuous arterioveno
 <figure class="pk-models-diagram"><img src="drugs/drug_azlocillin/Azlocillin_Krupp1990_reference/Azlocillin_Krupp1990_reference.svg" alt="Azlocillin_Krupp1990_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_azlocillin v_azlocillin cl_azlocillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life of azlocillin | t1/2z | 218.8 | min |
 | volume of distribution | V | 28.5 | l |
 | Cl | CL | 1.3 | mL/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azlocillin/Azlocillin_Krupp1990_reference/Azlocillin_Krupp1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Mensing S, Polepally AR, König D, Khatri A, Liu W, Podsadecki TJ et al. Populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_paritaprevir cl_f_paritaprevir v_f_paritaprevir"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | ka, day-1 | kabs | 5.97 | day-1 |  |
 | CL/F, L/day | CL/F | 3770 | L/day | 166 (None% RSE) |
 | Vc/F, L | V/F | 638 | L | 265 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dasabuvir/Dasabuvir_Mensing2016_paritaprevir_r/Dasabuvir_Mensing2016_paritaprevir_r_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,11 +30,15 @@ Abbas R, Hayton WL. A physiologically based pharmacokinetic and pharmacodynamic 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_paraoxon v_paraoxon kabs_paraoxon"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl(u) | CL | 0.651 | L/h |
 | V (L) | V | 11.7 | L |
 | ka_glu day 2 (1/h) | kabs | 0.162 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paraoxon/Paraoxon_Abbas1997_reference/Paraoxon_Abbas1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

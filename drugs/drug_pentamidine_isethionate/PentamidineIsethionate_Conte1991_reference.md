@@ -28,12 +28,16 @@ Conte JE. Pharmacokinetics of intravenous pentamidine in patients with normal re
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_pentamidine cl_pentamidine t1_2z_pentamidine cl_ratio_pentamidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | peak plasma concentration | Cmax | 249 | ng/ml |
 | plasma clearance | CL | 268 | l/h |
 | elimination half-life | t1/2z | 29 | h |
 | renal clearance-to-plasma clearance ratio | CL_ratio | 2.1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pentamidine_isethionate/PentamidineIsethionate_Conte1991_reference/PentamidineIsethionate_Conte1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

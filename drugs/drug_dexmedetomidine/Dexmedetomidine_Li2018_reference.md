@@ -29,12 +29,16 @@ Li A, Yuen VM, Goulay-Dufaÿ S, Sheng Y, Standing JF, Kwok PCL et al. Pharmacoki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_dexmedetomidine fab_dexmedetomidine cl_dexmedetomidine v_dexmedetomidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | onset (intranasal by atomiser) | tmax | 47.5 | min |
 | bioavailability (atomisation) | Fab | 40.6 | % |
 | Cl1 | CL | 31.1 | L/h |
 | V | V | 2.8 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexmedetomidine/Dexmedetomidine_Li2018_reference/Dexmedetomidine_Li2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

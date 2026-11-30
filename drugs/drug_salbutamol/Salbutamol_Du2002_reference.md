@@ -28,6 +28,8 @@ Du XL, Zhu Z, Fu Q, Li DK, Xu WB. Pharmacokinetics and relative bioavailability 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_salbutamol cmax_salbutamol t1_2z_salbutamol auct_salbutamol frel_salbutamol cl_salbutamol v_salbutamol kabs_salbutamol tlag_salbutamol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T(max) | tmax | 0.22 | h |
@@ -39,6 +41,8 @@ Du XL, Zhu Z, Fu Q, Li DK, Xu WB. Pharmacokinetics and relative bioavailability 
 | Vd | V | 195.75 | L |
 | Absorption constant gut (h −1 ) | kabs | 0.5 | h −1 |
 | Absorption lag gut (h) | tlag | 1.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_salbutamol/Salbutamol_Du2002_reference/Salbutamol_Du2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Pentikäinen PJ, Neuvonen PJ, Penttilä A. Pharmacokinetics of metformin after i
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ct_metformin t1_2_metformin 2_metformin k12_metformin k21_metformin k13_metformin k31_metformin kel_metformin v_metformin kabs_metformin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C µg/ml | Ct | 2.39 | µg/ml |
@@ -43,6 +45,8 @@ Pentikäinen PJ, Neuvonen PJ, Penttilä A. Pharmacokinetics of metformin after i
 | Kel h-1 | kel | 4.212 | 1/h |
 | Vdl | V | 6.67 | L |
 | Ka (h -1 ) Absorption rate constant | kabs | 0.41 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Pentikinen1979_subject_p_p/Metformin_Pentikinen1979_subject_p_p_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

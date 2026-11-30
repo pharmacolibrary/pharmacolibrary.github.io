@@ -35,6 +35,8 @@ de Kock M, Tarning J, Workman L, Nyunt MM, Adam I, Barnes KI et al. Pharmacokine
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_sulfadoxine cl_f_sulfadoxine v1_f_sulfadoxine kabs_sulfadoxine q_f_sulfadoxine v2_f_sulfadoxine kp_sulfadoxine cl_ratio_sulfadoxine t1_2z_sulfadoxine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F | Fab | 1 |  |
@@ -46,6 +48,8 @@ de Kock M, Tarning J, Workman L, Nyunt MM, Adam I, Barnes KI et al. Pharmacokine
 | θRBC/PL [fraction of one] | Kp | 0.155 |  |
 | Change in CL when non‐pregnant [%] | CL_ratio | -75.7 |  |
 | T50 [weeks] | t1/2z | 6.35 | weeks |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulfadoxine/Sulfadoxine_de2017_reference/Sulfadoxine_de2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Borsuk A, Wołoszczuk-Gębicka B, Bartkowska-Śniatkowska A, Rosada-Kurasińska 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sufentanil clmp_sufentanil q_sufentanil v1_sufentanil v2_sufentanil kabs_sufentanil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | metabolic clearance (CL1) | CL | 52.6 | L/h |
@@ -39,6 +41,8 @@ Borsuk A, Wołoszczuk-Gębicka B, Bartkowska-Śniatkowska A, Rosada-Kurasińska 
 | VC | V1 | 7.63 | L |
 | VT | V2 | 473 | L |
 | absorption rate constant from the epidural space | kabs | 0.0459 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sufentanil/Sufentanil_Borsuk2017_reference/Sufentanil_Borsuk2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

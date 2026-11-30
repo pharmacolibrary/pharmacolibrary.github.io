@@ -31,12 +31,16 @@ Nielsen-Kudsk F, Jakobsen P. Disposition pharmacokinetics of lorazepam in the ra
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_lorazepam t1_2_lorazepam vss_lorazepam v_lorazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | biological half-life (t 1/2 beta) | t1/2z | 73.7 | min |
 | half-life of the alpha phase of distribution | t1/2α | 18.4 | min |
 | apparent steady state volume of distribution | Vss | 1.64 | 1 kg-1 |
 | Vc-mean | V | 1.11 | 1 kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lorazepam/Lorazepam_NielsenKudsk1980_reference/Lorazepam_NielsenKudsk1980_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

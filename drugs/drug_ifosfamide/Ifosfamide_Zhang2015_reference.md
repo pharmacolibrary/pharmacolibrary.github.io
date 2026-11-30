@@ -31,12 +31,16 @@ Zhang W, Zhang Q, Tian X, Zhao H, Lu W, Zhen J et al. Population pharmacokinetic
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ifosfamide v1_ifosfamide v2_ifosfamide q_ifosfamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLD1 0.053 L/h | CL/F | 0.053 | L/h |
 | V1 (18.24 ± 9.87 L) | V1 | 18.24 | L |
 | peripheral distribution volume | V2 | 0.515 | L |
 | intercompartmental clearance | Q | 0.0172 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ifosfamide/Ifosfamide_Zhang2015_reference/Ifosfamide_Zhang2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

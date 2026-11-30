@@ -29,11 +29,15 @@ Setnikar I, Maurer H. Relative bioavailability of fluoride from monofluorophosph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_fluoride tmax_fluoride frel_fluoride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax of fluoride in plasma | Cmax | 439 | ng/ml |
 | tmax | tmax | 1.08 | h |
 | relative bioavailability of fluoride from MFP tablets | Frel | 1.35 | estimated from the AUC |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_fluoride/SodiumFluoride_Setnikar1990_reference/SodiumFluoride_Setnikar1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

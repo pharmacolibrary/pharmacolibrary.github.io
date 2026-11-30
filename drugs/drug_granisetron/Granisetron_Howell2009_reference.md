@@ -28,11 +28,15 @@ Howell J, Smeets J, Drenth HJ, Gill D. Pharmacokinetics of a granisetron transde
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_granisetron auct_granisetron cavg_granisetron"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | maximal mean concentration | Cmax | 4.7 | ng/mL |
 | overall exposure after 5 days | AUCt | 306 | ng/mL.h |
 | C(avg) | Cavg | 2.6 | ng/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_granisetron/Granisetron_Howell2009_reference/Granisetron_Howell2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

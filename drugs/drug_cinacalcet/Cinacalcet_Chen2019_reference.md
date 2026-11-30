@@ -31,6 +31,8 @@ Chen P, Sohn W, Narayanan A, Gisleskog PO, Melhem M. Bridging adults and paediat
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_cinacalcet cl_f_cinacalcet v2_f_cinacalcet v3_f_cinacalcet q_f_cinacalcet tlag_cinacalcet"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Ka (L h−1) | kabs | 0.80 | L h−1 | 10 |
@@ -39,6 +41,8 @@ Chen P, Sohn W, Narayanan A, Gisleskog PO, Melhem M. Bridging adults and paediat
 | V3/F (L) | V3/F | 19824.20 | L | 10.2 |
 | Q/F (L h−1) | Q/F | 296.3 | L h−1 | 7.3 |
 | Tlag (h) | tlag | 0.36 | h | 0.02 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cinacalcet/Cinacalcet_Chen2019_reference/Cinacalcet_Chen2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

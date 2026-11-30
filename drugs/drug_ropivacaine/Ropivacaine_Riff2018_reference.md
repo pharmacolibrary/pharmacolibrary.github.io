@@ -29,12 +29,16 @@ Riff C, Guilhaumou R, Marsot A, Beaussier M, Cohen M, Blin O et al. Ropivacaine 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_ropivacaine cl_f_ropivacaine kabs_ropivacaine cmax_ropivacaine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent central volume (V/F) | V/F | 269 | L |
 | apparent clearance (CL/F) | CL/F | 18.8 | h-1 |
 | absorption rate (K12) | kabs | 0.406 | h-1 |
 | Cmax | Cmax | 1.45 | μg/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ropivacaine/Ropivacaine_Riff2018_reference/Ropivacaine_Riff2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

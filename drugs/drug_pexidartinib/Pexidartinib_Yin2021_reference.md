@@ -30,12 +30,16 @@ Yin O, Wagner AJ, Kang J, Knebel W, Zahir H, van de Sande M et al. Population Ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_pexidartinib tlag_pexidartinib d1_pexidartinib kfm_zaad"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | (TBIL&gt;20.5/20.5)θ 12 | equation variable | 0.244 |  |
 | ALAG1(exp(θ6)) | tlag | 0.387 | h |
 | D1(exp(θ7)) | D1 | 1.22 | h |
 | F1Phase1(exp(θ8)) | kfm | 0.855 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pexidartinib/Pexidartinib_Yin2021_reference/Pexidartinib_Yin2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

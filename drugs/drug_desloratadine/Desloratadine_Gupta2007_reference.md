@@ -29,9 +29,13 @@ Gupta SK, Kantesaria B, Banfield C, Wang Z. Desloratadine dose selection in chil
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_desloratadine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The apparent clearance (CL/F) of desloratadine, population estimate (%CV), in children aged &gt; or =6 months- &lt;1 year | CL/F | 27.8 | l h(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_desloratadine/Desloratadine_Gupta2007_reference/Desloratadine_Gupta2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

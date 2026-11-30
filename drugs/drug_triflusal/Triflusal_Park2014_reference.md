@@ -35,12 +35,16 @@ Park SM, Lee J, Seong SJ, Park JG, Gwon MR, Lim MS et al. Population pharmacokin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_htb v_htb allometric_exponent_htb kfm_htb"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ 1 | CLm/F | 2.7 | L/h |
 | θ 4 | V | 17.4 | L |
 | θ 2 | allometric_exponent | 2.7 | weight/71.65 |
 | k f = θ 3 | kfm | 15.1 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_triflusal/Triflusal_Park2014_reference/Triflusal_Park2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

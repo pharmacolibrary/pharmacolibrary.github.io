@@ -31,6 +31,8 @@ Yang F, Si HB, Wang YQ, Zhao ZS, Zhou BH, Hao XQ. Pharmacokinetics of doxycyclin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_doxycycline kcomp_doxycycline kel_doxycycline cl_doxycycline kabs_doxycycline cmax_doxycycline tmax_doxycycline fab_doxycycline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution (Vd) | V | 865.15 | ml/kg |
@@ -41,6 +43,8 @@ Yang F, Si HB, Wang YQ, Zhao ZS, Zhou BH, Hao XQ. Pharmacokinetics of doxycyclin
 | peak concentration (Cmax) | Cmax | 5.88 | μg/ml |
 | time to reach Cmax (tmax) | tmax | 1.73 | h |
 | absolute bioavailability (F) | Fab | 52.33 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxycycline/Doxycycline_Yang2016_reference/Doxycycline_Yang2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

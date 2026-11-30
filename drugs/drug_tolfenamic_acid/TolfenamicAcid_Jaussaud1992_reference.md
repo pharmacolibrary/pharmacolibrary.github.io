@@ -31,11 +31,15 @@ Jaussaud P, Guieu D, Bellon C, Barbier B, Lhopital MC, Sechet R et al. Pharmacok
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_tolfenamic_acid cl_tolfenamic_acid vss_tolfenamic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life | t1/2z | 6.1 | h |
 | total body clearance | CL | 72.4 | L/h |
 | steady-state volume of distribution | Vss | 0.32 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolfenamic_acid/TolfenamicAcid_Jaussaud1992_reference/TolfenamicAcid_Jaussaud1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

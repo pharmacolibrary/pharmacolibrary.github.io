@@ -32,9 +32,13 @@ Onoyama K, Nanishi F, Okuda S, Oh Y, Fujishima M, Tateno M et al. Pharmacokineti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_m_2_dkp_cooh"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 237 ± 47 | AUC | 188 | ng·h/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_delapril/Delapril_Onoyama1988_metabolite_2_m_2_nrf/Delapril_Onoyama1988_metabolite_2_m_2_nrf_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

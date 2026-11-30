@@ -31,10 +31,14 @@ Corum O, Uney K, Coskun D, Durna Corum D, Cetin G, Elmas M. Plasma and Milk Phar
 <figure class="pk-models-diagram"><img src="drugs/drug_tolfenamic_acid/TolfenamicAcid_Corum2024_reference/TolfenamicAcid_Corum2024_reference.svg" alt="TolfenamicAcid_Corum2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_tolfenamic_acid v_tolfenamic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ClT | CL | 0.21 | L/h/kg |
 | V (derived from CL·t½/ln2) | V | 51.1104 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolfenamic_acid/TolfenamicAcid_Corum2024_reference/TolfenamicAcid_Corum2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

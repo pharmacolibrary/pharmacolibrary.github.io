@@ -31,6 +31,8 @@ Al-Qurain AA, Upton RN, Tadros R, Roberts MS, Wiese MD. Population Pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_tramadol v1_f_tramadol q_tramadol v2_f_tramadol cl_f_tramadol crcl_effect_on_cl_f_tramadol clfm_o_desmethyltramadol cl_f_o_desmethyltramadol theta_v2_f_crcl_tramadol"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Ka, /h | kabs | 2.96 | /h | 63.7 | 0.378 (87.2% RSE) |
@@ -42,6 +44,8 @@ Al-Qurain AA, Upton RN, Tadros R, Roberts MS, Wiese MD. Population Pharmacokinet
 | Kt, l/h | CLfm | 0.0492 | l/h | 21.8 |  |
 | CLm/F, l/h | CL/F | 0.143 | l/h | 11.9 |  |
 | theta_v2_f_crcl | theta_v2_f_crcl | 0.0119 |  | 33.6 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tramadol/Tramadol_AlQurain2022_final/Tramadol_AlQurain2022_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Wimbish C, Lynch AM, Knych HK, Ueda Y, Messenger KM. Pharmacokinetics of a conti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_hydromorphone v1_hydromorphone q_hydromorphone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance (Cl) | CL | 30.4 | mL/min/kg |
 | Volume of the central compartment (Vc) | V1 | 2.0 | L/kg |
 | Intercompartment Cl | Q | 2.7 | mL/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydromorphone/Hydromorphone_Wimbish2024_reference/Hydromorphone_Wimbish2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

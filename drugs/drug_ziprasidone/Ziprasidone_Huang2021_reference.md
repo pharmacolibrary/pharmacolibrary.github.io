@@ -31,11 +31,15 @@ Huang S, Li L, Wang Z, Xiao T, Li X, Liu S et al. Modeling and Simulation for In
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ziprasidone v_f_ziprasidone kabs_ziprasidone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 61.1 | L/h |
 | V/F (L) | V/F | 1720.0 | L |
 | Ka (h−1) | kabs | 0.18 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ziprasidone/Ziprasidone_Huang2021_reference/Ziprasidone_Huang2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

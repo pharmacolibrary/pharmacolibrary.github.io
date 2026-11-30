@@ -29,11 +29,15 @@ Nixon E, Chittenden JT, Baynes RE, Messenger KM. Pharmacokinetic/pharmacodynamic
 <figure class="pk-models-diagram"><img src="drugs/drug_ketoprofen/Ketoprofen_Nixon2022_reference/Ketoprofen_Nixon2022_reference.svg" alt="Ketoprofen_Nixon2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_ketoprofen v_f_ketoprofen kabs_ketoprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl/F | CL/F | 60.66 | ml/h/kg |
 | Vd/F | V/F | 302.11 | ml/kg |
 | Ka | kabs | 5.63 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketoprofen/Ketoprofen_Nixon2022_reference/Ketoprofen_Nixon2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

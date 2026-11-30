@@ -29,6 +29,8 @@ Olivo LB, de Oliveira Henz P, Wermann S, Dias BB, Porto GO, Pinhatti AV et al. A
 <figure class="pk-models-diagram"><img src="drugs/drug_methotrexate/Methotrexate_Olivo2024_reference/Methotrexate_Olivo2024_reference.svg" alt="Methotrexate_Olivo2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_methotrexate v1_methotrexate v2_methotrexate q_methotrexate tlag_methotrexate"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Clearance (CL) | CL | 14.8 | L/h | 19 |
@@ -36,6 +38,8 @@ Olivo LB, de Oliveira Henz P, Wermann S, Dias BB, Porto GO, Pinhatti AV et al. A
 | Peripheral Volume (Vp) | V2 | 5.72 | L | 35 |
 | Inter-compartmental Clearance (Q) | Q | 0.178 | L/h | 31 |
 | t lag,oral | tlag | 0.36 | hour |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Olivo2024_reference/Methotrexate_Olivo2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

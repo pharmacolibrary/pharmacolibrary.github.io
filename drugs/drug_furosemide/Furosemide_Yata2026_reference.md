@@ -33,11 +33,15 @@ Yata M, DeFrancesco TC, Bonagura JD, Papich MG. Population Pharmacokinetics of S
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_furosemide v_f_furosemide kabs_furosemide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/kg/h) | CL/F | 0.97 | L/kg/h |
 | θV/F (L/kg) | V/F | 4.03 | L/kg |
 | θKa (/h) | kabs | 0.62 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_furosemide/Furosemide_Yata2026_reference/Furosemide_Yata2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

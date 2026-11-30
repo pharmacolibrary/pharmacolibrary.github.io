@@ -31,6 +31,8 @@ Zhang P, Zhang Y, Chen X, Li R, Yin J, Zhong D. Pharmacokinetics of telmisartan 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_telmisartan tmax_telmisartan t1_2z_telmisartan kel_telmisartan auct_telmisartan auc_telmisartan cl_f_telmisartan v_f_telmisartan kabs_telmisartan tlag_telmisartan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (ng/mL) | Cmax | 905.7 | ng/mL |
@@ -43,6 +45,8 @@ Zhang P, Zhang Y, Chen X, Li R, Yin J, Zhong D. Pharmacokinetics of telmisartan 
 | Vd/F (L) | V/F | 447.6 | L |
 | Ka | kabs | 4.53 | /h |
 | Tlag | tlag | 0.25 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_telmisartan/Telmisartan_Zhang2006_80_mg/Telmisartan_Zhang2006_80_mg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

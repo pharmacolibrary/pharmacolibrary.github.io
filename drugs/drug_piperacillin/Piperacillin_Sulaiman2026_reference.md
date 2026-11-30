@@ -33,11 +33,15 @@ Sulaiman H, Wölky SA, Rozali MA, Adiraju SKS, Hasan MS, Hernandez-Mitre MP et a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_piperacillin vss_piperacillin v_piperacillin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLpip (L/h) | CL | 8.78 | L/h | 5.69 |
 | Vtaz (L) | Vss | 27.15 | L | 9.77 |
 | Average Vd for piperacillin | V | 24.1 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_piperacillin/Piperacillin_Sulaiman2026_reference/Piperacillin_Sulaiman2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

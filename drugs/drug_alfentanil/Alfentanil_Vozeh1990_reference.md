@@ -29,6 +29,8 @@ Vozeh S, Maitre PO, Stanski DR. Evaluation of population (NONMEM) pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k12_alfentanil k21_alfentanil k13_alfentanil v_alfentanil tlag_alfentanil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k₁₂ (min⁻¹) | k12 | 0.104 | min⁻¹ |
@@ -36,6 +38,8 @@ Vozeh S, Maitre PO, Stanski DR. Evaluation of population (NONMEM) pharmacokineti
 | k₁₃ (min⁻¹) | k13 | 0.0170 | min⁻¹ |
 | Fentanyl Mean Vi | V | 47.9 | litre |
 | t lag , min | tlag | 0.96 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alfentanil/Alfentanil_Vozeh1990_reference/Alfentanil_Vozeh1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

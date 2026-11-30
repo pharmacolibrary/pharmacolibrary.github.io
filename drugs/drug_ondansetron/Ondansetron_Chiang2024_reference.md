@@ -31,10 +31,14 @@ Chiang M, Back H, Lee JB, Oh S, Guo T, Girgis S et al. Pharmacokinetic Modeling 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ondansetron v1_ondansetron"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (mL⋅h -1 ) | CL | 525.0 | mL⋅h -1 |
 | V 1 | V1 | 17.5 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ondansetron/Ondansetron_Chiang2024_reference/Ondansetron_Chiang2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

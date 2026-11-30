@@ -30,6 +30,8 @@ Okamoto H, Dirks NL, Rosario M, Hori T, Hibi T. Population pharmacokinetics of v
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_vedolizumab v1_vedolizumab v2_vedolizumab vmax_vedolizumab q_vedolizumab km_vedolizumab cll_wt_vedolizumab cll_albumin_vedolizumab cll_race_asian_vedolizumab q_wt_vedolizumab theta_v1_wt_power_vedolizumab theta_v2_wt_power_vedolizumab theta_vmax_wt_power_vedolizumab"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | AVA− CLL (L/day) | CL | 0.165 | L/day |  |
@@ -45,6 +47,8 @@ Okamoto H, Dirks NL, Rosario M, Hori T, Hibi T. Population pharmacokinetics of v
 | theta_v1_wt_power | theta_v1_wt_power | 0.466 |  |  |
 | theta_v2_wt_power | theta_v2_wt_power | 1.00 |  |  |
 | theta_vmax_wt_power | theta_vmax_wt_power | 0.750 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vedolizumab/Vedolizumab_Okamoto2021_reference/Vedolizumab_Okamoto2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

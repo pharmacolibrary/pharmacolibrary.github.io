@@ -33,6 +33,8 @@ Chae D, Son M, Kim Y, Son H, Park K. Mechanistic Model for Blood Pressure and He
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_telmisartan v2_telmisartan q_telmisartan v3_telmisartan kabs_telmisartan tlag_telmisartan v_telmisartan"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L/h) | CL | 22.04 | L/h | 14.2 |
@@ -42,6 +44,8 @@ Chae D, Son M, Kim Y, Son H, Park K. Mechanistic Model for Blood Pressure and He
 | Ka (/h) | kabs | 4.53 | /h | 40.4 |
 | Tlag (h) | tlag | 0.25 | h | 0.8 |
 | volume of distribution | V | 500.0 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_telmisartan/Telmisartan_Chae2018_reference/Telmisartan_Chae2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

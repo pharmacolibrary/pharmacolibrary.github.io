@@ -31,6 +31,8 @@ Leegwater E, Baidjoe L, Wilms EB, Visser LG, Touw DJ, de Winter BCM et al. Popul
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_sulfamethoxazole kabs_sulfamethoxazole cl_f_sulfamethoxazole cl_sulfamethoxazole v_sulfamethoxazole cl_n_acetyl_sulfamethoxazole equation_variable_sulfamethoxazole theta_equation_variable_egfr_sulfamethoxazole"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Biological availability | Fab | 1 |  |  |  |
@@ -41,6 +43,8 @@ Leegwater E, Baidjoe L, Wilms EB, Visser LG, Touw DJ, de Winter BCM et al. Popul
 | N‐acetyl sulfamethoxazole | CL | 0.194 | L/h | 8 |  |
 | Trimethoprim | equation variable | 0.167 |  | 10 |  |
 | theta_equation_variable_egfr | theta_equation_variable_egfr | 0.319 |  | 36 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulfamethoxazole/Sulfamethoxazole_Leegwater2025_reference/Sulfamethoxazole_Leegwater2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

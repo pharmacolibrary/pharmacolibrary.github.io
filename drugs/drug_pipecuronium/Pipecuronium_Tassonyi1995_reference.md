@@ -29,10 +29,14 @@ Tassonyi E, Pittet JF, Schopfer CN, Rouge JC, Gemperle G, Wilder-Smith OH et al.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_pipecuronium cl_pipecuronium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | distribution half-life of pipecuronium in infants | t1/2α | 2.54 | min |
 | plasma clearance of pipecuronium in infants | CL | 1.5 | ml.min-1.kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pipecuronium/Pipecuronium_Tassonyi1995_reference/Pipecuronium_Tassonyi1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

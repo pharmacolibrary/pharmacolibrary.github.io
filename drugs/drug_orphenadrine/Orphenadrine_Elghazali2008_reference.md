@@ -33,6 +33,8 @@ Elghazali M, Wasfi IA, Abdel Hadi AA, Latum AM. Pharmacokinetic, metabolism and 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_orphenadrine t1_2_orphenadrine_2 auc_orphenadrine vss_orphenadrine v_orphenadrine cl_orphenadrine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | distribution half-life (t(1/2)(alpha)) | t1/2α | 0.5 | h |
@@ -41,6 +43,8 @@ Elghazali M, Wasfi IA, Abdel Hadi AA, Latum AM. Pharmacokinetic, metabolism and 
 | volume of distribution at steady state (Vd(ss)) | Vss | 1.92 | lkg(-1) |
 | volume of the central compartment of the two compartment pharmacokinetic model (V(c)) | V | 0.87 | lkg(-1) |
 | total body clearance (Cl(T)) | CL | 0.6 | l/hkg(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_orphenadrine/Orphenadrine_Elghazali2008_reference/Orphenadrine_Elghazali2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

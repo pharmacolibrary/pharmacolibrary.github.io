@@ -33,12 +33,16 @@ Chauzy A, Akrong G, Aranzana-Climent V, Moreau J, Prouvensier L, Mirfendereski H
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ertapenem v1_ertapenem v2_ertapenem q_ertapenem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 0.437 | L/h/kg |
 | Distribution volume of the central compartment | V1 | 0.74 | L/kg |
 | Distribution volume of the peripheral compartment | V2 | 0.743 | L/kg |
 | Intercompartmental clearance | Q | 0.315 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ertapenem/Ertapenem_Chauzy2022_reference/Ertapenem_Chauzy2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

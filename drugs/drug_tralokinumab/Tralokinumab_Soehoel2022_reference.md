@@ -30,6 +30,8 @@ Soehoel A, Larsen MS, Timmermann S. Population Pharmacokinetics of Tralokinumab 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_tralokinumab v2_tralokinumab cl_tralokinumab v3_tralokinumab q_tralokinumab fab_tralokinumab equation_variable_tralokinumab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | ka (absorption rate constant) | kabs | 0.184 | 1/day | 4 |
@@ -39,6 +41,8 @@ Soehoel A, Larsen MS, Timmermann S. Population Pharmacokinetics of Tralokinumab 
 | Q (intercompartmental clearance) | Q | 0.159 | L/day | 8 |
 | F (bioavailability) | Fab | 0.761 | bioavailability | 5 |
 | ka ∼ dilution f | equation variable | -0.519 |  | 9 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tralokinumab/Tralokinumab_Soehoel2022_reference/Tralokinumab_Soehoel2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

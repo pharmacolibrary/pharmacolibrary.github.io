@@ -33,6 +33,8 @@ Medhora M, Phadnis P, Narayanan J, Gasperetti T, Zielonka J, Moulder JE et al. R
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_lisinopril clr_lisinopril v1_lisinopril q_lisinopril v2_lisinopril fab_lisinopril"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Absorption rate | kabs | 0.279 | 1/h |
@@ -41,6 +43,8 @@ Medhora M, Phadnis P, Narayanan J, Gasperetti T, Zielonka J, Moulder JE et al. R
 | Inter-compartmental clearance rate | Q | 0.014 | L/h |
 | Peripheral volume (lung) | V2 | 0.513 | L |
 | Bioavailability | Fab | 0.192 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lisinopril/Lisinopril_Medhora2021_reference/Lisinopril_Medhora2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

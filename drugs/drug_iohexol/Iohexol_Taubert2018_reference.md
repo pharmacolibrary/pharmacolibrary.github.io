@@ -33,6 +33,8 @@ Taubert M, Ebert N, Martus P, van der Giet M, Fuhr U, Schaeffner E. Using a thre
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_iohexol cl_iohexol q_iohexol v2_iohexol v_iohexol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | BIS2 | equation variable | 5.4 |  |
@@ -40,6 +42,8 @@ Taubert M, Ebert N, Martus P, van der Giet M, Fuhr U, Schaeffner E. Using a thre
 | inter-compartmental clearance (Q) | Q | 12.0 | L/h |
 | peripheral volume (V) | V2 | 3.3 | L |
 | V | V | 5.4 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_iohexol/Iohexol_Taubert2018_reference/Iohexol_Taubert2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Hao K, Chen Y, Zhao X, Liu X. Pharmacokinetic-pharmacodynamic model of the antih
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_telmisartan cl_telmisartan v_telmisartan kabs_telmisartan tlag_telmisartan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Smax | Cmax | 1.15 | mg/kg |
@@ -40,6 +42,8 @@ Hao K, Chen Y, Zhao X, Liu X. Pharmacokinetic-pharmacodynamic model of the antih
 | volume of distribution | V | 500.0 | L |
 | Ka | kabs | 4.53 | /h |
 | Tlag | tlag | 0.25 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_telmisartan/Telmisartan_Hao2014_hctz_30_mg_kg_mean/Telmisartan_Hao2014_hctz_30_mg_kg_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

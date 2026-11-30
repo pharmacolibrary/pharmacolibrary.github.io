@@ -28,11 +28,15 @@ Hooijberg F, van den Berg SPH, Layegh Z, Leeuw M, Elkayam O, de Vries A et al. P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tocilizumab vmax_tocilizumab km_tocilizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.2 | L/d |
 | V M | Vmax | 5.2 | mg/d |
 | K M | Km | 0.19 | mg/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tocilizumab/Tocilizumab_Hooijberg2025_reference/Tocilizumab_Hooijberg2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Yuan J, Ma H, Cen N, Zhou A, Tao H. A pharmacokinetic study of diclofenac sodium
 <figure class="pk-models-diagram"><img src="drugs/drug_blood_plasma/BloodPlasma_Yuan2017_reference/BloodPlasma_Yuan2017_reference.svg" alt="BloodPlasma_Yuan2017_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_blood_plasma v_blood_plasma"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.6 | l/h |
 | V z | V | 1.05 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_blood_plasma/BloodPlasma_Yuan2017_reference/BloodPlasma_Yuan2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

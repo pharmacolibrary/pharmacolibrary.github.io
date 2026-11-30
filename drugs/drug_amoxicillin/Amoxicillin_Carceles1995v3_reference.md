@@ -35,6 +35,8 @@ Carceles CM, Escudero E, Vicente MS, Serrano JM, Carli S. Pharmacokinetics of am
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ct_amoxicillin kabs_amoxicillin kel_amoxicillin t1_2_amoxicillin t1_2_amoxicillin_2 tlag_amoxicillin cmax_amoxicillin fab_amoxicillin auc_amoxicillin mrt_amoxicillin mat_amoxicillin 1_amoxicillin k21_amoxicillin cl_amoxicillin v_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cₐ | Ct | -38.18 | mg/l |
@@ -52,6 +54,8 @@ Carceles CM, Escudero E, Vicente MS, Serrano JM, Carli S. Pharmacokinetics of am
 | k21 | k21 | 3.0391 | h-1 |
 | CL | CL | 0.1097 | L/h |
 | Vd | V | 29.4 | L/70kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Carceles1995v3_reference/Amoxicillin_Carceles1995v3_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,6 +32,8 @@ Lu D, Lu T, Gibiansky L, Li X, Li C, Agarwal P et al. Integrated Two-Analyte Pop
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_acmmae cl_acmmae v1_acmmae v2_acmmae q_acmmae vmax_acmmae km_acmmae v1_unconjugated_mmae cl_unconjugated_mmae q_unconjugated_mmae v2_unconjugated_mmae vmax_unconjugated_mmae css_unconjugated_mmae clfm_unconjugated_mmae"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | k des (1/hour) | kel | 0.0046 | 1/h | 7.95 |
@@ -48,6 +50,8 @@ Lu D, Lu T, Gibiansky L, Li X, Li C, Agarwal P et al. Integrated Two-Analyte Pop
 | V MAX,MMAE (ng/mL/hour) | Vmax | 0.0307 | ng/mL/hour | 9.17 |
 | K SS (ng/mL) | Css | 0.581 | ng/mL | 10.5 |
 | FRACCLT | CLfm | 3.70 |  | 3.11 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_polatuzumab_vedotin/PolatuzumabVedotin_Lu2020_reference/PolatuzumabVedotin_Lu2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

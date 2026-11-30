@@ -30,6 +30,8 @@ Li X, Liu C, Wu M, Zhang H, Sun Y, Cheng L et al. Pharmacokinetics, Pharmacodyna
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_trandolapril cmin_trandolapril cavg_trandolapril tmax_trandolapril auct_trandolapril t1_2z_trandolapril v_f_trandolapril cl_f_trandolapril mrt_trandolapril auc_ext_trandolapril auc_ratio_trandolapril"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max | Cmax | 3.77 | ng/mL |
@@ -43,6 +45,8 @@ Li X, Liu C, Wu M, Zhang H, Sun Y, Cheng L et al. Pharmacokinetics, Pharmacodyna
 | MRT 0-t | MRT | 2.09 | h |
 | AUC 0-t /AUC 0-? | AUC%ext | 96.4 |  |
 | R | AUC ratio | 0.663 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trandolapril/Trandolapril_Li2016_trandolapril/Trandolapril_Li2016_trandolapril_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

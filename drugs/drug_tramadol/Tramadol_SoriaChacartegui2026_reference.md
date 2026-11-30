@@ -31,6 +31,8 @@ Soria-Chacartegui P, Würthwein G, Zubiaur P, Almenara S, Ochoa D, Abad-Santos F
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tramadol v1_tramadol kabs_tramadol mtt_tramadol q_tramadol v2_tramadol theta_cl_cyp2d6_tramadol theta_v1_weight_tramadol"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/h) | CL | 51.1 | L/h | 6.5 | 30.5 (13.7% RSE) |
@@ -41,6 +43,8 @@ Soria-Chacartegui P, Würthwein G, Zubiaur P, Almenara S, Ochoa D, Abad-Santos F
 | Vp (L) | V2 | 171 | L | 8.2 |  |
 | theta_cl_cyp2d6 | theta_cl_cyp2d6 | -0.198 | L/h | 30.7 |  |
 | theta_v1_weight | theta_v1_weight | 0.0311 | L | 31.3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tramadol/Tramadol_SoriaChacartegui2026_reference/Tramadol_SoriaChacartegui2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

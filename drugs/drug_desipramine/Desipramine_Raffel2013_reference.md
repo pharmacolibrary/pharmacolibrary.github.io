@@ -30,10 +30,14 @@ Raffel DM, Koeppe RA, Jung YW, Gu G, Jang KS, Sherman PS et al. Quantification o
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_desipramine v_desipramine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 11C-MIBG | CL | 3.65 | mL/min/g |
 | V (derived from CL·t½/ln2) | V | 46444.6815 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_desipramine/Desipramine_Raffel2013_reference/Desipramine_Raffel2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

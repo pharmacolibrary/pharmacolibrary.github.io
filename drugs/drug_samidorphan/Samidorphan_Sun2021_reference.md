@@ -32,6 +32,8 @@ Sun L, Mills R, Sadler BM, Rege B. Population Pharmacokinetics of Olanzapine and
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_samidorphan v1_f_samidorphan v2_f_samidorphan kabs_samidorphan tlag_samidorphan q_f_samidorphan wt_on_vc_f_b_samidorphan theta_cl_f_wt_samidorphan theta_q31_hepatic_samidorphan theta_cl_f_renal_samidorphan theta_kabs_food_samidorphan theta_tlag_formulation_samidorphan theta_q314_wt_samidorphan theta_cl_f_smoking_samidorphan theta_q87_food_samidorphan theta_v1_f_age_samidorphan theta_cl_f_hepatic_samidorphan theta_q314_race_samidorphan theta_cl_f_sex_samidorphan"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CL/F | 15.5 | L/h | 2.85 | 0.087 (None% RSE) |
@@ -53,6 +55,8 @@ Sun L, Mills R, Sadler BM, Rege B. Population Pharmacokinetics of Olanzapine and
 | theta_cl_f_hepatic | theta_cl_f_hepatic | 0.875 |  |  |  |
 | theta_q314_race | theta_q314_race | 1.10 |  | 3.22 |  |
 | theta_cl_f_sex | theta_cl_f_sex | 0.862 |  | 3.56 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_samidorphan/Samidorphan_Sun2021_reference/Samidorphan_Sun2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Wang Z, Li L, Huang S, Wang X, Liu S, Li X et al. Joint population pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_venlafaxine v_f_venlafaxine cl_f_o_desmethyl_venlafaxine v1_f_o_desmethyl_venlafaxine kabs_venlafaxine fm_o_desmethyl_venlafaxine cl_o_desmethyl_venlafaxine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F, L/h | CL/F | 80.9 | L/h | 9.7 | 0.219 (13.4% RSE) |
@@ -40,6 +42,8 @@ Wang Z, Li L, Huang S, Wang X, Liu S, Li X et al. Joint population pharmacokinet
 | Ka, 1/h | kabs | 0.63 | 1/h |  |  |
 | FP | fm | 0.048 |  | 18.3 |  |
 | θamisulpride on CLM/F | CL | 0.593 |  | 28.7 | 0.156 (19.4% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_venlafaxine/Venlafaxine_Wang2022_reference/Venlafaxine_Wang2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

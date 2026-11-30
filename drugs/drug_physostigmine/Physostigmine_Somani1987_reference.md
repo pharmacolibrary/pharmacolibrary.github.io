@@ -29,6 +29,8 @@ Somani SM, Khalique A. Pharmacokinetics and pharmacodynamics of physostigmine in
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_physostigmine t1_2_physostigmine_2 v_f_physostigmine cl_physostigmine t1_2z_physostigmine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | alpha-half-life | t1/2α | 1.31 | min |
@@ -36,6 +38,8 @@ Somani SM, Khalique A. Pharmacokinetics and pharmacodynamics of physostigmine in
 | apparent volume of distribution | V/F | 270 | ml |
 | clearance | CL | 12.43 | ml min-1 |
 | half-life of Phy in brain | t1/2z | 11 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_physostigmine/Physostigmine_Somani1987_reference/Physostigmine_Somani1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,11 +29,15 @@ Cerretani D, Roviello F, Pieraccini M, Civeli L, Correale P, Francini G et al. P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_mitomycin_c tmax_mitomycin_c cl_mitomycin_c"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax of MMC during HHMI | Cmax | 708 | ng/ml |
 | tmax | tmax | 9.3 | min |
 | Cltot | CL | 35.5 | l/h/m2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mitomycin/Mitomycin_Cerretani2002_reference/Mitomycin_Cerretani2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Frederiksen T, Areberg J, Raoufinia A, Schmidt E, Stage TB, Brøsen K. Estimatin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_brexpiprazole tlag_brexpiprazole v1_brexpiprazole v2_brexpiprazole q_brexpiprazole clfm_dm_3412 clfm_dm_3411 v1_dm_3412 v2_dm_3412 q_dm_3412 cl_dm_3412 v_dm_3411 cl_dm_3411"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Absorption rate constant fasted | kabs | 1.02 | 1/h |  | 215 (None% RSE) |
@@ -48,6 +50,8 @@ Frederiksen T, Areberg J, Raoufinia A, Schmidt E, Stage TB, Brøsen K. Estimatin
 | Clearance from DM‐3412 central compartment (CLMET1) | CL | 0.420 | L/h | 21.8 | 49.5 (14.6% RSE) |
 | Volume of distribution, DM‐3411 central compartment (V6) | V | 2.44 | L | 8.0 | 126 (7.6% RSE) |
 | Clearance from DM‐3411 central compartment (CLMET2) | CL | 3.33 | L/h | 3.5 | 58.3 (6.7% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brexpiprazole/Brexpiprazole_Frederiksen2023v3_reference/Brexpiprazole_Frederiksen2023v3_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -28,10 +28,14 @@ Soubret A, Pang Y, Yu J, Dahlke M. Population pharmacokinetics of serelaxin in p
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_serelaxin cl_serelaxin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | steady-state volume of distribution (Vss) | Vss | 544 | ml kg-1 |
 | serelaxin clearance | CL | 9.2 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_serelaxin/Serelaxin_Soubret2018_reference/Serelaxin_Soubret2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

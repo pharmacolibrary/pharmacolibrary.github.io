@@ -29,10 +29,14 @@ Erlichman C, Rauth AM, Battistella R, Fine S. Mitomycin C pharmacokinetics in pa
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_mitomycin_c t1_2z_mitomycin_c"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 lambda 1 | t1/2α | 9.8 | min |
 | t1/2 lambda z | t1/2z | 64.1 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mitomycin/Mitomycin_Erlichman1987_reference/Mitomycin_Erlichman1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

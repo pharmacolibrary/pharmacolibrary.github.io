@@ -30,12 +30,16 @@ Rajput N, Dumka VK, Sandhu HS. Influence of experimentally induced fever on the 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_cefpirome auc_cefpirome t1_2_cefpirome cl_cefpirome"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vd(area) | V | 0.75 | Lkg(-1) |
 | AUC | AUC | 35.1 | μmd(-1)h |
 | elimination half-life | t1/2β | 1.81 | h |
 | Cl(B) | CL | 0.29 | Lkg(-1)h(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefpirome/Cefpirome_Rajput2008_reference/Cefpirome_Rajput2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

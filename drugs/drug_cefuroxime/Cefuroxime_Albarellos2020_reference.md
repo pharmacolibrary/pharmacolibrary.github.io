@@ -31,6 +31,8 @@ Albarellos GA, Passini SM, Lupi MP, Aramayona S, Lorenzini PM, Montoya L et al. 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_cefuroxime_axetil cmax_cefuroxime_axetil auc_cefuroxime_axetil t1_2_cefuroxime_axetil tmax_cefuroxime_axetil cl_cefuroxime_axetil v_cefuroxime_axetil kabs_cefuroxime_axetil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability (F) | Fab | 32.97 | % |
@@ -41,6 +43,8 @@ Albarellos GA, Passini SM, Lupi MP, Aramayona S, Lorenzini PM, Montoya L et al. 
 | CL (L/h/kg) Mean (SD) 0.12 mg/kg | CL | 0.011 | L/h/kg |
 | Vz (L/kg) Mean (SD) 0.12 mg/kg | V | 0.065 | L/kg |
 | Ka (h−1) | kabs | 9.78 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefuroxime/Cefuroxime_Albarellos2020_reference/Cefuroxime_Albarellos2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

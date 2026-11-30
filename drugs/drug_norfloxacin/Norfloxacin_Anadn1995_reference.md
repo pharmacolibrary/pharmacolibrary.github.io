@@ -31,6 +31,8 @@ Anadón A, Martinez-Larrañaga MR, Diaz MJ, Fernandez R, Martinez MA, Fernandez 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_norfloxacin mrt_norfloxacin t1_2z_norfloxacin fab_norfloxacin cl_norfloxacin v_norfloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | tmax | tmax | 1.46 | h |
@@ -39,6 +41,8 @@ Anadón A, Martinez-Larrañaga MR, Diaz MJ, Fernandez R, Martinez MA, Fernandez 
 | Intramuscular bioavailability | Fab | 53.7 | % |
 | CL | CL | 0.19 | L/h/kg |
 | Vd(area) | V | 2.36 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_norfloxacin/Norfloxacin_Anadn1995_reference/Norfloxacin_Anadn1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

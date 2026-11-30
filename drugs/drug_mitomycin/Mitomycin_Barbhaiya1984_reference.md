@@ -31,6 +31,8 @@ Barbhaiya RH, Papp EA, Van Harken DR, Smyth RD. Pharmacokinetics of mitomycin C 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_mitomycin_c v_mitomycin_c vss_mitomycin_c cl_mitomycin_c t1_2z_mitomycin_c fe_mitomycin_c"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution ... central compartment | V1 | 1.9 | L |
@@ -39,6 +41,8 @@ Barbhaiya RH, Papp EA, Van Harken DR, Smyth RD. Pharmacokinetics of mitomycin C 
 | Total body clearance | CL | 112 | mL/min |
 | terminal plasma half-life | t1/2z | 53 | min |
 | 0-24-h urinary excretion of intact mitomycin C | fe | 19 | % of the dose |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mitomycin/Mitomycin_Barbhaiya1984_reference/Mitomycin_Barbhaiya1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

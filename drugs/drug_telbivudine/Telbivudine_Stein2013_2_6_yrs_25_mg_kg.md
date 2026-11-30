@@ -30,11 +30,15 @@ Stein DS, Ke J, Uy G, Bosheva M, Qi Y, Praestgaard J. Phase I, open-label, singl
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_telbivudine t1_2z_telbivudine cl_telbivudine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tmax (h) | tmax | 4.00 | h |
 | t1/2 (h)b | t1/2z | 28.3 | h |
 | creatinine clearance (CL CR ) | CL | 80 | ml/min/1.73 m 2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_telbivudine/Telbivudine_Stein2013_2_6_yrs_25_mg_kg/Telbivudine_Stein2013_2_6_yrs_25_mg_kg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

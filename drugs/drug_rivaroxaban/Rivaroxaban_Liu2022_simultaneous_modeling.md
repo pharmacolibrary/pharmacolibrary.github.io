@@ -29,6 +29,8 @@ Liu XQ, Zhang YF, Ding HY, Yan MM, Jiao Z, Zhong MK et al. Population pharmacoki
 <figure class="pk-models-diagram"><img src="drugs/drug_rivaroxaban/Rivaroxaban_Liu2022_simultaneous_modeling/Rivaroxaban_Liu2022_simultaneous_modeling.svg" alt="Rivaroxaban_Liu2022_simultaneous_modeling diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_rivaroxaban cl_f_rivaroxaban egfr_on_cl_f_rivaroxaban v_f_rivaroxaban egfr_on_pt_base_rivaroxaban"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k a (h -1 ) | kabs | 0.617 | h -1 |
@@ -36,6 +38,8 @@ Liu XQ, Zhang YF, Ding HY, Yan MM, Jiao Z, Zhong MK et al. Population pharmacoki
 | egfr_on_cl_f | egfr_on_cl_f | 0.53 |  |
 | V/F (L) | V/F | 40.3 | L |
 | egfr_on_pt_base | egfr_on_pt_base | -0.0872 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rivaroxaban/Rivaroxaban_Liu2022_simultaneous_modeling/Rivaroxaban_Liu2022_simultaneous_modeling_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

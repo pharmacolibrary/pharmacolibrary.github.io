@@ -33,6 +33,8 @@ Walsh S, Pan S, Sheng Y, Kloprogge F, Standing JF, Anderson BJ et al. Optimising
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_salbutamol kabs_salbutamol cl_salbutamol v1_salbutamol q_salbutamol v2_salbutamol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Bioavailability [0-1] | Fab | 0.0925 | 0-1 |
@@ -41,6 +43,8 @@ Walsh S, Pan S, Sheng Y, Kloprogge F, Standing JF, Anderson BJ et al. Optimising
 | Vc (l) | V1 | 109 | l |
 | Q (l/h) | Q | 8.58 | l/h |
 | Vp (l) | V2 | 69.4 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_salbutamol/Salbutamol_Walsh2023_reference/Salbutamol_Walsh2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

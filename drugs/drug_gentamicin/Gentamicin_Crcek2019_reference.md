@@ -31,10 +31,14 @@ Crcek M, Zdovc J, Kerec Kos M. A review of population pharmacokinetic models of 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_gentamicin v_gentamicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | gentamicin Cl | CL | 0.09 | L/h/kg |
 | Vd | V | 0.35 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gentamicin/Gentamicin_Crcek2019_reference/Gentamicin_Crcek2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -35,6 +35,8 @@ Dias BB, Olivo LB, de Araújo BV. Preclinical Modeling and Simulation to Explore
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_vildagliptin v1_vildagliptin q_vildagliptin v2_vildagliptin v3_vildagliptin vnorm_vildagliptin q_f_vildagliptin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/h/kg) | CL | 2.72 | L/h/kg | 5 | 19.2 (19% RSE) |
@@ -44,6 +46,8 @@ Dias BB, Olivo LB, de Araújo BV. Preclinical Modeling and Simulation to Explore
 | V 3 (L/kg) | V3 | 2.55 | L/kg | 26 | 76.6 (29% RSE) |
 | V 4 (L/kg) | Vnorm | 0.856 | L/kg | 49 |  |
 | Qin,liver (L/h) | Q/F | 56.65 | L/h |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vildagliptin/Vildagliptin_Dias2026_reference/Vildagliptin_Dias2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

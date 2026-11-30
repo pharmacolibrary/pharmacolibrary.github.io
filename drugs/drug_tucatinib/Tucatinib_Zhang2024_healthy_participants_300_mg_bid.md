@@ -33,6 +33,8 @@ Zhang D, Taylor A, Zhao JJ, Endres CJ, Topletz-Erickson A. Population Pharmacoki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="aucss_tucatinib cmax_tucatinib ctrough_tucatinib auc_ratio_tucatinib cl_f_tucatinib v_f_tucatinib t1_2_tucatinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUCss (ng·h/mL) | AUCSS | 2560 | ng·h/mL |
@@ -42,6 +44,8 @@ Zhang D, Taylor A, Zhao JJ, Endres CJ, Topletz-Erickson A. Population Pharmacoki
 | CL/F (L/h) | CL/F | 117 | L/h |
 | Vss/F (L) | V/F | 793 | L |
 | T1/2, β (h) | t1/2β | 9.16 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tucatinib/Tucatinib_Zhang2024_healthy_participants_300_mg_bid/Tucatinib_Zhang2024_healthy_participants_300_mg_bid_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Gibiansky E, Petry C, Mercier F, Günther A, Herman A, Kappos L et al. Ocrelizum
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ocrelizumab v1_ocrelizumab v2_ocrelizumab q_ocrelizumab kel_ocrelizumab v_ocrelizumab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CLinf (L/d) | CL | 0.17 | L/d | 1.26 |  |
@@ -38,6 +40,8 @@ Gibiansky E, Petry C, Mercier F, Günther A, Herman A, Kappos L et al. Ocrelizum
 | Q (L/d) | Q | 0.294 | L/d | 7.46 |  |
 | κdes (y−1) | kel | 1.11 | 1/h | 5.95 |  |
 | VLinf,BCD19 c | V | 0.0403 | L | 13.6 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ocrelizumab/Ocrelizumab_Gibiansky2021_reference/Ocrelizumab_Gibiansky2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

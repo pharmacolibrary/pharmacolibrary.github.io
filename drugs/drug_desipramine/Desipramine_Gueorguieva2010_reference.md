@@ -30,6 +30,8 @@ Gueorguieva I, Jackson K, Wrighton SA, Sinha VP, Chien JY. Desipramine, substrat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_desipramine cl_desipramine v1_desipramine q_desipramine v2_desipramine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | kₐ (h⁻¹) | kabs | 0.15 | h⁻¹ |
@@ -37,6 +39,8 @@ Gueorguieva I, Jackson K, Wrighton SA, Sinha VP, Chien JY. Desipramine, substrat
 | V₁ (l) | V1 | 1900 | l |
 | Q (l h⁻¹) | Q | 58 | l h⁻¹ |
 | V₂ (l) | V2 | 1050 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_desipramine/Desipramine_Gueorguieva2010_reference/Desipramine_Gueorguieva2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -28,11 +28,15 @@ Kloosterboer SM, Egberts KM, de Winter BCM, van Gelder T, Gerlach M, Hillegers M
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_pipamperone vnorm_f_pipamperone c0_pipamperone"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Kaa (L/h) | kabs | 2 | L/h |  |
 | V/Fb (L/70 kg) | Vnorm/F | 416 | L/70 kg | 32 |
 | a (μg/L) | C0 | 0.33 | μg/L | 8 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pipamperone/Pipamperone_Kloosterboer2020_reference/Pipamperone_Kloosterboer2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

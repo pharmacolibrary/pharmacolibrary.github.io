@@ -31,6 +31,8 @@ Langeskov EK, Kristensen K. Population pharmacokinetic of paracetamol and atorva
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_semaglutide v1_f_semaglutide v2_f_semaglutide q_f_semaglutide kabs_semaglutide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | oral clearance (Jiang et al.) | CL/F | 11.1 | L/h |
@@ -38,6 +40,8 @@ Langeskov EK, Kristensen K. Population pharmacokinetic of paracetamol and atorva
 | V2/F (mean population model) | V2/F | 2170.0 | L |
 | Cl2/F (current estimate) | Q/F | 199.0 | L/h |
 | ka (placebo) | kabs | 9.4 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_semaglutide/Semaglutide_Langeskov2022_reference/Semaglutide_Langeskov2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

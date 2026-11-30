@@ -31,6 +31,8 @@ Jiang X, Cha JS, Jin BH, Kim CO, Chae D. Population Pharmacokinetic-Pharmacodyna
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_filgrastim cl_filgrastim kabs_filgrastim ktr_filgrastim v2_filgrastim"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | V (L) | V | 4.19 | L | 3.64 |  |
@@ -38,6 +40,8 @@ Jiang X, Cha JS, Jin BH, Kim CO, Chae D. Population Pharmacokinetic-Pharmacodyna
 | ka (h−1) | kabs | 0.56 | h−1 | 5.00 |  |
 | ktr_pk (h−1) | ktr | 0.25 | h−1 | 4.52 |  |
 | βV_logWT | V2 | 1 | L |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_filgrastim/Filgrastim_Jiang2025_reference/Filgrastim_Jiang2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

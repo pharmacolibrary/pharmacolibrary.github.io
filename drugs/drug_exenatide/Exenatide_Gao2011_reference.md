@@ -32,6 +32,8 @@ Gao W, Jusko WJ. Pharmacokinetic and pharmacodynamic modeling of exendin-4 in ty
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_exendin_4 kon_exendin_4 koff_exendin_4 kint_exendin_4 rtot_exendin_4 fab_exendin_4 cl_exendin_4 kabs_exendin_4"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V c (ml/kg) | V | 90.5 | ml/kg |
@@ -42,6 +44,8 @@ Gao W, Jusko WJ. Pharmacokinetic and pharmacodynamic modeling of exendin-4 in ty
 | F | Fab | 0.507 |  |
 | CL | CL | 0.059 | L/h |
 | ka | kabs | 0.006 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_exenatide/Exenatide_Gao2011_reference/Exenatide_Gao2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

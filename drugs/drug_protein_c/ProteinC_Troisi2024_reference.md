@@ -31,10 +31,14 @@ Troisi C, Cojutti PG, Rinaldi M, Tonetti T, Siniscalchi A, van Hasselt C et al. 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_protein_c v_protein_c"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ω CLMER | CL | 0.59 | L/h |
 | V (L) | V | 20.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_protein_c/ProteinC_Troisi2024_reference/ProteinC_Troisi2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

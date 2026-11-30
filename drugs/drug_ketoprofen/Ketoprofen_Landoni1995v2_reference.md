@@ -31,12 +31,16 @@ Landoni MF, Lees P. Pharmacokinetics and pharmacodynamics of ketoprofen enantiom
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_ketoprofen clb_ketoprofen v_ketoprofen kabs_ketoprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Elimination half-life | t1/2β | 2.19 | h |
 | Body clearance | CLb | 0.119 | l/kg/h |
 | V (L) | V | 11.7 | L |
 | Ka | kabs | 5.63 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketoprofen/Ketoprofen_Landoni1995v2_reference/Ketoprofen_Landoni1995v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

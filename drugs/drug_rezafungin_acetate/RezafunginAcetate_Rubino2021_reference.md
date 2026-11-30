@@ -33,6 +33,8 @@ Rubino CM, Flanagan S. Population Pharmacokinetics of Rezafungin in Patients wit
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_rezafungin theta_cl_albumin_power_rezafungin v1_rezafungin v2_rezafungin theta_v2_weight_power_rezafungin q_rezafungin v3_rezafungin theta_v3_weight_power_rezafungin theta_v2_albumin_power_rezafungin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL, liter/h | CL | 0.254 | liter/h | 0.0562 (23.7% RSE) |
@@ -44,6 +46,8 @@ Rubino CM, Flanagan S. Population Pharmacokinetics of Rezafungin in Patients wit
 | Vp2, liter | V3 | 6.69 | liter |  |
 | theta_v3_weight_power | theta_v3_weight_power | 2.47 |  |  |
 | theta_v2_albumin_power | theta_v2_albumin_power | -0.829 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rezafungin_acetate/RezafunginAcetate_Rubino2021_reference/RezafunginAcetate_Rubino2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

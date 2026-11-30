@@ -33,6 +33,8 @@ Blaser LS, Duthaler U, Bouitbir J, Leuppi-Taegtmeyer AB, Liakoni E, Dolf R et al
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_4_methylaminoantipyrine tmax_4_methylaminoantipyrine auct_4_methylaminoantipyrine auc_4_methylaminoantipyrine t1_2z_4_methylaminoantipyrine cmax_ratio_4_methylaminoantipyrine auc_ratio_4_methylaminoantipyrine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax [mg/L] | Cmax | 14.9 | mg/L |
@@ -42,6 +44,8 @@ Blaser LS, Duthaler U, Bouitbir J, Leuppi-Taegtmeyer AB, Liakoni E, Dolf R et al
 | T1/2 [h] | t1/2z | 3.7 | h |
 | Cmax ratio MD/SD | Cmax_ratio | 1.35 |  |
 | AUC0-5h ratio MD/SD | AUC ratio | 1.42 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metamizole_sodium/MetamizoleSodium_Blaser2021_reference/MetamizoleSodium_Blaser2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

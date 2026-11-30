@@ -33,11 +33,15 @@ Henninger RH, Schouten WM, Arana B, Gillon JY, Mowbray CE, Kratz JM et al. Trans
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_arginine v_arginine kabs_arginine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total CL | CL | 3.44 | L/h |
 | total V d | V | 79.5 | L |
 | k a | kabs | 0.36 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_arginine/Arginine_Henninger2026_reference/Arginine_Henninger2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

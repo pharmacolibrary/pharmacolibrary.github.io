@@ -33,6 +33,8 @@ Diezi L, Dao K, Jullien V, Roussel-Maupetit C, Burton I, André P et al. An inno
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ethosuximide v1_ethosuximide q_ethosuximide v2_ethosuximide kabs_ethosuximide allometric_exponent_ethosuximide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 0.569 | L/h |
@@ -41,6 +43,8 @@ Diezi L, Dao K, Jullien V, Roussel-Maupetit C, Burton I, André P et al. An inno
 | V p (L) | V2 | 13.9 | L |
 | kasyrup (h−1) | kabs | 5.59 | h−1 |
 | θ weight | allometric_exponent | 1.71 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ethosuximide/Ethosuximide_Diezi2023_final_model/Ethosuximide_Diezi2023_final_model_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

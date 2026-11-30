@@ -33,6 +33,8 @@ Kamath BL, Lai CM, Gupta SD, Durrani MJ, Yacobi A. Pharmacokinetics of procainam
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_procainamide kel_procainamide v_procainamide q_procainamide clr_procainamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Half-life, hr | t1/2z | 0.66 | hr |
@@ -40,6 +42,8 @@ Kamath BL, Lai CM, Gupta SD, Durrani MJ, Yacobi A. Pharmacokinetics of procainam
 | Vd(β), liters/kg | V | 4.60 | liters/kg |
 | CId, liters/hr/kg | Q | 4.84 | liters/hr/kg |
 | CLr, liters/hr/kg | CLR | 1.92 | liters/hr/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_procainamide/Procainamide_Kamath1981_i_one_compartment_open_model/Procainamide_Kamath1981_i_one_compartment_open_model_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

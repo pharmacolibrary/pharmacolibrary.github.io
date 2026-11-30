@@ -30,6 +30,8 @@ Doki K, Darwich AS, Achour B, Tornio A, Backman JT, Rostami-Hodjegan A. Implicat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_repaglinide fu_repaglinide fab_repaglinide kabs_repaglinide vss_repaglinide kp_repaglinide cyp3a5_em_frequency_repaglinide cyp2c8_cv_repaglinide cyp3a4_cv_repaglinide cyp3a5_cv_repaglinide theta_q1_cyp2c8_repaglinide theta_q66_cyp2c8_repaglinide theta_q1_cyp3a4_repaglinide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Molecular weight (g/mol) | MW | 452.6 | g/mol |
@@ -45,6 +47,8 @@ Doki K, Darwich AS, Achour B, Tornio A, Backman JT, Rostami-Hodjegan A. Implicat
 | theta_q1_cyp2c8 | theta_q1_cyp2c8 | 2.3 |  |
 | theta_q66_cyp2c8 | theta_q66_cyp2c8 | 300.8 |  |
 | theta_q1_cyp3a4 | theta_q1_cyp3a4 | 13.2 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_repaglinide/Repaglinide_Doki2018_reference/Repaglinide_Doki2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

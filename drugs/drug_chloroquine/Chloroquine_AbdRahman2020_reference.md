@@ -33,6 +33,8 @@ Abd-Rahman AN, Marquart L, Gobeau N, Kümmel A, Simpson JA, Chalon S et al. Popu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_chloroquine frel_chloroquine cl_f_chloroquine v1_f_chloroquine q_chloroquine v2_f_chloroquine cl_f_desethylchloroquine v1_f_desethylchloroquine q_f_desethylchloroquine v2_f_desethylchloroquine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | ka, hour−1 | kabs | 0.943 | hour−1 | 0.662 (None% RSE) |
@@ -45,6 +47,8 @@ Abd-Rahman AN, Marquart L, Gobeau N, Kümmel A, Simpson JA, Chalon S et al. Popu
 | Vc DCQ/F, L | V1/F | 40.0 | L |  |
 | Q1DCQ/F, L/h | Q/F | 36.3 | L/h |  |
 | Vp1 DCQ/F, L | V2/F | 2840 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_chloroquine/Chloroquine_AbdRahman2020_reference/Chloroquine_AbdRahman2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

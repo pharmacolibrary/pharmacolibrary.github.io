@@ -31,11 +31,15 @@ Wittau M, Paschke S, Kurlbaum M, Scheele J, Ly NS, Hemper E et al. Population Ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ertapenem vss_ertapenem v_ertapenem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total clearance | CL | 12.3 | liters/h |
 | volume of distribution at steady state | Vss | 57.8 | liters |
 | V (V1+V2) | V | 14.3 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ertapenem/Ertapenem_Wittau2017_reference/Ertapenem_Wittau2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

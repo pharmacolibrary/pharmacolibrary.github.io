@@ -32,6 +32,8 @@ Chu WY, Fahal AH, Ahmed ES, Bakhiet SM, Bakhiet OE, Fahal LA et al. Pharmacokine
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_ravuconazole vmax_ravuconazole km_ravuconazole v1_ravuconazole q_ravuconazole v2_ravuconazole clb_itraconazole cl_hydroxyitraconazole theta_q61_category_itraconazole theta_q63_category_hydroxyitraconazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Rate of absorption (ka) | kabs | 0.00376 | ka |
@@ -44,6 +46,8 @@ Chu WY, Fahal AH, Ahmed ES, Bakhiet SM, Bakhiet OE, Fahal LA et al. Pharmacokine
 | Clearance of metabolite hydroxyitraconazole (CLm)b | CL | 5.16 | L/h |
 | theta_q61_category | theta_q61_category | 25.5 |  |
 | theta_q63_category | theta_q63_category | 4.85 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fosravuconazole/Fosravuconazole_Chu2025_reference/Fosravuconazole_Chu2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

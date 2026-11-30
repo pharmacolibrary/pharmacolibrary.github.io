@@ -29,6 +29,8 @@ Green B, Crauwels H, Kakuda TN, Vanveggel S, Brochot A. Evaluation of Concomitan
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_etravirine v_f_etravirine kabs_etravirine tlag_etravirine iiv_etravirine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent total clearance (CL/F) | CL/F | 41.7 | L/h |
@@ -36,6 +38,8 @@ Green B, Crauwels H, Kakuda TN, Vanveggel S, Brochot A. Evaluation of Concomitan
 | first-order absorption rate constant (k a) | kabs | 1.16 | h |
 | absorption lag-time | tlag | 1.32 | h |
 | between-subject variability on relative bioavailability (F) | IIV | 35.5 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etravirine/Etravirine_Green2017_reference/Etravirine_Green2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

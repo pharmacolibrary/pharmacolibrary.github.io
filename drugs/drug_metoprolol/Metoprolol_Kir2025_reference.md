@@ -32,6 +32,8 @@ Kir F, Sahin S, Jusko WJ. Minimal Physiologically-Based Pharmacokinetic Modeling
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kp_metoprolol clint_metoprolol kabs_metoprolol vss_metoprolol fm_metoprolol cl_metoprolol k13_metoprolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Kp1 | Kp | 4.033 |  |
@@ -41,6 +43,8 @@ Kir F, Sahin S, Jusko WJ. Minimal Physiologically-Based Pharmacokinetic Modeling
 | F M | fm | 0.839 |  |
 | CL (mL/min/kg) | CL | 16.04 | mL/min/kg |
 | k03 Cc (mg/min/kg) | k13 | 0 | mg/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metoprolol/Metoprolol_Kir2025_reference/Metoprolol_Kir2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

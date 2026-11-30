@@ -29,11 +29,15 @@ Kirchheiner J, Bauer S, Meineke I, Rohde W, Prang V, Meisel C et al. Impact of C
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tolbutamide equation_variable_tolbutamide v_f_tolbutamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean oral clearances of tolbutamide | CL/F | 0.97 | l/h |
 | linear combination of three constants | equation variable | 0.05 | h(-1) |
 | Vz/F (L/kg) | V/F | 1.48 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolbutamide/Tolbutamide_Kirchheiner2002_reference/Tolbutamide_Kirchheiner2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

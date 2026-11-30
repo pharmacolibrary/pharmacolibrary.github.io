@@ -31,6 +31,8 @@ Bragg P, Zwass MS, Lau M, Fisher DM. Opioid pharmacodynamics in neonatal dogs: d
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fentanyl v2_fentanyl v3_fentanyl vss_fentanyl kabs_fentanyl tlag_fentanyl"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl, ml·kg⁻¹·min⁻¹ | CL | 88.8 | ml·kg⁻¹·min⁻¹ |
@@ -39,6 +41,8 @@ Bragg P, Zwass MS, Lau M, Fisher DM. Opioid pharmacodynamics in neonatal dogs: d
 | VSS, l/kg | Vss | 7.11 | l/kg |
 | Pt Number 1 keo Three Doses | kabs | 0.27 | minute -1 |
 | t1pp ranged from | tlag | 15.0 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fentanyl/Fentanyl_Bragg1995_reference/Fentanyl_Bragg1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

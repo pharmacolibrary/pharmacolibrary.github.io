@@ -31,10 +31,14 @@ Jiang X, Galettis P, Links M, Mitchell PL, McLachlan AJ. Population pharmacokine
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_gemcitabine v1_gemcitabine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 2.7 | l min(-1) |
 | volume of distribution of the central compartment (V(C)) | V1 | 15 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gemcitabine/Gemcitabine_Jiang2008_reference/Gemcitabine_Jiang2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

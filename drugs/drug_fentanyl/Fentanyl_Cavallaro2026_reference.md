@@ -27,10 +27,14 @@ Cavallaro G, Garrido F, Decembrino N, Bullejos Garcia EE, Raffaeli G. Pharmacolo
 <figure class="pk-models-diagram"><img src="drugs/drug_fentanyl/Fentanyl_Cavallaro2026_reference/Fentanyl_Cavallaro2026_reference.svg" alt="Fentanyl_Cavallaro2026_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_fentanyl v_fentanyl"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 0.651 | L/h/kg |
 | volume of distribution | V | 4.7 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fentanyl/Fentanyl_Cavallaro2026_reference/Fentanyl_Cavallaro2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

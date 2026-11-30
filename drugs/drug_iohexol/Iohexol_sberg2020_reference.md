@@ -29,12 +29,16 @@
 <figure class="pk-models-diagram"><img src="drugs/drug_iohexol/Iohexol_sberg2020_reference/Iohexol_sberg2020_reference.svg" alt="Iohexol_sberg2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_iohexol q_iohexol v1_iohexol v2_iohexol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLs (L/h) | CL | 1.55 | L/h |
 | Qs (L/h) | Q | 5.99 | L/h |
 | Vs (L) | V1 | 10.47 | L |
 | Vps (L) | V2 | 8.02 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_iohexol/Iohexol_sberg2020_reference/Iohexol_sberg2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

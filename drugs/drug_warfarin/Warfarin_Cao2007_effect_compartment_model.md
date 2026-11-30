@@ -33,6 +33,8 @@ Cao YG, Liu XQ, Chen YC, Hao K, Wang GJ. Warfarin maintenance dose adjustment wi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_warfarin cmax_warfarin cl_warfarin v_warfarin kabs_warfarin tlag_warfarin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0−∞ (µg h ml−1) | AUC∞ | 1.10 | µg h ml−1 |
@@ -41,6 +43,8 @@ Cao YG, Liu XQ, Chen YC, Hao K, Wang GJ. Warfarin maintenance dose adjustment wi
 | Vd | V | 14.3 | L |
 | ka (1/h) | kabs | 0.214 | 1/h |
 | Lag (h) | tlag | 1.29 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_warfarin/Warfarin_Cao2007_effect_compartment_model/Warfarin_Cao2007_effect_compartment_model_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Centanni M, Zaher O, Elhad D, Karlsson MO, Friberg LE. Physiologically-based pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_sunitinib fu_sunitinib cl_pazopanib v_pazopanib kabs_pazopanib tlag_pazopanib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MW | MW | 437.53 | g/mol |
@@ -39,6 +41,8 @@ Centanni M, Zaher O, Elhad D, Karlsson MO, Friberg LE. Physiologically-based pha
 | volume of distribution in the current analysis | V | 5.05 | L |
 | k a | kabs | 1.8 | 1/h |
 | Tlag | tlag | 0.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pazopanib/Pazopanib_Centanni2024_reference/Pazopanib_Centanni2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

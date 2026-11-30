@@ -31,6 +31,8 @@ Thibonnier M, Holford NH, Upton RA, Blume CD, Williams RL. Pharmacokinetic-pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_disopyramide kel_disopyramide tlag_disopyramide clu_disopyramide t1_2z_disopyramide fab_disopyramide equation_variable_disopyramide fg_disopyramide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V/F (l) | V/F | 266 | l |
@@ -41,6 +43,8 @@ Thibonnier M, Holford NH, Upton RA, Blume CD, Williams RL. Pharmacokinetic-pharm
 | f | Fab | 0.04 |  |
 | VAR | equation variable | 0.4 |  |
 | Hinderling and Garrett's (27) estimate of 83% bioavailability | FG | 83 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_disopyramide/Disopyramide_Thibonnier1984_reference/Disopyramide_Thibonnier1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

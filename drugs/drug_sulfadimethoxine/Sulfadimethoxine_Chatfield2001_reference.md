@@ -30,6 +30,8 @@ Chatfield J, Jensen J, Boothe D, Herzog T, Junkins K. Disposition of sulfadimeth
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_sulfadimethoxine cmax_sulfadimethoxine kel_sulfadimethoxine t1_2z_sulfadimethoxine vss_sulfadimethoxine fab_sulfadimethoxine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean dosage | equation variable | 17.5 | mg/kg |
@@ -38,6 +40,8 @@ Chatfield J, Jensen J, Boothe D, Herzog T, Junkins K. Disposition of sulfadimeth
 | elimination half-life | t1/2z | 11.7 | hr |
 | Mean volume of distribution at steady state | Vss | 0.393 | L/kg |
 | Oral bioavailability | Fab | 103 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulfadimethoxine/Sulfadimethoxine_Chatfield2001_reference/Sulfadimethoxine_Chatfield2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

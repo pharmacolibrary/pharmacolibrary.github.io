@@ -29,6 +29,8 @@ Gillies HC, Herriott D, Liang R, Ohashi K, Rogers HJ, Harper PG. Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_idarubicin 1_idarubicin 2_idarubicin t1_2z_idarubicin auc_idarubicin cl_idarubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C₁ (nmol l⁻¹) | equation variable | 88.1 | nmol l⁻¹ |
@@ -37,6 +39,8 @@ Gillies HC, Herriott D, Liang R, Ohashi K, Rogers HJ, Harper PG. Pharmacokinetic
 | t½z₁ (h) | t1/2z | 0.49 | h |
 | AUC (nmol l⁻¹ h) | AUC | 366.0 | nmol l⁻¹ h |
 | CL (l h⁻¹ m⁻²) | CL | 98.7 | L/h/m^2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_idarubicin/Idarubicin_Gillies1987_reference/Idarubicin_Gillies1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

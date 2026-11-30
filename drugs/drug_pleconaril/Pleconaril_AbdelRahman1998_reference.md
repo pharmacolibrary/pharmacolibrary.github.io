@@ -29,10 +29,14 @@ Abdel-Rahman SM, Kearns GL. Single-dose pharmacokinetics of a pleconaril (VP6384
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_pleconaril ct_pleconaril"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The area under the concentration-time curve and maximum concentration of pleconaril in plasma achieved following the standard English breakfast (i.e., | Cmax | 9.08 | mg/liter |
 | Mean plasma pleconaril concentrations 12 h after a single 200-mg oral dose (fed, | Ct | 0.25 | mg/liter |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pleconaril/Pleconaril_AbdelRahman1998_reference/Pleconaril_AbdelRahman1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Hu X, Seddighzadeh A, Stecher S, Zhu Y, Goyal J, Matson M et al. Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_peginterferon_beta_1a v_peginterferon_beta_1a t1_2ka_peginterferon_beta_1a cl_hd_peginterferon_beta_1a v2_peginterferon_beta_1a"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L/h) | CL | 2.12 | L/h | 11 |
@@ -37,6 +39,8 @@ Hu X, Seddighzadeh A, Stecher S, Zhu Y, Goyal J, Matson M et al. Pharmacokinetic
 | DKa (h À1 ) | t1/2ka | 0.0448 | h À1 | 16 |
 | K dialysis (h À1 ) | CL_HD | 0.0454 | h À1 | 47 |
 | v 2 | V2 | 46 |  | 0.561 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sampeginterferon_beta_1a/SampeginterferonBeta1a_Hu2015v2_reference/SampeginterferonBeta1a_Hu2015v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

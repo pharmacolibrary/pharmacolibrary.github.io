@@ -29,10 +29,14 @@ Illamola SM, Sherwin CM, van Hasselt JGC. Clinical Pharmacokinetics of Amikacin 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v2_amikacin q_amikacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vp (L) | V2 | 0.833 | L |
 | Q (L/h) | Q | 0.415 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amikacin/Amikacin_Illamola2018_neonates/Amikacin_Illamola2018_neonates_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

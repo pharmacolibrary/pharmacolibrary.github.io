@@ -33,6 +33,8 @@ Pressler R, Boylan G, Dempsey E, Klotz KA, Krauwinkel W, Will E et al. Pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_brivaracetam cmax_brivaracetam tmax_brivaracetam v_brivaracetam cl_brivaracetam t1_2z_brivaracetam kabs_brivaracetam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC(0–12) (h*mg/L) | AUC | 4.44 | h*mg/L |
@@ -42,6 +44,8 @@ Pressler R, Boylan G, Dempsey E, Klotz KA, Krauwinkel W, Will E et al. Pharmacok
 | CL (L/h) | CL | 0.23 | L/h |
 | t ½ (h) | t1/2z | 7.65 | h |
 | absorption rate constant for the slow absorption component | kabs | 5.37 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brivaracetam/Brivaracetam_Pressler2024_all_patients/Brivaracetam_Pressler2024_all_patients_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

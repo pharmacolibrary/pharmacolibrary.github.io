@@ -35,10 +35,14 @@ Dziubina A, Szkatuła D, Szafarz M, Siwek A, Kowalski M, Gdula-Argasińska J. Se
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_acetylsalicylic_acid v_f_acetylsalicylic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F [L/h/kg] | CL/F | 36.5 | L/h/kg |
 | V/F (derived from CL·t½/ln2) | V/F | 13122.4656 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Dziubina2026_reference/AcetylsalicylicAcid_Dziubina2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

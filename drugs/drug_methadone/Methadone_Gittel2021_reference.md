@@ -29,11 +29,15 @@ Gittel C, Schulz-Kornas E, Sandbaumhüter FA, Theurillat R, Vervuert I, Larenza 
 <figure class="pk-models-diagram"><img src="drugs/drug_methadone/Methadone_Gittel2021_reference/Methadone_Gittel2021_reference.svg" alt="Methadone_Gittel2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_l_methadone v_l_methadone cl_l_methadone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal half-life | t1/2z | 44.3 | minutes |
 | volume of distribution | V | 0.43 | L kg-1 |
 | plasma clearance | CL | 7.77 | mL minute-1 kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methadone/Methadone_Gittel2021_reference/Methadone_Gittel2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

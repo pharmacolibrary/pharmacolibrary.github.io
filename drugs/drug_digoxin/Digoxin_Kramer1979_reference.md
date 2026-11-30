@@ -29,12 +29,16 @@ Kramer WG, Kolibash AJ, Lewis RP, Bathala MS, Visconti JA, Reuning RH. Pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_digoxin t1_2z_digoxin v_digoxin kabs_digoxin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total body clearance of digoxin | CL | 3.6 | ml/min/kg |
 | terminal t1/2 | t1/2z | 42 | hr |
 | Vd threshold | V | 5.0 | L/kg |
 | apparent Ka | kabs | 2.29 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_digoxin/Digoxin_Kramer1979_reference/Digoxin_Kramer1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

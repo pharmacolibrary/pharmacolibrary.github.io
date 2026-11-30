@@ -30,6 +30,8 @@ González-Sales M, Lennox AL, Huang F, Pamulapati C, Wan Y, Sun L et al. Populat
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_imetelstat v_imetelstat k21_imetelstat bmax_imetelstat kint_imetelstat kon_imetelstat koff_imetelstat vmax_imetelstat effect_of_sex_on_cl_imetelstat theta_q61_sex_imetelstat"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL, clearance from central compartment | CL | 1.00 | L/h | 3.50 | 43.7 (4.36% RSE) |
@@ -42,6 +44,8 @@ González-Sales M, Lennox AL, Huang F, Pamulapati C, Wan Y, Sun L et al. Populat
 | Effect of MM malignancy on V c | Vmax | -0.233 |  | 28.3 |  |
 | effect_of_sex_on_cl | effect_of_sex_on_cl | -0.299 |  | 17.1 |  |
 | theta_q61_sex | theta_q61_sex | -0.122 |  | 27.3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_imetelstat/Imetelstat_GonzlezSales2024_reference/Imetelstat_GonzlezSales2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

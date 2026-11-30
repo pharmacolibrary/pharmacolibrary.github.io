@@ -29,12 +29,16 @@ Lin S, Nikanjam M, Capparelli EV, Allegrini A, Pavone D, Yim DS et al. Evaluatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_omeprazole v_f_omeprazole kabs_omeprazole tlag_omeprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Median CL/F | CL/F | 23.7 | L/h |
 | V/F | V/F | 47.6 | L |
 | k 01 | kabs | 0.05 | min À1 |
 | lag time (ALAG1, h) | tlag | 0.26 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omeprazole/Omeprazole_Lin2018_reference/Omeprazole_Lin2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

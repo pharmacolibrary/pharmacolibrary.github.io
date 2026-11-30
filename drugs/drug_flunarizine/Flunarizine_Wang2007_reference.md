@@ -30,11 +30,15 @@ Wang YJ, Wang J, Zhang HY, He HB, Tang X. Formulation, preparation and evaluatio
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_flunarizine t1_2z_flunarizine kel_flunarizine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC(0-t) | AUC | 6.13 | mug.h mL(-1) |
 | t(1/2) | t1/2z | 5.32 | h |
 | Ke | kel | 0.16 | L h(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flunarizine/Flunarizine_Wang2007_reference/Flunarizine_Wang2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

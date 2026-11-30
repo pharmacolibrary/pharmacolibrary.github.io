@@ -31,11 +31,15 @@ Pelligand L, King JN, Hormazabal V, Toutain PL, Elliott J, Lees P. Differential 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ketoprofen v_f_ketoprofen kabs_ketoprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | S(+) ketoprofen clearance scaled by bioavailability (CL/F) | CL/F | 0.114 | L/kg/h |
 | Vz/F [L/kg] | V/F | 187.73 | L/kg |
 | Ka | kabs | 5.63 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketoprofen/Ketoprofen_Pelligand2014_reference/Ketoprofen_Pelligand2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

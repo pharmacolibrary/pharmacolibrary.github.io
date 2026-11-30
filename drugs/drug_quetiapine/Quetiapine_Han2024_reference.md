@@ -29,11 +29,15 @@ Han L, Gu JQ, Mao JH, Liu XQ, Jiao Z. Insights into the population pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_quetiapine auc_ratio_quetiapine kabs_quetiapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | median apparent clearance in adults | CL/F | 87.7 | L/h |
 | strong cytochrome P450 3A4 inhibitors reduced it by | AUC ratio | 93 | % |
 | first-order absorption rate (fixed, ziprasidone published model) | kabs | 0.5 | h⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quetiapine/Quetiapine_Han2024_reference/Quetiapine_Han2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

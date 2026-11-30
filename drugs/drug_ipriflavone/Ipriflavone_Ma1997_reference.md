@@ -27,11 +27,15 @@ Ma XH, Xu Y, Liu TP. [High performance liquid chromatographic method for the det
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_ipriflavone auc_ipriflavone frel_ipriflavone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean T1/2 beta | t1/2β | 12.0 | h |
 | AUC0--&gt;infinity | AUC∞ | 804.99 | ng.h.ml-1 |
 | relative bioavailability | Frel | 1.003 | ipriflavone made in China vs that made in Japan |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ipriflavone/Ipriflavone_Ma1997_reference/Ipriflavone_Ma1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

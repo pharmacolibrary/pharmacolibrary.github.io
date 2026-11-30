@@ -31,6 +31,8 @@ Morse JD, Sundermann M, Hannam JA, Kokki H, Kokki M, Anderson BJ. Population pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_oxycodone q_oxycodone q3_oxycodone v1_oxycodone v2_oxycodone v3_oxycodone frel_oxycodone tlag_oxycodone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 48.6 | L.h-1 .70 kg-1 |
@@ -41,6 +43,8 @@ Morse JD, Sundermann M, Hannam JA, Kokki H, Kokki M, Anderson BJ. Population pha
 | V3 | V3 | 28.9 | L.70 kg-1 |
 | relative bioavailability | Frel | 0.673 | nasogastric |
 | lag time | tlag | 8.7 | minutes |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxycodone/Oxycodone_Morse2021_reference/Oxycodone_Morse2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

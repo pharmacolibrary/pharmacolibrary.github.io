@@ -32,11 +32,15 @@ Levin VA, Hoffman W, Weinkam RJ. Pharmacokinetics of BCNU in man: a preliminary 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_bcnu cl_bcnu kel_bcnu"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution | V | 3.25 | liters/kg |
 | clearance | CL | 56 | ml/minute/kg |
 | transfer constant from the central compartment to the outside (K10) | kel | 0.0324 | MINUTE-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carmustine/Carmustine_Levin1978_reference/Carmustine_Levin1978_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

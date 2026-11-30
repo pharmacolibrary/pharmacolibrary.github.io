@@ -27,12 +27,16 @@ Pasquiers B, Blanchet B, Puéchal X, Declèves X, Cohen P, Goulvestre C et al. C
 <figure class="pk-models-diagram"><img src="drugs/drug_rituximab/Rituximab_Pasquiers2025_reference/Rituximab_Pasquiers2025_reference.svg" alt="Rituximab_Pasquiers2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_rituximab v1_rituximab v2_rituximab q_rituximab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/day) | CL | 0.15 | L/day |
 | V1 (L) | V1 | 2.61 | L |
 | V2 (L) | V2 | 3.01 | L |
 | Q (L/day) | Q | 0.52 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rituximab/Rituximab_Pasquiers2025_reference/Rituximab_Pasquiers2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

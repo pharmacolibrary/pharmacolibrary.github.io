@@ -30,10 +30,14 @@ Thybaud E, Caquet T. Uptake and elimination of lindane by Lymnaea palustris (Mol
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_lindane t1_2_lindane_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | half-life in the central compartment | t1/2α | 0.7 | hr |
 | half-life in the peripheral compartment | t1/2β | 130.2 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lindane/Lindane_Thybaud1991_reference/Lindane_Thybaud1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

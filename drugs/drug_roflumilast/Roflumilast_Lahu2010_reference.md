@@ -32,9 +32,13 @@ Lahu G, Hünnemeyer A, Diletti E, Elmlinger M, Ruth P, Zech K et al. Population 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_roflumilast_and_roflumilast_n_oxide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance ... in healthy subjects | CL | 10.5 | L h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_roflumilast/Roflumilast_Lahu2010_reference/Roflumilast_Lahu2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

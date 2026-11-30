@@ -33,12 +33,16 @@ Griffioen JA, Fayette MA, Proudfoot JS, Howard LL, Papich MG. Penciclovir pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_penciclovir auc_penciclovir cmax_penciclovir t1_2ka_penciclovir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | time to maximum concentration | tmax | 2.12 | hours |
 | area under the concentration-versus-time curve | AUC | 33.93 | μg·h/mL |
 | maximum observed concentration | Cmax | 3.73 | μg/mL |
 | absorption half-life | t1/2ka | 0.65 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_penciclovir/Penciclovir_Griffioen2024_reference/Penciclovir_Griffioen2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

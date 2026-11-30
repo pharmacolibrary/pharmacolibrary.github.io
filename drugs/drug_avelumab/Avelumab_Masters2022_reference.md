@@ -33,6 +33,8 @@ Masters JC, Khandelwal A, di Pietro A, Dai H, Brar S. Model-informed drug develo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_avelumab v1_avelumab v2_avelumab q_avelumab theta_cl_weight_avelumab theta_v1_weight_avelumab theta_v2_weight_avelumab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | θ CL, L/h | CL | 0.0269 | L/h | 1.026 |  |
@@ -42,6 +44,8 @@ Masters JC, Khandelwal A, di Pietro A, Dai H, Brar S. Model-informed drug develo
 | theta_cl_weight | theta_cl_weight | 0.4714 |  | 6.402 |  |
 | theta_v1_weight | theta_v1_weight | 0.4694 |  | 6.79 |  |
 | theta_v2_weight | theta_v2_weight | 0.5826 |  | 5.183 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_avelumab/Avelumab_Masters2022_reference/Avelumab_Masters2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

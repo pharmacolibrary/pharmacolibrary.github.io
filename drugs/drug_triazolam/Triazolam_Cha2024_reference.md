@@ -31,12 +31,16 @@ Cha HJ, Han S, Pak KC, Kim H. Development of a Web Application for Simulating Pl
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_triazolam v_f_triazolam kabs_triazolam tlag_triazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 19.76 | L/h |
 | Vd/F (L) | V/F | 74.8 | L |
 | Ka (1/h) | kabs | 5.41 | 1/h |
 | ALAG (h) | tlag | 0.394 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_triazolam/Triazolam_Cha2024_reference/Triazolam_Cha2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

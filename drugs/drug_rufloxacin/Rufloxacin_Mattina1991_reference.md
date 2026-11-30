@@ -31,6 +31,8 @@ Mattina R, Bonfiglio G, Cocuzza CE, Gulisano G, Cesana M, Imbimbo BP. Pharmacoki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_rufloxacin cmax_rufloxacin tmax_rufloxacin v_f_rufloxacin cl_f_rufloxacin clr_rufloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption half-life | t1/2ka | 17 | min |
@@ -39,6 +41,8 @@ Mattina R, Bonfiglio G, Cocuzza CE, Gulisano G, Cesana M, Imbimbo BP. Pharmacoki
 | Apparent volumes of distribution | V/F | 111 | liters |
 | apparent plasma clearances | CL/F | 46 | ml/min |
 | Renal clearances | CLR | 18 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rufloxacin/Rufloxacin_Mattina1991_reference/Rufloxacin_Mattina1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

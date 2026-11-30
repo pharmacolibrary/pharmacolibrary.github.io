@@ -33,6 +33,8 @@ Goyal RK, Moffett BS, Gobburu JVS, Al Mohajer M. Population Pharmacokinetics of 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_vancomycin v1_vancomycin q_vancomycin v2_vancomycin crcl_vancomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 7.64 | L/h |
@@ -40,6 +42,8 @@ Goyal RK, Moffett BS, Gobburu JVS, Al Mohajer M. Population Pharmacokinetics of 
 | Q (L/h) | Q | 9.06 | L/h |
 | Vp (L) | V2 | 37.5 | L |
 | θ CRCL | θ CRCL | 1.0 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vancomycin/Vancomycin_Goyal2022_final_pk_model/Vancomycin_Goyal2022_final_pk_model_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -31,6 +31,8 @@ Fan X, Cao K, Wu X, Yan X. Pharmacokinetic-pharmacodynamic modeling of a highly 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_maraviroc v1_maraviroc v2_maraviroc q_maraviroc kabs_maraviroc"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (mL/h) Clearance | CL | 0.69 | mL/h |
@@ -38,6 +40,8 @@ Fan X, Cao K, Wu X, Yan X. Pharmacokinetic-pharmacodynamic modeling of a highly 
 | V4 (mL) Volume of distribution of the peripheral compartment | V2 | 0.12 | mL |
 | Q (mL/h) Tissue distribution clearance | Q | 1.86 | mL/h |
 | ka(IP) (1/h) Absorption rate after intraperitoneal injection | kabs | 0.46 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_maraviroc/Maraviroc_Fan2025_reference/Maraviroc_Fan2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Watson JA, Commons RJ, Tarning J, Simpson JA, Llanos Cuentas A, Lacerda MVG et a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_tafenoquine mtt_tafenoquine cl_f_tafenoquine v1_f_tafenoquine q_f_tafenoquine v2_f_tafenoquine tlag_tafenoquine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | F (%) | Fab | 1 |  |  | 0.0850 (19.2% RSE) |
@@ -40,6 +42,8 @@ Watson JA, Commons RJ, Tarning J, Simpson JA, Llanos Cuentas A, Lacerda MVG et a
 | Q/F (L/h) | Q/F | 5.82 | L/h | 18.3 | 0.151 (20.5% RSE) |
 | Vp/F (L) | V2/F | 311 | L | 14.4 | 0.0256 (25.3% RSE) |
 | Tlag,1 | tlag | 0.147 | h |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tafenoquine/Tafenoquine_Watson2022_reference/Tafenoquine_Watson2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

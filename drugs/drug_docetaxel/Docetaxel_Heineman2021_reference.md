@@ -31,6 +31,8 @@ Heineman T, Baumgart M, Nanavati C, Gabrail N, Van Wart SA, Mager DE et al. Safe
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_docetaxel cmax_docetaxel auc_docetaxel cl_docetaxel v1_docetaxel k12_docetaxel k21_docetaxel k13_docetaxel k31_docetaxel v2_docetaxel v3_docetaxel vss_docetaxel"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T max (h) | tmax | 1.12 | h |
@@ -45,6 +47,8 @@ Heineman T, Baumgart M, Nanavati C, Gabrail N, Van Wart SA, Mager DE et al. Safe
 | V p1 (L) | V2 | 5.43 | L |
 | V p2 (L) | V3 | 132 | L |
 | V ss (L) | Vss | 145 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_docetaxel/Docetaxel_Heineman2021_reference/Docetaxel_Heineman2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

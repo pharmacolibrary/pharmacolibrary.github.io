@@ -29,6 +29,8 @@ Hallén B, Karlsson MO, Stromberg S, Norén B. Bioavailability and disposition o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_terodiline clr_terodiline vss_terodiline t1_2z_terodiline mrt_terodiline t1_2_terodiline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | systemic clearance | CL | 93 | mL/min |
@@ -37,6 +39,8 @@ Hallén B, Karlsson MO, Stromberg S, Norén B. Bioavailability and disposition o
 | terminal half-life | t1/2z | 54 | h |
 | mean residence time | MRT | 77 | h |
 | distribution phase (half-life | t1/2α | 4.5 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_terodiline/Terodiline_Halln1994_reference/Terodiline_Halln1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

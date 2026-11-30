@@ -33,12 +33,16 @@ Jeon S, Juhn JH, Han S, Lee J, Hong T, Paek J et al. Saturable human neopterin r
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_macrogol v_f_macrogol kabs_macrogol tlag_macrogol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 12.2 | L/h |
 | V/F (L) | V/F | 691.0 | L |
 | KA (h-1) | kabs | 0.00653 | h-1 |
 | ALAG (h) | tlag | 85.7 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_macrogol/Macrogol_Jeon2013_reference/Macrogol_Jeon2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

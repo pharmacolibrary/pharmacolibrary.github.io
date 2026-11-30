@@ -31,12 +31,16 @@ Courlet P, Guidi M, Alves Saldanha S, Cavassini M, Stoeckle M, Buclin T et al. P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_maraviroc v_f_maraviroc tlag_maraviroc kabs_maraviroc"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 17.0 | L/h |
 | V/F (L) | V/F | 1000.0 | L |
 | ALAG (h) | tlag | 0.87 | h |
 | ka (h−1) | kabs | 0.69 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_maraviroc/Maraviroc_Courlet2021_reference/Maraviroc_Courlet2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

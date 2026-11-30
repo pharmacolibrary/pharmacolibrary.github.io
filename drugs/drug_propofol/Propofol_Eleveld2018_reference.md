@@ -31,6 +31,8 @@ Eleveld DJ, Colin P, Absalom AR, Struys MMRF. Pharmacokinetic-pharmacodynamic mo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_propofol v2_propofol v3_propofol cl_propofol q_propofol q3_propofol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1 | V1 | 6.28 | litres |
@@ -39,6 +41,8 @@ Eleveld DJ, Colin P, Absalom AR, Struys MMRF. Pharmacokinetic-pharmacodynamic mo
 | CL | CL | 1.79 | litres min-1 |
 | Q2 | Q | 1.75 | litres min-1 |
 | Q3 | Q3 | 1.11 | litres min-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_propofol/Propofol_Eleveld2018_reference/Propofol_Eleveld2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

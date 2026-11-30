@@ -33,6 +33,8 @@ Cuffari C, Pierce D, Korczowski B, Fyderek K, Van Heusen H, Hossack S et al. Ran
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_5_asa clm_f_5_asa v1_f_5_asa cl_f_ac_5_asa v1_f_ac_5_asa kabs_5_asa tlag_5_asa fab_5_asa clr_f_wt_5_asa clrm_f_wt_ac_5_asa clnrm_f_wt_ac_5_asa vcm_f_wt_ac_5_asa theta_clm_f_wt_power_5_asa theta_v1_f_wt_power_5_asa"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLR/F (L/h) | CLR | 1.01 | L/h |
@@ -49,6 +51,8 @@ Cuffari C, Pierce D, Korczowski B, Fyderek K, Van Heusen H, Hossack S et al. Ran
 | vcm_f_wt | vcm_f_wt | 1 |  |
 | theta_clm_f_wt_power | theta_clm_f_wt_power | 0.75 |  |
 | theta_v1_f_wt_power | theta_v1_f_wt_power | 1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mesalazine/Mesalazine_Cuffari2016_nonmem_estimates/Mesalazine_Cuffari2016_nonmem_estimates_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

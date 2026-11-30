@@ -33,12 +33,16 @@ Min T, Sun J, Yi Y, Wang HX, Hang F, Ai YW et al. Microanalysis, Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fluorescein v1_fluorescein v2_fluorescein q_fluorescein"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL1 (L/h/kg) | CL | 0.53 | L/h/kg |
 | V1 (L/kg) | V1 | 0.09 | L/kg |
 | V2 (L/kg) | V2 | 0.26 | L/kg |
 | CL2 (L/h/kg) | Q | 0.6 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorescein/Fluorescein_Min2015_reference/Fluorescein_Min2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

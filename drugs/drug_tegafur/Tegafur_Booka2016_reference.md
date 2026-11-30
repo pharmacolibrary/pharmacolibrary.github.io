@@ -33,10 +33,14 @@ Booka E, Imamura CK, Takeuchi H, Hamamoto Y, Gomi D, Mizukami T et al. Developme
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_5_fu vm_f_5_fu"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h/m2) | CLm/F | 41.8 | L/h/m2 |
 | V/F (L/m2) | Vm/F | 23.6 | L/m2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tegafur/Tegafur_Booka2016_reference/Tegafur_Booka2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

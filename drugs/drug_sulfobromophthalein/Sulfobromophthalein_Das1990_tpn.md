@@ -29,11 +29,15 @@ Das JB, Ghosh S, Cosentino CM, Ansari GG. Hepatic organic anion transport kineti
 <figure class="pk-models-diagram"><img src="drugs/drug_sulfobromophthalein/Sulfobromophthalein_Das1990_tpn/Sulfobromophthalein_Das1990_tpn.svg" alt="Sulfobromophthalein_Das1990_tpn diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v_sulfobromophthalein kel_sulfobromophthalein cl_sulfobromophthalein"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Plasma volume (Vd) (ml/kg) | V | 45.2 | ml/kg |
 | Extraction coefficient (Ke) (fraction/min) | kel | 0.083 | 1/min |
 | CLssa (Ke·Vd) (ml/kg·min) | CL | 4.94 | ml/kg·min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulfobromophthalein/Sulfobromophthalein_Das1990_tpn/Sulfobromophthalein_Das1990_tpn_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

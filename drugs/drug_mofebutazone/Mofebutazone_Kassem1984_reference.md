@@ -28,11 +28,15 @@ Kassem MA, Schulte KE. Pharmacokinetics of [4-14C] mofebutazone after oral admin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_mofebutazone kel_mofebutazone clr_mofebutazone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka | kabs | 10.1 | h-1 |
 | kel | kel | 0.304 | h-1 |
 | The renal clearance of mofebutazone in man | CLR | 3.38 | l/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mofebutazone/Mofebutazone_Kassem1984_reference/Mofebutazone_Kassem1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

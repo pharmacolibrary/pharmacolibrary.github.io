@@ -31,12 +31,16 @@ Zhang S, Li Y, Tan H, Li Y, Qin Y, Wu T et al. Effect of Adjunctive Inhalation o
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_erythromycin v1_erythromycin v2_erythromycin q_erythromycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | typical CL | CL | 2.6 | L/h |
 | central volume of distribution (VC) | V1 | 13.6 | L |
 | peripheral volume of distribution (VP) | V2 | 17.6 | L |
 | intercompartmental clearance (Q) | Q | 22.1 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_erythromycin/Erythromycin_Zhang2026v2_reference/Erythromycin_Zhang2026v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Chen Y, Wu X, Tsai C, Chang L, Yu J, Cao G et al. Integrative population pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nemonoxacin v2_nemonoxacin q_nemonoxacin v3_nemonoxacin kabs_nemonoxacin tlag_nemonoxacin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL | CL | 0 | L/h |  |
@@ -38,6 +40,8 @@ Chen Y, Wu X, Tsai C, Chang L, Yu J, Cao G et al. Integrative population pharmac
 | V3 | V3 | 0 | L |  |
 | KA | kabs | 6 | 1/h |  |
 | TLAG | tlag | -2 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nemonoxacin/Nemonoxacin_Chen2023_bias/Nemonoxacin_Chen2023_bias_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

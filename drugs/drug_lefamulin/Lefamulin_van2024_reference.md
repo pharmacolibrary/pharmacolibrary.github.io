@@ -31,6 +31,8 @@ van Os W, Pham AD, Eberl S, Minichmayr IK, van Hasselt JGC, Zeitlinger M. Integr
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_lefamulin v1_lefamulin q_lefamulin v2_lefamulin q3_lefamulin v3_lefamulin equation_variable_lefamulin kp_lefamulin v_lefamulin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/h) | CL | 137 | L/h | 6.2 | 21.5 (20.9% RSE) |
@@ -42,6 +44,8 @@ van Os W, Pham AD, Eberl S, Minichmayr IK, van Hasselt JGC, Zeitlinger M. Integr
 | PBmax (mg/L) | equation variable | 12.7 | mg/L |  |  |
 | Kp (mg/L) | Kp | 2.07 | mg/L |  |  |
 | Vsub (L) | V | 2.29 | L |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lefamulin/Lefamulin_van2024_reference/Lefamulin_van2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

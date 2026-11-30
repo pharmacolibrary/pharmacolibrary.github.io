@@ -29,6 +29,8 @@
 <figure class="pk-models-diagram"><img src="drugs/drug_ticagrelor/Ticagrelor_strand2019_reference/Ticagrelor_strand2019_reference.svg" alt="Ticagrelor_strand2019_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_ticagrelor q_f_ticagrelor v1_f_ticagrelor v2_f_ticagrelor kabs_ticagrelor tlag_ticagrelor frel_ticagrelor cl_f_ar_c124910xx fm_ar_c124910xx q_f_ar_c124910xx v1_f_ar_c124910xx v2_f_ar_c124910xx exponent_for_pru_error_ticagrelor"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (l h –1 ) | CL/F | 16.6 | l h –1 |
@@ -44,6 +46,8 @@
 | Vc m /F (l) | V1/F | 7.04 | l |
 | Vp m /F (l) | V2/F | 42.3 | l |
 | exponent_for_pru_error | exponent_for_pru_error | 0.48 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ticagrelor/Ticagrelor_strand2019_reference/Ticagrelor_strand2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -31,11 +31,15 @@ Bai H, Yun J, Wang Z, Ma Y, Liu W. Population pharmacokinetics study of tacrolim
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_methylprednisolone v1_f_methylprednisolone kabs_methylprednisolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 38.9 | L.h-1 |
 | Vc/F | V1/F | 1603.6 | L |
 | fixed absorption rate constant (Ka) | kabs | 0.35 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methylprednisolone/Methylprednisolone_Bai2024_reference/Methylprednisolone_Bai2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

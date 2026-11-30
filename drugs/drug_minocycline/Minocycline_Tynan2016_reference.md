@@ -33,6 +33,8 @@ Tynan BE, Papich MG, Kerl ME, Cohn LA. Pharmacokinetics of minocycline in domest
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_minocycline fu_minocycline t1_2z_minocycline vss_minocycline cl_minocycline cmax_minocycline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Oral bioavailability | Fab | 62 | % |
@@ -41,6 +43,8 @@ Tynan BE, Papich MG, Kerl ME, Cohn LA. Pharmacokinetics of minocycline in domest
 | apparent volume of distribution at steady-state | Vss | 1.5 | l/kg |
 | systemic clearance | CL | 2.9 | ml/kg/min |
 | peak concentration (Cmax) | Cmax | 4.77 | µg/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_minocycline/Minocycline_Tynan2016_reference/Minocycline_Tynan2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -28,11 +28,15 @@ Endrenyi L, Inaba T, Kalow W. Genetic study of amobarbital elimination based on 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_amobarbital kel_amobarbital cl_amobarbital"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | biologic half-life | t1/2z | 22.8 | hr |
 | kel | kel | 0.051 | hr-1 |
 | plasma clearance | CL | 37.7 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amobarbital/Amobarbital_Endrenyi1976_reference/Amobarbital_Endrenyi1976_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

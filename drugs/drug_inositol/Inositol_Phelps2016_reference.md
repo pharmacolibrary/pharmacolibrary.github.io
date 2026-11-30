@@ -33,6 +33,8 @@ Phelps DL, Ward RM, Williams RL, Nolen TL, Watterberg KL, Oh W et al. Safety and
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_inositol cl_inositol r1_inositol kel_inositol t1_2z_inositol equation_variable_inositol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | V – volume | V | 0.5610 | L/kg | 0.0345 |
@@ -41,6 +43,8 @@ Phelps DL, Ward RM, Williams RL, Nolen TL, Watterberg KL, Oh W et al. Safety and
 | k – elimination rate (=Cl/V) | kel | 0.1098 | 1/hr | 0.0154 |
 | t1/2 – half=life (=.693/k) | t1/2z | 6.31 | hr | 0.605 |
 | E – concentration due to endogenous infusion (=R/Cl) | equation variable | 40.71 | Standard Error | 1.655 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_inositol/Inositol_Phelps2016_reference/Inositol_Phelps2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Benakis A, Schopfer C, Paris M, Plessas CT, Karayannakos PE, Dondas I et al. Pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_arteether t1_2z_arteether cmax_arteether cl_f_arteether auc_arteether"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T1/2ka | t1/2ka | 0.3 | h |
@@ -37,6 +39,8 @@ Benakis A, Schopfer C, Paris M, Plessas CT, Karayannakos PE, Dondas I et al. Pha
 | Cmax | Cmax | 110 | ng/ml |
 | Cltot/F | CL/F | 1.69 | ml/min |
 | AUC | AUC | 2797 | ng/ml/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_artemotil/Artemotil_Benakis1991_reference/Artemotil_Benakis1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

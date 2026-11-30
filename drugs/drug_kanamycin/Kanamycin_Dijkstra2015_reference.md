@@ -29,10 +29,14 @@ Dijkstra JA, van Altena R, Akkerman OW, de Lange WC, Proost JH, van der Werf TS 
 <figure class="pk-models-diagram"><img src="drugs/drug_kanamycin/Kanamycin_Dijkstra2015_reference/Kanamycin_Dijkstra2015_reference.svg" alt="Kanamycin_Dijkstra2015_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_kanamycin v_kanamycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 4.62 | L/h |
 | V d (L) | V | 12.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_kanamycin/Kanamycin_Dijkstra2015_reference/Kanamycin_Dijkstra2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

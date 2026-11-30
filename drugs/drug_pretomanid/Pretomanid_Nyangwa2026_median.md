@@ -31,11 +31,15 @@ Nyang'wa BT, Motta I, Moodliar R, Solodovnikova V, Rajaram S, Rasool M et al. Po
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_pretomanid ctrough_pretomanid cmax_pretomanid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC 0−24 (µg×h/L) | AUCt | 64000 | µg·h/L |
 | Ctrough (µg/L) | Ctrough | 2000 | µg/L |
 | Cmax (µg/L) | Cmax | 3000 | µg/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pretomanid/Pretomanid_Nyangwa2026_median/Pretomanid_Nyangwa2026_median_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

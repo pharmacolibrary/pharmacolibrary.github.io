@@ -28,10 +28,14 @@ Saito M, Kaibara A, Kadokura T, Toyoshima J, Yoshida S, Kazuta K et al. Pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ipragliflozin auct_ipragliflozin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | population mean oral clearance | CL/F | 9.47 | L/h |
 | medians (95% prediction intervals) of AUC24h | AUCt | 5417 | ng·h/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ipragliflozin/Ipragliflozin_Saito2019_reference/Ipragliflozin_Saito2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Decker RL, Ernest CS, Radtke DB, Prakash A, Zhang X. A Population Pharmacokineti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="d1_baricitinib clnr_baricitinib clr_baricitinib v1_f_baricitinib qd_baricitinib v2_f_baricitinib tlag_baricitinib auct_baricitinib v1_baricitinib theta_d1_category_baricitinib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | D1 (h) | D1 | 0.263 | h | 164 |
@@ -42,6 +44,8 @@ Decker RL, Ernest CS, Radtke DB, Prakash A, Zhang X. A Population Pharmacokineti
 | Allometric scaling CLb | AUCt | 0.75 | %SEE |  |
 | Allometric scaling Vc,e | V1 | 1 | %SEE |  |
 | theta_d1_category | theta_d1_category | 0.311 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_baricitinib/Baricitinib_Decker2026_reference/Baricitinib_Decker2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

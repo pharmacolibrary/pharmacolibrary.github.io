@@ -30,10 +30,14 @@ Ericsson H, Tholander B, Björkman JA, Nordlander M, Regårdh CG. Pharmacokineti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_clevidipine t1_2_clevidipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | median initial half-life of the individual value (Bayesian estimates) in the rabbit | t1/2z | 12 | s |
 | median initial half-life of the individual value (Bayesian estimates) in the rat | t1/2α | 20 | s |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clevidipine/Clevidipine_Ericsson1999v3_reference/Clevidipine_Ericsson1999v3_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

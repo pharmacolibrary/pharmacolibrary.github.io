@@ -33,11 +33,15 @@ Shah RV, Kipper K, Baker EH, Barker CIS, Oldfield I, Davidson HC et al. Intraven
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_clarithromycin v_clarithromycin q_clarithromycin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θCL (L/h/70 kg) | CL | 8.17 | L/h/70 kg | 17 |
 | θV1 (L/70 kg) | V | 25.7 | L/70 kg | 29 |
 | θQ (L/h/70 kg) | Q | 62.0 | L/h/70 kg | 18 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clarithromycin/Clarithromycin_Shah2025_reference/Clarithromycin_Shah2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

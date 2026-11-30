@@ -31,11 +31,15 @@ Estelberger W, Zitta S, Lang T, Mayer F, Mauric A, Horn S et al. System identifi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_aminohippuric_acid e_aminohippuric_acid cl_aminohippuric_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | PA* | Q | 295.5 | ml/min |
 | LA* | E | 215.6 | ml/min |
 | PK* | CL | 70.9 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aminohippuric_acid/AminohippuricAcid_Estelberger1995_reference/AminohippuricAcid_Estelberger1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

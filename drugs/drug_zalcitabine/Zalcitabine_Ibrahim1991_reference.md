@@ -33,6 +33,8 @@ Ibrahim SS, Boudinot FD. Pharmacokinetics of 2',3'-dideoxycytidine after high-do
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_2_3_dideoxycytidine_ddc_zalcitabine cl_2_3_dideoxycytidine_ddc_zalcitabine clr_2_3_dideoxycytidine_ddc_zalcitabine clnr_2_3_dideoxycytidine_ddc_zalcitabine vss_2_3_dideoxycytidine_ddc_zalcitabine v_2_3_dideoxycytidine_ddc_zalcitabine kabs_2_3_dideoxycytidine_ddc_zalcitabine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal half-life | t1/2z | 1.29 | h |
@@ -42,6 +44,8 @@ Ibrahim SS, Boudinot FD. Pharmacokinetics of 2',3'-dideoxycytidine after high-do
 | steady-state volume of distribution of DDC | Vss | 1.25 | L/kg |
 | V e D in occipital cortex in the baseline condition | V | 0.6 | ml g À1 |
 | ka | kabs | 50.0 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference/Zalcitabine_Ibrahim1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

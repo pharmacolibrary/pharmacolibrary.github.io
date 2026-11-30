@@ -33,6 +33,8 @@ Chan PLS, Singh RSP, Cox DS, Shi H, Damle B, Nicholas T. Dosing recommendation o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nirmatrelvir v2_nirmatrelvir q_nirmatrelvir v3_nirmatrelvir kabs_nirmatrelvir clnorm_nirmatrelvir nclcrpower_lt_nclcrbreakpoint_nirmatrelvir f1power_nirmatrelvir cl_ratio_nirmatrelvir fab_nirmatrelvir theta_q314_age_power_nirmatrelvir v_nirmatrelvir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL, L/h | CL | 8.98 | L/h |
@@ -47,6 +49,8 @@ Chan PLS, Singh RSP, Cox DS, Shi H, Damle B, Nicholas T. Dosing recommendation o
 | Effect of 150‐mg tablet on F1 | Fab | -0.391 |  |
 | theta_q314_age_power | theta_q314_age_power | -0.419 |  |
 | Vd | V | 97.1 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_sir_a_run_statistics/Nirmatrelvir_Chan2023_sir_a_run_statistics_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

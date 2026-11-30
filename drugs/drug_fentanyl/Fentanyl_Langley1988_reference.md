@@ -31,10 +31,14 @@ Langley MS, Heel RC. Propofol. A review of its pharmacodynamic and pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fentanyl v_fentanyl"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 132.0 | L/h |
 | Vd | V | 322.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fentanyl/Fentanyl_Langley1988_reference/Fentanyl_Langley1988_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

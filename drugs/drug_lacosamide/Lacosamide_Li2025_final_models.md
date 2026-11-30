@@ -33,11 +33,15 @@ Li Y, Guo HL, Fan L, Wang J, Hu YH, Zhang YY et al. PopPK modeling supports BW b
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_lacosamide v_f_lacosamide kabs_lacosamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 1.51 | L/h |
 | V/F (L) | V/F | 23.7 | L |
 | Ka | kabs | 2.45 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lacosamide/Lacosamide_Li2025_final_models/Lacosamide_Li2025_final_models_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

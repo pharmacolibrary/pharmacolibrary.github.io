@@ -28,6 +28,8 @@ Lalonde RL, Lessard D, Gaudreault J. Population pharmacokinetics of terfenadine.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_terfenadine tlag_terfenadine cl_f_terfenadine v1_f_terfenadine cmax_terfenadine tmax_terfenadine t1_2z_terfenadine v2_terfenadine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Population mean Ka | kabs | 2.8 | hr-1 |
@@ -38,6 +40,8 @@ Lalonde RL, Lessard D, Gaudreault J. Population pharmacokinetics of terfenadine.
 | Tmax | tmax | 1.3 | hr |
 | t1/2 lambda Z | t1/2z | 15.1 | hr |
 | V lambda Z/F | V2 | 119.2 | 1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_terfenadine/Terfenadine_Lalonde1996_reference/Terfenadine_Lalonde1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

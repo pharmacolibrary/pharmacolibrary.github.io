@@ -29,12 +29,16 @@ Xiang Q, Yang Y, Li G, Chen S, Yang Y, Liu L et al. Population Pharmacokinetic/P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_tacrolimus v_f_tacrolimus cl_f_tacrolimus kel_tacrolimus"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Ka (h−1) | kabs | 3.09 | h−1 |  |
 | V/F (L) | V/F | 1497 | L | 89.6 (None% RSE) |
 | CL/F (L/h) | CL/F | 24.7 | L/h | 35.7 (None% RSE) |
 | β | kel | 0.264 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tacrolimus/Tacrolimus_Xiang2025_base/Tacrolimus_Xiang2025_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

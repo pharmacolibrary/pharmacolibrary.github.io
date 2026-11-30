@@ -29,6 +29,8 @@ de Wit D, Schneider TC, Moes DJ, Roozen CF, den Hartigh J, Gelderblom H et al. E
 <figure class="pk-models-diagram"><img src="drugs/drug_everolimus/Everolimus_de2016_final/Everolimus_de2016_final.svg" alt="Everolimus_de2016_final diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_everolimus fab_everolimus v1_f_everolimus kabs_everolimus q_everolimus v2_everolimus equation_variable_everolimus"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl/F (L/h) | CL/F | 17.4 | L/h |
@@ -38,6 +40,8 @@ de Wit D, Schneider TC, Moes DJ, Roozen CF, den Hartigh J, Gelderblom H et al. E
 | Q (L/h) | Q | 51.1 | L/h |
 | V 2 (L) | V2 | 400 | L |
 | θ TTT on F | equation variable | 0.792 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_everolimus/Everolimus_de2016_final/Everolimus_de2016_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

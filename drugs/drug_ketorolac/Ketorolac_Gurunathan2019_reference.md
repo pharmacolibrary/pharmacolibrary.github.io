@@ -31,10 +31,14 @@ Gurunathan U, Parker SL, Maguire R, Ramdath D, Bijoor M, Wallis SC et al. Popula
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ketorolac v_ketorolac"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The clearance of the S (-) ketorolac enantiomer was higher than R (+) ketorolac | CL | 4.5 | L/h |
 | fentanyl volume of distribution | V | 4.7 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketorolac/Ketorolac_Gurunathan2019_reference/Ketorolac_Gurunathan2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

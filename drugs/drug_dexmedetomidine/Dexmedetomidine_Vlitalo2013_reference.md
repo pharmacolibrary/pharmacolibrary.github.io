@@ -31,10 +31,14 @@ Välitalo PA, Ahtola-Sätilä T, Wighton A, Sarapohja T, Pohjanjousi P, Garratt 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_dexmedetomidine creatinine_clearance_dexmedetomidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | difference in population estimates of CL and volume of distribution (V d) | V | 1 | % |
 | Creatinine clearance | Creatinine clearance | 58.5 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexmedetomidine/Dexmedetomidine_Vlitalo2013_reference/Dexmedetomidine_Vlitalo2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

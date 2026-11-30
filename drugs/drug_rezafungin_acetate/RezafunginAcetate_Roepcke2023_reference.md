@@ -31,6 +31,8 @@ Roepcke S, Passarell J, Walker H, Flanagan S. Population pharmacokinetic modelin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_rezafungin theta_cl_category_rezafungin v_rezafungin q_rezafungin q3_rezafungin theta_q319_weight_power_rezafungin theta_q319_weight_power_rezafungin_2 theta_v1_category_rezafungin theta_q319_weight_power_rezafungin_3 theta_q319_weight_power_rezafungin_4"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL | CL | 2.77 | L/h | 13.7 |
@@ -43,6 +45,8 @@ Roepcke S, Passarell J, Walker H, Flanagan S. Population pharmacokinetic modelin
 | theta_v1_category | theta_v1_category | 18.1 |  |  |
 | theta_q319_weight_power | theta_q319_weight_power | 11.4 |  |  |
 | theta_q319_weight_power | theta_q319_weight_power | 14.9 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rezafungin_acetate/RezafunginAcetate_Roepcke2023_reference/RezafunginAcetate_Roepcke2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

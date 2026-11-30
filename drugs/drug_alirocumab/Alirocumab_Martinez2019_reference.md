@@ -31,6 +31,8 @@ Martinez JM, Brunet A, Hurbin F, DiCioccio AT, Rauch C, Fabre D. Population Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_alirocumab effect_of_wt_on_cll_12_a_alirocumab v2_alirocumab kabs_alirocumab v3_alirocumab q_alirocumab vmax_alirocumab km_alirocumab fab_alirocumab tlag_alirocumab theta_v3_age_alirocumab v_alirocumab"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Typical value of CLL (θ1, L/h)a | CL | 0.0114 | L/h |  |
@@ -45,6 +47,8 @@ Martinez JM, Brunet A, Hurbin F, DiCioccio AT, Rauch C, Fabre D. Population Phar
 | Typical value of LAG (θ11, h) | tlag | 0.643 | h |  |
 | theta_v3_age | theta_v3_age | 0.310 |  |  |
 | V | V | 3.2 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alirocumab/Alirocumab_Martinez2019_reference/Alirocumab_Martinez2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

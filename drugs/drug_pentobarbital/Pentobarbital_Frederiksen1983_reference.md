@@ -30,11 +30,15 @@ Frederiksen MC, Henthorn TK, Ruo TI, Atkinson AJ. Pharmacokinetics of pentobarbi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_pentobarbital vss_pentobarbital cl_pentobarbital"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination-phase half-life of pentobarbital | t1/2z | 8.2 | hr |
 | steady-state volume of pentobarbital distribution | Vss | 1.08 | liters/kg |
 | elimination clearance | CL | 0.0013 | liters/min X kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pentobarbital/Pentobarbital_Frederiksen1983_reference/Pentobarbital_Frederiksen1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Kim MS, Hajducek DM, Gilbert JC, Iorio A, Jilma B, Edginton AN. Kinetic Modeling
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_factor_viii v_factor_viii kabs_factor_viii"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θCL (L/h) | CL | 0.000242 | L/h |
 | θV1 (L) | V | 8.35 | L |
 | θka (1/h) | kabs | 1530890000 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_von_willebrand_factor/VonWillebrandFactor_Kim2024_1/VonWillebrandFactor_Kim2024_1_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

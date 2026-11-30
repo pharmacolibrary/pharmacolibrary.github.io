@@ -33,6 +33,8 @@ Wei S, Zhang S, Wang D, Zhang D, Lu Q, Mo J et al. Population pharmacokinetics o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_methotrexate q_methotrexate v1_methotrexate v_methotrexate prop_error_methotrexate v2_methotrexate tlag_methotrexate"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 8.50 | L/h | 26.81 (None% RSE) |
@@ -42,6 +44,8 @@ Wei S, Zhang S, Wang D, Zhang D, Lu Q, Mo J et al. Population pharmacokinetics o
 | σ (proportional) | prop_error | 73.75 | proportional |  |
 | V2 = 5.32 L (37%) | V2 | 5.32 | L |  |
 | t lag,oral | tlag | 0.36 | hour |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Wei2025_reference/Methotrexate_Wei2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

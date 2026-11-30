@@ -33,6 +33,8 @@ Romberg R, Olofsen E, Sarton E, den Hartigh J, Taschner PE, Dahan A. Pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_morphine_6_glucuronide v2_morphine_6_glucuronide v3_morphine_6_glucuronide clm_f_morphine_6_glucuronide q_morphine_6_glucuronide q2_morphine_6_glucuronide equation_variable_morphine_6_glucuronide t1_2z_morphine_6_glucuronide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1, l/kg | V1 | 0.052 | l/kg |
@@ -43,6 +45,8 @@ Romberg R, Olofsen E, Sarton E, den Hartigh J, Taschner PE, Dahan A. Pharmacokin
 | Cl3, l·min−1·kg−1 | Q2 | 0.00096 | l·min−1·kg−1 |
 | C25, nM | equation variable | 275 | nM |
 | t1/2Ke0, h | t1/2z | 6.2 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_morphine/Morphine_Romberg2004_reference/Morphine_Romberg2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

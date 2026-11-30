@@ -29,6 +29,8 @@ Rabie H, Tikiso T, Lee J, Fairlie L, Strehlau R, Bobat R et al. Abacavir Exposur
 <figure class="pk-models-diagram"><img src="drugs/drug_abacavir/Abacavir_Rabie2020_typical_value_value/Abacavir_Rabie2020_typical_value_value.svg" alt="Abacavir_Rabie2020_typical_value_value diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_abacavir v1_abacavir kabs_abacavir fab_abacavir v2_abacavir q_abacavir mtt_abacavir n_transit_abacavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance (liters/h)c | CL | 9.67 | liters/h |
@@ -39,6 +41,8 @@ Rabie H, Tikiso T, Lee J, Fairlie L, Strehlau R, Bobat R et al. Abacavir Exposur
 | Intercompartmental clearance (liters/h)c | Q | 1.35 | liters/h |
 | Absorption mean transit time (min)f | MTT | 3.60 | min |
 | No. of transit compartments | n_transit | 1.03 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abacavir/Abacavir_Rabie2020_typical_value_value/Abacavir_Rabie2020_typical_value_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -28,12 +28,16 @@ Horton TM, Blaney SM, Langevin AM, Kuhn J, Kamen B, Berg SL et al. Phase I trial
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_raltitrexed v_raltitrexed t1_2_raltitrexed t1_2_raltitrexed_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 139 | mL/min/m(2) |
 | volume of distribution | V | 2.4 | L |
 | initial half-life (t(1/2alpha)) | t1/2α | 6 | minutes |
 | terminal half-life (t(1/2beta)) | t1/2β | 45 | minutes |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_raltitrexed/Raltitrexed_Horton2005_reference/Raltitrexed_Horton2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

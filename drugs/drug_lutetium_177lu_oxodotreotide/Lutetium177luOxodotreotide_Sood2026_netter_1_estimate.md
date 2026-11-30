@@ -33,12 +33,16 @@ Sood M, Lachi Silva L, Ho YY, Blumenstein L, Cherfi A, Xu L et al. [. Journal of
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_lutetium_177lu_oxodotreotide v1_lutetium_177lu_oxodotreotide q_lutetium_177lu_oxodotreotide v2_lutetium_177lu_oxodotreotide"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 4.95 | L/h | 0.41 (None% RSE) |
 | Vc (L) | V1 | 21.59 | L | 0.52 (None% RSE) |
 | Q (L/h) | Q | 4.78 | L/h |  |
 | Vp (L) | V2 | 202.15 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lutetium_177lu_oxodotreotide/Lutetium177luOxodotreotide_Sood2026_netter_1_estimate/Lutetium177luOxodotreotide_Sood2026_netter_1_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

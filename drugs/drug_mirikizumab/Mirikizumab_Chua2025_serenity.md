@@ -31,6 +31,8 @@ Chua L, Otani Y, Lin Z, Friedrich S, Durand F, Zhang XC. Mirikizumab Pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_mirikizumab bl_bmi_effect_on_f_mirikizumab theta_q49_category_mirikizumab theta_cl_category_mirikizumab theta_cl_albumin_mirikizumab theta_q30_category_mirikizumab theta_q64_category_mirikizumab theta_q77_category_mirikizumab theta_q44_category_mirikizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | BL SES-CD effect on CL | CL | 0.227 |  |
@@ -42,6 +44,8 @@ Chua L, Otani Y, Lin Z, Friedrich S, Durand F, Zhang XC. Mirikizumab Pharmacokin
 | theta_q64_category | theta_q64_category | 3.31 |  |
 | theta_q77_category | theta_q77_category | 1.75 |  |
 | theta_q44_category | theta_q44_category | 33.4 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mirikizumab/Mirikizumab_Chua2025_serenity/Mirikizumab_Chua2025_serenity_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

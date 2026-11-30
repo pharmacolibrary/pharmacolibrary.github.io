@@ -32,11 +32,15 @@ Siederer S, Allen A, Yang S. Population Pharmacokinetics of Inhaled Fluticasone 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_fluticasone_furoate d1_fluticasone_furoate cl_f_fluticasone_furoate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 50 | t1/2z | 1 | h |
 | 200 | D1 | 1 | h |
 | CL/F | CL/F | 94.6 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluticasone_furoate/FluticasoneFuroate_Siederer2016_reference/FluticasoneFuroate_Siederer2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

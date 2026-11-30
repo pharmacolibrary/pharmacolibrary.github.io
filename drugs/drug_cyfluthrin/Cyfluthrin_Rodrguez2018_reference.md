@@ -30,12 +30,16 @@ Rodríguez JL, Ares I, Martínez M, Martínez-Larrañaga MR, Anadón A, Martíne
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_cyfluthrin cmax_cyfluthrin t1_2_cyfluthrin fab_cyfluthrin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC (0-24h) | AUC | 6.11 | mg h/L |
 | Cmax | Cmax | 0.385 | μg/mL |
 | T1/2β | t1/2β | 17.15 | h |
 | Oral bioavailability | Fab | 71.6 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cyfluthrin/Cyfluthrin_Rodrguez2018_reference/Cyfluthrin_Rodrguez2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

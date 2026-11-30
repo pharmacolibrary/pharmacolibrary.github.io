@@ -29,10 +29,14 @@ Foulds G, Stankewich JP, Marshall DC, O'Brien MM, Hayes SL, Weidler DJ et al. Ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_amoxicillin v_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The total clearance of drug from the serum | CL | 266.0 | ml/min |
 | V, | V | 12.3 | liters |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Foulds1983_reference/Amoxicillin_Foulds1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

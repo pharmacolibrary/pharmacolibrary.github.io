@@ -35,11 +35,15 @@ Srivastava S, Boorgula GD, Wang JY, Huang HL, Howe D, Gumbo T et al. Rifampin Ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_rifampicin v_rifampicin kabs_rifampicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | rifampin clearance in the HFS-Mkn model | CL | 23.02 | L/h |
 | volume of distribution | V | 285.8 | L |
 | absorption constant | kabs | 1.61 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rifampicin/Rifampicin_Srivastava2022_reference/Rifampicin_Srivastava2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

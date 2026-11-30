@@ -31,11 +31,15 @@ Xia X, Cai X, Chen J, Jiang S, Zhang J. Construction of warfarin population phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="theta_q321_vkorc1_warfarin theta_q321_vkorc1_warfarin_2 theta_q321_wt_warfarin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | theta_q321_vkorc1 | theta_q321_vkorc1 | 4.3 |  | 16.3 |
 | theta_q321_vkorc1 | theta_q321_vkorc1 | 1.14 |  | 7.7 |
 | theta_q321_wt | theta_q321_wt | 1.34 |  | 34.3 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_warfarin/Warfarin_Xia2024_reference/Warfarin_Xia2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

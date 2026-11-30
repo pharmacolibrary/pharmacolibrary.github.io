@@ -33,6 +33,8 @@ Jones A, Cohen-Barak O, Radivojevic A, Fiedler-Kelly J. Scaling Approaches for P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fremanezumab v1_fremanezumab kabs_fremanezumab q_fremanezumab v2_fremanezumab theta_q319_weight_power_fremanezumab theta_q319_weight_power_fremanezumab_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL: central clearance (L/day) | CL | 0.0905 | L/day |
@@ -42,6 +44,8 @@ Jones A, Cohen-Barak O, Radivojevic A, Fiedler-Kelly J. Scaling Approaches for P
 | Vp: peripheral volume of distribution (L) | V2 | 1.72 | L |
 | theta_q319_weight_power | theta_q319_weight_power | 0.245 |  |
 | theta_q319_weight_power | theta_q319_weight_power | 1.20 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fremanezumab/Fremanezumab_Jones2021_pediatric_model_to_support_phase_3_de/Fremanezumab_Jones2021_pediatric_model_to_support_phase_3_de_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

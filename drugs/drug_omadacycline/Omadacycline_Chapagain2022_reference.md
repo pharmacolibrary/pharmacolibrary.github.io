@@ -33,12 +33,16 @@ Chapagain M, Pasipanodya JG, Athale S, Bernal C, Trammell R, Howe D et al. Omada
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_omadacycline v1_omadacycline v2_omadacycline q_omadacycline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance (L/h) | CL | 10.3 | L/h |
 | Central volume (L) | V1 | 21.1 | L |
 | Peripheral Volume 1 (L) | V2 | 79.9 | L |
 | dilution rate | Q | 0.12 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omadacycline/Omadacycline_Chapagain2022_reference/Omadacycline_Chapagain2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

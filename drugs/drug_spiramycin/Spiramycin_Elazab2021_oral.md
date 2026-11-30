@@ -35,6 +35,8 @@ Elazab ST, Elshater NS, Hashem YH, Al-Atfeehy NM, Lee EB, Park SC et al. Pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_spiramycin tmax_spiramycin kel_spiramycin t1_2z_spiramycin auclast_spiramycin auc_spiramycin v_spiramycin mrt_spiramycin fab_spiramycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (µg/mL) | Cmax | 4.78 | µg/mL |
@@ -46,6 +48,8 @@ Elazab ST, Elshater NS, Hashem YH, Al-Atfeehy NM, Lee EB, Park SC et al. Pharmac
 | Vz_F_obs (L/kg) | V | 6.58 | L/kg |
 | MRT (h) | MRT | 6.63 | h |
 | F (%) | Fab | 77.18 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_spiramycin/Spiramycin_Elazab2021_oral/Spiramycin_Elazab2021_oral_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

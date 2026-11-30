@@ -32,6 +32,8 @@ Serrano-Rodríguez JM, Miraz R, Saitua A, Díez de Castro E, Ledesma-Escobar C, 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_cannabigerol kabs_cannabigerol kel_cannabigerol cl_cannabigerol v1_cannabigerol q_cannabigerol v2_cannabigerol v_cannabigerol_glucuronide fm_cannabigerol_glucuronide cl_cannabigerol_glucuronide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F | Fab | 0.28 |  |
@@ -44,6 +46,8 @@ Serrano-Rodríguez JM, Miraz R, Saitua A, Díez de Castro E, Ledesma-Escobar C, 
 | Vm (L/kg) | V | 0.0047 | L/kg |
 | Fm | fm | 0.29 |  |
 | Clm (L/h/kg) | CL | 0.41 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_estimate/Cannabigerol_SerranoRodrguez2025_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

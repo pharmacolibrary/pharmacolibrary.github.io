@@ -33,10 +33,14 @@ Zhu S, Gilbert JC, Hatala P, Harvey W, Liang Z, Gao S et al. The development and
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_von_willebrand_factor v_f_von_willebrand_factor"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl/F obs (mL/h/kg) | CL/F | 0.466 | mL/h/kg |
 | Vz/F obs (mL/kg) | V/F | 55.3 | mL/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_von_willebrand_factor/VonWillebrandFactor_Zhu2020_reference/VonWillebrandFactor_Zhu2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

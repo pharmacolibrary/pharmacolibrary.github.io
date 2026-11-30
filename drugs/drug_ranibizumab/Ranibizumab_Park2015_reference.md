@@ -31,10 +31,14 @@ Park SJ, Oh J, Kim YK, Park JH, Park JY, Hong HK et al. Intraocular pharmacokine
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ranibizumab v_f_ranibizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (ml/h) | CL/F | 0.03 | ml/h |
 | V/F (ml) | V/F | 3.83 | ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ranibizumab/Ranibizumab_Park2015_reference/Ranibizumab_Park2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

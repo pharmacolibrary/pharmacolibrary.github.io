@@ -29,12 +29,16 @@ Danielak D, Twardosz J, Kasprzyk A, Wachowiak J, Kałwak K, Główka F. Populati
 <figure class="pk-models-diagram"><img src="drugs/drug_treosulfan/Treosulfan_Danielak2018_reference/Treosulfan_Danielak2018_reference.svg" alt="Treosulfan_Danielak2018_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_treosulfan v1_treosulfan q_treosulfan v2_treosulfan"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Cl [l/h/70 kg] | CL | 14.7 | l/h/70 kg | 6.9 | 25.5 (19.8% RSE) |
 | V1 [l/70 kg] | V1 | 26.0 | l/70 kg | 14.0 | 51.4 (20.0% RSE) |
 | Q [l/h] | Q | 2.25 | l/h | 22.2 |  |
 | V2 [l/70 kg] | V2 | 9.93 | l/70 kg | 9.0 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_treosulfan/Treosulfan_Danielak2018_reference/Treosulfan_Danielak2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

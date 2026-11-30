@@ -30,10 +30,14 @@ Ziemniak JA, Boppana VK, Cyronak MJ, Stote RM. A retrospective analysis of fenol
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_fenoldopam auc_fenoldopam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean (+/- SE) renal plasma clearance | CLR | 129 | ml/min |
 | fenoldopam AUC required to half-saturate fenoldopam renal clearance | AUC | 5.2 | ng x hr/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fenoldopam/Fenoldopam_Ziemniak1989_reference/Fenoldopam_Ziemniak1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

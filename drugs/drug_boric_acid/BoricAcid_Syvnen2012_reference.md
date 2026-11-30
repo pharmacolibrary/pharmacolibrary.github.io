@@ -30,12 +30,16 @@ Syvänen S, Schenke M, van den Berg DJ, Voskuyl RA, de Lange EC. Alteration in P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_boric_acid v1_boric_acid v2_boric_acid q_boric_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (mL/min) | CL | 32.1 | mL/min |
 | V 1 (mL) | V1 | 146.0 | mL |
 | V 2 (mL) | V2 | 1840.0 | mL |
 | Q 2 (mL/min) | Q | 66.6 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_boric_acid/BoricAcid_Syvnen2012_reference/BoricAcid_Syvnen2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

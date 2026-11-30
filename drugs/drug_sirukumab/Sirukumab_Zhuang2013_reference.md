@@ -31,11 +31,15 @@ Zhuang Y, Xu Z, de Vries DE, Wang Q, Shishido A, Comisar C et al. Pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_sirukumab v_f_sirukumab kabs_sirukumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 0.54 | l/day |
 | V/F | V/F | 12.2 | l |
 | Ka | kabs | 0.77 | day-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sirukumab/Sirukumab_Zhuang2013_reference/Sirukumab_Zhuang2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

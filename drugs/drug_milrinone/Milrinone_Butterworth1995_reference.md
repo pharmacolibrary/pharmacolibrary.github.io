@@ -29,12 +29,16 @@ Butterworth JF, Hines RL, Royster RL, James RL. A pharmacokinetic and pharmacody
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_milrinone q_milrinone q3_milrinone v_milrinone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl1 | CL | 0.067 | L/min |
 | Cl2 | Q | 1.05 | L/min |
 | Cl3 | Q3 | 0.31 | L/min |
 | Volume of distribution (L) | V | 314.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_milrinone/Milrinone_Butterworth1995_reference/Milrinone_Butterworth1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

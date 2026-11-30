@@ -28,6 +28,8 @@ Barkat K, Ahmad M, Minhas MU, Malik MZ, Sohail M. Development of a simple chroma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_piracetam tmax_piracetam cmax_piracetam auc_piracetam kel_piracetam mrt_piracetam v_piracetam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 | t1/2z | 4.40 | h |
@@ -37,6 +39,8 @@ Barkat K, Ahmad M, Minhas MU, Malik MZ, Sohail M. Development of a simple chroma
 | Ke | kel | 0.16 | h |
 | MRT | MRT | 5.80 | h |
 | Vd | V | 96.36 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_piracetam/Piracetam_Barkat2014_reference/Piracetam_Barkat2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

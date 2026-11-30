@@ -28,6 +28,8 @@ Holford NH. Clinical pharmacokinetics of ethanol. Clinical pharmacokinetics 13(5
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_ethanol ae_ethanol fe_ethanol e_ethanol cl_ethanol clr_ethanol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution estimated from blood concentrations | V | 37 | L/70 kg |
@@ -36,6 +38,8 @@ Holford NH. Clinical pharmacokinetics of ethanol. Clinical pharmacokinetics 13(5
 | typical extraction ratio | E | 0.2 |  |
 | breath clearance at rest | CL | 0.16 | L/h |
 | renal clearance of ethanol | CLR | 0.06 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ethanol/Ethanol_Holford1987_reference/Ethanol_Holford1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,6 +29,8 @@ Periclou A, Phillips L, Ghahramani P, Kapás M, Carrothers T, Khariton T. Popula
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_cariprazine cl_cariprazine v1_f_cariprazine q_cariprazine v2_cariprazine v1_cariprazine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka First-order absorption rate constant | kabs | 0.352 | h−1 |
@@ -37,6 +39,8 @@ Periclou A, Phillips L, Ghahramani P, Kapás M, Carrothers T, Khariton T. Popula
 | Q3/F Apparent first distribution clearance | Q | 0.431 | l/h |
 | VP1/F Apparent first peripheral volume | V2 | 149 | l |
 | DVC/F Apparent DCAR central volume | V1 | 128 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cariprazine/Cariprazine_Periclou2021_reference/Cariprazine_Periclou2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

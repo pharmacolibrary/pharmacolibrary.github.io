@@ -27,6 +27,8 @@ Lauven PM, Witow R, Lussi C, Lühr HG. [The blood level and a pharmacokinetic mo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_prilocaine t1_2_prilocaine_2 v_prilocaine vss_prilocaine cl_prilocaine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t alpha 1/2 | t1/2α | 10 | min |
@@ -34,6 +36,8 @@ Lauven PM, Witow R, Lussi C, Lühr HG. [The blood level and a pharmacokinetic mo
 | V1 | V | 661 | l |
 | V dss | Vss | 254 | l |
 | Cltot | CL | 2310 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_prilocaine/Prilocaine_Lauven1990_reference/Prilocaine_Lauven1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

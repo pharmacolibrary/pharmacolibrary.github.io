@@ -27,12 +27,16 @@ Schwarz JA, Koch W, Bühler V, Kaumeier S. Pharmacokinetics of low molecular (mo
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ae_dextran_1 clr_dextran_1 cl_dextran_1 t1_2z_dextran_1"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean cumulative asymptotic elimination of dextran in the urine | Ae | 75 | % |
 | mean renal clearance | CLR | 137 | ml/min |
 | mean total clearance | CL | 187 | ml/min |
 | terminal half-life of dextran 60 (Macrodex) | t1/2z | 24 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dextran/Dextran_Schwarz1981_reference/Dextran_Schwarz1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

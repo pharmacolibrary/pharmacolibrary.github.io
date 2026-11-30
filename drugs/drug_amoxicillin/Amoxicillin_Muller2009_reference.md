@@ -33,6 +33,8 @@ Muller AE, Oostvogel PM, DeJongh J, Mouton JW, Steegers EA, Dörr PJ et al. Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_amoxicillin v1_amoxicillin v2_amoxicillin v3_amoxicillin q_amoxicillin q2_amoxicillin k14_amoxicillin k41_amoxicillin kcomp_amoxicillin ki0_amoxicillin kabs_amoxicillin tlag_amoxicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (liters/h) | CL | 19.7 | liters/h |
@@ -47,6 +49,8 @@ Muller AE, Oostvogel PM, DeJongh J, Mouton JW, Steegers EA, Dörr PJ et al. Phar
 | k₅₀ | ki0 | 0.16 | 1/h |
 | ka (h−1) | kabs | 0.17 | h−1 |
 | tlag [h] | tlag | 0.125 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Muller2009_reference/Amoxicillin_Muller2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

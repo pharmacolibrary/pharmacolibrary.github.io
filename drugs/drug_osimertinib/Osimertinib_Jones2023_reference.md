@@ -37,6 +37,8 @@ Jones RDO, Petersson K, Tabatabai A, Bao L, Tomkinson H, Schuller AG. Pharmacoki
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="theta_q340_weight_power_osimertinib_and_savolitinib theta_q312_weight_power_osimertinib_and_savolitinib cl_osimertinib_and_savolitinib v_osimertinib_and_savolitinib kabs_osimertinib_and_savolitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | theta_q340_weight_power | theta_q340_weight_power | 0.0254 |  |
@@ -44,6 +46,8 @@ Jones RDO, Petersson K, Tabatabai A, Bao L, Tomkinson H, Schuller AG. Pharmacoki
 | clearance | CL | 0.43 | L/h/kg |
 | distribution volume | V | 1.44 | L/kg |
 | first-order absorption rate constant (ka) | kabs | 0.24 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_osimertinib/Osimertinib_Jones2023_reference/Osimertinib_Jones2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -33,6 +33,8 @@ Akimoto K, Klinkhardt U, Zeiher A, Niethammer M, Harder S. Anticoagulation with 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_argatroban effect_of_wt_argatroban v1_argatroban v2_argatroban q_argatroban"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL, ᵃ L/h | CL | 21 | L/h | 3.8 |
@@ -40,6 +42,8 @@ Akimoto K, Klinkhardt U, Zeiher A, Niethammer M, Harder S. Anticoagulation with 
 | V1, ᵇ L | V1 | 9.2 | L | 5.2 |
 | V2, L | V2 | 6.6 | L | 6.4 |
 | Q, L/h | Q | 9.1 | L/h | 14 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_argatroban/Argatroban_Akimoto2011_reference/Argatroban_Akimoto2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

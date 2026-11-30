@@ -31,12 +31,16 @@ Kaneda K, Yamashita S, Woo S, Han TH. Population pharmacokinetics and pharmacody
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_etomidate v2_etomidate cl_etomidate q_etomidate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volumes of distribution at central compartment | V1 | 4.45 | L |
 | volumes of distribution at peripheral compartment | V2 | 74.9 | L |
 | systemic clearances | CL | 0.63 | L/min |
 | intercompartmental clearances | Q | 3.16 | L/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etomidate/Etomidate_Kaneda2011_reference/Etomidate_Kaneda2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Thoueille P, Saldanha SA, Schaller F, Choong E, Veuve F, Munting A et al. Popula
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="frel_rilpivirine d1_rilpivirine kabs_rilpivirine v3_rilpivirine q_rilpivirine cl_rilpivirine v_rilpivirine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Foral (%) | Frel | 65.4 |  |  |  |
@@ -40,6 +42,8 @@ Thoueille P, Saldanha SA, Schaller F, Choong E, Veuve F, Munting A et al. Popula
 | Q (L/h) | Q | 4.08 | L/h |  |  |
 | CL (L/h) | CL | 6.74 | L/h |  | 25.9 (None% RSE) |
 | Vd | V | 0.2 | L/kg |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rilpivirine/Rilpivirine_Thoueille2024_reference/Rilpivirine_Thoueille2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

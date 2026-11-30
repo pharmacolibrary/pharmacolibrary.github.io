@@ -31,12 +31,16 @@ Béguin J, Mahfoudhi S, Uzel M, Rostang A, Ibish C, Ferran AA et al. Population 
 <figure class="pk-models-diagram"><img src="drugs/drug_carboplatin/Carboplatin_Bguin2024_reference/Carboplatin_Bguin2024_reference.svg" alt="Carboplatin_Bguin2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v_carboplatin cl_carboplatin coefficient_for_the_effect_of_creatinine_plasma_concentration_log_transformed_on_clearance_carboplatin theta_cl_category_carboplatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Volume of distribution (L/kg) | V | 6.04 | L/kg |
 | Clearance (L/h/kg) | CL | 24.7 | L/h/kg |
 | coefficient_for_the_effect_of_creatinine_plasma_concentration_log_transformed_on_clearance | coefficient_for_the_effect_of_creatinine_plasma_concentration_log_transformed_on_clearance | 50.3 |  |
 | theta_cl_category | theta_cl_category | 34.2 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carboplatin/Carboplatin_Bguin2024_reference/Carboplatin_Bguin2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -32,6 +32,8 @@ Li X, Qu M, Li H, Li T. Plasma pharmacokinetics of the combination of potassium 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="c0_potassium tmax_potassium cmax_potassium kabs_potassium t1_2z_potassium auc_potassium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C0(mmol/L) | C0 | 3.75 | mmol/L |
@@ -40,6 +42,8 @@ Li X, Qu M, Li H, Li T. Plasma pharmacokinetics of the combination of potassium 
 | Ka(per hour) | kabs | 0.36 | per hour |
 | t1/2(h) | t1/2z | 1.33 | h |
 | AUClimit(mmol·h/L) | AUC∞ | 30.37 | mmol·h/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_potassium_chloride/PotassiumChloride_Li2025_1_dose_administration_group_extende/PotassiumChloride_Li2025_1_dose_administration_group_extende_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

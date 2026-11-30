@@ -29,6 +29,8 @@ Xiang Q, Yang Y, Li G, Chen S, Yang Y, Liu L et al. Population Pharmacokinetic/P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_tacrolimus v_f_tacrolimus cl_f_tacrolimus kel_tacrolimus age_on_fpg0_tacrolimus age_on_egfr0_tacrolimus theta_cl_f_cyp3a5_tacrolimus"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Ka (h−1) | kabs | 3.09 | h−1 |  |
@@ -38,6 +40,8 @@ Xiang Q, Yang Y, Li G, Chen S, Yang Y, Liu L et al. Population Pharmacokinetic/P
 | age_on_fpg0 | age_on_fpg0 | 0.232 |  |  |
 | age_on_egfr0 | age_on_egfr0 | -0.403 |  |  |
 | theta_cl_f_cyp3a5 | theta_cl_f_cyp3a5 | -0.381 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tacrolimus/Tacrolimus_Xiang2025_final/Tacrolimus_Xiang2025_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

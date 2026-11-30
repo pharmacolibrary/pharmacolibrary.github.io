@@ -33,6 +33,8 @@ Garrett M, Poland B, Brennan M, Hee B, Pithavala YK, Amantea MA. Population phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_axitinib v1_axitinib q_axitinib v2_axitinib fg_axitinib tlag_axitinib theta_q49_fed_ka_h_1_form_iv_axitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (l h -1 ) | CL | 17.1 | l h -1 |
@@ -42,6 +44,8 @@ Garrett M, Poland B, Brennan M, Hee B, Pithavala YK, Amantea MA. Population phar
 | F, Form IV, Fed | FG | 0.469 |  |
 | tlag (h) ‡ | tlag | 0.457 | h |
 | theta_q49_fed_ka_h_1_form_iv | theta_q49_fed_ka_h_1_form_iv | 0.530 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_axitinib/Axitinib_Garrett2014_base/Axitinib_Garrett2014_base_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

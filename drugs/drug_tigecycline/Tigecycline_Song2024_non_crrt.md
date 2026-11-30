@@ -27,12 +27,16 @@ Song S, Liu J, Su W, Yu H, Feng B, Wu Y et al. Population Pharmacokinetics of Ti
 <figure class="pk-models-diagram"><img src="drugs/drug_tigecycline/Tigecycline_Song2024_non_crrt/Tigecycline_Song2024_non_crrt.svg" alt="Tigecycline_Song2024_non_crrt diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_tigecycline v1_tigecycline q_tigecycline v2_tigecycline"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 3.09 | L/h | 27.0 (15.0% RSE) |
 | V1 (L) | V1 | 32.1 | L | 72.5 (13.9% RSE) |
 | Q (L/h) | Q | 39.7 | L/h |  |
 | V2 (L) | V2 | 113 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tigecycline/Tigecycline_Song2024_non_crrt/Tigecycline_Song2024_non_crrt_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Tannenbaum S, den Adel M, Krauwinkel W, Meijer J, Hollestein-Havelaar A, Verhegg
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_solifenacin v2_f_solifenacin kabs_solifenacin tlag_solifenacin q_f_solifenacin v3_f_solifenacin fab_solifenacin auc_dose_solifenacin cmax_dose_solifenacin t1_2z_solifenacin v_f_solifenacin ctrough_solifenacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L h–1) | CL/F | 8.81 | L h–1 |
@@ -44,6 +46,8 @@ Tannenbaum S, den Adel M, Krauwinkel W, Meijer J, Hollestein-Havelaar A, Verhegg
 | t1/2 (h) | t1/2z | 26.75 | h |
 | Vz/F (L) | V/F | 300.9 | L |
 | Ctrough/D (ng mL–1 mg–1) | Ctrough | 3.184 | ng mL–1 mg–1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_solifenacin/Solifenacin_Tannenbaum2020_reference/Solifenacin_Tannenbaum2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

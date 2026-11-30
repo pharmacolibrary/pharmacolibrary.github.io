@@ -33,6 +33,8 @@ Kobuchi S, Ito Y, Hayakawa T, Nishimura A, Shibata N, Takada K et al. Pharmacoki
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k12_5_fluorouracil k21_5_fluorouracil vmax_5_fluorouracil km_5_fluorouracil v_5_fluorouracil kabs_5_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k12 (h−1) | k12 | 6.21 | h−1 |
@@ -41,6 +43,8 @@ Kobuchi S, Ito Y, Hayakawa T, Nishimura A, Shibata N, Takada K et al. Pharmacoki
 | Km (μg·mL−1) | Km | 13.7 | μg·mL−1 |
 | V1 (L·kg−1) | V | 0.34 | L·kg−1 |
 | absorption rate | kabs | 0.13 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Kobuchi2014_reference/Fluorouracil_Kobuchi2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

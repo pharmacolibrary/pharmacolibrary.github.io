@@ -29,6 +29,8 @@ Palmer M, Zou Y, Hesseling AC, van der Laan L, Courtney I, Kinikar AA et al. Pop
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_moxifloxacin v_f_moxifloxacin q_f_moxifloxacin mat_moxifloxacin fab_moxifloxacin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) a | CL/F | 6.90 | unit | 3.5 |  |
@@ -36,6 +38,8 @@ Palmer M, Zou Y, Hesseling AC, van der Laan L, Courtney I, Kinikar AA et al. Pop
 | Q/F (L/h) a | Q/F | 0.860 | unit | 19 |  |
 | MAT (h) | MAT | 1.01 | h | 5.5 | 42.2 (None% RSE) |
 | F | Fab | 1 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_moxifloxacin/Moxifloxacin_Palmer2025_reference/Moxifloxacin_Palmer2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

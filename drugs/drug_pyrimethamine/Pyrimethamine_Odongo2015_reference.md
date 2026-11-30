@@ -32,6 +32,8 @@ Odongo CO, Bisaso KR, Ntale M, Odia G, Ojara FW, Byamugisha J et al. Trimester-S
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_pyrimethamine v2_f_pyrimethamine cl_f_pyrimethamine v3_f_pyrimethamine q_pyrimethamine tlag_pyrimethamine clb_pyrimethamine v2_pyrimethamine theta_q314_age_power_pyrimethamine theta_v2_body_weight_v_2_d_pyrimethamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | KATV [/h] | kabs | 1.05 | /h |
@@ -44,6 +46,8 @@ Odongo CO, Bisaso KR, Ntale M, Odia G, Ojara FW, Byamugisha J et al. Trimester-S
 | Gestation–V 2 c | V2 | 0.0079 |  |
 | theta_q314_age_power | theta_q314_age_power | 0.016 |  |
 | theta_v2_body_weight_v_2_d | theta_v2_body_weight_v_2_d | 0.0084 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pyrimethamine/Pyrimethamine_Odongo2015_reference/Pyrimethamine_Odongo2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

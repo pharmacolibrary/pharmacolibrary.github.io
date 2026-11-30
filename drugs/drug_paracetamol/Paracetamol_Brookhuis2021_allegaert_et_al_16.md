@@ -31,12 +31,16 @@ Brookhuis SAM, Allegaert K, Hanff LM, Lub-de Hooge MN, Dallmann A, Mian P. Model
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_acetaminophen v_f_acetaminophen kabs_acetaminophen tlag_acetaminophen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | first trimester acetaminophen CL/F increase | CL/F | 36.8 |  |
 | Vd/F | V/F | 0.16 | L/kg |
 | ka | kabs | 9.76 | h -1 |
 | Tlag | tlag | 4.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paracetamol/Paracetamol_Brookhuis2021_allegaert_et_al_16/Paracetamol_Brookhuis2021_allegaert_et_al_16_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

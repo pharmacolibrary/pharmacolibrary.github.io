@@ -31,6 +31,8 @@ Kang D, Verotta D, Schwartz JB. Population analyses of amlodipine in patients li
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_amlodipine q2_amlodipine cl_amlodipine v_amlodipine kabs_amlodipine tlag_amlodipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ1 | equation variable | 7.04 |  |
@@ -39,6 +41,8 @@ Kang D, Verotta D, Schwartz JB. Population analyses of amlodipine in patients li
 | reported estimates of Vc | V | 13.8 | l |
 | ka (h−1) | kabs | 0.69 | h−1 |
 | ALAG (h) | tlag | 0.87 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amlodipine/Amlodipine_Kang2006_reference/Amlodipine_Kang2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

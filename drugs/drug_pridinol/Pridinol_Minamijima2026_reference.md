@@ -33,10 +33,14 @@ Minamijima Y, Kuroda T, Okano A, Wakuno A, Yuasa R, Ishikawa Y et al. Plasma and
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pridinol vss_pridinol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance rate | CL | 1.27 | L/h/kg |
 | steady-state volume of distribution | Vss | 2.07 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pridinol/Pridinol_Minamijima2026_reference/Pridinol_Minamijima2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

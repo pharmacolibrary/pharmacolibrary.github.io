@@ -33,11 +33,15 @@ Li G, Guan Y, Yang Y, Xiang Q, Chen S, Shao J et al. Model-Informed Precision Do
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_levamlodipine_besylate v_levamlodipine_besylate cl_levamlodipine_besylate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | tvKa | kabs | 0.79 | 1/h |
 | tvV | V | 3572 | L |
 | tvCl | CL | 59.61 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levamlodipine/Levamlodipine_Li2025_base/Levamlodipine_Li2025_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

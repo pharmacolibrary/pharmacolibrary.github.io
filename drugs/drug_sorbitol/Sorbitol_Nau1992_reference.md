@@ -30,6 +30,8 @@ Nau R, Dreyhaupt T, Kolenda H, Prange HW. Low blood-to-cerebrospinal fluid passa
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_sorbitol auc_sorbitol cl_sorbitol t1_2z_sorbitol t1_2_sorbitol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 3116 | mg/1 |
@@ -37,6 +39,8 @@ Nau R, Dreyhaupt T, Kolenda H, Prange HW. Low blood-to-cerebrospinal fluid passa
 | Cl | CL | 31.7 | 1/hr |
 | tl/2 | t1/2z | 15.4 | 1 |
 | rapid initial decline (t 1/2o : median | t1/2α | 0.1 | hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sorbitol/Sorbitol_Nau1992_reference/Sorbitol_Nau1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

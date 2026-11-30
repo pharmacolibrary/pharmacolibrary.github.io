@@ -33,6 +33,8 @@ Tu YH, Allen LV, Fiorica VM, Albers DD. Pharmacokinetics of trimethoprim in the 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_trimethoprim t1_2z_trimethoprim v_f_trimethoprim vss_trimethoprim mrt_trimethoprim cl_trimethoprim"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal elimination rate constant | kel | 0.007 | min-1 |
@@ -41,6 +43,8 @@ Tu YH, Allen LV, Fiorica VM, Albers DD. Pharmacokinetics of trimethoprim in the 
 | volume of distribution at steady state | Vss | 2473 | mL/kg |
 | mean residence time | MRT | 52 | min |
 | clearance | CL | 40 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trimethoprim/Trimethoprim_Tu1989_reference/Trimethoprim_Tu1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

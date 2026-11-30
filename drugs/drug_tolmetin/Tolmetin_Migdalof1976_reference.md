@@ -30,9 +30,13 @@ Migdalof BH, Yorgey KA, Popkave CG. The time course of tolmetin and its metaboli
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_tolmetin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | plasma elimination half-life of tolmetin in male rats | t1/2z | 0.67 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolmetin/Tolmetin_Migdalof1976_reference/Tolmetin_Migdalof1976_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

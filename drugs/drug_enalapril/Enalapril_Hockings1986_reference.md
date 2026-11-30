@@ -33,6 +33,8 @@ Hockings N, Ajayi AA, Reid JL. Age and the pharmacokinetics of angiotensin conve
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_enalaprilat kel_enalaprilat cl_enalaprilat v_enalaprilat kabs_enalaprilat"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Y1 | equation variable | 129 |  |
@@ -40,6 +42,8 @@ Hockings N, Ajayi AA, Reid JL. Age and the pharmacokinetics of angiotensin conve
 | The clearance of enalaprilat | CL | 4.46 | L/h |
 | VD (L) | V | 100.0 | L |
 | KA (1/h) | kabs | 5.0 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_enalapril/Enalapril_Hockings1986_reference/Enalapril_Hockings1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

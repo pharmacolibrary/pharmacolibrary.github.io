@@ -29,6 +29,8 @@ Brown RD, Kearns GL, Wilson JT. Integrated pharmacokinetic-pharmacodynamic model
 <figure class="pk-models-diagram"><img src="drugs/drug_paracetamol/Paracetamol_Brown1998_reference/Paracetamol_Brown1998_reference.svg" alt="Paracetamol_Brown1998_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="tlag_acetaminophen kabs_acetaminophen kel_acetaminophen t1_2z_acetaminophen auc_acetaminophen v_f_acetaminophen cl_f_acetaminophen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t_lag (hr) x̄ | tlag | 0.08 | hr |
@@ -38,6 +40,8 @@ Brown RD, Kearns GL, Wilson JT. Integrated pharmacokinetic-pharmacodynamic model
 | AUC₀–∞ (µg/ml*hr) x̄ | AUC∞ | 35.79 | µg/ml*hr |
 | Va/F (L/kg) x̄ | V/F | 0.98 | L/kg |
 | Clp/F (L/kg/hr) x̄ | CL/F | 0.42 | L/kg/hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paracetamol/Paracetamol_Brown1998_reference/Paracetamol_Brown1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

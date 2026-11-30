@@ -31,12 +31,16 @@ Paschier A, Destere A, Monchaud C, Labriffe M, Marquet P, Woillard JB. Tacrolimu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tacrolimus v1_tacrolimus v1_f_tacrolimus kabs_tacrolimus"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance (from ...) | CL/F | 0.37 | L.h -1 .Kg -1 |
 | central compartment volume (from ...) | V1 | 3.66 | L.Kg -1 |
 | apparent central volume of distribution | V1/F | 2.99 | L.Kg -1 |
 | the Ka | kabs | 3.9 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tacrolimus/Tacrolimus_Paschier2023_reference/Tacrolimus_Paschier2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

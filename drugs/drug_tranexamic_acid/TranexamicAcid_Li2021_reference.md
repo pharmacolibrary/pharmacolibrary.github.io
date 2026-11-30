@@ -31,12 +31,16 @@ Li S, Ahmadzia HK, Guo D, Dahmane E, Miszta A, Luban NLC et al. Population pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tranexamic_acid v1_tranexamic_acid q_tranexamic_acid v2_tranexamic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 9.4 | L/h |
 | central volume | V1 | 10.1 | L |
 | intercompartmental clearance | Q | 22.4 | L/h |
 | peripheral volume | V2 | 14.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tranexamic_acid/TranexamicAcid_Li2021_reference/TranexamicAcid_Li2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

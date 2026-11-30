@@ -31,12 +31,16 @@ Clements JD, Sorribes IC, Kaullen J, Neumar C, Taylor A, Yue MS et al. Simultane
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_norethisterone v1_norethisterone v2_norethisterone q_norethisterone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLADC: central clearance of total ADC (L/day) | CL | 0.7 | L/day |
 | VC: central volume of distribution of total belantamab mafodotin (L) | V1 | 4.81 | L |
 | VP: peripheral volume of distribution of total belantamab mafodotin (L) | V2 | 12.7 | L |
 | QADC: intercompartmental clearance of total belantamab mafodotin (L/day) | Q | 0.771 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_norethisterone/Norethisterone_Clements2026_reference/Norethisterone_Clements2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

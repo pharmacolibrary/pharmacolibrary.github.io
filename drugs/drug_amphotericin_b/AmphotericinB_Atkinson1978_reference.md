@@ -31,11 +31,15 @@ Atkinson AJ, Bennett JE. Amphotericin B pharmacokinetics in humans. Antimicrobia
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_amphotericin_b q_amphotericin_b cl_amphotericin_b"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of this peripheral compartment | V | 80 | % of the total distribution volume of 4 liters/kg |
 | intercompartmental clearance | Q | 9 | ml/min |
 | total elimination clearance | CL | 30 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amphotericin_b/AmphotericinB_Atkinson1978_reference/AmphotericinB_Atkinson1978_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -35,12 +35,16 @@ Zhang R, Fan J, Han L, Mao J, Sun L, Yu Y et al. Population Pharmacokinetics and
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_nirmatrelvir v_f_nirmatrelvir kabs_nirmatrelvir theta_cl_f_crcl_nirmatrelvir"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F, L/h | CL/F | 3.16 | L/h | 52.30 (None% RSE) |
 | V/F, L | V/F | 39.00 | L |  |
 | Ka, h−1 | kabs | 0.80 | h−1 |  |
 | theta_cl_f_crcl | theta_cl_f_crcl | 0.21 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nirmatrelvir/Nirmatrelvir_Zhang2024_reference/Nirmatrelvir_Zhang2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

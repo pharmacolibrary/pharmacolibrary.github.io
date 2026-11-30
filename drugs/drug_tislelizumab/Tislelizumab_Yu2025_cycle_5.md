@@ -31,12 +31,16 @@ Yu T, Wu CY, Sahasranaman S, Tian X, Fei Li Y, Tang Z et al. Clinical Pharmacolo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_tislelizumab cmax_tislelizumab ctrough_tislelizumab cl_tislelizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0‐tau (μg/mL*day) | AUCt | 12 | μg/mL*day |
 | Cmax (μg/mL) | Cmax | 12 | μg/mL |
 | Ctrough (μg/mL) | Ctrough | 11 | μg/mL |
 | CLss (L/day) | CL | 12 | L/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tislelizumab/Tislelizumab_Yu2025_cycle_5/Tislelizumab_Yu2025_cycle_5_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Bertera FM, Di Verniero CA, Mayer MA, Bramuglia GF, Taira CA, Höcht C. Is ureth
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_carvedilol c0_carvedilol auct_carvedilol auc_ext_carvedilol cl_carvedilol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t 1/2 eq (min) | t1/2z | 3.2 | min |
@@ -40,6 +42,8 @@ Bertera FM, Di Verniero CA, Mayer MA, Bramuglia GF, Taira CA, Höcht C. Is ureth
 | AUC 0-180 (ng ml -1 h -1 ) | AUCt | 676 | ng ml -1 h -1 |
 | Extrapolated area (%) | AUC%ext | 7.8 | n = 12 |
 | plasma clearance | CL | 36.5 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carvedilol/Carvedilol_Bertera2009_control_rats/Carvedilol_Bertera2009_control_rats_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Jeong SH, Jang JH, Lee YB. Modeling population pharmacokinetics of morniflumate 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_f_morningumate cl_f_morningumate v2_f_morningumate css_ratio_morningumate kabs_morningumate equation_variable_morningumate"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | tvV c /F (L) | V1/F | 110.88 | L | 24.33 |
@@ -38,6 +40,8 @@ Jeong SH, Jang JH, Lee YB. Modeling population pharmacokinetics of morniflumate 
 | tvCL p /F | Css_ratio | 378.36 | mL/h | 10.47 |
 | tvK a1 (1/h) | kabs | 9.89 | L/h | 31.10 |
 | ε | equation variable | 0.30 | L/h | 0.02 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_niflumic_acid/NiflumicAcid_Jeong2024_reference/NiflumicAcid_Jeong2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Kharidia J, Eddington ND. Application of computer-assisted radiotelemetry in the
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_procainamide auc_n_acetylprocainamide cl_f_procainamide vss_procainamide kel_procainamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC parent (µg mL-1 min) | AUC | 4120.1 | µg·mL⁻¹·min |
@@ -40,6 +42,8 @@ Kharidia J, Eddington ND. Application of computer-assisted radiotelemetry in the
 | CLS/F (mL min-1 kg-1) | CL/F | 24.58 | mL·min⁻¹·kg⁻¹ |
 | Vdss (L/kg) | Vss | 3.6 | L/kg |
 | t1/2, 2 (min) | kel | 100.5 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_procainamide/Procainamide_Kharidia1996_n_acetylprocainamide_a_100_mg_kg/Procainamide_Kharidia1996_n_acetylprocainamide_a_100_mg_kg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

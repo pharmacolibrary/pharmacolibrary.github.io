@@ -33,6 +33,8 @@ Iven H, Brasch H, Engster J. Pharmacokinetics of methotrexate and 7-hydroxy-meth
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_methotrexate v_methotrexate cl_methotrexate auc_methotrexate fe_methotrexate tlag_methotrexate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Half-lives (h) | t1/2z | 0.146 | h |
@@ -41,6 +43,8 @@ Iven H, Brasch H, Engster J. Pharmacokinetics of methotrexate and 7-hydroxy-meth
 | Area under the curve (h · µg/ml) | AUC | 10.18 | h · µg/ml |
 | Renal drug excretiona (% of dose) | fe | 48.8 | % of dose |
 | t lag,oral | tlag | 0.36 | hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Iven1985_4_mg_kg/Methotrexate_Iven1985_4_mg_kg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -35,6 +35,8 @@ Verrest L, Roseboom IC, Wasunna M, Mbui J, Njenga S, Musa AM et al. Population p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_miltefosine v1_miltefosine q_miltefosine v2_miltefosine kabs_miltefosine fab_miltefosine theta_q314_weight_power_miltefosine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/day) | CL | 1.85 | L/day |
@@ -44,6 +46,8 @@ Verrest L, Roseboom IC, Wasunna M, Mbui J, Njenga S, Musa AM et al. Population p
 | ka (day−1) | kabs | 0.037 | day−1 |
 | F1 | Fab | 1.17 |  |
 | theta_q314_weight_power | theta_q314_weight_power | -2.40 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_miltefosine/Miltefosine_Verrest2023_reference/Miltefosine_Verrest2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

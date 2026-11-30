@@ -29,12 +29,16 @@ Jang Y, Ahn SJ, Lee S, Kim Y, Lee HS, Lee YK et al. Saliva-based lacosamide moni
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_lacosamide cmin_lacosamide ctrough_lacosamide auc_lacosamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Saliva sample in peak level of lacosamide (mg/L) | Cmax | 9.86 | mg/L |
 | Saliva sample in trough level of lacosamide (mg/L) | Cmin | 6.53 | mg/L |
 | Trough in saliva (mg/L) | Ctrough | 8.29 | mg/L |
 | AUC in saliva (mg h/L) | AUC | 134 | mg h/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lacosamide/Lacosamide_Jang2025_high_seizure_burden_group/Lacosamide_Jang2025_high_seizure_burden_group_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,6 +29,8 @@ Li J, Yao HW, Jin Y, Zhang YF, Li CY, Li YH et al. Pharmacokinetics of leflunomi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_a771726 tmax_a771726 cmax_a771726 cmax_a771726_2 tmax_a771726_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T1/2,ke(h) | kel | 211 | h |
@@ -36,6 +38,8 @@ Li J, Yao HW, Jin Y, Zhang YF, Li CY, Li YH et al. Pharmacokinetics of leflunomi
 | Cmax (mg/L) | Cmax | 2.0 | mg/L |
 | Cmax | Cmax | 41.5 | mg/L |
 | Tmax | tmax | 307 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_leflunomide/Leflunomide_Li2002_reference/Leflunomide_Li2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

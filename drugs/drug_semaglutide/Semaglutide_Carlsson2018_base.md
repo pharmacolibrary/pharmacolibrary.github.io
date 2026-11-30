@@ -29,11 +29,15 @@ Carlsson Petri KC, Ingwersen SH, Flint A, Zacho J, Overgaard RV. Semaglutide s.c
 <figure class="pk-models-diagram"><img src="drugs/drug_semaglutide/Semaglutide_Carlsson2018_base/Semaglutide_Carlsson2018_base.svg" alt="Semaglutide_Carlsson2018_base diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_semaglutide cl_f_semaglutide v_f_semaglutide"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | ka (h-1) | kabs | 0.0286 | h-1 |  |  |
 | CL/F (L/h) | CL/F | 0.0480 | L/h | 0.899 | 26.6 (None% RSE) |
 | V/F (L) | V/F | 12.5 | L | 3.76 | 30.4 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_semaglutide/Semaglutide_Carlsson2018_base/Semaglutide_Carlsson2018_base_provenance.json" list="off"></dbs-provenance></details>
 
 ## Curated through the ground truth
 

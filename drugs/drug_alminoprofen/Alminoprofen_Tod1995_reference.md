@@ -31,6 +31,8 @@ Tod M, Pobel C, Le Gros V, Louchahi K, Petitjean O, Brion N et al. A population 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_alminoprofen kel_alminoprofen kabs_alminoprofen cl_alminoprofen cmax_alminoprofen tmax_alminoprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution | V | 11.0 | L |
@@ -39,6 +41,8 @@ Tod M, Pobel C, Le Gros V, Louchahi K, Petitjean O, Brion N et al. A population 
 | clearance of influx into SF | CL | 0.29 | mL min-1 |
 | maximal concentration in SF | Cmax | 8.1 | mg L-1 |
 | time to maximal concentration in SF | tmax | 4 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alminoprofen/Alminoprofen_Tod1995_reference/Alminoprofen_Tod1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

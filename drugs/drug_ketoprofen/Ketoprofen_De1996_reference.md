@@ -32,6 +32,8 @@ De Graves FJ, Riddell MG, Schumacher J. Ketoprofen concentrations in plasma and 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_ketoprofen t1_2z_ketoprofen cl_ketoprofen v_ketoprofen kabs_ketoprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent volume of distribution at steady state | Vss | 0.11 | L/kg |
@@ -39,6 +41,8 @@ De Graves FJ, Riddell MG, Schumacher J. Ketoprofen concentrations in plasma and 
 | total clearance | CL | 0.17 | L/kg/h |
 | V (L) | V | 11.7 | L |
 | Ka | kabs | 5.63 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketoprofen/Ketoprofen_De1996_reference/Ketoprofen_De1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -32,6 +32,8 @@ Guenther C, Frenzel T, Rottmann A, Lohrke J, Janssen W. Pharmacokinetics, Excret
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_tb_dota cl_tb_dota vss_tb_dota t1_2_tb_dota t1_2_tb_dota_2 t1_2_tb_dota_3 t1_2z_tb_dota"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC | AUC | 866 |  |
@@ -41,6 +43,8 @@ Guenther C, Frenzel T, Rottmann A, Lohrke J, Janssen W. Pharmacokinetics, Excret
 | β-t1/2 | t1/2β | 61.8 | min |
 | γ-t1/2 † | t1/2γ | 25.6 | min |
 | t1/2 effective | t1/2z | 1.11 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gadoquatrane/Gadoquatrane_Guenther2025_tb_dota/Gadoquatrane_Guenther2025_tb_dota_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

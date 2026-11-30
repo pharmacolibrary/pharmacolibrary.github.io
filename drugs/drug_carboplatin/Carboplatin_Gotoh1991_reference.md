@@ -30,10 +30,14 @@ Gotoh T, Hiramori N, Fujita Y, Fujii T, Kida T, Sakai M et al. [Evaluation of ca
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_free_platinum fu_free_platinum"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 beta | t1/2β | 18.6 | hours |
 | total platinum remained free in effusion 24 hours after intracavitary administration | fu | 14.8 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carboplatin/Carboplatin_Gotoh1991_reference/Carboplatin_Gotoh1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

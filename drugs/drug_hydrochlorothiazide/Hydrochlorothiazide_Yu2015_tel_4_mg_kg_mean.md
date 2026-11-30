@@ -31,12 +31,16 @@ Yu D, Chen Y, Hao K. The pharmacokinetic-pharmacodynamic model of telmisartan an
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_hydrochlorothiazide cl_hydrochlorothiazide kabs_hydrochlorothiazide tlag_hydrochlorothiazide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (ng/mL) | Cmax | 594.3 | ng/mL |
 | mean plasma clearance | CL | 10.6 | ml/kg/h |
 | Ka (1/h) | kabs | 0.35 | 1/h |
 | mean absorption lag time | tlag | 4.0 | minutes |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Yu2015_tel_4_mg_kg_mean/Hydrochlorothiazide_Yu2015_tel_4_mg_kg_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

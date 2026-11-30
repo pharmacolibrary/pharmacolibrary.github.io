@@ -29,9 +29,13 @@ Weiss M. Is the One-Compartment Model with First Order Absorption a Useful Appro
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_propiverine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka1C | kabs | -1.5 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_arketamine/Arketamine_Weiss2023_propiverine/Arketamine_Weiss2023_propiverine_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

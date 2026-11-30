@@ -31,10 +31,14 @@ ter Horst PG, Foudraine NA, Cuypers G, van Dijk EA, Oldenhof NJ. Simultaneous de
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_levomepromazine cl_levomepromazine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent volume of distribution | V/F | 4.1 | L |
 | metabolic clearance | CL | 309 | l per hour per 70 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levomepromazine/Levomepromazine_ter2003_reference/Levomepromazine_ter2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

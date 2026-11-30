@@ -31,6 +31,8 @@ Dave N, Gopalakrishnan S, Mensing S, Salem AH. Model-Informed Dosing of Venetocl
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_venetoclax v2_venetoclax q_venetoclax v3_venetoclax kabs_venetoclax tlag_venetoclax cl_venetoclax t1_2z_venetoclax feedback_exponent_venetoclax v_f_venetoclax"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/day) | CL/F | 1 | L/day |
@@ -43,6 +45,8 @@ Dave N, Gopalakrishnan S, Mensing S, Salem AH. Model-Informed Dosing of Venetocl
 | t1/2 (days) | t1/2z | 0.1 | days |
 | feedback_exponent | feedback_exponent | 20.9 |  |
 | apparent volume of distribution (Vd/F) | V/F | 181.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_venetoclax/Venetoclax_Dave2019_reference/Venetoclax_Dave2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

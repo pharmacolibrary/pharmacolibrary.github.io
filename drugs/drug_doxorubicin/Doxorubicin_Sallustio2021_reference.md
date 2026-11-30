@@ -27,10 +27,14 @@ Sallustio BC, Boddy AV. Is there scope for better individualisation of anthracyc
 <figure class="pk-models-diagram"><img src="drugs/drug_doxorubicin/Doxorubicin_Sallustio2021_reference/Doxorubicin_Sallustio2021_reference.svg" alt="Doxorubicin_Sallustio2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_doxorubicin v_doxorubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 42.8 | L/h |
 | Vd (L) | V | 2331.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Sallustio2021_reference/Doxorubicin_Sallustio2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

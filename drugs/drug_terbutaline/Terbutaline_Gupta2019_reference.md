@@ -31,11 +31,15 @@ Gupta A, Pouliquen I, Austin D, Price RG, Kempsford R, Steinfeld J et al. Subcut
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_terbutaline v_f_terbutaline kabs_terbutaline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 0.09 | L/day |
 | V/F (derived from CL·t½/ln2) | V/F | 3.0643 | L |
 | KA | kabs | 0.17 | per day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_terbutaline/Terbutaline_Gupta2019_reference/Terbutaline_Gupta2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

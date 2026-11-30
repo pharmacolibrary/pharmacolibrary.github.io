@@ -31,6 +31,8 @@ McCarthy JS, Baker M, O'Rourke P, Marquart L, Griffin P, Hooft van Huijsduijnen 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_f_artefenomel v2_f_artefenomel cl_f_artefenomel q_f_artefenomel kabs_artefenomel cl_artefenomel"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc/F (L) | V1/F | 189 | L |
@@ -39,6 +41,8 @@ McCarthy JS, Baker M, O'Rourke P, Marquart L, Griffin P, Hooft van Huijsduijnen 
 | Q/F (L/h) | Q/F | 12.7 | L/h |
 | Ka (h−1) | kabs | 0.18 | h−1 |
 | parasite clearance half-life | CL | 3.6 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_artefenomel/Artefenomel_McCarthy2016_reference/Artefenomel_McCarthy2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

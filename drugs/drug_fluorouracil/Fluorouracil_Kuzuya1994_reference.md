@@ -33,6 +33,8 @@ Kuzuya T, Yamauchi M, Ito A, Hasegawa M, Hasegawa T, Nabeshima T. Pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_5_fluorouracil kabs_5_fluorouracil cl_f_5_fluorouracil auclast_5_fluorouracil v_f_5_fluorouracil kel_mitomycin_c kabs_mitomycin_c cl_f_mitomycin_c auclast_mitomycin_c v_f_mitomycin_c"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | kₑ (h⁻¹) | kel | 6.94 | h⁻¹ |
@@ -45,6 +47,8 @@ Kuzuya T, Yamauchi M, Ito A, Hasegawa M, Hasegawa T, Nabeshima T. Pharmacokineti
 | CL/F (L h⁻¹ m⁻²) | CL/F | 118 | L h⁻¹ m⁻² |
 | AUCₛ (μg h L⁻¹) | AUClast | 59 | μg h L⁻¹ |
 | Vd/F (L m⁻²) | V/F | 78 | L m⁻² |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Kuzuya1994_reference/Fluorouracil_Kuzuya1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

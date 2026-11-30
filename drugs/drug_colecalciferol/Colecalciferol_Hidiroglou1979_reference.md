@@ -33,6 +33,8 @@ Hidiroglou M, Williams CJ, Ivan M. Pharmacokinetics and amounts of 25-hydroxycho
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_25_hydroxycholecalciferol t1_2z_25_hydroxycholecalciferol cl_25_hydroxycholecalciferol v_25_hydroxycholecalciferol kabs_25_hydroxycholecalciferol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Peak 25-hydroxycholecalciferol | Cmax | 0.6 | ng/mL |
@@ -40,6 +42,8 @@ Hidiroglou M, Williams CJ, Ivan M. Pharmacokinetics and amounts of 25-hydroxycho
 | total body clearance | CL | 2.61 | L/h |
 | V | V | 0.0636 | L/kg |
 | Ka (1/h) | kabs | 0.14 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_colecalciferol/Colecalciferol_Hidiroglou1979_reference/Colecalciferol_Hidiroglou1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

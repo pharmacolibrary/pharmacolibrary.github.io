@@ -31,6 +31,8 @@ van Donge T, Guerini E, O'Jeanson A, Parrott N, Devlin C, Stillhart C et al. Mid
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fu_alectinib kp_alectinib cl_alectinib clint_alectinib cl_m4"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Free fraction in plasma | fu | 0.003 |  |
@@ -38,6 +40,8 @@ van Donge T, Guerini E, O'Jeanson A, Parrott N, Devlin C, Stillhart C et al. Mid
 | CLintCYP3A4 (μL/min/pmol) | CL | 9.98 | μL/min/pmol |
 | CLHLM (μL/min/mg) | CLint | 1710 | μL/min/mg |
 | CLintCYP3A4 M4 (μL/min/pmol) | CL | 1.71 | μL/min/pmol |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alectinib/Alectinib_van2025_value/Alectinib_van2025_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

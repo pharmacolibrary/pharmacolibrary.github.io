@@ -31,11 +31,15 @@ Sethuramalingam S, Mohapatra S, Agarwal PK, Kumar-M P, Hota D, Gopal J et al. Co
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_asparaginase v_asparaginase cl_asparaginase"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka_pop (/h) | t1/2ka | 0.054 | /h |
 | V_pop (L) | V | 5.61 | L |
 | Cl_pop (L/h) | CL | 0.32 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_escherichia_coli/EscherichiaColi_Sethuramalingam2026_reference/EscherichiaColi_Sethuramalingam2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

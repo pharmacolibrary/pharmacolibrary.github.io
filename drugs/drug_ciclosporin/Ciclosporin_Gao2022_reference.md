@@ -31,6 +31,8 @@ Gao X, Bian ZL, Qiao XH, Qian XW, Li J, Shen GM et al. Population Pharmacokineti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_cyclosporine cl_f_cyclosporine v1_f_cyclosporine q_f_cyclosporine v2_f_cyclosporine cl_cyclosporine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Ka (/h) | kabs | 1.26 | /h |  |
@@ -39,6 +41,8 @@ Gao X, Bian ZL, Qiao XH, Qian XW, Li J, Shen GM et al. Population Pharmacokineti
 | Q/F (L/h) | Q/F | 3.1 | L/h |  |
 | VP/F—(L) | V2/F | 262 | L |  |
 | TBIL on CL (%) | CL | -1.07 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciclosporin/Ciclosporin_Gao2022_reference/Ciclosporin_Gao2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

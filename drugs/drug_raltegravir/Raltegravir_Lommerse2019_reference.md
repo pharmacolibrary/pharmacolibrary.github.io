@@ -31,6 +31,8 @@ Lommerse J, Clarke D, Kerbusch T, Merdjan H, Witjes H, Teppler H et al. Maternal
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v2_raltegravir v3_raltegravir cl_raltegravir q_raltegravir kabs_raltegravir fab_raltegravir"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | V2 | V2 | 7.04 | L |  |
@@ -39,6 +41,8 @@ Lommerse J, Clarke D, Kerbusch T, Merdjan H, Witjes H, Teppler H et al. Maternal
 | Q | Q | 0.786 | L/h |  |
 | KAmax | kabs | 0.43 | 1/h | 0.196 (None% RSE) |
 | F | Fab | 0.517 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_raltegravir/Raltegravir_Lommerse2019_reference/Raltegravir_Lommerse2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

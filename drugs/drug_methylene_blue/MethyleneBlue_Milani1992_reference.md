@@ -29,11 +29,15 @@ Milani A, Ciammella AM, Degen C, Siciliano M, Rossi L. Ascites dynamics in cirrh
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_methylene_blue cl_pd_methylene_blue cl_methylene_blue"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | dye distribution volume | V | 7.1 | L |
 | peritoneal clearance | CL_PD | 87.6 | ml/min |
 | total body CL value calculated from Dose/AUC | CL | 12.8 | ml min–1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methylene_blue/MethyleneBlue_Milani1992_reference/MethyleneBlue_Milani1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

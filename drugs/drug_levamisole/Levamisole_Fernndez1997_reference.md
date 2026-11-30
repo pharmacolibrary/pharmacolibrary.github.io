@@ -31,11 +31,15 @@ Fernández M, García JJ, Sierra M, Diez MJ, Terán MT. Pharmacokinetics of leva
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_levamisole cl_levamisole kabs_levamisole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vss | Vss | 2.034 | L |
 | CL | CL | 93.0 | L h À1 |
 | K a | kabs | 0.8 | h À1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levamisole/Levamisole_Fernndez1997_reference/Levamisole_Fernndez1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

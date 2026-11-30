@@ -28,12 +28,16 @@ Pentikäinen PJ, Pasternack A, Lampainen E, Neuvonen PJ, Penttilä A. Bumetanide
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_bumetanide t1_2z_bumetanide clr_bumetanide clnr_bumetanide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume at steady state | Vss | 22.1 | L |
 | elimination t1/2 | t1/2z | 1.9 | hours |
 | Bumetanide renal clearance | CLR | 10 | ml/min |
 | nonrenal clearance | CLNR | 153 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bumetanide/Bumetanide_Pentikinen1985_reference/Bumetanide_Pentikinen1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

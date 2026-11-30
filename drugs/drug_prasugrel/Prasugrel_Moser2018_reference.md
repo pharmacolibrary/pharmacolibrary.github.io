@@ -30,10 +30,14 @@ Moser BA, LaBell ES, Chigutsa E, Jakubowski JA, Small DS. Population Pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_prasugrel_active_metabolite vm_f_prasugrel_active_metabolite"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance (CL/F) | CLm/F | 172 | L/h |
 | apparent volume of distribution (Vd/F) | Vm/F | 51.7 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_prasugrel/Prasugrel_Moser2018_reference/Prasugrel_Moser2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

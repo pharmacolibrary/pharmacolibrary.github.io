@@ -30,11 +30,15 @@ Li C, Horton JK, Sale M, Curd L, Goti V, Tao W et al. Pharmacokinetic Drug-Drug 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_topotecan v_f_topotecan cl_topotecan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 77.4 | L/h |
 | Vz/F (L) | V/F | 635 | L |
 | CL (L/h) | CL | 175 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trilaciclib/Trilaciclib_Li2022_reference/Trilaciclib_Li2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

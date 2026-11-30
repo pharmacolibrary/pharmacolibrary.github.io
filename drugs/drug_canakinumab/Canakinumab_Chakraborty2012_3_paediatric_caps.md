@@ -31,6 +31,8 @@ Chakraborty A, Tannenbaum S, Rordorf C, Lowe PJ, Floch D, Gram H et al. Pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_canakinumab kabs_canakinumab cl_canakinumab cl_f_canakinumab v_f_canakinumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (µg/mL) | Cmax | 11.2 | µg/mL |
@@ -38,6 +40,8 @@ Chakraborty A, Tannenbaum S, Rordorf C, Lowe PJ, Floch D, Gram H et al. Pharmaco
 | Canakinumab clearance | CL | 4.6 | % |
 | CL/F following the initial 150 mg subcutaneous dose (patient 1) | CL/F | 0.23 | L/day |
 | V/F (L) | V/F | 65.2 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_canakinumab/Canakinumab_Chakraborty2012_3_paediatric_caps/Canakinumab_Chakraborty2012_3_paediatric_caps_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

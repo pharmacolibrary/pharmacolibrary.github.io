@@ -33,12 +33,16 @@ Ikawa K, Shimatani T, Hayato S, Morikawa N, Tazuma S. Pharmacokinetic and pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_famotidine v_f_famotidine kabs_famotidine tlag_famotidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 11.8 | l/h |
 | Vd/F | V/F | 172.0 | l |
 | k a (1/h) | kabs | 0.956 | 1/h |
 | absorption lag time | tlag | 0.745 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_famotidine/Famotidine_Ikawa2007_reference/Famotidine_Ikawa2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

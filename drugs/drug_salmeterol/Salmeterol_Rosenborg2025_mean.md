@@ -33,6 +33,8 @@ Rosenborg J, Bäckman P, Bengtsson T, Haughie S. Relative Bioavailability of Inh
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_salmeterol cl_salmeterol v_salmeterol kabs_salmeterol tlag_salmeterol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | SALM | equation variable | 386.0 |  |
@@ -40,6 +42,8 @@ Rosenborg J, Bäckman P, Bengtsson T, Haughie S. Relative Bioavailability of Inh
 | ε, L | V | 0.178 | L |
 | KA | kabs | -0.89 | h−1 |
 | Absorption lag gut | tlag | 1.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_salmeterol/Salmeterol_Rosenborg2025_mean/Salmeterol_Rosenborg2025_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

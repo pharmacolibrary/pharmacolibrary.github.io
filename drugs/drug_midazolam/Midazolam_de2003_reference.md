@@ -31,6 +31,8 @@ de Wildt SN, de Hoog M, Vinks AA, van der Giesen E, van den Anker JN. Population
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k12_midazolam k21_midazolam v1_midazolam v_midazolam cl_midazolam t1_2_midazolam t1_2_midazolam_2 v2_midazolam kabs_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K12 (hr) | k12 | 1.49 | hr |
@@ -43,6 +45,8 @@ de Wildt SN, de Hoog M, Vinks AA, van der Giesen E, van den Anker JN. Population
 | Volume of the peripheral 1-hydroxymidazolam compartment (mL kg -1 ) | V2 | 334.0 | (mL kg -1 ) |
 | ka (h-1) | kabs | 0.52 | h-1 |
 | median onset time | tlag | 1.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_de2003_reference/Midazolam_de2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

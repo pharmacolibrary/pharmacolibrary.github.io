@@ -28,12 +28,16 @@ Owellen RJ, Hartke CA. The pharmacokinetics of 4-acetyl tritium vinblastine in t
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="a3_vinblastine v1_vinblastine v_vinblastine cl_vinblastine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | slower phase | A3 | 185 | min |
 | volume of the central compartment | V1 | 29.7 | liters |
 | total fictive volume of distribution | V | 86.4 | liters |
 | Systemic clearance | CL | 46.2 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vinblastine/Vinblastine_Owellen1975_reference/Vinblastine_Owellen1975_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

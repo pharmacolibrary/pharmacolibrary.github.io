@@ -33,6 +33,8 @@ Zhou D, Lu Z, Sunzel M, Xu H, Al-Huniti N. Population pharmacokinetic modelling 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_midazolam v2_midazolam mtt_midazolam cl_midazolam q_midazolam kabs_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V c (L) | V1 | 133 | L |
@@ -42,6 +44,8 @@ Zhou D, Lu Z, Sunzel M, Xu H, Al-Huniti N. Population pharmacokinetic modelling 
 | 0.035 l.min−1 | Q | 0.035 | l.min−1 |
 | ka (h-1) | kabs | 0.52 | h-1 |
 | median onset time | tlag | 1.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Zhou2014_reference/Midazolam_Zhou2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

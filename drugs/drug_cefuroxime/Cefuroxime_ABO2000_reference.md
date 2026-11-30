@@ -33,6 +33,8 @@ ABO EL-SOOUD K, El-Banna HA, Hanafy MS, Goudah A. Pharmacokinetics and intramusc
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_cefuroxime t1_2_cefuroxime_2 kel_cefuroxime mrt_cefuroxime fab_cefuroxime fu_cefuroxime v_cefuroxime kabs_cefuroxime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t(1/2 alpha) | t1/2α | 0.25 | hours |
@@ -43,6 +45,8 @@ ABO EL-SOOUD K, El-Banna HA, Hanafy MS, Goudah A. Pharmacokinetics and intramusc
 | protein binding | fu | 13.3 | per cent |
 | Vz (L/kg) Mean (SD) 0.12 mg/kg | V | 0.065 | L/kg |
 | Ka (h−1) | kabs | 9.78 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefuroxime/Cefuroxime_ABO2000_reference/Cefuroxime_ABO2000_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

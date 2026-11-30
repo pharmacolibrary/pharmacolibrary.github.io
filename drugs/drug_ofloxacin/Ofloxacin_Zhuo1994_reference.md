@@ -30,6 +30,8 @@ Zhuo HT, Lu JZ, Xia XR, Ling SS. Pharmacokinetics of ofloxacin through three adm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_ofloxacin v_ofloxacin cmax_ofloxacin auc_ofloxacin cl_ofloxacin kabs_ofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T1/2 beta or T1/2K | t1/2β | 6.0 | h |
@@ -38,6 +40,8 @@ Zhuo HT, Lu JZ, Xia XR, Ling SS. Pharmacokinetics of ofloxacin through three adm
 | AUC | AUC | 16 | h.micrograms.ml-1 |
 | Cl | CL | 13 | L.h-1 |
 | Ka (h−1) | kabs | 2.95 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference/Ofloxacin_Zhuo1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

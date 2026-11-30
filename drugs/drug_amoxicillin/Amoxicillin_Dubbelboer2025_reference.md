@@ -35,6 +35,8 @@ Dubbelboer IR, Olsén L, Pelander L, Lacroix MZ, Claustre L, Roques B et al. Pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_amoxicillin v2_amoxicillin v3_amoxicillin cl_amoxicillin q_amoxicillin q2_amoxicillin tlag_amoxicillin kabs_amoxicillin theta_kabs_sex_male_amoxicillin fab_amoxicillin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | V 1 | V1 | 0.12 | L/kg | 12.7 | 13.31 (None% RSE) |
@@ -47,6 +49,8 @@ Dubbelboer IR, Olsén L, Pelander L, Lacroix MZ, Claustre L, Roques B et al. Pha
 | k apo | kabs | 0.6 | 1/h | 20.5 | 40.9 (None% RSE) |
 | theta_kabs_sex_male | theta_kabs_sex_male | -1.7 |  | 22.3 |  |
 | F oral | Fab | 33 |  | 8.2 | 12.8 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amoxicillin/Amoxicillin_Dubbelboer2025_reference/Amoxicillin_Dubbelboer2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

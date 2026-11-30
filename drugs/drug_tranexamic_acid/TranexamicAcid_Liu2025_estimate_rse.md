@@ -31,12 +31,16 @@ Liu Y, Zhou C, Lv H, Tian L, Jiang J, Shi J. Population Pharmacokinetics of Tran
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tranexamic_acid v1_tranexamic_acid v2_tranexamic_acid cl2_tranexamic_acid"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL1 (L/h) | CL | 4.7 | L/h | 6.89 |
 | V1 (L) | V1 | 4.9 | L | 9.86 |
 | V2 (L) | V2 | 11.1 | L | 6.83 |
 | CL2 | CL2 | 17.0 | L/h | 21.36 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tranexamic_acid/TranexamicAcid_Liu2025_estimate_rse/TranexamicAcid_Liu2025_estimate_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

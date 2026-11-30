@@ -28,10 +28,14 @@ Valle M, Di Salle E, Jannuzzo MG, Poggesi I, Rocchetti M, Spinelli R et al. A pr
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_exemestane tlag_exemestane"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka | kabs | 2.3 | h(-1) |
 | lag time | tlag | 0.2 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_exemestane/Exemestane_Valle2005_reference/Exemestane_Valle2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

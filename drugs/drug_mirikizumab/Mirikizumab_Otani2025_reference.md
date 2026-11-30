@@ -31,9 +31,13 @@ Otani Y, Chua L, Komocsar WJ, Larkin A, Johns J, Zhang X. Mirikizumab pharmacoki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_mirikizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Parameter for CL (L/h) | CL | 0.021 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mirikizumab/Mirikizumab_Otani2025_reference/Mirikizumab_Otani2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

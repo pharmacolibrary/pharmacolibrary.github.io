@@ -28,11 +28,15 @@ Sy SKB, Chia YL, Gordi T, Hoch U, Eldon MA. Integrated population pharmacokineti
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_etirinotecan_pegol v1_etirinotecan_pegol v2_etirinotecan_pegol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 0.237 | L/h |
 | V1 (L) | V1 | 5.05 | L |
 | V2∗=V2/F12 (L) | V2 | 1.8 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etirinotecan_pegol/EtirinotecanPegol_Sy2018_reference/EtirinotecanPegol_Sy2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

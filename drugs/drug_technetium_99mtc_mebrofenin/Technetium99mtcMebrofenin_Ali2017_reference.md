@@ -28,10 +28,14 @@ Ali I, Slizgi JR, Kaullen JD, Ivanovic M, Niemi M, Stewart PW et al. Transporter
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_technetium_99mtc_mebrofenin clb_technetium_99mtc_mebrofenin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0-180,liver | AUCt | 277 | kcounts*min/sec |
 | biliary clearance | CLb | 0.035 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_technetium_99mtc_mebrofenin/Technetium99mtcMebrofenin_Ali2017_reference/Technetium99mtcMebrofenin_Ali2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

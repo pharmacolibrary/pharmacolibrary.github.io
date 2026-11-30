@@ -33,6 +33,8 @@ Abegesah A, Oh DY, Lim K, Fan C, Chen C, Kim C et al. Population pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_durvalumab v1_durvalumab q_durvalumab v2_durvalumab equation_variable_durvalumab body_weight_on_v1_durvalumab theta_q319_body_weight_durvalumab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL | CL | 0.298 | L/day | 1.99 | 0.0390 (6.04% RSE) |
@@ -42,6 +44,8 @@ Abegesah A, Oh DY, Lim K, Fan C, Chen C, Kim C et al. Population pharmacokinetic
 | LAM | equation variable | 1.00 |  |  |  |
 | body_weight_on_v1 | body_weight_on_v1 | 0.515 |  | 5.39 |  |
 | theta_q319_body_weight | theta_q319_body_weight | 0.338 |  | 9.96 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_durvalumab/Durvalumab_Abegesah2025_reference/Durvalumab_Abegesah2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

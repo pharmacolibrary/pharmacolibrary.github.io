@@ -31,6 +31,8 @@ Abdalla S, Compagnucci A, Riault Y, Chan MK, Bamford A, Nolan A et al. Simultane
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_darunavir clu_darunavir v_f_darunavir kd_darunavir cl_f_darunavir weight_effect_on_darunavir equation_variable_darunavir"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | ka DRV (h -1 ) | kabs | 0.43 | h -1 |  |
@@ -40,6 +42,8 @@ Abdalla S, Compagnucci A, Riault Y, Chan MK, Bamford A, Nolan A et al. Simultane
 | CL/F RTV (L/h) | CL/F | 21.6 | L/h | 29.3 (None% RSE) |
 | weight_effect_on | weight_effect_on | 1 |  |  |
 | RTV concentrations | equation variable | 50 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_darunavir/Darunavir_Abdalla2024_reference/Darunavir_Abdalla2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -27,10 +27,14 @@ Fudio S, Tabernero J, Subbiah V, Chawla SP, Moreno V, Longo F et al. Effect of l
 <figure class="pk-models-diagram"><img src="drugs/drug_lurbinectedin/Lurbinectedin_Fudio2021_reference/Lurbinectedin_Fudio2021_reference.svg" alt="Lurbinectedin_Fudio2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_lurbinectedin v_lurbinectedin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total plasma clearance | CL | 11.2 | L/h |
 | volume of distribution | V | 347.7 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lurbinectedin/Lurbinectedin_Fudio2021_reference/Lurbinectedin_Fudio2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

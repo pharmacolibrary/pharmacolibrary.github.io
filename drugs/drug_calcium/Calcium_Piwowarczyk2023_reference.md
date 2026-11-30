@@ -33,11 +33,15 @@ Piwowarczyk P, Szczukocka M, Cios W, Okuńska P, Raszewski G, Borys M et al. Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_calcium v_f_calcium kabs_calcium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Apparent clearance in group 1, L/h | CL/F | 1.15 | L/h |
 | Apparent volume of distribution in group 1, L | V/F | 6.62 | L |
 | Absorption rate constant in group 1, 1/h | kabs | 0.319 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_calcium/Calcium_Piwowarczyk2023_reference/Calcium_Piwowarczyk2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

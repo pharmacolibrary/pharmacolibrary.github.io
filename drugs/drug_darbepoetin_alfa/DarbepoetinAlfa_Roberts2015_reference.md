@@ -29,10 +29,14 @@ Roberts JK, Stockmann C, Ward RM, Beachy J, Baserga MC, Spigarelli MG et al. Pop
 <figure class="pk-models-diagram"><img src="drugs/drug_darbepoetin_alfa/DarbepoetinAlfa_Roberts2015_reference/DarbepoetinAlfa_Roberts2015_reference.svg" alt="DarbepoetinAlfa_Roberts2015_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_erythropoietin v_erythropoietin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | darbepoetin alfa clearance | CL | 0.0465 | L/h |
 | darbepoetin alfa volume of distribution | V | 1.58 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_darbepoetin_alfa/DarbepoetinAlfa_Roberts2015_reference/DarbepoetinAlfa_Roberts2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Zamek-Gliszczynski MJ, Kenworthy D, Bershas DA, Sanghvi M, Pereira AI, Mudunuru 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_linerixibat v_linerixibat fab_linerixibat fg_linerixibat eh_linerixibat"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | high systemic clearance | CL | 61.9 | l/h |
@@ -38,6 +40,8 @@ Zamek-Gliszczynski MJ, Kenworthy D, Bershas DA, Sanghvi M, Pereira AI, Mudunuru 
 | Absolute oral bioavailability of linerixibat | Fab | 0.05 | % |
 | fraction escaping first-pass gut metabolism (fg) | FG | 100 | % |
 | hepatic extraction ratio | EH | 77.0 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_linerixibat/Linerixibat_ZamekGliszczynski2021_reference/Linerixibat_ZamekGliszczynski2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

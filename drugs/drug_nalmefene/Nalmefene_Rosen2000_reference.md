@@ -27,12 +27,16 @@ Rosen DA, Morris JL, Rosen KR, Nelson ER, Steelman RJ, Gustafson RA et al. Nalme
 <figure class="pk-models-diagram"><img src="drugs/drug_nalmefene/Nalmefene_Rosen2000_reference/Nalmefene_Rosen2000_reference.svg" alt="Nalmefene_Rosen2000_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2_nalmefene t1_2_nalmefene_2 cl_nalmefene vss_nalmefene"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The initial disposition half-life (t(1/2alpha)) | t1/2α | 0.36 | hour |
 | the terminal elimination half-life (t(1/2beta)) | t1/2β | 8.7 | hours |
 | clearance | CL | 0.729 | L/kg/hr |
 | steady-state volume of distribution | Vss | 7.21 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nalmefene/Nalmefene_Rosen2000_reference/Nalmefene_Rosen2000_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

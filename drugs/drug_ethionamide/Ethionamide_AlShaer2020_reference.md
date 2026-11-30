@@ -33,12 +33,16 @@ Al-Shaer MH, Märtson AG, Alghamdi WA, Alsultan A, An G, Ahmed S et al. Ethionam
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_ethionamide kel_ethionamide v_f_ethionamide tlag_ethionamide"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | k a (h -1 ) | kabs | 0.41 | h -1 | 109.22 |
 | k el (h -1 ) | kel | 0.49 | h -1 | 66.35 |
 | V/F (liters) | V/F | 89.68 | liters | 57.48 |
 | T lag (h) | tlag | 0.42 | h | 75.88 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ethionamide/Ethionamide_AlShaer2020_reference/Ethionamide_AlShaer2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

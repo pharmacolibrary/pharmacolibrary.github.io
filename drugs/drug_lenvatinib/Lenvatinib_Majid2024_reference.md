@@ -29,6 +29,8 @@ Majid O, Hayato S, Sreerama Reddy SH, Lalovic B, Hihara T, Hoshi T et al. Popula
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_lenvatinib v1_f_lenvatinib v2_f_lenvatinib v3_f_lenvatinib q_lenvatinib q2_lenvatinib kabs_lenvatinib d1_lenvatinib fab_lenvatinib cl_ratio_lenvatinib theta_cl_f_albumin_power_lenvatinib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 6.28 | L/h | 2.88 |
@@ -42,6 +44,8 @@ Majid O, Hayato S, Sreerama Reddy SH, Lalovic B, Hihara T, Hoshi T et al. Popula
 | F1 | Fab | 0.882 |  | 1.10 |
 | DTC population ~ CL/F (ratio) | CL_ratio | 0.951 | ratio | 3.65 |
 | theta_cl_f_albumin_power | theta_cl_f_albumin_power | 0.900 |  | 1.98 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lenvatinib/Lenvatinib_Majid2024_reference/Lenvatinib_Majid2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

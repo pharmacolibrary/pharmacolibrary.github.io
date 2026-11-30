@@ -31,11 +31,15 @@ Bekker A, Panjasawatwong N, Hill LF, Stohr W, Walker AS, Ellis S et al. Pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ae_flomoxef cl_flomoxef v_flomoxef"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AE related to fosfomycin | Ae | 6 |  |
 | CL (L/h) | CL | 2.97 | L/h |
 | Vd (L) | V | 3.27 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flomoxef/Flomoxef_Bekker2026_cohort_3fosfomycin_flomoxefn_20/Flomoxef_Bekker2026_cohort_3fosfomycin_flomoxefn_20_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

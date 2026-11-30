@@ -27,12 +27,16 @@ Raaflaub J, Haefelfinger P, Trautmann KH. Single-dose pharmacokinetics of the MA
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_moclobemide fab_moclobemide kabs_moclobemide tmax_moclobemide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t 1/2 beta | t1/2β | 1 | h |
 | oral bioavailability | Fab | 44 |  |
 | absorbed | kabs | 95 | 1/wk |
 | tmax | tmax | 1 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_moclobemide/Moclobemide_Raaflaub1984_reference/Moclobemide_Raaflaub1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

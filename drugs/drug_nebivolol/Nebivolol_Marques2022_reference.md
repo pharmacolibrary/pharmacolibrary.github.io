@@ -33,6 +33,8 @@ Marques L, Costa B, Vale N. New Data for Nebivolol after In Silico PK Study: Foc
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_nebivolol kabs_nebivolol cl_nebivolol v1_nebivolol q_nebivolol v2_nebivolol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Tlag pop | tlag | 0.30 | h | 10.8 |
@@ -41,6 +43,8 @@ Marques L, Costa B, Vale N. New Data for Nebivolol after In Silico PK Study: Foc
 | V1 pop | V1 | 4.21 | L | 4.96 |
 | Q pop | Q | 0.59 | L/h | 5.73 |
 | V2 pop | V2 | 7.12 | L | 11.2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nebivolol/Nebivolol_Marques2022_reference/Nebivolol_Marques2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,10 +33,14 @@ Shi S, Klotz U. Clinical use and pharmacological properties of selective COX-2 i
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_celecoxib v_f_celecoxib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent plasma clearance (CL/F) | CL/F | 450.0 | ml/min |
 | V/F (derived from CL·t½/ln2) | V/F | 467.4332 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_celecoxib/Celecoxib_Shi2008_reference/Celecoxib_Shi2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

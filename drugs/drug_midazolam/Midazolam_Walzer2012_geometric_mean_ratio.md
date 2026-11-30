@@ -31,6 +31,8 @@ Walzer M, Bekersky I, Blum RA, Tolbert D. Pharmacokinetic drug interactions betw
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_n_desmethylclobazam auc_n_desmethylclobazam_2 cmax_n_desmethylclobazam t1_2z_n_desmethylclobazam auct_clobazam cl_clobazam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC 0-lqc (ng•hr/ml) | AUC | 4275 | ng·h/mL |
@@ -39,6 +41,8 @@ Walzer M, Bekersky I, Blum RA, Tolbert D. Pharmacokinetic drug interactions betw
 | t ½ (hrs) | t1/2z | 37.5 | hrs |
 | AUC 0-24 (ng•hr/ml) | AUCt | 8783 | ng·h/mL |
 | lamotrigine clearance | CL | 43.2 | ml/kg/hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Walzer2012_geometric_mean_ratio/Midazolam_Walzer2012_geometric_mean_ratio_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

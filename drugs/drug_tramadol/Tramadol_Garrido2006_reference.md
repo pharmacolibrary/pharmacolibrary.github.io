@@ -31,12 +31,16 @@ Garrido MJ, Habre W, Rombout F, Trocóniz IF. Population pharmacokinetic/pharmac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_f_tramadol vss_tramadol cl_tramadol kabs_tramadol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent volumes of distribution of the central compartment | V1/F | 8 | l |
 | apparent volumes of distribution ... at steady state | Vss | 46.2 | l |
 | total plasma clearance of T | CL | 15.2 | l/h |
 | kₐ | kabs | 0.65 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tramadol/Tramadol_Garrido2006_reference/Tramadol_Garrido2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

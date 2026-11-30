@@ -30,6 +30,8 @@ Jiang X, Wada R, Poland B, Kleijn HJ, Fan B, Liu G et al. Population pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ivosidenib v1_f_ivosidenib q_f_ivosidenib v2_f_ivosidenib kabs_ivosidenib tlag_ivosidenib frel_ivosidenib cl_ivosidenib dose_frel_exponent_ivosidenib baseline_albumin_cl_f_exponent_ivosidenib baseline_albumin_vc_f_exponent_ivosidenib theta_q319_wt_power_ivosidenib theta_cl_f_albumin_power_ivosidenib theta_v1_f_albumin_power_ivosidenib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Steady‐state CL/F, L/h | CL/F | 5.39 | L/h |
@@ -46,6 +48,8 @@ Jiang X, Wada R, Poland B, Kleijn HJ, Fan B, Liu G et al. Population pharmacokin
 | theta_q319_wt_power | theta_q319_wt_power | 0.92 |  |
 | theta_cl_f_albumin_power | theta_cl_f_albumin_power | 0.99 |  |
 | theta_v1_f_albumin_power | theta_v1_f_albumin_power | 1.1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ivosidenib/Ivosidenib_Jiang2021_reference/Ivosidenib_Jiang2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

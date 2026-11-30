@@ -33,11 +33,15 @@ Guedes AG, Papich MG, Rude EP, Rider MA. Pharmacokinetics and physiological effe
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_hydromorphone vss_hydromorphone cl_hydromorphone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean elimination half-life | t1/2z | 80 | min |
 | apparent mean volumes of distribution at steady-state | Vss | 7.2 | L/kg |
 | clearance | CL | 74.7 | mL/kg/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydromorphone/Hydromorphone_Guedes2008_reference/Hydromorphone_Guedes2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

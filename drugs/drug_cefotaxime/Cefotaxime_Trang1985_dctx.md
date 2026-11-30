@@ -33,6 +33,8 @@ Trang JM, Jacobs RF, Kearns GL, Brown AL, Wells TG, Underwood FL et al. Cefotaxi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_ext_cefotaxime auc_cefotaxime clr_cefotaxime v_cefotaxime cl_cefotaxime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean ± SDᵃ U/D (%) | AUC%ext | 35.5 |  |
@@ -40,6 +42,8 @@ Trang JM, Jacobs RF, Kearns GL, Brown AL, Wells TG, Underwood FL et al. Cefotaxi
 | Mean ± SDᵃ CLᴿ (liter/h per kg) | CLR | 0.363 | L/h/kg |
 | apparent steady-state volume of distribution | V | 0.361 | liter/kg |
 | total body clearance | CL | 0.289 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefotaxime/Cefotaxime_Trang1985_dctx/Cefotaxime_Trang1985_dctx_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -28,10 +28,14 @@ Conte JE. Pharmacokinetics of cefpiramide in volunteers with normal or impaired 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_cefpiramide fu_cefpiramide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-lives | t1/2z | 5.41 | h |
 | protein binding | fu | 93.0 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefpiramide/Cefpiramide_Conte1987_reference/Cefpiramide_Conte1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

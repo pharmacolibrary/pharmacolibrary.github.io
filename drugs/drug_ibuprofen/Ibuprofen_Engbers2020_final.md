@@ -33,6 +33,8 @@ Engbers AGJ, Flint RB, Völler S, de Klerk JCA, Reiss IKM, Andriessen P et al. E
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_s_ibuprofen_r_ibuprofen sga_s_ibuprofen_r_ibuprofen ga_s_ibuprofen_r_ibuprofen kabs_s_ibuprofen_r_ibuprofen tlag_s_ibuprofen_r_ibuprofen"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | VS,pop (mL) | V | 231 | mL | 5 |
@@ -40,6 +42,8 @@ Engbers AGJ, Flint RB, Völler S, de Klerk JCA, Reiss IKM, Andriessen P et al. E
 | ΘGA | ΘGA | 5.81 |  |  |
 | absorption rate constant | kabs | 0.6562 | hour−1 |  |
 | T lag | tlag | 0.1 | hours |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibuprofen/Ibuprofen_Engbers2020_final/Ibuprofen_Engbers2020_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

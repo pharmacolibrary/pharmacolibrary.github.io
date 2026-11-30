@@ -29,12 +29,16 @@ Danesi R, Innocenti F, Fogli S, Gennari A, Baldini E, Di Paolo A et al. Pharmaco
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_epirubicinol auc_epirubicin km_epirubicin auc_epirubicin_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC of epirubicinol | AUC | 0.5 | micromol l-1 h |
 | epirubicin AUC | AUC | 0.74 | micromol l-1 h |
 | CLTB | Km | -25.35 | l h-1 m-2 |
 | AUC | AUC | 3.16 | micromol l-1 h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_epirubicin/Epirubicin_Danesi2002_reference/Epirubicin_Danesi2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Yu M, Liu S, Wu X, Wang H. Population pharmacokinetic modeling of ilaprazole in 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_ilaprazole v2_ilaprazole cl_ilaprazole wt_effect_on_vp_ilaprazole theta_cl_sex_ilaprazole"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | V (L) | V | 6.795 | L |  |
@@ -37,6 +39,8 @@ Yu M, Liu S, Wu X, Wang H. Population pharmacokinetic modeling of ilaprazole in 
 | CL (L/h) | CL | 3.394 | L/h | 25.051 (None% RSE) |
 | wt_effect_on_vp | wt_effect_on_vp | 1.545 |  |  |
 | theta_cl_sex | theta_cl_sex | -0.213 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ilaprazole/Ilaprazole_Yu2023_reference/Ilaprazole_Yu2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,12 +29,16 @@ Foulds G, Stankewich JP, Marshall DC, O'Brien MM, Hayes SL, Weidler DJ et al. Ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_sulbactam cl_sulbactam v_sulbactam kabs_sulbactam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | half-life in humans | t1/2z | 1 | h |
 | clearance (CL) | CL | 13.69 | L/h |
 | volume of the ELF compartment (VELF) | V | 2.44 | L |
 | K a | kabs | 8.28 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulbactam/Sulbactam_Foulds1983_reference/Sulbactam_Foulds1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

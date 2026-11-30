@@ -33,6 +33,8 @@ Klünder B, Mohamed MF, Othman AA. Population Pharmacokinetics of Upadacitinib i
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_upadacitinib v1_f_upadacitinib kabs_upadacitinib tlag_upadacitinib v2_f_upadacitinib q_f_upadacitinib cl_ratio_upadacitinib theta_q314_crcl_power_upadacitinib theta_q319_body_weight_power_upadacitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 39.7 | L/h |
@@ -44,6 +46,8 @@ Klünder B, Mohamed MF, Othman AA. Population Pharmacokinetics of Upadacitinib i
 | Ratio of CL/F in RA patients compared with healthy subjects (θ1)c | CL_ratio | 0.76 |  |
 | theta_q314_crcl_power | theta_q314_crcl_power | 0.32 |  |
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 0.50 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_upadacitinib/Upadacitinib_Klnder2018_reference/Upadacitinib_Klnder2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

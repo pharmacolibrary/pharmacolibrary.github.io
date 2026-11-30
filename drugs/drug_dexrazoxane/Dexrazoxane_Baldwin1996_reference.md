@@ -30,12 +30,16 @@ Baldwin JR, Lewis RC, Phillips BA, Overmyer SK, Hatfield NZ, Narang PK. Dose-ind
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_dexrazoxane kp_dexrazoxane fu_dexrazoxane eh_dexrazoxane"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent steady-state distribution volume | Vss | 0.67 | L kg-1 |
 | blood cell to plasma partitioning ratio | Kp | 0.517 |  |
 | fu | fu | 0.95 |  |
 | hepatic and renal drug extraction ratios | EH | 0.228 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexrazoxane/Dexrazoxane_Baldwin1996_reference/Dexrazoxane_Baldwin1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

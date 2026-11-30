@@ -31,6 +31,8 @@ Leegwater E, Baidjoe L, Wilms EB, Visser LG, Touw DJ, de Winter BCM et al. Popul
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_trimethoprim kabs_trimethoprim cl_f_trimethoprim egfr_on_cl_trimethoprim cl_crrt_trimethoprim v_trimethoprim"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Biological availability | Fab | 1 |  |  |  |
@@ -39,6 +41,8 @@ Leegwater E, Baidjoe L, Wilms EB, Visser LG, Touw DJ, de Winter BCM et al. Popul
 | egfr_on_cl | egfr_on_cl | 0.79 |  | 7 |  |
 | CRRT on CL | CL_CRRT | 0.68 |  | 11 |  |
 | Volume of distribution (L) | V | 3.87 | L | 24 | 60.2 (11% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trimethoprim/Trimethoprim_Leegwater2025_reference/Trimethoprim_Leegwater2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

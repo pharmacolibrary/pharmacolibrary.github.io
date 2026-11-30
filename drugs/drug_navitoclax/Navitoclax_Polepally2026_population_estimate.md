@@ -30,6 +30,8 @@ Polepally AR, Goebel A, Patel M, Biesdorf C, Potluri J, Menon RM et al. Semi-Mec
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="correction_factor_for_baseline_plt_count_navitoclax kel_navitoclax theta_q321_sex_navitoclax kabs_navitoclax tlag_navitoclax"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | correction_factor_for_baseline_plt_count | correction_factor_for_baseline_plt_count | 0.813 |  |
@@ -37,6 +39,8 @@ Polepally AR, Goebel A, Patel M, Biesdorf C, Potluri J, Menon RM et al. Semi-Mec
 | theta_q321_sex | theta_q321_sex | 1.81 |  |
 | ka (1/day) | kabs | 4.7 | 1/day |
 | t lag (day) | tlag | 0.0479 | day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_navitoclax/Navitoclax_Polepally2026_population_estimate/Navitoclax_Polepally2026_population_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

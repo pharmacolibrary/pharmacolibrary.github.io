@@ -33,6 +33,8 @@ Trocóniz IF, Armenteros S, Planelles MV, Benítez J, Calvo R, Domínguez R. Pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_ibuprofen tlag_ibuprofen fab_ibuprofen v1_ibuprofen clb_ibuprofen q_ibuprofen v2_ibuprofen"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | kₐ,susp (h⁻¹) | kabs | 0.82 | h⁻¹ | 31 (None% RSE) |
@@ -42,6 +44,8 @@ Trocóniz IF, Armenteros S, Planelles MV, Benítez J, Calvo R, Domínguez R. Pha
 | CL (L/h)ᵇ | CLb | 4.05 | L/h | 24 (None% RSE) |
 | CLd (L/h)ᵇ | Q | 2.09 | L/h | 46 (None% RSE) |
 | V2 (L)ᵇ | V2 | 6.62 | L | 65 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibuprofen/Ibuprofen_Trocniz2000_reference/Ibuprofen_Trocniz2000_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

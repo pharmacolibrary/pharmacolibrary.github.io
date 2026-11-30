@@ -31,11 +31,15 @@ Klein P, Aungaroon G, Biton V, Liow KK, Phillips S, Wychowski T et al. Pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_alprazolam auclast_alprazolam cl_alprazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max, ng/mL | Cmax | 33.55 | ng/mL |
 | AUC0–t, h.ng/mL | AUClast | 283.8 | h.ng/mL |
 | Clearance | CL | 8.23 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alprazolam/Alprazolam_Klein2026_body_weight_50_kg_2/Alprazolam_Klein2026_body_weight_50_kg_2_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

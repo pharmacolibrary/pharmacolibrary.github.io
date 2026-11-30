@@ -29,6 +29,8 @@ Gurjar R, Dickinson L, Carr D, Stöhr W, Bonora S, Owen A et al. Influence of UG
 <figure class="pk-models-diagram"><img src="drugs/drug_raltegravir/Raltegravir_Gurjar2023_reference/Raltegravir_Gurjar2023_reference.svg" alt="Raltegravir_Gurjar2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_raltegravir v1_f_raltegravir q_f_raltegravir v2_f_raltegravir kabs_raltegravir"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CL/F | 55.8 | L/h | 4.1 | 62.7 (12.1% RSE) |
@@ -36,6 +38,8 @@ Gurjar R, Dickinson L, Carr D, Stöhr W, Bonora S, Owen A et al. Influence of UG
 | Q/F (L/h) | Q/F | 13.0 | L/h | 4.0 |  |
 | Vp/F (L) | V2/F | 117 | L | 0.6 |  |
 | ka (h−1) | kabs | 1.12 | h−1 | 13.0 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_raltegravir/Raltegravir_Gurjar2023_reference/Raltegravir_Gurjar2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

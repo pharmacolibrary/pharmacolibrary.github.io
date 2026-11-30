@@ -28,10 +28,14 @@ de Jonge ME, Huitema AD, Rodenhuis S, Beijnen JH. Integrated Population Pharmaco
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_thiotepa t1_2z_thiotepa"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | first-order elimination rate constant | kel | 0.0343 | hr(-1) |
 | t1/2 | t1/2z | 20 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_thiotepa/Thiotepa_de2004_reference/Thiotepa_de2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

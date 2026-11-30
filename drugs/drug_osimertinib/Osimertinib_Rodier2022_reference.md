@@ -29,11 +29,15 @@ Rodier T, Puszkiel A, Cardoso E, Balakirouchenane D, Narjoz C, Arrondeau J et al
 <figure class="pk-models-diagram"><img src="drugs/drug_osimertinib/Osimertinib_Rodier2022_reference/Osimertinib_Rodier2022_reference.svg" alt="Osimertinib_Rodier2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_osimertinib v_f_osimertinib kabs_osimertinib"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CL/F | 13.7 | L/h | 7.2 | 0.40 (11.7% RSE) |
 | V/F (L) | V/F | 974 | L | 17.5 | 0.64 (30.4% RSE) |
 | ka (1/h) | kabs | 0.24 | 1/h |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_osimertinib/Osimertinib_Rodier2022_reference/Osimertinib_Rodier2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

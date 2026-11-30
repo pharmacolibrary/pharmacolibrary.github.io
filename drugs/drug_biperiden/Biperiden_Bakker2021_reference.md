@@ -30,10 +30,14 @@ Bakker C, van Esdonk MJ, Stuurman RFE, Borghans LGJM, de Kam ML, van Gerven JMA 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v2_biperiden q_biperiden"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Volume of distribution—peripheral, L/F | V2 | 1537.00 | L |
 | Intercompartmental clearance, L/h/F | Q | 79.03 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_biperiden/Biperiden_Bakker2021_reference/Biperiden_Bakker2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Ngo HX, Xu AY, Velásquez GE, Zhang N, Chang VK, Kurbatova EV et al. Pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_rifampicin v_f_rifampicin mtt_rifampicin kabs_rifampicin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F,a L/h | CL/F | 19.6 | L/h | 2.01 | 44.8 (None% RSE) |
 | V/F,a L | V/F | 49.3 | L | 2.62 | 32.1 (None% RSE) |
 | MTT,b h | MTT | 2.06 |  | 2.36 | 57.4 (None% RSE) |
 | absorption constant | kabs | 1.61 | h−1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rifampicin/Rifampicin_Ngo2024_reference/Rifampicin_Ngo2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

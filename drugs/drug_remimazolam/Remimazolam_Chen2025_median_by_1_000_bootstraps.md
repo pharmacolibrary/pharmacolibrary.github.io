@@ -33,12 +33,16 @@ Chen J, Wang X, Chen D, Liu X, Peng K, Tang R et al. Population pharmacokinetic 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_remimazolam v1_remimazolam q_remimazolam v2_remimazolam"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 58.7 | L/h | 24.7 (None% RSE) |
 | V1 (L) | V1 | 25.2 | L | 3 (None% RSE) |
 | Q (L/h) | Q | 21.9 | L/h |  |
 | V2 (L) | V2 | 37.5 | L | 29.9 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_remimazolam/Remimazolam_Chen2025_median_by_1_000_bootstraps/Remimazolam_Chen2025_median_by_1_000_bootstraps_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

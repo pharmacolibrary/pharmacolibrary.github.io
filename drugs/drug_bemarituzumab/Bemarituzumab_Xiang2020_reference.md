@@ -29,12 +29,16 @@ Xiang H, Liu L, Gao Y, Ahene A, Macal M, Hsu AW et al. Population pharmacokineti
 <figure class="pk-models-diagram"><img src="drugs/drug_bemarituzumab/Bemarituzumab_Xiang2020_reference/Bemarituzumab_Xiang2020_reference.svg" alt="Bemarituzumab_Xiang2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_bemarituzumab v1_bemarituzumab q_bemarituzumab v2_bemarituzumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Linear clearance, CL | CL | 0.331 | L/day |
 | Volume of central compartment, Vc | V1 | 3.43 | L |
 | Distribution clearance, Q | Q | 0.772 | L/day |
 | Volume of peripheral compartment, Vp | V2 | 2.07 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bemarituzumab/Bemarituzumab_Xiang2020_reference/Bemarituzumab_Xiang2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

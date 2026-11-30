@@ -33,6 +33,8 @@ Khatri A, Eckert D, Oberoi R, Suleiman A, Pang Y, Cheng L et al. Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_risankizumab t1_2_risankizumab auc_risankizumab cl_risankizumab v_risankizumab kabs_risankizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 363 | ng/mL |
@@ -41,6 +43,8 @@ Khatri A, Eckert D, Oberoi R, Suleiman A, Pang Y, Cheng L et al. Pharmacokinetic
 | risankizumab plasma clearance | CL | 0.24 | L/day |
 | steady‐state volume of distribution | V | 9.12 | L |
 | ka | kabs | 0.908 | day−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_risankizumab/Risankizumab_Khatri2019_risankizumab_1200_mg_iv/Risankizumab_Khatri2019_risankizumab_1200_mg_iv_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

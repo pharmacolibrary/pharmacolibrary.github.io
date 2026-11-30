@@ -31,6 +31,8 @@ Solana-Altabella A, Iniesta-Navalón C, Chovi-Trull M, Rodriguez-Veiga R, Lopez-
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_thiopental v_thiopental v2_thiopental q_thiopental kabs_thiopental"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 1.97 | L/h |
@@ -38,6 +40,8 @@ Solana-Altabella A, Iniesta-Navalón C, Chovi-Trull M, Rodriguez-Veiga R, Lopez-
 | V2 | V2 | 219.28 | L |
 | Q4 | Q | 0.56 | L/h |
 | KA | kabs | 1.68 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_thiopental/Thiopental_SolanaAltabella2025_reference/Thiopental_SolanaAltabella2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

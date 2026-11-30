@@ -29,6 +29,8 @@ Xu L, Lu T, Tuomi L, Jumbe N, Lu J, Eppler S et al. Pharmacokinetics of ranibizu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_ranibizumab auc_ratio_ranibizumab cl_ranibizumab v_ranibizumab kabs_ranibizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | VITREOUS ELIMINATION HALF-LIFE (T1/2) | t1/2z | 9 | DAYS |
@@ -36,6 +38,8 @@ Xu L, Lu T, Tuomi L, Jumbe N, Lu J, Eppler S et al. Pharmacokinetics of ranibizu
 | intravitreal clearance of | CL | 0.023 | mL/h |
 | vitreous volume | V | 4.0 | mL |
 | KA | kabs | 0.0528 | days−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ranibizumab/Ranibizumab_Xu2013_reference/Ranibizumab_Xu2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

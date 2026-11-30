@@ -31,10 +31,14 @@ Buitrago E, Winter U, Williams G, Asprea M, Chantada G, Schaiquevich P. Pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_melphalan auc_ratio_melphalan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life from the vitreous | t1/2z | 1.0 | h |
 | Aqueous exposure [area under the curve (AUC)] was only | AUC ratio | 0.7 | % of that of the vitreous AUC |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_melphalan/Melphalan_Buitrago2016_reference/Melphalan_Buitrago2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

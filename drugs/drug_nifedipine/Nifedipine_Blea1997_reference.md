@@ -31,10 +31,14 @@ Blea CW, Barnard JM, Magness RR, Phernetton TM, Hendricks SK. Effect of nifedipi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_nifedipine cl_nifedipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | calculated half-life | t1/2z | 2.87 | minutes |
 | median creatinine clearance | CL | 48.7 | ml min-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nifedipine/Nifedipine_Blea1997_reference/Nifedipine_Blea1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

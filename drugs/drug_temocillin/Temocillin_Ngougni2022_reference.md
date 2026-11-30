@@ -27,10 +27,14 @@ Ngougni Pokem P, Wittebole X, Collienne C, Rodriguez-Villalobos H, Tulkens PM, E
 <figure class="pk-models-diagram"><img src="drugs/drug_temocillin/Temocillin_Ngougni2022_reference/Temocillin_Ngougni2022_reference.svg" alt="Temocillin_Ngougni2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_temocillin v_temocillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLi (L/h) | CL | 2.45 | L/h |
 | V (L) | V | 14.36 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_temocillin/Temocillin_Ngougni2022_reference/Temocillin_Ngougni2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

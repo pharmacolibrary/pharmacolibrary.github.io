@@ -28,6 +28,8 @@ Preijers T, Hazendonk HCAM, Liesner R, Chowdary P, Driessens MHE, Hart D et al. 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_factor_ix v1_factor_ix q_factor_ix v2_factor_ix q3_factor_ix v3_factor_ix"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 284 | L/h |
@@ -36,6 +38,8 @@ Preijers T, Hazendonk HCAM, Liesner R, Chowdary P, Driessens MHE, Hart D et al. 
 | V2 | V2 | 4800 | mL70 kg-1 |
 | Q3 | Q3 | 1610 | L/h |
 | V3 | V3 | 2040 | mL70 kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_coagulation_factor_ix/CoagulationFactorIx_Preijers2018_reference/CoagulationFactorIx_Preijers2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

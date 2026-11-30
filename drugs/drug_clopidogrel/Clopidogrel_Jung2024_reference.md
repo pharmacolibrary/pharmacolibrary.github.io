@@ -29,6 +29,8 @@ Jung YS, Jin BH, Park MS, Kim CO, Chae D. Population pharmacokinetic-pharmacodyn
 <figure class="pk-models-diagram"><img src="drugs/drug_clopidogrel/Clopidogrel_Jung2024_reference/Clopidogrel_Jung2024_reference.svg" alt="Clopidogrel_Jung2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v1_clopidogrel v2_clopidogrel cl_clopidogrel qh_clopidogrel q_clopidogrel kabs_clopidogrel tlag_clopidogrel fm_clopidogrel_h4 fm1_pm_clopidogrel_h4 fm_clopidogrel_carboxylic_acid v_clopidogrel_h4 cl_clopidogrel_h4 v1_clopidogrel_carboxylic_acid v2_clopidogrel_carboxylic_acid cl_clopidogrel_carboxylic_acid q_clopidogrel_carboxylic_acid fm1_im_clopidogrel_h4 fm2_im_clopidogrel_carboxylic_acid fm2_pm_clopidogrel_carboxylic_acid"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | V c (=VH) (L) | V1 | 1463.92 | L | 0.331 (None% RSE) |
@@ -50,6 +52,8 @@ Jung YS, Jin BH, Park MS, Kim CO, Chae D. Population pharmacokinetic-pharmacodyn
 | fm1_im | fm1_im | -0.450 |  |  |
 | fm2_im | fm2_im | -1.428 |  |  |
 | fm2_pm | fm2_pm | -2.432 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clopidogrel/Clopidogrel_Jung2024_reference/Clopidogrel_Jung2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ### Values per phenotype
 

@@ -31,6 +31,8 @@ Shen Y, Cai MH, Ji W, Bai J, Huang Y, Sun Y et al. Unrepaired Tetralogy of Fallo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_etomidate v1_etomidate v2_etomidate v3_etomidate q_etomidate q3_etomidate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | etomidate Cl1 in children with TOF | CL | 1.67 | L/min |
@@ -39,6 +41,8 @@ Shen Y, Cai MH, Ji W, Bai J, Huang Y, Sun Y et al. Unrepaired Tetralogy of Fallo
 | V3 | V3 | 41.3 | L |
 | Cl2 | Q | 3.35 | L/min |
 | Cl3 | Q3 | 0.563 | L/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etomidate/Etomidate_Shen2016_reference/Etomidate_Shen2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

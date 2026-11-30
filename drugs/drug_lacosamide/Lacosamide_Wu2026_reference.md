@@ -31,11 +31,15 @@ Wu R, Liu S, Zhao Z, Mei S. Population Pharmacokinetic Model of Lacosamide in Ch
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_lacosamide kabs_lacosamide v_f_lacosamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | LCM CL | CL | 1.42 | L/h |
 | absorption rate constant | kabs | 0.13 | 1/h |
 | apparent volume of distribution (V d ) | V/F | 9.95 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lacosamide/Lacosamide_Wu2026_reference/Lacosamide_Wu2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

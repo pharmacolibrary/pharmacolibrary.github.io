@@ -31,9 +31,13 @@ Timm R, Kaiser R, Lötsch J, Heider U, Sezer O, Weisz K et al. Association of cy
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_cyclophosphamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | *1/*3 | equation variable | 3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cyclophosphamide/Cyclophosphamide_Timm2005_patients_receiving_4_1000_mg_m_2_c/Cyclophosphamide_Timm2005_patients_receiving_4_1000_mg_m_2_c_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

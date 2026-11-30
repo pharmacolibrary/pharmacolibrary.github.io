@@ -29,12 +29,16 @@ Kågedal M, Alskär O, Petersson K, Hanze E, Maia M, Lu T et al. Population Phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_ranibizumab t1_2z_ranibizumab v_ranibizumab kabs_ranibizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | first-order implant release rate | kel | 0.00654 | 1/day |
 | half-life | t1/2z | 106 | days |
 | vitreous volume | V | 4.0 | mL |
 | KA | kabs | 0.0528 | days−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ranibizumab/Ranibizumab_Kgedal2023_reference/Ranibizumab_Kgedal2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

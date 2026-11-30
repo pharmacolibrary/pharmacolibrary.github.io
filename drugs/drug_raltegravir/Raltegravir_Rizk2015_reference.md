@@ -29,10 +29,14 @@ Rizk ML, Du L, Bennetto-Hood C, Wenning L, Teppler H, Homony B et al. Population
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_raltegravir ct_raltegravir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0-12h | AUCt | 18.0 | mg·h/L |
 | C12h | Ct | 71 | nM |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_raltegravir/Raltegravir_Rizk2015_reference/Raltegravir_Rizk2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

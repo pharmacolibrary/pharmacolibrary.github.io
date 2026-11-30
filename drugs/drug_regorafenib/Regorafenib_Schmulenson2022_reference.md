@@ -32,6 +32,8 @@ Schmulenson E, Bovet C, Theurillat R, Decosterd LA, Largiadèr CR, Prost JC et a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_regorafenib v1_f_regorafenib mat_regorafenib v2_f_regorafenib q_f_regorafenib cl_f_m_2 kfm_m_2 mat_m_2 cl_f_m_5 clm_f_m_2 clm_f_m_5 kabs_regorafenib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLRegorafenib/F [L/h] | CL/F | 1.94 | L/h | 12.1 |
@@ -46,6 +48,8 @@ Schmulenson E, Bovet C, Theurillat R, Decosterd LA, Largiadèr CR, Prost JC et a
 | CLM-2/F [%] | CLm/F | 25.2 |  | 33.6 |
 | CLM-5/F [%] | CLm/F | 75.6 |  | 22.3 |
 | REG ka IREG (n = 8) | kabs | 0.41 | h−1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_regorafenib/Regorafenib_Schmulenson2022_reference/Regorafenib_Schmulenson2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

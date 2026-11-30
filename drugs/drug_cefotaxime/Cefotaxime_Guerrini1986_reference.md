@@ -29,11 +29,15 @@ Guerrini VH, English PB, Filippich LJ, Schneider J, Bourne DW. Pharmacokinetics 
 <figure class="pk-models-diagram"><img src="drugs/drug_cefotaxime/Cefotaxime_Guerrini1986_reference/Cefotaxime_Guerrini1986_reference.svg" alt="Cefotaxime_Guerrini1986_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="vss_cefotaxime cl_cefotaxime fab_cefotaxime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent steady state volume of distribution | Vss | 0.48 | litre/kg |
 | body clearance after intravenous injection | CL | 0.63 | litre/hour/kg |
 | average bioavailability of cefotaxime given by intramuscular injection | Fab | 86.5 | per cent |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefotaxime/Cefotaxime_Guerrini1986_reference/Cefotaxime_Guerrini1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

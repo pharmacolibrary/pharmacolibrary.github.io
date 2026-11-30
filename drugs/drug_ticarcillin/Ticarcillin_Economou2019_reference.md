@@ -31,12 +31,16 @@ Economou CJP, Xie J, Comadira G, Richards B, Tallott M, Wallis SC et al. Populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ticarcillin v_ticarcillin q_ticarcillin kabs_ticarcillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance in the presence of EDDf (CLEDDf) | CL | 6.41 | L/h |
 | volume of distribution of the central compartment (Vc) | V | 56.46 | L |
 | intercompartmental clearance from the central to peripheral compartment (kCP) | Q | 13.54 | L/h |
 | absorption rate constant (K a) | kabs | 0.781 | hour−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ticarcillin/Ticarcillin_Economou2019_reference/Ticarcillin_Economou2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

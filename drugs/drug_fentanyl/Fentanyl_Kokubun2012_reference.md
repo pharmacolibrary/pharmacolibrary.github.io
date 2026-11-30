@@ -31,12 +31,16 @@ Kokubun H, Ebinuma K, Matoba M, Takayanagi R, Yamada Y, Yago K. Population pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_fentanyl equation_variable_fentanyl cl_fentanyl v_fentanyl"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ1 (ka) | kabs | 4.8 | ka |
 | θ3 (REVU) | equation variable | -3.6 | REVU |
 | the total body clearance was | CL | 83.7 | ml/min/kg |
 | V" (litre) | V | 269.7 | litre |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fentanyl/Fentanyl_Kokubun2012_reference/Fentanyl_Kokubun2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

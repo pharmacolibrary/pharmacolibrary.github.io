@@ -29,11 +29,15 @@ Mesnil F, Dubruc C, Mentre F, Huet S, Mallet A, Thenot JP. Pharmacokinetic analy
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_mizolastine v2_f_mizolastine t1_2z_mizolastine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 4.9 | L/hr |
 | lambda 2-phase apparent volume of distribution | V2/F | 89.6 | L |
 | terminal half-life | t1/2z | 12.9 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mizolastine/Mizolastine_Mesnil1997_reference/Mizolastine_Mesnil1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

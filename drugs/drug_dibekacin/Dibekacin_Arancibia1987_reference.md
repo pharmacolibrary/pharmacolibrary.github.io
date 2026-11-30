@@ -28,11 +28,15 @@ Arancibia A, Chávez J, Ibarra R, Ruiz I, Icarte A, Thambo S et al. Disposition 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_dibekacin kel_dibekacin cl_dibekacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 beta | t1/2β | 2.0 | h |
 | k10 | kel | 0.016 | min-1 |
 | Cl | CL | 0.87 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dibekacin/Dibekacin_Arancibia1987_reference/Dibekacin_Arancibia1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

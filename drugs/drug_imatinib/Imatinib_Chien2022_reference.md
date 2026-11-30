@@ -31,6 +31,8 @@ Chien YH, Würthwein G, Zubiaur P, Posocco B, Pena MÁ, Borobia AM et al. Popula
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_imatinib q_f_imatinib v1_f_imatinib v2_f_imatinib kabs_imatinib mtt_imatinib n_transit_imatinib"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CL/F | 13.2 | L/h | 5.0 |  |
@@ -40,6 +42,8 @@ Chien YH, Würthwein G, Zubiaur P, Posocco B, Pena MÁ, Borobia AM et al. Popula
 | Ka (h−1) | kabs | 1.22 | h−1 | 18.2 | 88.3 (15.7% RSE) |
 | MTT (h) | MTT | 0.537 | h | 14.9 | 80.5 (17.3% RSE) |
 | N | n_transit | 3.62 |  | 12.1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_imatinib/Imatinib_Chien2022_reference/Imatinib_Chien2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

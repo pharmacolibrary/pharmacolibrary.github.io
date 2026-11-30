@@ -31,6 +31,8 @@ Lam K, Mondick JT, Peltz G, Wu M, Kraft WK. Bayesian Population Pharmacokinetic 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ondansetron v_ondansetron v2_ondansetron q_ondansetron kabs_ondansetron fab_ondansetron"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 0.58 | L/h | 0.54 (84.2% RSE) |
@@ -39,6 +41,8 @@ Lam K, Mondick JT, Peltz G, Wu M, Kraft WK. Bayesian Population Pharmacokinetic 
 | Q (L/h) | Q | 6.15 | L/h |  |
 | KA (h−1) | kabs | 0.19 | h−1 |  |
 | F | Fab | 0.62 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ondansetron/Ondansetron_Lam2025_reference/Ondansetron_Lam2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

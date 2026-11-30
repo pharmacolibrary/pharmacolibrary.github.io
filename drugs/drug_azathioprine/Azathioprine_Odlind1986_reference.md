@@ -31,6 +31,8 @@ Odlind B, Hartvig P, Lindström B, Lönnerholm G, Tufveson G, Grefberg N. Serum 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kd_azathioprine cmax_azathioprine equation_variable_azathioprine auc_azathioprine cl_azathioprine v1_azathioprine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | KD | KD | 89 |  |
@@ -39,6 +41,8 @@ Odlind B, Hartvig P, Lindström B, Lönnerholm G, Tufveson G, Grefberg N. Serum 
 | A UC | AUC | 138 |  |
 | Cl | CL | 2.6 | L/min |
 | Vc, | V1 | 150 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azathioprine/Azathioprine_Odlind1986_reference/Azathioprine_Odlind1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

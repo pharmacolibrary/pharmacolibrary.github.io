@@ -35,6 +35,8 @@ Mody H, Vaidya TR, Ait-Oudhia S. In vitro to clinical translational pharmacokine
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_doxorubicin v_doxorubicin q_doxorubicin v2_doxorubicin q3_doxorubicin v3_doxorubicin kel_doxorubicin k12_doxorubicin k21_doxorubicin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L/h/1.8m2) | CL | 53.3 | L/h | 4 |
@@ -46,6 +48,8 @@ Mody H, Vaidya TR, Ait-Oudhia S. In vitro to clinical translational pharmacokine
 | kel (h−1) | kel | 1 | h−1 | 4 |
 | k12 (h−1) | k12 | 1 | h−1 | 3 |
 | k21 (h−1) | k21 | 1 | h−1 | 8 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Mody2023_reference/Doxorubicin_Mody2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

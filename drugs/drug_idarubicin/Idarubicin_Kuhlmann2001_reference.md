@@ -33,11 +33,15 @@ Kuhlmann O, Hofmann S, Weiss M. Pharmacokinetics and toxicity of idarubicin in t
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_idarubicin mrt_idarubicin vss_idarubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 27.0 | ml min(-1) |
 | mean disposition residence time | MRT | 519.2 | min |
 | volume of distribution at steady state | Vss | 12.51 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_idarubicin/Idarubicin_Kuhlmann2001_reference/Idarubicin_Kuhlmann2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

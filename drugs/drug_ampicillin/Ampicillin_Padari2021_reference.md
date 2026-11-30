@@ -29,6 +29,8 @@ Padari H, Soeorg H, Tasa T, Metsvaht T, Kipper K, Herodes K et al. Ampicillin Ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_ampicillin v_ampicillin cl_ampicillin auct_ampicillin v1_ampicillin v2_ampicillin q_ampicillin kabs_ampicillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | half-life | t1/2z | 7.21 | hours |
@@ -39,6 +41,8 @@ Padari H, Soeorg H, Tasa T, Metsvaht T, Kipper K, Herodes K et al. Ampicillin Ph
 | peripheral Vd | V2 | 1.039 | L |
 | Q (L/h) = θQ | Q | 7.07 | L/h |
 | Ka (absorption rate constant) | kabs | 6.45 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ampicillin/Ampicillin_Padari2021_reference/Ampicillin_Padari2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,10 +29,14 @@ Prichard BN, Brogden RN. Xipamide. A review of its pharmacodynamic and pharmacok
 <figure class="pk-models-diagram"><img src="drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Prichard1985_reference/Hydrochlorothiazide_Prichard1985_reference.svg" alt="Hydrochlorothiazide_Prichard1985_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_hydrochlorothiazide v_hydrochlorothiazide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Total plasma clearance of xipamide | CL | 2.1 | L/h |
 | volume of distribution of xipamide | V | 21.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Prichard1985_reference/Hydrochlorothiazide_Prichard1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

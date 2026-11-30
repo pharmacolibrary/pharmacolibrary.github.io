@@ -28,6 +28,8 @@ Nossen JO, Jakobsen JA, Kjaersgaard P, Andrew E, Jacobsen PB, Berg KJ. Eliminati
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_iodixanol t1_2z_iodixanol v_f_iodixanol clr_iodixanol fe_iodixanol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean baseline creatinine clearance | CL | 13.6 | ml min-1 1.73 m-2 |
@@ -35,6 +37,8 @@ Nossen JO, Jakobsen JA, Kjaersgaard P, Andrew E, Jacobsen PB, Berg KJ. Eliminati
 | mean apparent volume of distribution | V/F | 0.2 | 1 per kg bw |
 | mean renal clearances | CLR | 8.7 | ml min-1 1.73 m-2 |
 | Mean faecal recovery | fe | 8.2 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_iodixanol/Iodixanol_Nossen1995_reference/Iodixanol_Nossen1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

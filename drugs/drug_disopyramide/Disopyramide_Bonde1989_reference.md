@@ -31,6 +31,8 @@ Bonde J, Jensen NM, Pedersen LE, Angelo HR, Rasmussen SN, Trap-Jensen J et al. D
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_disopyramide k12_disopyramide k21_disopyramide v1_f_disopyramide v2_disopyramide t1_2z_disopyramide k13_disopyramide k31_disopyramide v3_disopyramide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k10 s⁻¹ | kel | 1.68 | 1/h |
@@ -42,6 +44,8 @@ Bonde J, Jensen NM, Pedersen LE, Angelo HR, Rasmussen SN, Trap-Jensen J et al. D
 | k13 s⁻¹ | k13 | 5.8 | 1/h |
 | k31 s⁻¹ | k31 | 0.48 | 1/h |
 | V3 l | V3 | 100 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_disopyramide/Disopyramide_Bonde1989_reference/Disopyramide_Bonde1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Kovalenko P, Davis JD, Li M, Rippley R, Ardeleanu M, Shumel B et al. Base and Co
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_dupilumab kabs_dupilumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc ∼ assay | V | 0.964 |  |
 | ka (1/day) | kabs | 0.548 | 1/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dupilumab/Dupilumab_Kovalenko2020_population_estimate_of_covariate_coe/Dupilumab_Kovalenko2020_population_estimate_of_covariate_coe_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

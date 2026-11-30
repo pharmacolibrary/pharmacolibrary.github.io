@@ -31,6 +31,8 @@ Purcell BL, Woodward AP, Leeming MG, Dandrieux JRS. Influence of bodyweight on p
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="allometric_exponent_prednisolone equation_variable_prednisolone cl_prednisolone v_prednisolone tlag_prednisolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | logℯ(A) | allometric_exponent | 3.13 | A |
@@ -38,6 +40,8 @@ Purcell BL, Woodward AP, Leeming MG, Dandrieux JRS. Influence of bodyweight on p
 | CL RBCs | CL | 7.74 | L.hour À1 |
 | V Glu1 | V | 0.3 | L |
 | t lag,oral | tlag | 0.36 | hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_prednisolone/Prednisolone_Purcell2025_reference/Prednisolone_Purcell2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Yacobi A, Levy G. Comparative pharmacokinetics of coumarin anticoagulants XXI: e
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_warfarin 1_warfarin kel_warfarin v_warfarin kabs_warfarin tlag_warfarin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A, µg/ml | equation variable | 1.76 | µg/ml |
@@ -41,6 +43,8 @@ Yacobi A, Levy G. Comparative pharmacokinetics of coumarin anticoagulants XXI: e
 | Vd | V | 14.3 | L |
 | ka (1/h) | kabs | 0.214 | 1/h |
 | Lag (h) | tlag | 1.29 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_warfarin/Warfarin_Yacobi1977_reference/Warfarin_Yacobi1977_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

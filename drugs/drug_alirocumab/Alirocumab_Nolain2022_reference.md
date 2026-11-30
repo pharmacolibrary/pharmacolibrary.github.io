@@ -31,6 +31,8 @@ Nolain P, Djebli N, Brunet A, Fabre D, Khier S. Combined Semi-mechanistic Target
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_alirocumab q_alirocumab v1_alirocumab kabs_alirocumab kon_alirocumab tlag_alirocumab kdnm_alirocumab vpl_alirocumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θCL (L/day) | CL | 0.221 | L/day |
@@ -41,6 +43,8 @@ Nolain P, Djebli N, Brunet A, Fabre D, Khier S. Combined Semi-mechanistic Target
 | θLAG (day) | tlag | 0.0283 | day |
 | θkDnM | θkDnM | 0.58 |  |
 | θVPL | θVPL | 2.61 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alirocumab/Alirocumab_Nolain2022_reference/Alirocumab_Nolain2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

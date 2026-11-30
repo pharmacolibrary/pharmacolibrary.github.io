@@ -29,12 +29,16 @@ Kuzuya T, Yamauchi M, Ito A, Hasegawa M, Hasegawa T, Nabeshima T. Pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_ratio_mitomycin_c_and_5_fluorouracil t1_2z_mitomycin_c_and_5_fluorouracil kabs_mitomycin_c_and_5_fluorouracil cl_mitomycin_c_and_5_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 5-Fluorouracil concentrations in the peritoneal fluid | AUC ratio | 1000 | times those in serum |
 | t1/2p | t1/2z | 1.0 | h |
 | ka | kabs | 0.71 | h-1 |
 | CLp | CL | 1.8 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mitomycin/Mitomycin_Kuzuya1994_reference/Mitomycin_Kuzuya1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

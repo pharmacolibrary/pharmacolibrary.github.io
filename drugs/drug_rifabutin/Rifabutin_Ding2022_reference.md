@@ -31,11 +31,15 @@ Ding Q, Huang S, Sun Z, Chen K, Li X, Pei Q. A Review of Population Pharmacokine
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_rifabutin v_rifabutin kabs_rifabutin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 14.95 | L/h |
 | V in the one-compartment model | V | 1100.0 | L |
 | ka | kabs | 0.494 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rifabutin/Rifabutin_Ding2022_reference/Rifabutin_Ding2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

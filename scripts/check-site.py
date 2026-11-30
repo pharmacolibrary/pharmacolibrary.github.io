@@ -55,11 +55,12 @@ MODULE_ORDER = (
     'assets/js/pk-breadcrumbs.js',
     'assets/js/pk-record-panel.js',
     'assets/js/pk-db.js',
-    'assets/docsify.js',
     'assets/docsify-sidebar-collapse.min.js',
     'assets/js/pk-sidebar-state.js',
     'assets/js/pk-demo.js',
+    'assets/js/pk-provenance-hook.js',
     'assets/js/pk-components-loader.js',
+    'assets/docsify.js',
 )
 
 

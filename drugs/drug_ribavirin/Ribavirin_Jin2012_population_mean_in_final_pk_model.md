@@ -31,12 +31,16 @@ Jin R, Fossler MJ, McHutchison JG, Howell CD, Dowling TC. Population pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ribavirin q_f_ribavirin kabs_ribavirin race_factor_ribavirin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 19.00 | L/h | 37.42 (None% RSE) |
 | Q/F (L/h) | Q/F | 38.6 | L/h |  |
 | Ka (h⁻¹) | kabs | 0.86 | h⁻¹ |  |
 | race_factor | race_factor | 1.50 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ribavirin/Ribavirin_Jin2012_population_mean_in_final_pk_model/Ribavirin_Jin2012_population_mean_in_final_pk_model_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Chakraborty A, Tannenbaum S, Rordorf C, Lowe PJ, Floch D, Gram H et al. Pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_canakinumab t1_2z_canakinumab v_f_canakinumab vss_canakinumab cl_f_canakinumab kabs_canakinumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (µg/mL) | Cmax | 36.8 | µg/mL |
@@ -41,6 +43,8 @@ Chakraborty A, Tannenbaum S, Rordorf C, Lowe PJ, Floch D, Gram H et al. Pharmaco
 | Vss | Vss | 5.44 | L |
 | CL or CL/F (L/day) | CL/F | 0.125 | L/day |
 | Ka (h-1) | kabs | 0.38 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_canakinumab/Canakinumab_Chakraborty2012_6_healthy/Canakinumab_Chakraborty2012_6_healthy_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

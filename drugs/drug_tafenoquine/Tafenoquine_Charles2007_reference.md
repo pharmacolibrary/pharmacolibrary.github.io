@@ -31,6 +31,8 @@ Charles BG, Miller AK, Nasveld PE, Reid MG, Harris IE, Edstein MD. Population ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="n_transit_tafenoquine v_f_tafenoquine t1_2z_tafenoquine theta_v_f_weight_tafenoquine cl_f_tafenoquine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Treatment duration (days)a | n_transit | 3 | days |
@@ -38,6 +40,8 @@ Charles BG, Miller AK, Nasveld PE, Reid MG, Harris IE, Edstein MD. Population ph
 | t1/2 (days) | t1/2z | 9.8 | days |
 | theta_v_f_weight | theta_v_f_weight | 0.713 |  |
 | CL/F | CL/F | 3.02 | liters/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tafenoquine/Tafenoquine_Charles2007_reference/Tafenoquine_Charles2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

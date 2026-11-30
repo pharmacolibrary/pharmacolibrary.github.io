@@ -31,12 +31,16 @@ Hermans RA, Sassen SDT, Kloosterboer SM, Reichart CG, Kouijzer MEJ, de Kroon MMJ
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_aripiprazole v1_f_aripiprazole cl_f_aripiprazole fu_aripiprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka a h-1 | kabs | 1.72 | 1/h |
 | V/F b L/70 kg | V1/F | 22.6 | L/70 kg |
 | CL/F b L/h/70 kg | CL/F | 12.2 | L/h/70 kg |
 | – Albumin | fu | 2.11 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aripiprazole/Aripiprazole_Hermans2023_final/Aripiprazole_Hermans2023_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

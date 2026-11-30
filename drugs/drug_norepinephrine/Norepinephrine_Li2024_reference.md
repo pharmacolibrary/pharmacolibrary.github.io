@@ -30,6 +30,8 @@ Li Y, Koomen JV, Eleveld DJ, van den Berg JP, Vos JJ, de Keijzer IN et al. Popul
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_norepinephrine q_norepinephrine cl_norepinephrine v_norepinephrine kabs_norepinephrine tlag_norepinephrine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ1 | equation variable | 2.1 |  |
@@ -38,6 +40,8 @@ Li Y, Koomen JV, Eleveld DJ, van den Berg JP, Vos JJ, de Keijzer IN et al. Popul
 | volume of distribution | V | 1652.0 | L |
 | ka (h−1) | kabs | 0.94 | h−1 |
 | ALAG (h) | tlag | 0.0428 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_norepinephrine/Norepinephrine_Li2024_reference/Norepinephrine_Li2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

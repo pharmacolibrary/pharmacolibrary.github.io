@@ -31,6 +31,8 @@ Kwack H, Kong H, Lim J, Zhang BT, Hahn J, Chang MJ. PKGPT: Expert-Orchestrated R
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_norethisterone v1_norethisterone v2_norethisterone q_norethisterone kabs_norethisterone tlag_norethisterone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.133 | L/h |
@@ -39,6 +41,8 @@ Kwack H, Kong H, Lim J, Zhang BT, Hahn J, Chang MJ. PKGPT: Expert-Orchestrated R
 | Q | Q | 6.85 | L/h |
 | Ka | kabs | 0.545 | h−1 |
 | ALAG | tlag | 0.825 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_norethisterone/Norethisterone_Kwack2026_reference/Norethisterone_Kwack2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

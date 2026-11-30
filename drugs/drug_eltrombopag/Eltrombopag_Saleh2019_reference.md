@@ -29,11 +29,15 @@ Saleh MI, Melhim SB, Al-Ramadhani HM, Alzubiedi S. Bayesian Population Pharmacok
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_eltrombopag v2_eltrombopag tlag_eltrombopag"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | distributional clearance | CL | 0.762 | L/h |
 | volume of distribution of the central and peripheral compartments | V2 | 12 | L |
 | absorption lag time | tlag | 0.947 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eltrombopag/Eltrombopag_Saleh2019_reference/Eltrombopag_Saleh2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -28,12 +28,16 @@ Al Jalali V, Aranzana-Climent V, Jorda A, Bergmann F, Lackner E, Wölfl-Duchek M
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_gepotidacin tmax_gepotidacin cl_f_gepotidacin v3_f_gepotidacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | model-predicted geometric mean of the unbound peak concentration (Cmax) | Cmax | 1340 | ng/mL |
 | time to reach Cmax | tmax | 4.25 | hours |
 | Model-estimated median total apparent plasma clearance | CL/F | 65.0 | L/h |
 | terminal apparent volume of distribution | V3/F | 1310 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gepotidacin/Gepotidacin_Al2026_reference/Gepotidacin_Al2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

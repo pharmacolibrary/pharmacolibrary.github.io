@@ -33,6 +33,8 @@ Chang C, Vong C, Wang X, Hazra A, Diehl A, Nicholas T et al. Tofacitinib pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_tofacitinib auclast_tofacitinib cmax_tofacitinib cl_f_tofacitinib v_f_tofacitinib kabs_tofacitinib tlag_tofacitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUCinf (ng∙h/mL) b | AUC∞ | 132.4 | ng*h/mL |
@@ -42,6 +44,8 @@ Chang C, Vong C, Wang X, Hazra A, Diehl A, Nicholas T et al. Tofacitinib pharmac
 | V/F | V/F | 89.22 | L |
 | k a | kabs | 2.78 | h−1 |
 | absorption lag time | tlag | 0.19 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tofacitinib/Tofacitinib_Chang2024_tofacitinib_5_mg_oral_solutionp/Tofacitinib_Chang2024_tofacitinib_5_mg_oral_solutionp_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

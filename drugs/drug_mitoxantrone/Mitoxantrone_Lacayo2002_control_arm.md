@@ -31,6 +31,8 @@ Lacayo NJ, Lum BL, Becton DL, Weinstein H, Ravindranath Y, Chang MN et al. Pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_mitoxantrone auc_mitoxantrone v_mitoxantrone auct_mitoxantrone t1_2_mitoxantrone t1_2_mitoxantrone_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance l/h/m 2 ) | CL | 3.8 | L/h/m2 |
@@ -39,6 +41,8 @@ Lacayo NJ, Lum BL, Becton DL, Weinstein H, Ravindranath Y, Chang MN et al. Pharm
 | T . ␣ (h) | AUCt | 0.37 | h |
 | T . ␤ (h) | t1/2β | 3.5 | h |
 | T . ␥ (h) | t1/2γ | 24 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mitoxantrone/Mitoxantrone_Lacayo2002_control_arm/Mitoxantrone_Lacayo2002_control_arm_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

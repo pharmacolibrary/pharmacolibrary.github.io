@@ -31,6 +31,8 @@ Vlachou M, Karalis V. An In Vitro-In Vivo Simulation Approach for the Prediction
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mtt_amlodipine cl_f_amlodipine v_f_amlodipine kel_amlodipine kabs_amlodipine q_f_amlodipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 4.69 | MTT | 0.1295 | min |
@@ -39,6 +41,8 @@ Vlachou M, Karalis V. An In Vitro-In Vivo Simulation Approach for the Prediction
 | Kd_R (min−1) | kel | 0.2679 | min−1 |
 | Estimated “true” absorption rate constant | kabs | 0.01347 | 1/h |
 | Q/F (ml/min) | Q/F | 295 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amlodipine/Amlodipine_Vlachou2021_drug/Amlodipine_Vlachou2021_drug_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

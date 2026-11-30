@@ -30,6 +30,8 @@ Hibma JE, Radtke KK, Dorman SE, Jindani A, Dooley KE, Weiner M et al. Rifapentin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_rifapentine v_f_rifapentine mtt_rifapentine n_transit_rifapentine fab_rifapentine clm_f_rifapentine vm_f_rifapentine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F, L/h | CL/F | 1.11 | L/h | 0.952 (1.48% RSE) |
@@ -39,6 +41,8 @@ Hibma JE, Radtke KK, Dorman SE, Jindani A, Dooley KE, Weiner M et al. Rifapentin
 | Bioavailability Fixed effects on bioavailability † | Fab | 100 |  |  |
 | CL m /f m , L/h | CLm/F | 3.11 | L/h | 1.89 (6.26% RSE) |
 | V m /f m , L | Vm/F | 2.15 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rifapentine/Rifapentine_Hibma2020_reference/Rifapentine_Hibma2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

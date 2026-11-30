@@ -31,12 +31,16 @@ Wang Y, Liu X, Li K, Fan Y, Yu J, Wu H et al. Pharmacokinetics and Safety of Dor
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clu_doripenem v1_doripenem v2_doripenem q_doripenem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ccr | CLu | 120.0 | mL/min |
 | Vc | V1 | 8.17 | L |
 | Vp | V2 | 6.95 | L |
 | Q | Q | 8.54 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doripenem/Doripenem_Wang2022_reference/Doripenem_Wang2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

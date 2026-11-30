@@ -29,11 +29,15 @@ Nguyen L, Chatelut E, Chevreau C, Tranchand B, Lochon I, Bachaud JM et al. Popul
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_etoposide v2_etoposide fab_etoposide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc (L) | V1 | 5.5 | L |
 | Vp | V2 | 4.1 | L |
 | mean oral bioavailability | Fab | 66 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etoposide/Etoposide_Nguyen1998_reference/Etoposide_Nguyen1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

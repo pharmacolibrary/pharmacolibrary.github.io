@@ -31,6 +31,8 @@ Mim SR, Hussein H, Vidadi S, Leisegang R, Karamchand S, Rambiritch V et al. Opti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_gliclazide v_f_gliclazide v2_gliclazide q_gliclazide kabs_gliclazide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Apparent oral clearance (L/h) | CL/F | 1.08 | L/h |
@@ -38,6 +40,8 @@ Mim SR, Hussein H, Vidadi S, Leisegang R, Karamchand S, Rambiritch V et al. Opti
 | Peripheral volume of distribution (L) | V2 | 8.78 | L |
 | Inter-compartment clearance (L/h) | Q | 26.1 | L/h |
 | Absorption rate constant (/h) | kabs | 1.4 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gliclazide/Gliclazide_Mim2023_reference/Gliclazide_Mim2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

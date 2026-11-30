@@ -29,12 +29,16 @@ Welker HA, Banken L. Mibefradil pharmacokinetic and pharmacodynamic population a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_mibefradil tmax_mibefradil cl_f_mibefradil t1_2_mibefradil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (µg/L) | Cmax | 220 | µg/L |
 | tmax (h) | tmax | 0.94 | h |
 | CL/F (L/h) | CL/F | 26.7 | L/h |
 | t1/2β (h) | t1/2β | 11.1 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mibefradil/Mibefradil_Welker1998_reference/Mibefradil_Welker1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

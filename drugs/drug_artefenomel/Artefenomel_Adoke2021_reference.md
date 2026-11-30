@@ -31,12 +31,16 @@ Adoke Y, Zoleko-Manego R, Ouoba S, Tiono AB, Kaguthi G, Bonzela JE et al. A rand
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ae_artefenomel criteria_met_for_established_anti_malarial_treatment_a_artefenomel v_artefenomel kabs_artefenomel"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AE | Ae | 3 |  |
 | criteria_met_for_established_anti_malarial_treatment_a | criteria_met_for_established_anti_malarial_treatment_a | 3 |  |
 | estimated volume of distribution | V | 1.5 | mL |
 | ka, hour−1 | kabs | 0.943 | hour−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_artefenomel/Artefenomel_Adoke2021_reference/Artefenomel_Adoke2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

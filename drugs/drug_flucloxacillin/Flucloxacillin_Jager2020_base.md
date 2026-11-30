@@ -30,6 +30,8 @@ Jager NGL, van Hest RM, Xie J, Wong G, Ulldemolins M, Brüggemann RJM et al. Opt
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="bmax_flucloxacillin kd_flucloxacillin cl_flucloxacillin v1_flucloxacillin v2_flucloxacillin q_flucloxacillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | B max (mmol/L) | Bmax | 0.46 | mmol/L |
@@ -38,6 +40,8 @@ Jager NGL, van Hest RM, Xie J, Wong G, Ulldemolins M, Brüggemann RJM et al. Opt
 | V 1 (L) | V1 | 51.5 | L |
 | V 2 (L) | V2 | 55.9 | L |
 | Q (L/h) | Q | 66.4 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flucloxacillin/Flucloxacillin_Jager2020_base/Flucloxacillin_Jager2020_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ Hwang SK, Tyszkiewicz C, Morin J, Point GR, Liu CN. Novel in vivo and ex vivo hy
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_gfr_vivo_680_fluorescently_labelled_inulin v_gfr_vivo_680_fluorescently_labelled_inulin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | GFR values in vehicle-treated mice | CLR | 229 | μL/min |
 | Vd (amikacin, median) | V | 34.9 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_inulin/Inulin_Hwang2021_reference/Inulin_Hwang2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Wang Y, Marier JF, Kassir N, Chang C, Martin P. Pharmacokinetics, Pharmacodynami
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_lanadelumab v_f_lanadelumab aucss_lanadelumab cavg_lanadelumab cmax_lanadelumab cmin_lanadelumab tmax_lanadelumab t1_2z_lanadelumab kabs_lanadelumab vnorm_f_lanadelumab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (L/hour) | CL/F | 0.0337 | L/hour | 24.3 |
@@ -42,6 +44,8 @@ Wang Y, Marier JF, Kassir N, Chang C, Martin P. Pharmacokinetics, Pharmacodynami
 | t 1/2 (hour) | t1/2z | 361 | hour | 13.5 |
 | Ka (1/h) | kabs | 0.0179 | 1/h |  |
 | V/F/BW(L) | Vnorm/F | 0.182 | L | 20.2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lanadelumab/Lanadelumab_Wang2020_final/Lanadelumab_Wang2020_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

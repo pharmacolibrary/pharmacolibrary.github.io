@@ -30,6 +30,8 @@ Almquist J, Kuruvilla D, Mai T, Tummala R, White WI, Tang W et al. Nonlinear Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_anifrolumab v1_anifrolumab q_anifrolumab v2_anifrolumab kint_anifrolumab allometric_exponent_anifrolumab tmax_anifrolumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Systemic clearance in patients with high IFNGS (CL) (L/day) | CL | 0.193 | L/day |
@@ -39,6 +41,8 @@ Almquist J, Kuruvilla D, Mai T, Tummala R, White WI, Tang W et al. Nonlinear Pop
 | Internalization rate constant (kint ) (day−1) | kint | 77.4 | day−1 |
 | BW on CL (θCL,BW) | allometric_exponent | 0.601 | θCL,BW |
 | Maximal possible change in the log of clearance (T max ) | tmax | -0.155 | T max |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_anifrolumab/Anifrolumab_Almquist2022_reference/Anifrolumab_Almquist2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

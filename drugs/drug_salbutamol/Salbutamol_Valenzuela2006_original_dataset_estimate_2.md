@@ -31,6 +31,8 @@ Valenzuela B, López-Pintor E, Pérez-Ruixo JJ, Nácher A, Martín-Villodre A, C
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fr_salbutamol_sulphate kabs_salbutamol_sulphate vmax_salbutamol_sulphate km_salbutamol_sulphate r1_salbutamol_sulphate cl_salbutamol_sulphate v_salbutamol_sulphate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | FR (%) | FR | 79.3 | % |
@@ -40,6 +42,8 @@ Valenzuela B, López-Pintor E, Pérez-Ruixo JJ, Nácher A, Martín-Villodre A, C
 | k0 (1/h) | R1 | 18.96 | 1/h |
 | CL | CL | 46.77 | L/h |
 | Vd | V | 195.75 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_salbutamol/Salbutamol_Valenzuela2006_original_dataset_estimate_2/Salbutamol_Valenzuela2006_original_dataset_estimate_2_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

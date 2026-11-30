@@ -29,10 +29,14 @@ Kontny NE, Würthwein G, Joachim B, Boddy AV, Krischke M, Fuhr U et al. Populati
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_doxorubicin v1_doxorubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance of doxorubicin | CL | 53.3 | L/h |
 | volume of distribution of the central compartment | V1 | 17.7 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Kontny2013_reference/Doxorubicin_Kontny2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

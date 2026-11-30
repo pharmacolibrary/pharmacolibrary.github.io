@@ -31,11 +31,15 @@ Lass J, Leroux S, Kõrgvee LT, Varendi H, Kipper K, Takkis K et al. Pharmacokine
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_7_alphathiomethylspironolactone cl_7_alphathiomethylspironolactone kabs_spironolactone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | VTMS=VCAN | V | 115 | L |
 | CL_TMS | CL | 99 | L/h |
 | Ka (h -1 ) | kabs | 1.63 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_spironolactone/Spironolactone_Lass2024_model_1/Spironolactone_Lass2024_model_1_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

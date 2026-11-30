@@ -29,11 +29,15 @@ Legheand J, Cuisinaud G, Bernard N, Riotte M, Sassard J. Pharmacokinetics of int
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fu_camazepam ct_camazepam t1_2z_camazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | protein binding | fu | 88.5 | % |
 | total drug concentration | Ct | 8 | ng/ml |
 | half-life of the terminal elimination phase | t1/2z | 6.4 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_camazepam/Camazepam_Legheand1982_reference/Camazepam_Legheand1982_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

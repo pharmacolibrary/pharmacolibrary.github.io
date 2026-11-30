@@ -32,10 +32,14 @@ Gao W, Jusko WJ. Target-mediated pharmacokinetic and pharmacodynamic model of ex
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_exenatide v1_exenatide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL c | CL | 3.62 | ml/min |
 | V c , ml | V1 | 43.2 | ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_exenatide/Exenatide_Gao2012_reference/Exenatide_Gao2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

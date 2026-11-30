@@ -31,9 +31,13 @@ Altcheh J, Moscatelli G, Mastrantonio G, Moroni S, Giglio N, Marson ME et al. Po
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_benznidazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/Kg/hr) | CL/F | 0.0806 | L/Kg/hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_benznidazole/Benznidazole_Altcheh2014_reference/Benznidazole_Altcheh2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

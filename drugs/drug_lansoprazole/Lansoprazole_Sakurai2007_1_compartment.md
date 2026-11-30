@@ -31,12 +31,16 @@ Sakurai Y, Hirayama M, Hashimoto M, Tanaka T, Hasegawa S, Irie S et al. Populati
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_lansoprazole q3_lansoprazole cl_lansoprazole v_lansoprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | q 1 (l/kg) | Q | 0.104 | l/kg |
 | q 3 | Q3 | 0.548 | L/h/kg |
 | CL, L/h | CL | 4.9 | L/h |
 | Vd, L | V | 11.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lansoprazole/Lansoprazole_Sakurai2007_1_compartment/Lansoprazole_Sakurai2007_1_compartment_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

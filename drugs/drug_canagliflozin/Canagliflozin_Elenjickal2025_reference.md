@@ -29,11 +29,15 @@ Elenjickal EJ, Mavrakanas TA, Gritsas A, Suri RS, Marsot A. Population Pharmacok
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="n_transit_canagliflozin v_f_canagliflozin aucss_canagliflozin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | n | n_transit | 1000 | bootstrap |
 | V/F | V/F | 80.7 | L |
 | steady-state AUC | AUCSS | 66 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_canagliflozin/Canagliflozin_Elenjickal2025_reference/Canagliflozin_Elenjickal2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

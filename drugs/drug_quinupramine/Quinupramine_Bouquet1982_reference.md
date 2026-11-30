@@ -27,6 +27,8 @@ Bouquet S, Lefebvre MA, Girault J, Fourtillan JB. [Crossover pharmacokinetic stu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_quinupramine auc_quinupramine cmax_quinupramine v_f_quinupramine t1_2z_quinupramine clr_quinupramine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | coefficient of bioavailability (F) | Fab | 0.75 | mg |
@@ -35,6 +37,8 @@ Bouquet S, Lefebvre MA, Girault J, Fourtillan JB. [Crossover pharmacokinetic stu
 | apparent volume of distribution (A.V.D.) | V/F | 34.2 | l.kg-1 |
 | apparent terminal half life of elimination | t1/2z | 33.5 | h |
 | renal elimination (CLr) | CLR | 2.6 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quinupramine/Quinupramine_Bouquet1982_reference/Quinupramine_Bouquet1982_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

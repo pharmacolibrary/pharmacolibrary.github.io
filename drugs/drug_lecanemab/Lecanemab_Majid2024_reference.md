@@ -29,6 +29,8 @@ Majid O, Cao Y, Willis BA, Hayato S, Takenaka O, Lalovic B et al. Population pha
 <figure class="pk-models-diagram"><img src="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference.svg" alt="Lecanemab_Majid2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_lecanemab v1_lecanemab v2_lecanemab q_lecanemab frel_lecanemab cl_ratio_lecanemab theta_q319_weight_power_lecanemab theta_q319_albumin_power_lecanemab theta_cl_ratio_ada_power_lecanemab theta_q319_weight_power_lecanemab_2 theta_v1_ethnicity_power_lecanemab theta_v2_ethnicity_power_lecanemab"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 1.60 | L/h | 34.9 (None% RSE) |
@@ -43,6 +45,8 @@ Majid O, Cao Y, Willis BA, Hayato S, Takenaka O, Lalovic B et al. Population pha
 | theta_q319_weight_power | theta_q319_weight_power | 5.01 |  |  |
 | theta_v1_ethnicity_power | theta_v1_ethnicity_power | 1.58 |  |  |
 | theta_v2_ethnicity_power | theta_v2_ethnicity_power | 11.8 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

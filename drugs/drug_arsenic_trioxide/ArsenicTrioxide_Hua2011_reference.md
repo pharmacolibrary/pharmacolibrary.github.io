@@ -27,6 +27,8 @@ Hua H, Qin S, Rui J, Li J. Pharmacokinetics of arsenic trioxide (As₂O₃) in C
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_arsenic_trioxide t1_2_arsenic_trioxide t1_2_arsenic_trioxide_2 v_arsenic_trioxide cl_arsenic_trioxide auct_arsenic_trioxide cmin_arsenic_trioxide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The mean plasma maximal peak concentration (Cpmax) | Cmax | 136.4 | μg/L |
@@ -36,6 +38,8 @@ Hua H, Qin S, Rui J, Li J. Pharmacokinetics of arsenic trioxide (As₂O₃) in C
 | system clearance (CLs) | CL | 8.65 | L/h |
 | area under curve (AUC0-t) of concentration-time | AUCt | 1128.5 | μg/h/L |
 | minimal steady state plasma drug concentration (Cssmin) | Cmin | 31.7 | μg/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_arsenic_trioxide/ArsenicTrioxide_Hua2011_reference/ArsenicTrioxide_Hua2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

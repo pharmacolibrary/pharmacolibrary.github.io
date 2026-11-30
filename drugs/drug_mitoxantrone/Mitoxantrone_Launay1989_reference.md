@@ -27,11 +27,15 @@ Launay MC, Iliadis A, Richard B. Population pharmacokinetics of mitoxantrone per
 <figure class="pk-models-diagram"><img src="drugs/drug_mitoxantrone/Mitoxantrone_Launay1989_reference/Mitoxantrone_Launay1989_reference.svg" alt="Mitoxantrone_Launay1989_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_mitoxantrone t1_2z_mitoxantrone v_mitoxantrone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 23.4 | L/h |
 | terminal half-life | t1/2z | 46.87 | h |
 | total volume of distribution | V | 385.49 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mitoxantrone/Mitoxantrone_Launay1989_reference/Mitoxantrone_Launay1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

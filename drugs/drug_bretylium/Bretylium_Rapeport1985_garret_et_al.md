@@ -33,10 +33,14 @@ Rapeport WG. Clinical pharmacokinetics of bretylium. Clinical pharmacokinetics 1
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_bretylium v_f_bretylium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Creatinine clearance (ml/min) | CL | 15 | ml/min |
 | apparent volume of distribution ofbretylium | V/F | 6.1 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bretylium/Bretylium_Rapeport1985_garret_et_al/Bretylium_Rapeport1985_garret_et_al_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,12 +29,16 @@ Yang M, He X, Lu Q, Bian X, Fang J, Ding Y. Therapeutic drug monitoring-guided o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_methylprednisolone v1_methylprednisolone v2_methylprednisolone q_methylprednisolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 215.0 | L/h |
 | V1 | V1 | 2330.0 | L |
 | V2 | V2 | 28200.0 | L |
 | Q | Q | 2590.0 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methylprednisolone/Methylprednisolone_Yang2026_reference/Methylprednisolone_Yang2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

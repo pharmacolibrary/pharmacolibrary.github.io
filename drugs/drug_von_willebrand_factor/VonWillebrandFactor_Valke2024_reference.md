@@ -31,12 +31,16 @@ Valke LLFG, Cloesmeijer ME, Mansouritorghabeh H, Barteling W, Blijlevens NMA, Cn
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_von_willebrand_factor v1_von_willebrand_factor v2_von_willebrand_factor q_von_willebrand_factor"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 3.07 | dl/h |
 | V1 (dl/70 kg) Parameter estimation (RSE%) | V1 | 39.1 | dl/70 kg |
 | V2 (dl/70 kg) Parameter estimation (RSE%) | V2 | 9.16 | dl/70 kg |
 | Q (dl/h/70 kg) Parameter estimation (RSE%) | Q | 1.09 | dl/h/70 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_von_willebrand_factor/VonWillebrandFactor_Valke2024_reference/VonWillebrandFactor_Valke2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

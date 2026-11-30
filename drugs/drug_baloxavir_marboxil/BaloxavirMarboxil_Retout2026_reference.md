@@ -35,6 +35,8 @@ Retout S, De Buck S, Gaudreault J, Jolivet S, Duval V, Cosson V et al. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_baloxavir_acid v1_f_baloxavir_acid q_f_baloxavir_acid v2_f_baloxavir_acid kabs_baloxavir_acid tlag_baloxavir_acid equation_variable_baloxavir_acid theta_equation_variable_race_baloxavir_acid theta_q76_race_baloxavir_acid theta_equation_variable_race_baloxavir_acid_2 theta_kabs_sex_baloxavir_acid theta_kabs_age_baloxavir_acid"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F | CLm/F | 11.02 | L/h | 1.87 |
@@ -49,6 +51,8 @@ Retout S, De Buck S, Gaudreault J, Jolivet S, Duval V, Cosson V et al. Populatio
 | theta_equation_variable_race | theta_equation_variable_race | 0.391 |  | 7.21 |
 | theta_kabs_sex | theta_kabs_sex | 0.205 |  | 36.4 |
 | theta_kabs_age | theta_kabs_age | 0.242 |  | 21.4 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_baloxavir_marboxil/BaloxavirMarboxil_Retout2026_reference/BaloxavirMarboxil_Retout2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

@@ -30,11 +30,15 @@ Aso R, Ohashi K, Katoh T, Ogata H. Population pharmacokinetics, protein binding 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_disopyramide v_f_disopyramide equation_variable_disopyramide"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | ke (h-1) | kel | 0.0648 | h-1 | 39.1 (None% RSE) |
 | Vd/F (L) | V/F | 63.2 | L |  |
 | Obj*2 | equation variable | -13.795 | % |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_disopyramide/Disopyramide_Aso2001_reference/Disopyramide_Aso2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

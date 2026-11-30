@@ -31,6 +31,8 @@ Retout S, Schmitt C, Petry C, Mercier F, Frey N. Population Pharmacokinetic Anal
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_emicizumab cmax_emicizumab tmax_emicizumab ctrough_emicizumab cmax_ratio_emicizumab aucss_emicizumab cavg_emicizumab cl_f_emicizumab v_f_emicizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 (day) | t1/2z | 26.8 | day |
@@ -42,6 +44,8 @@ Retout S, Schmitt C, Petry C, Mercier F, Frey N. Population Pharmacokinetic Anal
 | Cav,SS (μg/mL) | Cavg | 53.5 | μg/mL |
 | BPV on CL/F from 56.4 to 30.0% | CL/F | 56.4 | % |
 | BPV on V/F from 60.7 to 28.1% | V/F | 60.7 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_emicizumab/Emicizumab_Retout2020_1_5_mg_kg_qw/Emicizumab_Retout2020_1_5_mg_kg_qw_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

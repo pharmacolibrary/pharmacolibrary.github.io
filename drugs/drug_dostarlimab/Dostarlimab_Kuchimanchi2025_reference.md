@@ -33,6 +33,8 @@ Kuchimanchi M, Jørgensen TL, Hanze E, André T, Jain A, Berton D et al. Populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dostarlimab v1_dostarlimab q_dostarlimab v2_dostarlimab t1_2z_dostarlimab equation_variable_dostarlimab theta_q319_wt_dostarlimab theta_v1_wt_dostarlimab theta_cl_age_dostarlimab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Clearance (CL [L·h−1]) | CL | 0.00732 | L/h | 2.03 | None (6.97% RSE) |
@@ -44,6 +46,8 @@ Kuchimanchi M, Jørgensen TL, Hanze E, André T, Jain A, Berton D et al. Populat
 | theta_q319_wt | theta_q319_wt | 0.523 |  | 7.78 |  |
 | theta_v1_wt | theta_v1_wt | 0.48 |  | 4.75 |  |
 | theta_cl_age | theta_cl_age | -0.238 |  | 26.2 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dostarlimab/Dostarlimab_Kuchimanchi2025_reference/Dostarlimab_Kuchimanchi2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

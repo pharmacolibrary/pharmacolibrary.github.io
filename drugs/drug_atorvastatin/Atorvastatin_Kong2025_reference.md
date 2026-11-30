@@ -29,6 +29,8 @@ Kong W, Pan Y, Wu Y, Hu Y, Jiang Z, Tian X et al. Microdose Cocktail Study Revea
 <figure class="pk-models-diagram"><img src="drugs/drug_atorvastatin/Atorvastatin_Kong2025_reference/Atorvastatin_Kong2025_reference.svg" alt="Atorvastatin_Kong2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_atorvastatin cl_f_atorvastatin v1_f_atorvastatin v2_f_atorvastatin q_f_atorvastatin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | k a | kabs | 7.53 | 1/h | 21.5 |
@@ -36,6 +38,8 @@ Kong W, Pan Y, Wu Y, Hu Y, Jiang Z, Tian X et al. Microdose Cocktail Study Revea
 | V c/F | V1/F | 835 | L | 99.3 |
 | V p/F | V2/F | 5830 | L | 62.6 |
 | Q/F | Q/F | 3920 | L/h | 30.2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atorvastatin/Atorvastatin_Kong2025_reference/Atorvastatin_Kong2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

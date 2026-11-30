@@ -31,6 +31,8 @@ Tsamandouras N, Dickinson G, Guo Y, Hall S, Rostami-Hodjegan A, Galetin A et al.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_simvastatin kp_simvastatin kp_simvastatin_acid cl_simvastatin_acid equation_variable_simvastatin clint_simvastatin theta_kp_pm_simvastatin theta_kp_pm_simvastatin_acid v_simvastatin kabs_simvastatin tlag_simvastatin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL&lt;sub&gt;int,CYP3A,vitro&lt;/sub&gt; (µL/min/pmol CYP3A) | CL | 13.874 | a | 7.97 | 38.32 (41.53% RSE) |
@@ -44,6 +46,8 @@ Tsamandouras N, Dickinson G, Guo Y, Hall S, Rostami-Hodjegan A, Galetin A et al.
 | VD(CLA) (L) | V | 100.0 | L |  |  |
 | Rate of absorption (Ka) (hour -1 ) | kabs | 0.3 | hour -1 |  |  |
 | LAG (hr) | tlag | 0.212 | hr |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_simvastatin/Simvastatin_Tsamandouras2015_reference/Simvastatin_Tsamandouras2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

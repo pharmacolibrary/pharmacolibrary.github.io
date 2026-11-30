@@ -31,6 +31,8 @@ Wang LL, Ren XX, He Y, Cui GF, Wei ZW, Yun KM. An Experimental Pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_nordazepam cl_nordazepam auc_nordazepam tmax_nordazepam cmax_nordazepam kabs_nordazepam k12_diazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V (mL/kg) | V | 12.1 | mL/kg |
@@ -40,6 +42,8 @@ Wang LL, Ren XX, He Y, Cui GF, Wei ZW, Yun KM. An Experimental Pharmacokinetics 
 | C_max (ng/mL) | Cmax | 1.1 | ng/mL |
 | K01 (h⁻¹) | kabs | 4.1 | h⁻¹ |
 | K12 (h⁻¹) | k12 | 0.7 | h⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diazepam/Diazepam_Wang2020v2_reference/Diazepam_Wang2020v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

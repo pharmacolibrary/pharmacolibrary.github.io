@@ -29,6 +29,8 @@ Breimer LT, Burm AG, Danhof M, Hennis PJ, Vletter AA, de Voogt JW et al. Pharmac
 <figure class="pk-models-diagram"><img src="drugs/drug_midazolam/Midazolam_Breimer1991_reference/Midazolam_Breimer1991_reference.svg" alt="Midazolam_Breimer1991_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="vss_midazolam cl_midazolam t1_2_midazolam css_midazolam t1_2z_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Dose (mg) 15 Vss (L) | Vss | 58 | L |
@@ -36,6 +38,8 @@ Breimer LT, Burm AG, Danhof M, Hennis PJ, Vletter AA, de Voogt JW et al. Pharmac
 | Dose (mg) 15 t½α2 (min) | t1/2α | 127 | min |
 | C_ss (μg/L) | Css | 10 | μg/L |
 | t1/2ss (min) | t1/2z | 67 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Breimer1991_reference/Midazolam_Breimer1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

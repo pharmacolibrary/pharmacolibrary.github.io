@@ -27,6 +27,8 @@ Marques L, Vale N. Model-Based Virtual Clinical Trial Reveals Renal Impairment a
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_propranolol v1_propranolol q_propranolol v2_propranolol cl_propranolol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | ka (h−1) | kabs | 2.17 | h−1 | 4.85 |
@@ -34,6 +36,8 @@ Marques L, Vale N. Model-Based Virtual Clinical Trial Reveals Renal Impairment a
 | Q (L/h) | Q | 1.07 | L/h | 11.7 |
 | V2 (L) | V2 | 9.27 | L | 19.2 |
 | Cl (L/h) | CL | 28.93 | L/h | 6.45 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_propranolol/Propranolol_Marques2026_reference/Propranolol_Marques2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

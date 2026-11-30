@@ -31,6 +31,8 @@ Shemesh CS, Chan P, Legrand FA, Shames DS, Das Thakur M, Shi J et al. Pan-cancer
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_atezolizumab cmin_atezolizumab auc_atezolizumab cl_atezolizumab v_atezolizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max, µg/mL | Cmax | 376 | µg/mL |
@@ -38,6 +40,8 @@ Shemesh CS, Chan P, Legrand FA, Shames DS, Das Thakur M, Shi J et al. Pan-cancer
 | AUC, µg∙day/mL | AUC | 2830 | µg∙day/mL |
 | CL, mL/day/kg | CL | 0.223 | mL/day/kg |
 | volume of distribution | V | 6.91 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atezolizumab/Atezolizumab_Shemesh2020_ttmb_16_mut_mb/Atezolizumab_Shemesh2020_ttmb_16_mut_mb_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,11 +33,15 @@ Chen Y, Lan J, Zhu L, Dong M, Wang Y, Li Z. Is the current therapeutic dosage of
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_nadroparin v_f_nadroparin kabs_nadroparin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 0.211 | L/h | 26.5 (None% RSE) |
 | Vd/F (L) | V/F | 1.55 | L |  |
 | ka (h-1) | kabs | 0.495 | h-1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nadroparin/Nadroparin_Chen2024_reference/Nadroparin_Chen2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

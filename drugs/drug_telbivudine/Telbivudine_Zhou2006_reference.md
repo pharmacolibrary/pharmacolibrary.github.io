@@ -30,6 +30,8 @@ Zhou XJ, Lim SG, Lloyd DM, Chao GC, Brown NA, Lai CL. Pharmacokinetics of telbiv
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_telbivudine auct_telbivudine tmax_telbivudine t1_2z_telbivudine cmax_ratio_telbivudine auc_ratio_telbivudine ctrough_telbivudine t1_2_telbivudine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (µg/ml) Day 1 | Cmax | 0.20 | µg/ml |
@@ -40,6 +42,8 @@ Zhou XJ, Lim SG, Lloyd DM, Chao GC, Brown NA, Lai CL. Pharmacokinetics of telbiv
 | AUC0-t (µg · h/ml) Ratios | AUC ratio | 1.5 | µg · h/ml |
 | Ctrough d (µg/ml) SS | Ctrough | 0.15 | µg/ml |
 | t1/2βg (h) | t1/2β | 41.3 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_telbivudine/Telbivudine_Zhou2006_reference/Telbivudine_Zhou2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

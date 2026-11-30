@@ -35,11 +35,15 @@ Engel N, Oliveira D, Sykes C, Schauer AP, King JL, Le T et al. Intravenous and S
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_medroxyprogesterone_acetate_cabotegravir 1_medroxyprogesterone_acetate_cabotegravir kel_medroxyprogesterone_acetate_cabotegravir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A (ng/mL) | equation variable | 21 | ng/mL |
 | α (h−1) | λ1 | 23 | h−1 |
 | β (h−1) | kel | 6.3 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_medroxyprogesterone/Medroxyprogesterone_Engel2026_mpa_estimates/Medroxyprogesterone_Engel2026_mpa_estimates_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

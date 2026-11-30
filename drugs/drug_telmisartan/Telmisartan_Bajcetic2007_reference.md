@@ -31,10 +31,14 @@ Bajcetic M, Benndorf RA, Appel D, Schwedhelm E, Schulze F, Riekhof D et al. Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_telmisartan v_f_telmisartan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/f ss | CL/F | 766.0 | mL/min |
 | Vz/f ss | V/F | 1204.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_telmisartan/Telmisartan_Bajcetic2007_reference/Telmisartan_Bajcetic2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

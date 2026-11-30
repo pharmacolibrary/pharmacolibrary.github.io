@@ -27,10 +27,14 @@ Hou J, Yang S, Liu W, Lu Y, Wei J, Li X. Tacrolimus population pharmacokinetic m
 <figure class="pk-models-diagram"><img src="drugs/drug_tacrolimus/Tacrolimus_Hou2025_reference/Tacrolimus_Hou2025_reference.svg" alt="Tacrolimus_Hou2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_tacrolimus v_tacrolimus"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 15.19 | L/h |
 | V | V | 613.03 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tacrolimus/Tacrolimus_Hou2025_reference/Tacrolimus_Hou2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

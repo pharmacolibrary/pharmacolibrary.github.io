@@ -31,6 +31,8 @@ Yang J, Wang H, Liu D, Cao W, Xing H, Wang P. A Population Pharmacokinetics Stud
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_venetoclax v_f_venetoclax v2_f_venetoclax cl_f_venetoclax q_f_venetoclax tlag_venetoclax"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | tvka (1/h) | kabs | 0.11 |  |
@@ -39,6 +41,8 @@ Yang J, Wang H, Liu D, Cao W, Xing H, Wang P. A Population Pharmacokinetics Stud
 | tvCL/F (L/h) | CL/F | 1.31 | L/h |
 | tvQ/F (L/h) | Q/F | 5.29 | L/h |
 | tvTlag (h) | tlag | 3.36 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_venetoclax/Venetoclax_Yang2025_reference/Venetoclax_Yang2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

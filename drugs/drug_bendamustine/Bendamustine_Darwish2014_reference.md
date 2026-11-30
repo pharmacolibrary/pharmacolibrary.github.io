@@ -29,6 +29,8 @@ Darwish M, Megason G, Bond M, Hellriegel E, Robertson P, Grasela T et al. Popula
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_bendamustine auct_bendamustine cl_bendamustine v_bendamustine kabs_bendamustine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Peak plasma concentrations of bendamustine (Cmax) occurred at the end of infusion | Cmax | 1 | h |
@@ -36,6 +38,8 @@ Darwish M, Megason G, Bond M, Hellriegel E, Robertson P, Grasela T et al. Popula
 | clearance | CL | 31.7 | L/h |
 | Vplasma = V1 + V2 | V | 19.7 | L |
 | K a | kabs | 6.0 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bendamustine/Bendamustine_Darwish2014_reference/Bendamustine_Darwish2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

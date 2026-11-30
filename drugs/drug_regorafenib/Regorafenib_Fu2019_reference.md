@@ -32,6 +32,8 @@ Fu Q, Chen M, Anderson JT, Sun X, Hu S, Sparreboom A et al. Interaction Between 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_regorafenib v1_regorafenib v2_regorafenib q_f_regorafenib clfm_regorafenib_n_oxide clfm_regorafenib_glucuronide kabs_regorafenib fm_regorafenib_n_oxide fm_regorafenib_glucuronide fr_regorafenib_glucuronide"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (mL/hour) | CL/F | 0.629 | mL/hour | 6.33 |
@@ -44,6 +46,8 @@ Fu Q, Chen M, Anderson JT, Sun X, Hu S, Sparreboom A et al. Interaction Between 
 | FMET1 | fm | 0.280 |  |  |
 | FMET2 | fm | 0.170 |  |  |
 | RG | FR | 27.0 |  | 15.7 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_regorafenib/Regorafenib_Fu2019_reference/Regorafenib_Fu2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

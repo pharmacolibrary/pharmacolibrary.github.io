@@ -33,11 +33,15 @@ Warren RB, Weiss A, Felding J, Sommer MOA. Population Pharmacokinetic-Pharmacody
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_apremilast kabs_apremilast cl_f_apremilast"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc/F (l) | V/F | 118 | l |
 | Ka (1/h) | kabs | 1.84 | 1/h |
 | CL/F | CL/F | 9.26 | l/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_apremilast/Apremilast_Warren2025_reference/Apremilast_Warren2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

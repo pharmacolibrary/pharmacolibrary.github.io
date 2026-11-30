@@ -35,10 +35,14 @@ Upton CM, Calderin JM, Diacon AH, Boeree MJ, Denti P, Wiesner L et al. Cerebrosp
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_cycloserine vm_f_cycloserine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | population estimates for clearance | CLm/F | 0.54 | L/h |
 | population estimates for volume of distribution | Vm/F | 13.9 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_terizidone/Terizidone_Upton2025_reference/Terizidone_Upton2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

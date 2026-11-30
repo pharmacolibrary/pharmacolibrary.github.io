@@ -31,6 +31,8 @@ Nayak S, Suzuki A, Ravva P, Raje S. Clinical Pharmacokinetics and Pharmacodynami
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_norethisterone v1_norethisterone v2_norethisterone q_norethisterone kabs_norethisterone tlag_norethisterone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 0.0188 | L/h |
@@ -39,6 +41,8 @@ Nayak S, Suzuki A, Ravva P, Raje S. Clinical Pharmacokinetics and Pharmacodynami
 | Q (L/h) | Q | 0.00489 | L/h |
 | Ka (1/h) | kabs | 0.00742 | 1/h |
 | Lag time (h) | tlag | 2.0 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_norethisterone/Norethisterone_Nayak2026_reference/Norethisterone_Nayak2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

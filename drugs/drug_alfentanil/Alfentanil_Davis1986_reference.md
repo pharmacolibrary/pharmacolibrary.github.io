@@ -31,11 +31,15 @@ Davis PJ, Cook DR. Clinical pharmacokinetics of the newer intravenous anaestheti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sufentanil v_sufentanil v_f_sufentanil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 11.3 | ml/min/kg |
 | volumes of distribution | V | 0.39 | L/kg |
 | apparent volume of distribution | V/F | 4.5 | times bodyweight |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alfentanil/Alfentanil_Davis1986_reference/Alfentanil_Davis1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

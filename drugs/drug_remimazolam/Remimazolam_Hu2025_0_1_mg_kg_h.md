@@ -31,6 +31,8 @@ Hu J, Zhao Y, Shao L, Zhang W, Wang H, Liu Y et al. Pharmacokinetic Properties a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_remimazolam auct_remimazolam auc_remimazolam kel_remimazolam v_remimazolam cl_remimazolam mrt_remimazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t 1/2 (min) | t1/2z | 108.69 | min |
@@ -40,6 +42,8 @@ Hu J, Zhao Y, Shao L, Zhang W, Wang H, Liu Y et al. Pharmacokinetic Properties a
 | V d (mL/kg) | V | 2524.34 | mL/kg |
 | CL (mL/min/kg) | CL | 17.92 | mL/min/kg |
 | MRT (min) | MRT | 75.70 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_remimazolam/Remimazolam_Hu2025_0_1_mg_kg_h/Remimazolam_Hu2025_0_1_mg_kg_h_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

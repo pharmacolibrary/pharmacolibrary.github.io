@@ -30,11 +30,15 @@ Nielsen RL, Wolen R, Luft FC, Ozawa T. Hydrolysis of cefamandole nafate in dialy
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_cefamandole q2_cefamandole v_cefamandole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 1 | equation variable | 0.140 |  |
 | 2 | Q2 | 0.292 | L/h |
 | AVD | V | 17.9 | liters |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefamandole/Cefamandole_Nielsen1979_rate_constant/Cefamandole_Nielsen1979_rate_constant_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

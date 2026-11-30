@@ -35,6 +35,8 @@ Lee SK, Gosselin NH, Jomphe C, McKeever K, Putnam W. Population Pharmacokinetics
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_heptanoate kabs_heptanoate tlag_heptanoate clm_f_heptanoate v_heptanoate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F1 | Fab | 0.562 |  |
@@ -42,6 +44,8 @@ Lee SK, Gosselin NH, Jomphe C, McKeever K, Putnam W. Population Pharmacokinetics
 | Lag2 (h) | tlag | 3.74 | h |
 | Expo_CL | CLm/F | 1.07 | L/h |
 | V/F0 | V | 5.56 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_triheptanoin/Triheptanoin_Lee2022_reference/Triheptanoin_Lee2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

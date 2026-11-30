@@ -33,6 +33,8 @@ Liu HC, Zhou XT, Zheng YS, He H, Liu XQ. PK/PD modeling based on NO-ET homeostas
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k21_sunitinib k12_sunitinib equation_variable_sunitinib kabs_sunitinib v_sunitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k2sunitinib | k21 | 0.019 | 1/h |
@@ -40,6 +42,8 @@ Liu HC, Zhou XT, Zheng YS, He H, Liu XQ. PK/PD modeling based on NO-ET homeostas
 | k5SBPout | equation variable | 9.69 |  |
 | ka (h−1) | kabs | 13.9 | h−1 |
 | V (L) | V | 24.39 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sunitinib/Sunitinib_Liu2020_reference/Sunitinib_Liu2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

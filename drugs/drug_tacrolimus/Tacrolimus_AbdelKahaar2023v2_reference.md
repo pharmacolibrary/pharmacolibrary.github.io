@@ -31,10 +31,14 @@ Abdel-Kahaar E, Keller F. Clinical Pharmacokinetics and Pharmacodynamics of Vocl
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tacrolimus v_f_tacrolimus"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance | CL/F | 60.0 | L/h |
 | apparent volume of distribution | V/F | 2154.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tacrolimus/Tacrolimus_AbdelKahaar2023v2_reference/Tacrolimus_AbdelKahaar2023v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

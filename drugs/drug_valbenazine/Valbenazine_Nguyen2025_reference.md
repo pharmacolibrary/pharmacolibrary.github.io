@@ -33,6 +33,8 @@ Nguyen HQ, Crass RL, Chapel S, Kuan HS, Loewen G, Brar S. Population Pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_valbenazine v1_f_valbenazine kabs_valbenazine q_f_valbenazine v2_f_valbenazine frel_valbenazine 10_fed_status_on_f1_valbenazine cl_dihydrotetrabenazine fm_dihydrotetrabenazine q_dihydrotetrabenazine v2_dihydrotetrabenazine 17_poor_metabolizer_a_on_clm_dihydrotetrabenazine 21_wt_on_clp_valbenazine 22_wt_on_vcp_valbenazine theta_kabs_fed_valbenazine theta_q351_intermediate_metabolizer_dihydrotetrabenazine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | 1 CLP/F (L/h) | CL/F | 23.2 | L/h | 3.95 |
@@ -51,6 +53,8 @@ Nguyen HQ, Crass RL, Chapel S, Kuan HS, Loewen G, Brar S. Population Pharmacokin
 | 22_wt_on_vcp | 22_wt_on_vcp | 1.04 |  | 17.0 |
 | theta_kabs_fed | theta_kabs_fed | -0.685 |  | 0.816 |
 | theta_q351_intermediate_metabolizer | theta_q351_intermediate_metabolizer | -0.281 |  | 15.3 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_valbenazine/Valbenazine_Nguyen2025_reference/Valbenazine_Nguyen2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

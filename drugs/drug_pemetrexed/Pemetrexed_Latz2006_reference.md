@@ -29,6 +29,8 @@ Latz JE, Chaudhary A, Ghosh A, Johnson RD. Population pharmacokinetic analysis o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_pemetrexed v1_pemetrexed q_pemetrexed v2_pemetrexed t1_2z_pemetrexed"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total systemic clearance | CL | 91.6 | ml/min |
@@ -36,6 +38,8 @@ Latz JE, Chaudhary A, Ghosh A, Johnson RD. Population pharmacokinetic analysis o
 | distributional clearance | Q | 14.4 | ml/min |
 | peripheral volume of distribution | V2 | 3.38 | l |
 | terminal elimination half-life of pemetrexed | t1/2z | 3.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pemetrexed/Pemetrexed_Latz2006_reference/Pemetrexed_Latz2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

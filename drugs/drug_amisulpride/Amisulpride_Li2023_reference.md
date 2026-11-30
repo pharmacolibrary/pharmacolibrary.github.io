@@ -31,6 +31,8 @@ Li A, Mak WY, Ruan T, Dong F, Zheng N, Gu M et al. Population pharmacokinetics o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_amisulpride v_f_amisulpride kabs_amisulpride cl_amisulpride v_amisulpride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 60.5 | L/h |
@@ -38,6 +40,8 @@ Li A, Mak WY, Ruan T, Dong F, Zheng N, Gu M et al. Population pharmacokinetics o
 | k a | kabs | 0.106 | h−1 |
 | clearance | CL | 61.1 | L/h |
 | volume of distribution | V | 1720 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amisulpride/Amisulpride_Li2023_reference/Amisulpride_Li2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

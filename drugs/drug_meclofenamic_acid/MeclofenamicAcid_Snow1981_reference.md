@@ -35,10 +35,14 @@ Snow DH, Baxter P, Whiting B. The pharmacokinetics of meclofenamic acid in the h
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_meclofenamic_acid v_meclofenamic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life | t1/2z | 0.9 | h |
 | volume of distribution | V | 0.128 | litre/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_meclofenamic_acid/MeclofenamicAcid_Snow1981_reference/MeclofenamicAcid_Snow1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

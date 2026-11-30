@@ -31,12 +31,16 @@ Marques L, Vale N. Toward Personalized Salbutamol Therapy: Validating Virtual Pa
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_salbutamol cl_salbutamol q_salbutamol v_salbutamol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | ka (h−1) | kabs | 13.55 | h−1 | 18.0 |
 | Cl (L/h) | CL | 34.93 | L/h | 16.6 |
 | Q (L/h) | Q | 10.59 | L/h | 1.96 |
 | V1 (L) | V | 162.93 | L | 22.6 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_salbutamol/Salbutamol_Marques2024v2_estimate/Salbutamol_Marques2024v2_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

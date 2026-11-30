@@ -31,10 +31,14 @@ Coiffier B, Losic N, Rønn BB, Lepretre S, Pedersen LM, Gadeberg O et al. Pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ofatumumab v_ofatumumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL, mL/h | CL | 6.041 | mL/h |
 | Volume of distribution of the central compartment (V1, mL) | V | 0.0056 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ofatumumab/Ofatumumab_Coiffier2010_reference/Ofatumumab_Coiffier2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

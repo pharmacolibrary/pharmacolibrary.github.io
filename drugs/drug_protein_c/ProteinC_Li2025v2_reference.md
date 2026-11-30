@@ -31,6 +31,8 @@ Li Z, Sorribes IC, Schneider J, Taylor A. Pharmacokinetic Evidence Supporting Su
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_protein_c_concentrate v_protein_c_concentrate effect_of_age_on_the_rate_of_endogenous_protein_c_production_protein_c_concentrate kabs_protein_c_concentrate fab_protein_c_concentrate theta_v_age_protein_c_concentrate"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Clearance (dL/h) | CL | 7.14 | dL/h |  | 0.0992 (None% RSE) |
@@ -39,6 +41,8 @@ Li Z, Sorribes IC, Schneider J, Taylor A. Pharmacokinetic Evidence Supporting Su
 | First-order absorption rate constant (1/h) | kabs | 0.0379 | 1/h | 4.26 |  |
 | Bioavailability | Fab | 0.79 |  | 5.37 |  |
 | theta_v_age | theta_v_age | -0.112 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_protein_c/ProteinC_Li2025v2_reference/ProteinC_Li2025v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

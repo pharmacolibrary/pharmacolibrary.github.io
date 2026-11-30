@@ -31,6 +31,8 @@ Vu T, Ma P, Chen JS, de Hoon J, Van Hecken A, Yan L et al. Pharmacokinetic-Pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_erenumab q_erenumab v2_erenumab kabs_erenumab fab_erenumab kd_erenumab kint_erenumab cl_erenumab"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Central volume of distribution (Vc)a | V1 | 4.27 | L | 43.8 (None% RSE) |
@@ -41,6 +43,8 @@ Vu T, Ma P, Chen JS, de Hoon J, Van Hecken A, Yan L et al. Pharmacokinetic-Pharm
 | Binding affinity (Kss) | KD | 18.8 | ng/mL |  |
 | Internalization rate (kint) | kint | 0.0345 | 1/day | 42.3 (None% RSE) |
 | central CL | CL | 0.0902 | L/d |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_erenumab/Erenumab_Vu2017_reference/Erenumab_Vu2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,10 +29,14 @@ Li Y, Wu Y, Li YJ, Meng L, Ding CY, Dong ZJ. Effects of Silymarin on the In Vivo
 <figure class="pk-models-diagram"><img src="drugs/drug_simvastatin/Simvastatin_Li2019_reference/Simvastatin_Li2019_reference.svg" alt="Simvastatin_Li2019_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_simvastatin v_simvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | SV CL (L/h/kg) | CL | 62.1 | L/h/kg |
 | V (derived from CL·t½/ln2) | V | 12542.7907 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_simvastatin/Simvastatin_Li2019_reference/Simvastatin_Li2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

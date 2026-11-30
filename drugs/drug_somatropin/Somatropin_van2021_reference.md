@@ -31,11 +31,15 @@ van Esdonk MJ, Stevens J. The power of modelling pulsatile profiles. Journal of 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_somatropin v_somatropin kabs_somatropin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 15.0 | L/h |
 | volume of distribution | V | 65.0 | L |
 | absorption rate constant | kabs | 0.95 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_somatropin/Somatropin_van2021_reference/Somatropin_van2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

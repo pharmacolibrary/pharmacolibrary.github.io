@@ -30,10 +30,14 @@ Agersø H, Overgaard RV, Petersen MB, Hansen L, Hermit MB, Sørensen MH et al. P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_concizumab cl_concizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability | Fab | 93 | % |
 | clearance | CL | 0.14 | ml/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_concizumab/Concizumab_Agers2014_reference/Concizumab_Agers2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

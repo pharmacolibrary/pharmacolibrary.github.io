@@ -28,10 +28,14 @@ Ruzilawati AB, Mohd Suhaimi AW, Gan SH. Population pharmacokinetic modelling of 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_repaglinide v_repaglinide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean elimination rate constant (k(el)) | kel | 0.58 | h |
 | volume of distribution (V(d)) | V | 23.09 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_repaglinide/Repaglinide_Ruzilawati2010_reference/Repaglinide_Ruzilawati2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

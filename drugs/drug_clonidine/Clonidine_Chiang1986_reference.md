@@ -31,6 +31,8 @@ Chiang CH, Schoenwald RD. Ocular pharmacokinetic models of clonidine-3H hydrochl
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_clonidine kel_clonidine mrt_clonidine vss_clonidine cl_clonidine v_clonidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | corneal absorption rate constant ka | kabs | 0.00139 | min-1 |
@@ -39,6 +41,8 @@ Chiang CH, Schoenwald RD. Ocular pharmacokinetic models of clonidine-3H hydrochl
 | apparent steady-state volume of distribution Vss | Vss | 0.53 | ml |
 | ocular clearance Qe | CL | 14.9 | microliter/min |
 | mean volume of distribution | V | 2.8 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clonidine/Clonidine_Chiang1986_reference/Clonidine_Chiang1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,12 +29,16 @@ Swart EL, de Jongh J, Zuideveld KP, Danhof M, Thijs LG, Strack van Schijndel RJ.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_lorazepam v_lorazepam fu_lorazepam clu_lorazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Total-body clearance | CL | 6.4 | L/h |
 | volume of distribution | V | 376 | L |
 | Average degree of plasma protein binding | fu | 82.9 |  |
 | Clearance by ultrafiltration | CLu | 0.055 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lorazepam/Lorazepam_Swart2005_reference/Lorazepam_Swart2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

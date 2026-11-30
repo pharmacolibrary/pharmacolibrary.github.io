@@ -31,11 +31,15 @@ Launay-Iliadis MC, Bruno R, Cosson V, Vergniol JC, Oulid-Aissa D, Marty M et al.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_docetaxel vss_docetaxel t1_2_docetaxel"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl | CL | 35.6 | l/h |
 | Vss | Vss | 83.21 | L |
 | t1/2 gamma | t1/2γ | 7.89 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_docetaxel/Docetaxel_LaunayIliadis1995_reference/Docetaxel_LaunayIliadis1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

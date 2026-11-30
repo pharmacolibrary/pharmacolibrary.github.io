@@ -32,12 +32,16 @@ Cho A, Jeong HC, Kim M, Cho I, Na HJ, Ko KC et al. Development of Integrated Par
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_alverine cmax_alverine auclast_alverine auc_ratio_m1"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tmax (h) | tmax | 0.9000 | h |
 | Cmax (μmol/L) | Cmax | 0.0015 | μmol/L |
 | AUClast (μmol·h/L) | AUClast | 0.0010 | μmol·h/L |
 | AUC ratio (Metabolite/Parent) | AUC ratio | 0.0019 | Metabolite/Parent |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alverine/Alverine_Cho2026_m1_4_hydroxy_alverine/Alverine_Cho2026_m1_4_hydroxy_alverine_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

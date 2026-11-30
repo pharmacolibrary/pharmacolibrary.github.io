@@ -30,6 +30,8 @@ Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_nicotine fr_nicotine ktr_nicotine allometric_exponent_nicotine d1_nicotine v_nicotine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Lag time (h) | tlag | 0.0230 | h |
@@ -38,6 +40,8 @@ Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine P
 | pow | allometric_exponent | 4.82 |  |
 | Pre-washout nicotine dose (mg) | D1 | 4.84 | mg |
 | VTotal | V | 2.6 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nicotine/Nicotine_Olsson2021_mouth_spray/Nicotine_Olsson2021_mouth_spray_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

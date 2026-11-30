@@ -31,12 +31,16 @@ McCann S, Sinha J, Wilson WS, McKinzie CJ, Garner LM, Gonzalez D. Population Pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_famotidine v_famotidine kabs_famotidine tlag_famotidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 6.5 | L/h |
 | volume of distribution | V | 226.0 | L |
 | first-order absorption rate constants (Ka) | kabs | 0.325 | h−1 |
 | lag time | tlag | 2.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_famotidine/Famotidine_McCann2023_reference/Famotidine_McCann2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

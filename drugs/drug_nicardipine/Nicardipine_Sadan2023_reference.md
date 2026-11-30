@@ -31,6 +31,8 @@ Sadan O, Jeong YS, Cohen-Sadan S, Sathialingam E, Buckley EM, Kandiah PA et al. 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_nicardipine cl_nicardipine v2_nicardipine q_nicardipine tlag_nicardipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1 (L) | V1 | 0.064 | L |
@@ -38,6 +40,8 @@ Sadan O, Jeong YS, Cohen-Sadan S, Sathialingam E, Buckley EM, Kandiah PA et al. 
 | V2 (L) | V2 | 0.73 | L |
 | CLd (L/hr) | Q | 0.11 | L/hr |
 | Tlag (hr) | tlag | 0.55 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nicardipine/Nicardipine_Sadan2023_reference/Nicardipine_Sadan2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

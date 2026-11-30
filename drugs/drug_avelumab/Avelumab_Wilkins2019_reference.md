@@ -33,6 +33,8 @@ Wilkins JJ, Brockhaus B, Dai H, Vugmeyster Y, White JT, Brar S et al. Time-Varyi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_avelumab v1_avelumab v2_avelumab q_avelumab t_50_for_all_other_tumor_types_avelumab age_on_cl_cl_age_1_avelumab albumin_on_cl_cl_alb_1_avelumab egfr_on_cl_cl_egfr_1_avelumab theta_q323_category_avelumab theta_q319_body_weight_avelumab theta_cl_sex_avelumab theta_cl_race_avelumab theta_cl_ada_avelumab theta_q319_body_weight_avelumab_2 theta_v1_sex_avelumab theta_v1_albumin_avelumab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL, L/hour | CL | 0.0308 | L/hour | 1.36 |
@@ -51,6 +53,8 @@ Wilkins JJ, Brockhaus B, Dai H, Vugmeyster Y, White JT, Brar S et al. Time-Varyi
 | theta_q319_body_weight | theta_q319_body_weight | 0.362 |  | 8.50 |
 | theta_v1_sex | theta_v1_sex | -0.160 |  | 8.57 |
 | theta_v1_albumin | theta_v1_albumin | -0.278 |  | 20.6 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_avelumab/Avelumab_Wilkins2019_reference/Avelumab_Wilkins2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

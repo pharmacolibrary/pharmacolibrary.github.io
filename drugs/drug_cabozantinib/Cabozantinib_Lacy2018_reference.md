@@ -29,6 +29,8 @@ Lacy S, Yang B, Nielsen J, Miles D, Nguyen L, Hutmacher M. A population pharmaco
 <figure class="pk-models-diagram"><img src="drugs/drug_cabozantinib/Cabozantinib_Lacy2018_reference/Cabozantinib_Lacy2018_reference.svg" alt="Cabozantinib_Lacy2018_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_cabozantinib cl_f_cabozantinib v1_f_cabozantinib q_f_cabozantinib v2_f_cabozantinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka | kabs | 0.804 | h− 1 |
@@ -36,6 +38,8 @@ Lacy S, Yang B, Nielsen J, Miles D, Nguyen L, Hutmacher M. A population pharmaco
 | Vc/F | V1/F | 157.178 | L |
 | Q/F | Q/F | 30.154 | L/h |
 | Vp/F | V2/F | 188.666 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cabozantinib/Cabozantinib_Lacy2018_reference/Cabozantinib_Lacy2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

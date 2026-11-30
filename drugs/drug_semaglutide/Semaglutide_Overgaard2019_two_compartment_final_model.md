@@ -31,11 +31,15 @@ Overgaard RV, Delff PH, Petri KCC, Anderson TW, Flint A, Ingwersen SH. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_semaglutide v_f_semaglutide theta_q27_body_weight_semaglutide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Absorption rate constant ka, h−1 | kabs | 0.0253 | h−1 |
 | Total volume/Fb, L | V/F | 9.08 | L |
 | theta_q27_body_weight | theta_q27_body_weight | 0.0460 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_semaglutide/Semaglutide_Overgaard2019_two_compartment_final_model/Semaglutide_Overgaard2019_two_compartment_final_model_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

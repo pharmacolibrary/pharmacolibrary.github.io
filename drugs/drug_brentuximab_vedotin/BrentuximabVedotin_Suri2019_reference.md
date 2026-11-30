@@ -32,6 +32,8 @@ Suri A, Mould DR, Song G, Collins GP, Endres CJ, Gomez-Navarro J et al. Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fm_monomethyl_auristatin_e_mmae cl_brentuximab_vedotin_adc_and_mmae v1_brentuximab_vedotin_adc_and_mmae v_brentuximab_vedotin_adc_and_mmae v2_brentuximab_vedotin_adc_and_mmae q_brentuximab_vedotin_adc_and_mmae"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Fraction metabolized | fm | 1 | KD 1/hour |
@@ -40,6 +42,8 @@ Suri A, Mould DR, Song G, Collins GP, Endres CJ, Gomez-Navarro J et al. Populati
 | second compartmental volume | V | 14.5 | % |
 | V2 | V2 | 41.2 | % |
 | intercompartmental clearance 2 (Q3) | Q | 25.0 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brentuximab_vedotin/BrentuximabVedotin_Suri2019_reference/BrentuximabVedotin_Suri2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

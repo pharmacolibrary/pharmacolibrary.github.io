@@ -33,11 +33,15 @@ Alvarez JC, Moine P, Davido B, Etting I, Annane D, Larabi IA et al. Population p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_lopinavir cl_f_lopinavir v_f_lopinavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | KA (fixed)a | kabs | 0.572 | h−1 |
 | CL0/F | CL/F | 4.88 | L/h |
 | V/F | V/F | 94.8 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lopinavir/Lopinavir_Alvarez2021_reference/Lopinavir_Alvarez2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

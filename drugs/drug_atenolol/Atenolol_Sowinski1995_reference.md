@@ -30,6 +30,8 @@ Sowinski KM, Forrest A, Wilton JH, Taylor AM, Wilson MF, Kazierad DJ. Effect of 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_atenolol q_atenolol clr_atenolol vss_atenolol v_f_atenolol kabs_atenolol cmax_atenolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/hr/1.73 m²) | CL/F | 11.15 | L/hr/1.73 m² |
@@ -39,6 +41,8 @@ Sowinski KM, Forrest A, Wilton JH, Taylor AM, Wilson MF, Kazierad DJ. Effect of 
 | Vc/F (L/kg) | V/F | 1.17 | L/kg |
 | ka (hr⁻¹) | kabs | 1.32 | hr⁻¹ |
 | Cmax (ng/mL) | Cmax | 780 | ng/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atenolol/Atenolol_Sowinski1995_reference/Atenolol_Sowinski1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Lohy Das J, Dondorp AM, Nosten F, Phyo AP, Hanpithakpong W, Ringwald P et al. Po
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mtt_dihydroartemisinin clm_f_dihydroartemisinin vm_f_dihydroartemisinin clm_f_dihydroartemisinin_2 v1_f_dihydroartemisinin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | MTT (h) | MTT | 0.869 | h | 7.94 | 35.1 (35.4% RSE) |
@@ -40,6 +42,8 @@ Lohy Das J, Dondorp AM, Nosten F, Phyo AP, Hanpithakpong W, Ringwald P et al. Po
 | VARS/F (L) | Vm/F | 778 | L | 9.45 |  |
 | CLDHA/F (L/h) | CLm/F | 116 | L/h | 6.15 |  |
 | VDHA/F (L) | V1/F | 124 | L | 6.72 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_artesunate/Artesunate_Lohy2017_reference/Artesunate_Lohy2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

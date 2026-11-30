@@ -27,12 +27,16 @@ Sakaue T, Yamamoto K, Itohara K, Kitahiro Y, Endo T, Yokoyama N et al. Populatio
 <figure class="pk-models-diagram"><img src="drugs/drug_everolimus/Everolimus_Sakaue2024_final/Everolimus_Sakaue2024_final.svg" alt="Everolimus_Sakaue2024_final diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_everolimus equation_variable_everolimus v_f_everolimus kabs_everolimus"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/hr) | CL/F | 8.92 | L/hr |
 | C/D of tacrolimus | equation variable | -0.176 |  |
 | V/F (L/kg) | V/F | 4.07 | L/kg |
 | Ka (/hr) | kabs | 7.36 | /hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_everolimus/Everolimus_Sakaue2024_final/Everolimus_Sakaue2024_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Hannam JA, Anderson BJ, Mahadevan M, Holford NH. Postoperative analgesia using d
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_diclofenac_acetaminophen t1_2z_diclofenac_acetaminophen equation_variable_diclofenac_acetaminophen cl_diclofenac_acetaminophen v_f_diclofenac_acetaminophen q_f_diclofenac_acetaminophen kabs_diclofenac_acetaminophen tlag_diclofenac_acetaminophen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T 1/2 keq A (h) | kel | 0.496 | h |
@@ -41,6 +43,8 @@ Hannam JA, Anderson BJ, Mahadevan M, Holford NH. Postoperative analgesia using d
 | CL D /F (lÁh À1 Á70 kg À1 ) | Q/F | 53.5 | L/h/70kg |
 | k a (h À1 ) | kabs | 0.94 | h À1 |
 | Lag time 1 | tlag | 0.0 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diclofenac/Diclofenac_Hannam2014_reference/Diclofenac_Hannam2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

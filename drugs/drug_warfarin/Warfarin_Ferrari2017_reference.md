@@ -33,6 +33,8 @@ Ferrari M, Pengo V, Barolo M, Bezzo F, Padrini R. Assessing the relative potency
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k12_s_warfarin_r_warfarin cl_s_warfarin_r_warfarin v_s_warfarin_r_warfarin css_ratio_s_warfarin_r_warfarin kabs_s_warfarin_r_warfarin tlag_s_warfarin_r_warfarin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | m | k12 | 0.71 |  |
@@ -41,6 +43,8 @@ Ferrari M, Pengo V, Barolo M, Bezzo F, Padrini R. Assessing the relative potency
 | Steady-state S/R ratio | Css_ratio | 0.55 | 0.91–0.1.19 |
 | ka (1/h) | kabs | 0.214 | 1/h |
 | Lag (h) | tlag | 1.29 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_warfarin/Warfarin_Ferrari2017_reference/Warfarin_Ferrari2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

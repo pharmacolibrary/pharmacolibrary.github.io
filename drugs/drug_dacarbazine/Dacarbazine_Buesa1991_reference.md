@@ -31,6 +31,8 @@ Buesa JM, Urréchaga E. Clinical pharmacokinetics of high-dose DTIC. Cancer chem
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_dacarbazine v1_dacarbazine v2_dacarbazine t1_2_dacarbazine kel_dacarbazine fe_dacarbazine cl_dacarbazine clu_dacarbazine cmax_aica kel_aica cl_aica"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (mM) | Cmax | 0.3 | mM |
@@ -44,6 +46,8 @@ Buesa JM, Urréchaga E. Clinical pharmacokinetics of high-dose DTIC. Cancer chem
 | Cmax (μg ml⁻¹) | Cmax | 3.04 | μg ml⁻¹ |
 | t1/2 (h) | kel | 3.25 | h |
 | Renal AICA clearance (1 kg⁻¹ h⁻¹) | CL | 0.15 | 1 kg⁻¹ h⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dacarbazine/Dacarbazine_Buesa1991_reference/Dacarbazine_Buesa1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

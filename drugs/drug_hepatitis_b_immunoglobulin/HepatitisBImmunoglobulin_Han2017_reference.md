@@ -33,10 +33,14 @@ Han S, Na GH, Kim DG. A 6-month mixed-effect pharmacokinetic model for post-tran
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_hepatitis_b_immunoglobulin_hbig v_hepatitis_b_immunoglobulin_hbig"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | final value for CL | CL | 0.0064 | L/h |
 | typical value for volume of distribution (Vd) | V | 3.2 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hepatitis_b_immunoglobulin/HepatitisBImmunoglobulin_Han2017_reference/HepatitisBImmunoglobulin_Han2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

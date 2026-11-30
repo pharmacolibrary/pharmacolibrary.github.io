@@ -29,12 +29,16 @@ Silva R, Colom H, Almeida A, Bicker J, Carona A, Silva A et al. A new population
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_zonisamide v_f_zonisamide kabs_zonisamide t1_2ka_zonisamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 0.761 | L/h |
 | Vd/F | V/F | 48.1 | L |
 | ka | kabs | 0.671 | h⁻¹ |
 | BPV associated with ka | t1/2ka | 91.27 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zonisamide/Zonisamide_Silva2025_reference/Zonisamide_Silva2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

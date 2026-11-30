@@ -31,6 +31,8 @@ Cristofoletti R, Dressman JB. Bridging the Gap Between In Vitro Dissolution and
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_ibuprofen vss_ibuprofen fu_ibuprofen kp_ibuprofen cl_ibuprofen cmax_ibuprofen kel_ibuprofen v_ibuprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k a (h À1 ) | kabs | 7 | h À1 |
@@ -41,6 +43,8 @@ Cristofoletti R, Dressman JB. Bridging the Gap Between In Vitro Dissolution and
 | P max | Cmax | 1.54 |  |
 | k (h À1 ) | kel | 1.26 | h À1 |
 | Vd | V | 62.1 | ml/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibuprofen/Ibuprofen_Cristofoletti2016_reference/Ibuprofen_Cristofoletti2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

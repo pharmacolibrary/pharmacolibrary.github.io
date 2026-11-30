@@ -31,6 +31,8 @@ Salinger DH, Subramoney V, Everitt D, Nedelman JR. Population Pharmacokinetics o
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_pretomanid fg_pretomanid km_pretomanid equation_variable_pretomanid css_pretomanid kabs_pretomanid t1_2ka_pretomanid mtt_pretomanid cl_pretomanid clnorm_pretomanid v2_pretomanid fe_pretomanid theta_q319_weight_power_pretomanid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F1 (fixed) | Fab | 1 | fixed |
@@ -46,6 +48,8 @@ Salinger DH, Subramoney V, Everitt D, Nedelman JR. Population Pharmacokinetics o
 | V2, liters | V2 | 90.4 | liters |
 | IOC F1 | fe | 0.0412 |  |
 | theta_q319_weight_power | theta_q319_weight_power | 0.795 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pretomanid/Pretomanid_Salinger2019_reference/Pretomanid_Salinger2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

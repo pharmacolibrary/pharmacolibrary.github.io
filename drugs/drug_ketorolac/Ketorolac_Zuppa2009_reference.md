@@ -29,12 +29,16 @@ Zuppa AF, Mondick JT, Davis L, Cohen D. Population pharmacokinetics of ketorolac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ketorolac q_ketorolac v1_ketorolac v2_ketorolac"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 2.8 | L/h |
 | intercompartmental clearance | Q | 11.5 | mL/min |
 | volume of distribution of the central compartment | V1 | 535 | mL |
 | volume of distribution of the peripheral compartment | V2 | 322 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketorolac/Ketorolac_Zuppa2009_reference/Ketorolac_Zuppa2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

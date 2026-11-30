@@ -29,12 +29,16 @@ Bryła P, Szumiło T. Pharmacokinetics of prethcamide following rapid intravenou
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_prethcamide clb_prethcamide kabs_prethcamide tmax_prethcamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 beta | t1/2β | 43.07 | min |
 | Clb | CLb | 0.05 | 1/min |
 | ka | kabs | 0.033 | 1/h |
 | tmax | tmax | 30.0 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_prethcamide/Prethcamide_Brya1985_reference/Prethcamide_Brya1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

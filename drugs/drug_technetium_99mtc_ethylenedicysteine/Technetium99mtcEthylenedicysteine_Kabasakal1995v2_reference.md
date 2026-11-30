@@ -27,9 +27,13 @@ Kabasakal L, Turoğlu HT, Onsel C, Ozker K, Uslu I, Atay S et al. Clinical compa
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fu_technetium_99mtc_ethylenedicysteine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | protein binding of 99mTc-EC | fu | 34 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_technetium_99mtc_ethylenedicysteine/Technetium99mtcEthylenedicysteine_Kabasakal1995v2_reference/Technetium99mtcEthylenedicysteine_Kabasakal1995v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

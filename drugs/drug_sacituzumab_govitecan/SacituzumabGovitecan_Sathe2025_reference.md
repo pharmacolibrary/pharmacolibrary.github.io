@@ -33,6 +33,8 @@ Sathe AG, Jones AK, Diderichsen PM, Wang X, Chang P, Verret W et al. Sacituzumab
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sacituzumab_govitecan q_sacituzumab_govitecan v1_sacituzumab_govitecan v2_sacituzumab_govitecan baseline_serum_albumin_exponent_on_clsg_sacituzumab_govitecan kfm_free_sn_38 cl_f_free_sn_38 q_f_free_sn_38 v1_f_free_sn_38 v2_f_free_sn_38 cl_total_antibody q_total_antibody v1_total_antibody v2_total_antibody baseline_serum_albumin_exponent_on_cltab_total_antibody male_sex_on_v1tab_total_antibody theta_q319_weight_power_sacituzumab_govitecan theta_q319_weight_power_sacituzumab_govitecan_2 theta_q319_weight_power_free_sn_38 theta_q319_weight_power_total_antibody theta_q319_weight_power_total_antibody_2"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLSG, L/h | CL | 0.128 | L/h | 1.01 |
@@ -56,6 +58,8 @@ Sathe AG, Jones AK, Diderichsen PM, Wang X, Chang P, Verret W et al. Sacituzumab
 | theta_q319_weight_power | theta_q319_weight_power | 0.519 |  | 13.3 |
 | theta_q319_weight_power | theta_q319_weight_power | 0.422 |  | 10.2 |
 | theta_q319_weight_power | theta_q319_weight_power | 0.458 |  | 2.26 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sacituzumab_govitecan/SacituzumabGovitecan_Sathe2025_reference/SacituzumabGovitecan_Sathe2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

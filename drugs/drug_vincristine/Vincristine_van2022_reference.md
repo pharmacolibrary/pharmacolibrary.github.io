@@ -29,11 +29,15 @@ van de Velde ME, Uittenboogaard A, Yang W, Bonten E, Cheng C, Pei D et al. Genet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_vincristine cmax_vincristine cl_vincristine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC | AUC | 0.0032 | ng·h/mL |
 | Cmax | Cmax | 0.0029 | ng/mL |
 | difference in CL | CL | 1.87 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vincristine/Vincristine_van2022_reference/Vincristine_van2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

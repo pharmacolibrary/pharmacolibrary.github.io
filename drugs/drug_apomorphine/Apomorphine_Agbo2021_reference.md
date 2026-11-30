@@ -30,6 +30,8 @@ Agbo F, Crass RL, Chiu YY, Chapel S, Galluppi G, Blum D et al. Population pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_apomorphine v1_f_apomorphine v2_f_apomorphine kel_apomorphine fraction_not_swallowed_and_available_for_sublingual_absorption_apomorphine frel_apomorphine kel_apomorphine_sulfate kfm_apomorphine_sulfate contact_time_under_the_tongue_for_sublingual_film_on_k_a_for_sublingual_administration_apomorphine body_weight_on_v_2_f_apomorphine theta_q49_category_apomorphine theta_q95_category_apomorphine theta_q49_category_apomorphine_sulfate theta_q78_sex_apomorphine kabs_apomorphine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F | CL/F | 80.7 | L/h | 25.0 |  |
@@ -47,6 +49,8 @@ Agbo F, Crass RL, Chiu YY, Chapel S, Galluppi G, Blum D et al. Population pharma
 | theta_q49_category | theta_q49_category | 0.205 |  | 87.9 |  |
 | theta_q78_sex | theta_q78_sex | -0.310 |  | 21.4 |  |
 | Ka | kabs | 14.9 | h−1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_apomorphine/Apomorphine_Agbo2021_reference/Apomorphine_Agbo2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

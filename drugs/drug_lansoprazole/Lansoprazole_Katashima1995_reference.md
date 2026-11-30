@@ -30,10 +30,14 @@ Katashima M, Yamamoto K, Sugiura M, Sawada Y, Iga T. Comparative pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_lansoprazole v_lansoprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total body clearance | CL | 57.6 | ml/min/kg |
 | Vd, L | V | 11.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lansoprazole/Lansoprazole_Katashima1995_reference/Lansoprazole_Katashima1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

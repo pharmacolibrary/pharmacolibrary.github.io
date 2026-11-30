@@ -31,12 +31,16 @@ Al-Qurain AA, Upton R, Williams DB, Mackenzie L, Phillips C, Russell PT et al. P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ct_fentanyl kabs_fentanyl v_f_fentanyl cl_f_fentanyl"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Tag, (h) | Ct | 0.648 | h |  |
 | ka, (h⁻¹) | kabs | 0.124 | h⁻¹ | 0.482 (None% RSE) |
 | V/F, (L) | V/F | 5.31 | L | 0.336 (None% RSE) |
 | CL/F, (L.h⁻¹) | CL/F | 9.08 | L.h⁻¹ | 0.693 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fentanyl/Fentanyl_AlQurain2021_reference/Fentanyl_AlQurain2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

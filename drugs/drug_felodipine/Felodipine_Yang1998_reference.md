@@ -27,6 +27,8 @@ Yang L, Yuan Y, Dai X. [Determination of felodipine concentration in human plasm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_felodipine t1_2_felodipine_2 cmax_felodipine tmax_felodipine auc_felodipine tlag_felodipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T1/2 alpha | t1/2α | 0.76 | h |
@@ -35,6 +37,8 @@ Yang L, Yuan Y, Dai X. [Determination of felodipine concentration in human plasm
 | Tmax | tmax | 2.01 | h |
 | AUC | AUC | 45.2 | h.ng.ml-1 |
 | tlag (h) | tlag | 0.4 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_felodipine/Felodipine_Yang1998_reference/Felodipine_Yang1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

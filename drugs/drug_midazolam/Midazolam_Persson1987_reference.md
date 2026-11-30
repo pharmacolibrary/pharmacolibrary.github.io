@@ -31,6 +31,8 @@ Persson P, Nilsson A, Hartvig P, Tamsen A. Pharmacokinetics of midazolam in tota
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_midazolam v1_midazolam v_f_midazolam t1_2_midazolam t1_2z_midazolam kel_midazolam k12_midazolam k21_midazolam v2_midazolam t1_2_midazolam_2 kabs_midazolam tlag_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Total plasma clearance (ml min⁻¹) | CL | 472 | ml min⁻¹ |
@@ -45,6 +47,8 @@ Persson P, Nilsson A, Hartvig P, Tamsen A. Pharmacokinetics of midazolam in tota
 | T1β (h) | t1/2β | 2.0 | h |
 | ka (h-1) | kabs | 0.52 | h-1 |
 | median onset time | tlag | 1.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Persson1987_reference/Midazolam_Persson1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

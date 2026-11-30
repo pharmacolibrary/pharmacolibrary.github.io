@@ -26,11 +26,15 @@ Willavize S, Fiedler-Kelly J, Ludwig E, Guan L. Population Pharmacokinetic Model
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_armodafinil v_armodafinil t1_2ka_armodafinil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | armodafinil apparent oral clearance (CL/F) | CL/F | 2.01 | L/h |
 | volume of distribution (Vc/F) | V | 45 | L |
 | absorption t½ | t1/2ka | 0.226 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_armodafinil/Armodafinil_Willavize2017_reference/Armodafinil_Willavize2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

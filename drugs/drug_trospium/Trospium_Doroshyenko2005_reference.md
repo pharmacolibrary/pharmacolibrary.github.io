@@ -29,6 +29,8 @@ Doroshyenko O, Jetter A, Odenthal KP, Fuhr U. Clinical pharmacokinetics of trosp
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_trospium_chloride fab_trospium_chloride fg_trospium_chloride clr_trospium_chloride cl_trospium_chloride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Peak plasma concentrations (Cmax) | Cmax | 4 | ng/mL |
@@ -36,6 +38,8 @@ Doroshyenko O, Jetter A, Odenthal KP, Fuhr U. Clinical pharmacokinetics of trosp
 | mean bioavailability with food | FG | 26 | % of the fasting area under the plasma concentration-time curve [AUC] |
 | mean renal clearance | CLR | 29 | L/h |
 | creatinine clearance | CL | 30 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trospium/Trospium_Doroshyenko2005_reference/Trospium_Doroshyenko2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Rhee SJ, Shin SH, Oh J, Jung YH, Choi CW, Kim HS et al. Population pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_sildenafil v_f_sildenafil female_sex_effect_sildenafil maturation_postnatal_age_effect_sildenafil v1_f_n_desmethyl_sildenafil theta_q319_body_weight_power_sildenafil"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | KA (h−1) | kabs | 0.258 | h−1 | 20.1 |
@@ -39,6 +41,8 @@ Rhee SJ, Shin SH, Oh J, Jung YH, Choi CW, Kim HS et al. Population pharmacokinet
 | maturation_postnatal_age_effect | maturation_postnatal_age_effect | 4.28 |  | 38.6 |
 | VDMS /F’ (L) | V1/F | 2.51 | L | 26.4 |
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 1.06 |  | 19.8 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sildenafil/Sildenafil_Rhee2022_reference/Sildenafil_Rhee2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -27,10 +27,14 @@ Kuchimanchi M, Zhu M, Clements JD, Doshi S. Exposure-response analysis of blinat
 <figure class="pk-models-diagram"><img src="drugs/drug_blinatumomab/Blinatumomab_Kuchimanchi2019_reference/Blinatumomab_Kuchimanchi2019_reference.svg" alt="Blinatumomab_Kuchimanchi2019_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_blinatumomab v_blinatumomab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 3.11 | L/h |
 | volume of distribution | V | 4.35 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_blinatumomab/Blinatumomab_Kuchimanchi2019_reference/Blinatumomab_Kuchimanchi2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

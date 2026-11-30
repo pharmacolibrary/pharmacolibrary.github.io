@@ -33,12 +33,16 @@ KatjaCvan Trobec katja.cvan.trobec@gmail.com Faculty of Pharmacy University of L
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_bisoprolol cl_bisoprolol v_bisoprolol add_error_bisoprolol"></div>
+
 | label | parameter | value | unit | covariates |
 |---|---|---|---|---|
 | Ka (h -1 ) | kabs | 12.2 | h -1 | — |
 | CL (L/h) | CL | 3.5 | L/h | — |
 | V (L) | V | 3.6 | L | linear_fractional on wt=31.8 |
 | Additive (ng/mL) | add_error | 49.9 | ng/mL | — |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bisoprolol/Bisoprolol_Cvan2016_reference/Bisoprolol_Cvan2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

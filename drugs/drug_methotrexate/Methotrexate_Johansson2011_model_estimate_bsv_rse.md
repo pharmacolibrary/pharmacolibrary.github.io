@@ -29,6 +29,8 @@ Johansson ÅM, Hill N, Perisoglou M, Whelan J, Karlsson MO, Standing JF. A popul
 <figure class="pk-models-diagram"><img src="drugs/drug_methotrexate/Methotrexate_Johansson2011_model_estimate_bsv_rse/Methotrexate_Johansson2011_model_estimate_bsv_rse.svg" alt="Methotrexate_Johansson2011_model_estimate_bsv_rse diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_methotrexate v1_methotrexate q_methotrexate v2_methotrexate tlag_methotrexate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL filt | CL | 2.69 | L/h/70 kg |
@@ -36,6 +38,8 @@ Johansson ÅM, Hill N, Perisoglou M, Whelan J, Karlsson MO, Standing JF. A popul
 | Q | Q | 0.110 | L/h/70 kg |
 | V 2 | V2 | 4.10 | L/70 kg |
 | t lag,oral | tlag | 0.36 | hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Johansson2011_model_estimate_bsv_rse/Methotrexate_Johansson2011_model_estimate_bsv_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

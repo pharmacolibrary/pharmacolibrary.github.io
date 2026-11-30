@@ -31,10 +31,14 @@ Mao ZL, Townsend RW, Gao Y, Wheeler JJ, Kastrissios H, Keirns J. Population phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_vernakalant v_vernakalant"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | θ¹ (CL intercept) | equation variable | -1.050 | CL intercept |  |
 | θ² (Vc) | V | -0.670 | L | 0.184 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vernakalant/Vernakalant_Mao2012_parameter_estimate_se/Vernakalant_Mao2012_parameter_estimate_se_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

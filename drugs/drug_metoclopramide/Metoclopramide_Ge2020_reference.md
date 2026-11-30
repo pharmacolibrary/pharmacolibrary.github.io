@@ -30,6 +30,8 @@ Ge S, Mendley SR, Gerhart JG, Melloni C, Hornik CP, Sullivan JE et al. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_metoclopramide cl_metoclopramide vnorm_metoclopramide q_metoclopramide fab_metoclopramide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K a, hour−1 | kabs | 0.4 | hour−1 |
@@ -37,6 +39,8 @@ Ge S, Mendley SR, Gerhart JG, Melloni C, Hornik CP, Sullivan JE et al. Populatio
 | V c, L/70 kg | Vnorm | 42.9 | L/70 kg |
 | Q, L/hour/70 kg | Q | 57.1 | L/hour/70 kg |
 | F | Fab | 0.97 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metoclopramide/Metoclopramide_Ge2020_reference/Metoclopramide_Ge2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

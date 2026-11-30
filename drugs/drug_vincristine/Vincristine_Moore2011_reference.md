@@ -29,11 +29,15 @@ Moore AS, Norris R, Price G, Nguyen T, Ni M, George R et al. Vincristine pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_vincristine auc_vincristine cmax_vincristine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | median clearance | CL | 482 | mL/min/m(2) |
 | area under the curve | AUC | 49.7 | mcg/L.h |
 | Cmax | Cmax | 3.5 | mcg/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vincristine/Vincristine_Moore2011_reference/Vincristine_Moore2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

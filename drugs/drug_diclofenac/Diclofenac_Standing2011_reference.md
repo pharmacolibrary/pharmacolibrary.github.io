@@ -29,6 +29,8 @@ Standing JF, Tibboel D, Korpela R, Olkkola KT. Diclofenac pharmacokinetic meta-a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_diclofenac v1_diclofenac q2_diclofenac v2_diclofenac q3_diclofenac v3_diclofenac tlag_diclofenac kabs_diclofenac fr_diclofenac fab_diclofenac"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (lAEh )1 AE70 kg )1 ) | CL | 16.5 | L/h/70kg |
@@ -41,6 +43,8 @@ Standing JF, Tibboel D, Korpela R, Olkkola KT. Diclofenac pharmacokinetic meta-a
 | Ka 1(susp) (h )1 ) | kabs | 1.65 | h |
 | F 1FR(susp) | FR | 0.31 | susp |
 | F (susp) | Fab | 0.36 | susp |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diclofenac/Diclofenac_Standing2011_reference/Diclofenac_Standing2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

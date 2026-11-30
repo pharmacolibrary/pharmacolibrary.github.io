@@ -31,6 +31,8 @@ Tohi M, Irie K, Mizuno T, Okuyoshi H, Hirabatake M, Ikesue H et al. Population P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_nivolumab v1_nivolumab v2_nivolumab q_nivolumab for_albumin_nivolumab for_egfr_nivolumab for_tm50_nivolumab theta_q320_category_nivolumab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L h−1) | CL | 0.0064 | L h−1 | 5 |
@@ -41,6 +43,8 @@ Tohi M, Irie K, Mizuno T, Okuyoshi H, Hirabatake M, Ikesue H et al. Population P
 | for_egfr | for_egfr | 0.411 |  | 23 |
 | for_tm50 | for_tm50 | 1510 |  |  |
 | theta_q320_category | theta_q320_category | -0.285 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nivolumab/Nivolumab_Tohi2023_reference/Nivolumab_Tohi2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

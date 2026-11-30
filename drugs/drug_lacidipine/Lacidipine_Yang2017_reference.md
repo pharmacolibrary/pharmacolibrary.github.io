@@ -32,6 +32,8 @@ Yang B, Wu C, Ji B, Wu M, He Z, Shang L et al. Virtual population pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_lacidipine auct_lacidipine auc_lacidipine tmax_lacidipine t1_2z_lacidipine fab_lacidipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 1.10 |  |
@@ -40,6 +42,8 @@ Yang B, Wu C, Ji B, Wu M, He Z, Shang L et al. Virtual population pharmacokineti
 | Tmax (h) | tmax | 1.79 | h |
 | t1/2 (h) | t1/2z | 5.20 | h |
 | F (%) | Fab | 110.6 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lacidipine/Lacidipine_Yang2017_reference/Lacidipine_Yang2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

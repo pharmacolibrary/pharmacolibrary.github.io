@@ -27,11 +27,15 @@ Kawakami K, Takama H, Nakashima D, Tanaka H, Uchida E, Akizawa T. Population pha
 <figure class="pk-models-diagram"><img src="drugs/drug_darbepoetin_alfa/DarbepoetinAlfa_Kawakami2009_reference/DarbepoetinAlfa_Kawakami2009_reference.svg" alt="DarbepoetinAlfa_Kawakami2009_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_darbepoetin_alfa v_f_darbepoetin_alfa kabs_darbepoetin_alfa"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance (CL/f) | CL/F | 0.158 | l/h |
 | apparent volume of central compartment (V(1)/f) | V/F | 13.7 | l |
 | absorption rate constant | kabs | 0.0376 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_darbepoetin_alfa/DarbepoetinAlfa_Kawakami2009_reference/DarbepoetinAlfa_Kawakami2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

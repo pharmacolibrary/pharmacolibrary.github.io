@@ -33,11 +33,15 @@ Simon N, Finzi J, Cayla G, Montalescot G, Collet JP, Hulot JS. Omeprazole, panto
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_clopi_h4 v_f_clopi_h4 equation_variable_clopi_h4"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | KA (1/h) | kabs | 1.03 | 1/h |
 | V/F (L) | V/F | 1010 | L |
 | PPI* | equation variable | 1.67 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clopidogrel/Clopidogrel_Simon2015_reference/Clopidogrel_Simon2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

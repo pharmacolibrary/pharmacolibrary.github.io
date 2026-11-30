@@ -31,12 +31,16 @@ Daniel MY, Rauch A, Paris C, Jeanpierre E, Goudemand J, Marichez C et al. Modeli
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_von_willebrand_factor cl_von_willebrand_factor q_von_willebrand_factor kabs_von_willebrand_factor"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | VVWF (mL) | V | 4537 | mL |
 | ClVWF (mL/h) | CL | 74.2 | mL/h |
 | 𝑄𝑄𝑉𝑉𝑉𝑉𝑉𝑉 (mL) | Q | 3290 | mL |
 | Absorption rate constant (kapop) [h−1] | kabs | 0.5 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_von_willebrand_factor/VonWillebrandFactor_Daniel2026_value/VonWillebrandFactor_Daniel2026_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

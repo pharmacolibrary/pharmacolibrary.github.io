@@ -33,11 +33,15 @@ Xia H, Deng G, Liang F, Zhang Z, Huang W, Guo Z et al. Investigating Remedial St
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_sertraline cl_f_sertraline v_f_sertraline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (h−1) | kabs | 0.5 | h−1 |
 | CL/F (L.h−1) | CL/F | 59.11 | L.h−1 |
 | V/F (L) | V/F | 1129.10 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sertraline/Sertraline_Xia2025_reference/Sertraline_Xia2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,10 +30,14 @@ Peters AM, Brown H, Cosgriff P. Measurement of the extravascular concentration o
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnorm_99mtc_mag3_technetium_99mtc_mertiatide clr_99mtc_mag3_technetium_99mtc_mertiatide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | EDTA | CLnorm | 68 | mL/min |
 | hippuran | CLR | 415 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_technetium_99mtc_mertiatide/Technetium99mtcMertiatide_Peters1994_reference/Technetium99mtcMertiatide_Peters1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

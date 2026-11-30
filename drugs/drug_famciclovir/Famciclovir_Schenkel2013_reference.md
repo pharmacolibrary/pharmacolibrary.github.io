@@ -35,6 +35,8 @@ Schenkel F, Csajka C, Baglivo E, Kondo-Oestreicher M, Dayer P, Gex-Fabry M et al
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_penciclovir kel_penciclovir kcomp_penciclovir v_penciclovir equation_variable_penciclovir t1_2z_penciclovir t1_2_penciclovir clm_f_penciclovir auc_penciclovir auc_penciclovir_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K0 (h⁻¹) | kabs | 1.86 | h⁻¹ |
@@ -47,6 +49,8 @@ Schenkel F, Csajka C, Baglivo E, Kondo-Oestreicher M, Dayer P, Gex-Fabry M et al
 | CL P (L/h) | CLm/F | 40 | L/h |
 | AUC p (mg . h/mL) | AUC∞ | 40 | mg . h/mL |
 | AUC AH (mg . h/mL) | AUC | 28 | mg . h/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_famciclovir/Famciclovir_Schenkel2013_reference/Famciclovir_Schenkel2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

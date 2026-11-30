@@ -31,10 +31,14 @@ Shahin MH, Fisniku O, Ding D, Wan K, Dubrovin S, Matschke K et al. A Pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_zavegepant v_f_zavegepant"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F, L/h | CL/F | 293.9 | L/h |
 | Vz/F, L | V/F | 1232.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zavegepant/Zavegepant_Shahin2025_reference/Zavegepant_Shahin2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

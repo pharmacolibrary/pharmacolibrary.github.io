@@ -30,6 +30,8 @@ Pei Q, Huang L, Huang J, Gu JK, Kuang Y, Zuo XC et al. Influences of CYP2D6. Act
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_iloperidone ki0_iloperidone v2_iloperidone v3_iloperidone v_iloperidone kcomp_iloperidone cyp2d6_10_c_t_on_k_24_iloperidone theta_q361_cyp2d6_iloperidone theta_q31_cyp2d6_iloperidone"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | K a (h -1 ) | kabs | 2.26 | h -1 |  |
@@ -41,6 +43,8 @@ Pei Q, Huang L, Huang J, Gu JK, Kuang Y, Zuo XC et al. Influences of CYP2D6. Act
 | cyp2d6_10_c_t_on_k_24 | cyp2d6_10_c_t_on_k_24 | 0.693 |  |  |
 | theta_q361_cyp2d6 | theta_q361_cyp2d6 | 0.492 |  |  |
 | theta_q31_cyp2d6 | theta_q31_cyp2d6 | 1.34 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_iloperidone/Iloperidone_Pei2016_estimate/Iloperidone_Pei2016_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

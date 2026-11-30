@@ -28,6 +28,8 @@ Kubota R, Matsumoto S, Wajima T. Population pharmacokinetics of ospemifene and s
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_ospemifene v2_f_ospemifene q_f_ospemifene v3_f_ospemifene kabs_ospemifene"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 9.16 | L/h |
@@ -35,6 +37,8 @@ Kubota R, Matsumoto S, Wajima T. Population pharmacokinetics of ospemifene and s
 | Q/F | Q/F | 16.4 | L/h |
 | V3/F | V3/F | 250 | L |
 | ka | kabs | 0.522 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ospemifene/Ospemifene_Kubota2017_reference/Ospemifene_Kubota2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

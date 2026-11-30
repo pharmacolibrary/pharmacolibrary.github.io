@@ -27,6 +27,8 @@ Fernandez Lastra C, Gonzalez Lopez F, Dominguez-Gil A, Mariño EL. Discriminatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_bentazepam v_bentazepam kel_bentazepam v1_bentazepam k12_bentazepam k21_bentazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka | kabs | 2.024 | h-1 |
@@ -35,6 +37,8 @@ Fernandez Lastra C, Gonzalez Lopez F, Dominguez-Gil A, Mariño EL. Discriminatio
 | Vc | V1 | 2.049 | l/kg |
 | K12 | k12 | 0.042 | h-1 |
 | K21 | k21 | 0.103 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bentazepam/Bentazepam_Fernandez1988_reference/Bentazepam_Fernandez1988_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

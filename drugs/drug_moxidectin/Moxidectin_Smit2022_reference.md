@@ -33,6 +33,8 @@ Smit C, Hofmann D, Sayasone S, Keiser J, Pfister M. Characterization of the Popu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_moxidectin kabs_moxidectin cl_f_moxidectin v1_f_moxidectin q_f_moxidectin v2_f_moxidectin wt_on_q_f_moxidectin theta_q314_wt_moxidectin theta_q900_wt_moxidectin theta_q314_wt_moxidectin_2"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Tlag [h] | tlag | 1.64 | h | 1.6 | 0.1 (None% RSE) |
@@ -45,6 +47,8 @@ Smit C, Hofmann D, Sayasone S, Keiser J, Pfister M. Characterization of the Popu
 | theta_q314_wt | theta_q314_wt | 0.75 |  |  |  |
 | theta_q900_wt | theta_q900_wt | 1 |  |  |  |
 | theta_q314_wt | theta_q314_wt | 1 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_moxidectin/Moxidectin_Smit2022_reference/Moxidectin_Smit2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

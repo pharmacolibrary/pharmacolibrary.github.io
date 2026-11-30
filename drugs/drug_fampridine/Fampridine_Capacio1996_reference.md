@@ -31,10 +31,14 @@ Capacio BR, Byers CE, Matthews RL, Chang FC. A method for determining 4-aminopyr
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_4_aminopyridine vss_4_aminopyridine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | alpha-half-life | t1/2α | 0.37 | min |
 | volume of distribution at steady state | Vss | 1036.18 | mL/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fampridine/Fampridine_Capacio1996_reference/Fampridine_Capacio1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

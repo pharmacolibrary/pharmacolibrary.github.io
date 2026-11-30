@@ -31,12 +31,16 @@ Yoon H, Cho HY, Yoo HD, Kim SM, Lee YB. Influences of organic cation transporter
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_metformin v_f_metformin kabs_metformin tlag_metformin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | TV (CL/F) (L/h) | CL/F | 136 | L/h |
 | TV (V/F) (L) | V/F | 112 | L |
 | TV (ka) (h⁻¹) | kabs | 0.248 | h⁻¹ |
 | TV (Tlag) | tlag | 0.182 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Yoon2013_estimate_rse/Metformin_Yoon2013_estimate_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

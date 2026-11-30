@@ -31,12 +31,16 @@ Opoku NO, Doe F, Agbogah ME, Laryea R, Gordor SK, Donkor BS et al. Identificatio
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_moxidectin cmax_dose_moxidectin tmax_moxidectin auct_moxidectin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C (ng/mL) max | Cmax | 9 | ng/mL |
 | Dn-C max ((ng/mL)/mg) | Cmax/dose | 9 | N=9 |
 | t (hr) max | tmax | 9 | h |
 | AUC (hr*ng/mL) 0-24 | AUCt | 9 | h*ng/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_moxidectin/Moxidectin_Opoku2025_reference/Moxidectin_Opoku2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

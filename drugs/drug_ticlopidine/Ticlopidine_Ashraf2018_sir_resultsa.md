@@ -30,11 +30,15 @@ Ashraf MW, Peltoniemi MA, Olkkola KT, Neuvonen PJ, Saari TI. Semimechanistic Pop
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clint_s_ketamine v_s_ketamine q_s_ketamine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CLINT,H,SK (L/h) | CLint | 304 | L/h | 0.26 (None% RSE) |
 | V C,SK (L) | V | 14.4 | L |  |
 | Q PER1,SK (L/h) | Q | 288 | L/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ticlopidine/Ticlopidine_Ashraf2018_sir_resultsa/Ticlopidine_Ashraf2018_sir_resultsa_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

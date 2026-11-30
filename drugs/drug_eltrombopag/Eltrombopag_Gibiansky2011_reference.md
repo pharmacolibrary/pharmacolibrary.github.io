@@ -31,12 +31,16 @@ Gibiansky E, Zhang J, Williams D, Wang Z, Ouellet D. Population pharmacokinetics
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_eltrombopag v1_f_eltrombopag v2_f_eltrombopag q_f_eltrombopag"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance (CL/F) | CL/F | 0.668 | L/h |
 | apparent volume of the central compartment (Vc/F) | V1/F | 8.76 | L |
 | apparent volume of the peripheral compartment (Vp/F) | V2/F | 11.3 | L |
 | distributional clearance (Q/F) | Q/F | 0.399 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eltrombopag/Eltrombopag_Gibiansky2011_reference/Eltrombopag_Gibiansky2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

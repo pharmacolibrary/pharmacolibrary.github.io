@@ -29,9 +29,13 @@ Suzuoka T, Noda T, Tsuge K, Ishiwata Y, Hirai T, Isoda T et al. Development and 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_methotrexate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ2 | equation variable | 9.95 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Suzuoka2026_reference/Methotrexate_Suzuoka2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,10 +31,14 @@ de Truchis C, Bouazza N, Foissac F, Charbit M, Dehoux L, Lui G et al. Prednisolo
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_prednisolone clu_prednisolone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The clearance (CLU ) and volume of distribution of free prednisolone allometrically scaled to 70 kg | CLm/F | 27.6 | L/h |
 | Ciclosporin cotreatment decreased CLU by | CLu | 67 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_prednisone/Prednisone_de2023_reference/Prednisone_de2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

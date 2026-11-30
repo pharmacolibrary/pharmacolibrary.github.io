@@ -31,12 +31,16 @@ Hardiansyah D, Riana A, Hänscheid H, Beer AJ, Lassmann M, Glatting G. Non-linea
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_sodium_iodide_131i 2_sodium_iodide_131i equation_variable_sodium_iodide_131i kabs_sodium_iodide_131i"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | λ1a (1/h) | λ1 | 10 |  |
 | λ2b (1/h) | λ2 | 7 |  |
 | λ3c (1/h) | equation variable | 15 |  |
 | Ka | kabs | 3.39 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_iodide_131i/SodiumIodide131i_Hardiansyah2025_reference/SodiumIodide131i_Hardiansyah2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

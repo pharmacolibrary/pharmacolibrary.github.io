@@ -33,6 +33,8 @@ Kunisawa T, Yamagishi A, Suno M, Nakade S, Higashi R, Kurosawa A et al. Target-c
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_landiolol v1_landiolol q_landiolol v2_landiolol tlag_landiolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total body clearance (CL) | CL | 34.0 | mL/min/kg |
@@ -40,6 +42,8 @@ Kunisawa T, Yamagishi A, Suno M, Nakade S, Higashi R, Kurosawa A et al. Target-c
 | inter-compartmental clearance (Q) | Q | 70.9 | mL/min/kg |
 | distribution volume of the peripheral compartment (V 2) | V2 | 38.9 | mL/kg |
 | lag time (ALAG) | tlag | 0.634 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_landiolol/Landiolol_Kunisawa2015_reference/Landiolol_Kunisawa2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

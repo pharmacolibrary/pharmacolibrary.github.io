@@ -31,6 +31,8 @@ Lee S, Kim HC, Jang Y, Lee HS, Ahn SJ, Lee ST et al. Topiramate dosage optimizat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_topiramate cmin_topiramate auct_topiramate cl_f_topiramate v_f_topiramate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (mg/L) | Cmax | 4.2 | mg/L |
@@ -38,6 +40,8 @@ Lee S, Kim HC, Jang Y, Lee HS, Ahn SJ, Lee ST et al. Topiramate dosage optimizat
 | AUC24h (h∙mg/L) | AUCt | 87.7 | h∙mg/L |
 | CL/F(L/h) | CL/F | 2.1 | L/h |
 | Vd/F(L) | V/F | 82.4 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_topiramate/Topiramate_Lee2024_reference/Topiramate_Lee2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

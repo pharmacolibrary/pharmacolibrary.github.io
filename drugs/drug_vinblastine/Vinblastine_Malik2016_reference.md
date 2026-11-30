@@ -32,6 +32,8 @@ Malik MZ, Ahmad M, Muahammad S, Aamir MN. Pharmacokinetic evaluation of anticanc
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_vinblastine tmax_vinblastine auc_vinblastine kel_vinblastine t1_2z_vinblastine mrt_vinblastine cl_vinblastine v_vinblastine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (μg/ml) | Cmax | 7.95 | μg/ml |
@@ -42,6 +44,8 @@ Malik MZ, Ahmad M, Muahammad S, Aamir MN. Pharmacokinetic evaluation of anticanc
 | MRT (h) | MRT | 48.75 | h |
 | Clearance (ml/h) | CL | 45.90 | ml/h |
 | Vd (L/Kg) | V | 2.03 | L/Kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vinblastine/Vinblastine_Malik2016_reference/Vinblastine_Malik2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

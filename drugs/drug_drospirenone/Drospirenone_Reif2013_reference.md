@@ -30,6 +30,8 @@ Reif S, Snelder N, Blode H. Characterisation of the pharmacokinetics of ethinyle
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_drospirenone_and_ethinylestradiol v2_f_drospirenone_and_ethinylestradiol v3_f_drospirenone_and_ethinylestradiol q3_f_drospirenone_and_ethinylestradiol kabs_drospirenone_and_ethinylestradiol tlag_drospirenone_and_ethinylestradiol fab_drospirenone_and_ethinylestradiol clnorm_drospirenone_and_ethinylestradiol q_f_drospirenone_and_ethinylestradiol cl_drospirenone_and_ethinylestradiol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | TVCL_week3/F | CL/F | 3.52 | L/h | 0.98 |
@@ -42,6 +44,8 @@ Reif S, Snelder N, Blode H. Characterisation of the pharmacokinetics of ethinyle
 | CL_BW | CLnorm | 0.672 | L/h/kg | 14.5 |
 | Q4/F | Q/F | 8.49 | L/h | 34.3 |
 | CL_AGE | CL | 20.8 | L/h | 29.1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_drospirenone/Drospirenone_Reif2013_reference/Drospirenone_Reif2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

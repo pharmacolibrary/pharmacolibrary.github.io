@@ -33,6 +33,8 @@ Kumpulainen E, Välitalo P, Kokki M, Lehtonen M, Hooker A, Ranta VP et al. Plasm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_flurbiprofen k12_flurbiprofen tlag_flurbiprofen kabs_flurbiprofen fu_flurbiprofen q_flurbiprofen kuptake_flurbiprofen theta_q22_wt_power_flurbiprofen theta_q63_wt_power_flurbiprofen theta_q99_wt_power_flurbiprofen theta_q_wt_power_flurbiprofen theta_q63_wt_power_flurbiprofen_2"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Bioavailability | Fab | 0.81 |  | 0.055 |  |
@@ -47,6 +49,8 @@ Kumpulainen E, Välitalo P, Kokki M, Lehtonen M, Hooker A, Ranta VP et al. Plasm
 | theta_q99_wt_power | theta_q99_wt_power | 1.5 |  | 0.39 |  |
 | theta_q_wt_power | theta_q_wt_power | 1.8 |  | 0.20 |  |
 | theta_q63_wt_power | theta_q63_wt_power | 0.18 |  | 0.30 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flurbiprofen/Flurbiprofen_Kumpulainen2010v2_reference/Flurbiprofen_Kumpulainen2010v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

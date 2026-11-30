@@ -29,6 +29,8 @@ Ishizaki T, Ohnishi A, Sasaki T, Kushida K, Horai Y, Chiba K et al. Pharmacokine
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_carteolol v1_carteolol v_carteolol cl_carteolol clr_carteolol clnr_carteolol fab_carteolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination or beta-phase t1/2 | t1/2β | 4.7 | h |
@@ -38,6 +40,8 @@ Ishizaki T, Ohnishi A, Sasaki T, Kushida K, Horai Y, Chiba K et al. Pharmacokine
 | ClR | CLR | 6.56 | ml/min/kg |
 | ClNR | CLNR | 3.57 | ml/min/kg |
 | absolute bioavailability obtained from plasma data | Fab | 83.7 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carteolol/Carteolol_Ishizaki1983_reference/Carteolol_Ishizaki1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

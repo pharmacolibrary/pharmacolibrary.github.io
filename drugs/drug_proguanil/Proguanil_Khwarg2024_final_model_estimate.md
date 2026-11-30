@@ -31,6 +31,8 @@ Khwarg J, Yang E, Park CS, Ji SC, Yu KS, Lee S. Effect of SLC22A1 polymorphism o
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_proguanil cl_f_proguanil v1_f_proguanil q_f_proguanil v2_f_proguanil clint_proguanil kel_cycloguanil cl_f_cycloguanil"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | K A (1/h) | kabs | 0.101 | 1/h | 6.0 |
@@ -41,6 +43,8 @@ Khwarg J, Yang E, Park CS, Ji SC, Yu KS, Lee S. Effect of SLC22A1 polymorphism o
 | CLint (L/h) | CLint | 78.3 | L/h | 18.6 |
 | mKT (1/h) | kel | 1.03 | 1/h | 5.8 |
 | CLM/F (L/h) | CL/F | 97.0 | L/h | 13.8 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_proguanil/Proguanil_Khwarg2024_final_model_estimate/Proguanil_Khwarg2024_final_model_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

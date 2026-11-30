@@ -31,6 +31,8 @@ Cooper I, Landersdorfer CB, St John AG, Graudins A. The pharmacokinetics of intr
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_droperidol v2_droperidol q_droperidol kabs_droperidol t1_2_droperidol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Central volume of distribution (V1) | V1 | 3.16 | L | 34.3 |
@@ -38,6 +40,8 @@ Cooper I, Landersdorfer CB, St John AG, Graudins A. The pharmacokinetics of intr
 | Distribution clearance (CLd) | Q | 9.66 | L/h | 30.0 |
 | Absorption rate constant (ka) | kabs | 0.517 | ka | 11.5 |
 | Terminal half-life (T1/2,β) | t1/2β | 2.0 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_droperidol/Droperidol_Cooper2018_reference/Droperidol_Cooper2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

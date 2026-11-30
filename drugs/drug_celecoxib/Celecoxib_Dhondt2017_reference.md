@@ -33,6 +33,8 @@ Dhondt L, Devreese M, Croubels S, De Baere S, Haesendonck R, Goessens T et al. C
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_celecoxib c0_celecoxib auc_celecoxib kel_celecoxib t1_2z_celecoxib cl_f_celecoxib kabs_celecoxib t1_2_celecoxib cmax_celecoxib tmax_celecoxib tlag_celecoxib"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Cl (L/h.kg) | CL | 9.81 | L/h.kg | 0.113 |
@@ -46,6 +48,8 @@ Dhondt L, Devreese M, Croubels S, De Baere S, Haesendonck R, Goessens T et al. C
 | Cmax (ng/mL) | Cmax | 19.12 | ng/mL |  |
 | Tmax (h) | tmax | 17.32 | h |  |
 | Tlag (h) | tlag | 8.60 | h | 0.207 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_celecoxib/Celecoxib_Dhondt2017_reference/Celecoxib_Dhondt2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

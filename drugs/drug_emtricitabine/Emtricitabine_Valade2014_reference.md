@@ -31,6 +31,8 @@ Valade E, Tréluyer JM, Bouazza N, Ghosn J, Foissac F, Benaboud S et al. Populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_emtricitabine v_emtricitabine auct_emtricitabine kabs_emtricitabine tlag_emtricitabine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent elimination and intercompartmental clearances | CL/F | 15.1 | liters/h |
@@ -38,6 +40,8 @@ Valade E, Tréluyer JM, Bouazza N, Ghosn J, Foissac F, Benaboud S et al. Populat
 | median area under the concentration-time curve over 24 h (AUC0-24) | AUCt | 12.5 | mg·h/liter |
 | ka | kabs | 3.1 | 1/h |
 | ALAG | tlag | 0.522 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference/Emtricitabine_Valade2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

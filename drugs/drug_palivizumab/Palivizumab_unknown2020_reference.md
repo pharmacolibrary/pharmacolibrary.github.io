@@ -28,11 +28,15 @@ Selected Abstracts from Pharmacology 2019. British journal of clinical pharmacol
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_palivizumab v_palivizumab q_palivizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean clearance | CL | 12.5 | L/h |
 | Volume of distribution | V | 65.8 | L |
 | flow rate | Q | 350.0 | μL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_palivizumab/Palivizumab_unknown2020_reference/Palivizumab_unknown2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

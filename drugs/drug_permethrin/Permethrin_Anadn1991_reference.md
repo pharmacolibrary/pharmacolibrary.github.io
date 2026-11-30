@@ -30,6 +30,8 @@ Anadón A, Martinez-Larrañaga MR, Diaz MJ, Bringas P. Toxicokinetics of permeth
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_permethrin mrt_permethrin cl_permethrin tmax_permethrin fab_permethrin t1_2z_permethrin tlag_permethrin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life (t1/2 beta) | t1/2β | 8.67 | hr |
@@ -39,6 +41,8 @@ Anadón A, Martinez-Larrañaga MR, Diaz MJ, Bringas P. Toxicokinetics of permeth
 | oral bioavailability of permethrin | Fab | 60.69 | % |
 | elimination half-life (t1/2el), hippocampus | t1/2z | 23.1 | hr |
 | Tlag [h] | tlag | 18.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_permethrin/Permethrin_Anadn1991_reference/Permethrin_Anadn1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

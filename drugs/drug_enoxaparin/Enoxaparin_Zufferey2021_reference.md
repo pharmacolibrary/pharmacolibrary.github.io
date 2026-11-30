@@ -31,9 +31,13 @@ Zufferey PJ, Dupont A, Lanoiselée J, Bauters A, Poissy J, Goutay J et al. Pharm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_enoxaparin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (h-1) | kabs | 0.48 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_enoxaparin/Enoxaparin_Zufferey2021_reference/Enoxaparin_Zufferey2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

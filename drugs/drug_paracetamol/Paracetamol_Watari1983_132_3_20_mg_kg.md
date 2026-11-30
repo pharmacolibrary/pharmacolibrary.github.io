@@ -33,6 +33,8 @@ Watari N, Iwai M, Kaneniwa N. Pharmacokinetic study of the fate of acetaminophen
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="a1_acetaminophen_sulfate ct_acetaminophen_sulfate a2_acetaminophen_sulfate v_acetaminophen_sulfate q_acetaminophen_sulfate kel_acetaminophen_sulfate cl_acetaminophen_sulfate vss_acetaminophen_sulfate clb_acetaminophen v1_acetaminophen k12_acetaminophen k21_acetaminophen 2_acetaminophen vmax_acetaminophen_sulfate km_acetaminophen_sulfate vss_acetaminophen kabs_acetaminophen tlag_acetaminophen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A1 (min-1) | A1 | 0.256 | min-1 |
@@ -53,6 +55,8 @@ Watari N, Iwai M, Kaneniwa N. Pharmacokinetic study of the fate of acetaminophen
 | Vss ᵉ (L/kg) | Vss | 0.796 | L/kg |
 | ka | kabs | 9.76 | h -1 |
 | Tlag | tlag | 4.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paracetamol/Paracetamol_Watari1983_132_3_20_mg_kg/Paracetamol_Watari1983_132_3_20_mg_kg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

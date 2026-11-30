@@ -29,10 +29,14 @@ Silva R, Colom H, Bicker J, Almeida A, Silva A, Sales F et al. Population Pharma
 <figure class="pk-models-diagram"><img src="drugs/drug_perampanel/Perampanel_Silva2023_final/Perampanel_Silva2023_final.svg" alt="Perampanel_Silva2023_final diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_perampanel v_perampanel"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | TVCL (L/h) | CL | 0.419 | L/h |
 | TVV (L) | V | 29.50 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_perampanel/Perampanel_Silva2023_final/Perampanel_Silva2023_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

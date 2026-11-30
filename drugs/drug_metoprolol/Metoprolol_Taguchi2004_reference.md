@@ -28,12 +28,16 @@ Taguchi M, Nozawa T, Mizumaki K, Inoue H, Tahara K, Takesono C et al. Nonlinear 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_metoprolol equation_variable_metoprolol cl_f_metoprolol v_f_metoprolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | q 1 | Q | 0.835 | L/h/kg |
 | q 5 | equation variable | 0.328 |  |
 | w CL/F (%) | CL/F | 29.7 |  |
 | w V/F (%) | V/F | 17.1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metoprolol/Metoprolol_Taguchi2004_reference/Metoprolol_Taguchi2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

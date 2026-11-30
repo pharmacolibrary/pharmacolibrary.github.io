@@ -31,12 +31,16 @@ Rabie H, Tikiso T, Lee J, Fairlie L, Strehlau R, Bobat R et al. Abacavir Exposur
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_abacavir cmax_abacavir kabs_abacavir tlag_abacavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Model-predicted AUC0–12 (mg·h/liter) | AUCt | 10.2 | mg·h/liter |
 | Model-predicted Cmaxb (mg/liter) | Cmax | 4.93 | mg/liter |
 | ka | kabs | 2.24 | h-1 |
 | absorption tlag | tlag | 0.263 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abacavir/Abacavir_Rabie2020_value_ata_pk_visit_3/Abacavir_Rabie2020_value_ata_pk_visit_3_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Ohk B, Seong S, Lee J, Gwon M, Kang W, Lee H et al. Evaluation of sex difference
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_sumatriptan cl_f_sumatriptan v3_f_sumatriptan t1_2ka_sumatriptan 2_sumatriptan mtt_sumatriptan n_transit_sumatriptan fab_sumatriptan"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/FM (L/h) | CLm/F | 444 | L/h | 4 |
@@ -40,6 +42,8 @@ Ohk B, Seong S, Lee J, Gwon M, Kang W, Lee H et al. Evaluation of sex difference
 | MTT (h) | MTT | 1.52 | h | 11 |
 | NN | n_transit | 6.7 |  | 48 |
 | f | Fab | 0.558 |  | 7 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sumatriptan/Sumatriptan_Ohk2022_estimate_rse/Sumatriptan_Ohk2022_estimate_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

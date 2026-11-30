@@ -31,10 +31,14 @@ Fiedler-Kelly JB, Cohen-Barak O, Morris DN, Ludwig E, Rasamoelisolo M, Shen H et
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_erenumab v_erenumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | central CL | CL | 0.0902 | L/d |
 | Vc,SC | V | 1.88 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_erenumab/Erenumab_FiedlerKelly2019_reference/Erenumab_FiedlerKelly2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

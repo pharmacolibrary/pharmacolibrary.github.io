@@ -29,10 +29,14 @@ Yadav R, Sukumaran S, Lutman J, Mitra MS, Halpern W, Sun T et al. Utilizing PK a
 <figure class="pk-models-diagram"><img src="drugs/drug_bleomycin/Bleomycin_Yadav2023_reference/Bleomycin_Yadav2023_reference.svg" alt="Bleomycin_Yadav2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_bleomycin v_bleomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL of Bevacizumab (Avastin) | CL | 3.1 | mL/day/kg |
 | V (derived from CL·t½/ln2) | V | 3.5376 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bleomycin/Bleomycin_Yadav2023_reference/Bleomycin_Yadav2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

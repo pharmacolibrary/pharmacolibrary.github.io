@@ -33,6 +33,8 @@ Vonk SEM, Terheggen-Lagro SWJ, Haarman EG, Hashimoto S, Maitland-van der Zee AH,
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_ivacaftor auc_ivacaftor_2 v_ivacaftor cl_f_ivacaftor v_f_ivacaftor"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC # (mg*h/L) | AUC | 208 | mg*h/L |
@@ -40,6 +42,8 @@ Vonk SEM, Terheggen-Lagro SWJ, Haarman EG, Hashimoto S, Maitland-van der Zee AH,
 | apparent clearance (CL elx /F) and volume of distribution (V elx /F) normalized for a body weight of 70 kg | V | 1.76 | L/h |
 | typical values of CL/F ... for ETI | CL/F | 1.76 | L/h/70 kg |
 | corresponding V/F values ... for ETI | V/F | 59.0 | L/ 70 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ivacaftor/Ivacaftor_Vonk2025_ivacaftor/Ivacaftor_Vonk2025_ivacaftor_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

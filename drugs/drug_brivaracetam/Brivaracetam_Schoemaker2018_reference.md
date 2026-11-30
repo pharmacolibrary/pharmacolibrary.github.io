@@ -31,11 +31,15 @@ Schoemaker R, Wade JR, Stockis A. Extrapolation of a Brivaracetam Exposure-Respo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_brivaracetam v_f_brivaracetam kabs_brivaracetam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F, L/h | CL/F | 3.38 | L/h |
 | V/F, L | V/F | 48.7 | L |
 | K a, 1/h | kabs | 2.98 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brivaracetam/Brivaracetam_Schoemaker2018_reference/Brivaracetam_Schoemaker2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

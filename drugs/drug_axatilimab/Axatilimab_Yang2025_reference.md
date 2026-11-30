@@ -30,6 +30,8 @@ Yang YO, Sokolov V, Volkova A, Liu X, Leon C, Kosinsky Y et al. Semimechanistic 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_axatilimab cl_axatilimab q_axatilimab v2_axatilimab kd_axatilimab c0_axatilimab kel_axatilimab ada_effect_coefficient_k_ada_axatilimab vmax_axatilimab bodyweight_on_vd_axatilimab"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Volume of distribution (Vd), L | V | 1.52 | L | 3.38 (3.59% RSE) |
@@ -42,6 +44,8 @@ Yang YO, Sokolov V, Volkova A, Liu X, Leon C, Kosinsky Y et al. Semimechanistic 
 | ada_effect_coefficient_k_ada | ada_effect_coefficient_k_ada | 3.52 |  |  |
 | Maximum rate of NCMC‐dependent elimination of AST (V max AST NCMC), 1/h | Vmax | 5.16 | 1/h | 0.25 (0.329% RSE) |
 | bodyweight_on_vd | bodyweight_on_vd | 7.8 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_axatilimab/Axatilimab_Yang2025_reference/Axatilimab_Yang2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

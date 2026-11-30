@@ -31,10 +31,14 @@ Ohk B, Seong S, Lee J, Gwon M, Kang W, Lee H et al. Evaluation of sex difference
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_amantadine v_f_amantadine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F, L/h c | CL/F | 390.7 | L/h |
 | apparent volume of distribution | V/F | 2.4 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amantadine/Amantadine_Ohk2022_reference/Amantadine_Ohk2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

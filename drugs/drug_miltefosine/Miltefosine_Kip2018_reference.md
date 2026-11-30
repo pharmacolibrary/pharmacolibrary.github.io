@@ -29,9 +29,13 @@ Kip AE, Castro MDM, Gomez MA, Cossio A, Schellens JHM, Beijnen JH et al. Simulta
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kcomp_miltefosine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | intracellular distribution rate constant | kcomp | 1.23 | day-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_miltefosine/Miltefosine_Kip2018_reference/Miltefosine_Kip2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

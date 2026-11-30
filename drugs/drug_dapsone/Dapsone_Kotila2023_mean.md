@@ -29,6 +29,8 @@ Kotila OA, Ajayi DT, Masimirembwa C, Thelingwani R, Odetunde A, Falusi AG et al.
 <figure class="pk-models-diagram"><img src="drugs/drug_dapsone/Dapsone_Kotila2023_mean/Dapsone_Kotila2023_mean.svg" alt="Dapsone_Kotila2023_mean diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cmax_dapsone tmax_dapsone auclast_dapsone auc_dapsone kel_dapsone t1_2z_dapsone cl_f_dapsone v_f_dapsone kabs_dapsone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (µg/mL) | Cmax | 1.16 | µg/mL |
@@ -40,6 +42,8 @@ Kotila OA, Ajayi DT, Masimirembwa C, Thelingwani R, Odetunde A, Falusi AG et al.
 | Cl/F (L/h) | CL/F | 1.69 | L/h |
 | Vz/F (L) | V/F | 72.18 | L |
 | k a | kabs | 0.09 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dapsone/Dapsone_Kotila2023_mean/Dapsone_Kotila2023_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

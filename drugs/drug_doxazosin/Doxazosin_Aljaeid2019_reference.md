@@ -31,10 +31,14 @@ Aljaeid BM, El-Say KM, Hosny KM. Chitosan-TPP nanoparticles stabilized by poloxa
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_doxazosin v_doxazosin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (ml/h) | CL | 0.027 | ml/h |
 | V (derived from CL·t½/ln2) | V | 0.0001 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxazosin/Doxazosin_Aljaeid2019_reference/Doxazosin_Aljaeid2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

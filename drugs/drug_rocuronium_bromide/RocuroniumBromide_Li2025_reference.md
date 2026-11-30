@@ -35,10 +35,14 @@ Li X, Chang P, Liu X, Gong D, Zhang W. Rapid quantification and PK-PD modeling o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_rocuronium_bromide cl_rocuronium_bromide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution in the central compartment | V | 1.45 | L/kg |
 | clearance rates for the central | CL | 0.37 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rocuronium_bromide/RocuroniumBromide_Li2025_reference/RocuroniumBromide_Li2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

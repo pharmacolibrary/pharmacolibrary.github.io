@@ -30,6 +30,8 @@ Lobet S, Ternant D, Lepage C, Le Malicot K, Azzopardi N, Dolly A et al. Analysis
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_panitumumab cl_panitumumab q_panitumumab v2_panitumumab vmax_panitumumab km_panitumumab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | V1 (L) | V1 | 3.66 | L | 6.73 | 0.390 (None% RSE) |
@@ -38,6 +40,8 @@ Lobet S, Ternant D, Lepage C, Le Malicot K, Azzopardi N, Dolly A et al. Analysis
 | V2 (L) | V2 | 2.58 | L | 17.8 | 0.434 (None% RSE) |
 | Vmax (mg.day-1) | Vmax | 10.6 | mg.day-1 | 14.7 | 0.341 (None% RSE) |
 | KM (mg/L) | Km | 0.401 | mg/L |  | 0.726 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_panitumumab/Panitumumab_Lobet2026_reference/Panitumumab_Lobet2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -28,10 +28,14 @@ Veal GJ, Cole M, Errington J, Parry A, Hale J, Pearson AD et al. Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_dactinomycin auct_dactinomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 25.1 | ng/mL |
 | AUC0-6 | AUCt | 2.67 | mg/L.min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dactinomycin/Dactinomycin_Veal2005_reference/Dactinomycin_Veal2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

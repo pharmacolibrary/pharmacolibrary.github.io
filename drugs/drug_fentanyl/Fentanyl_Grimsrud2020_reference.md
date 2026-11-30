@@ -31,6 +31,8 @@ Grimsrud KN, Lima KM, Tran NK, Palmieri TL. Characterizing Fentanyl Variability 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_fentanyl cl_fentanyl q_fentanyl v1_fentanyl v2_fentanyl kabs_fentanyl tlag_fentanyl"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Flame | equation variable | 9 |  |  |
@@ -40,6 +42,8 @@ Grimsrud KN, Lima KM, Tran NK, Palmieri TL. Characterizing Fentanyl Variability 
 | V2 (L) | V2 | 25.1 | L | 66.2 |
 | Pt Number 1 keo Three Doses | kabs | 0.27 | minute -1 |  |
 | t1pp ranged from | tlag | 15.0 | min |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fentanyl/Fentanyl_Grimsrud2020_reference/Fentanyl_Grimsrud2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

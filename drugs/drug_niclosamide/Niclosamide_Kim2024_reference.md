@@ -33,6 +33,8 @@ Kim T, Jung W, Cho S, Kim G, Yun HY, Chae JW. Predicting lung exposure of intram
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_niclosamide v2_niclosamide v_niclosamide cl_niclosamide q2_niclosamide q_niclosamide a2_niclosamide fab_niclosamide"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | V c (L) | V1 | 0.371 | L | 0.299 (None% RSE) |
@@ -43,6 +45,8 @@ Kim T, Jung W, Cho S, Kim G, Yun HY, Chae JW. Predicting lung exposure of intram
 | Q lung (L/h) | Q | 0.0613 | L/h |  |
 | K A2 (1/h) | A2 | 0.002 | 1/h |  |
 | F | Fab | 0.430 |  | 0.169 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_niclosamide/Niclosamide_Kim2024_reference/Niclosamide_Kim2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

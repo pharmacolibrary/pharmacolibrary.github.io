@@ -31,12 +31,16 @@ Houeto P, Borron SW, Sandouk P, Imbert M, Levillain P, Baud FJ. Pharmacokinetics
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_hydroxocobalamin t1_2z_hydroxocobalamin v_f_hydroxocobalamin cl_hydroxocobalamin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Distribution half-life | t1/2α | 1.86 | h |
 | elimination half-life | t1/2z | 26.2 | h |
 | apparent volume of distribution | V/F | 0.45 | L/kg |
 | Renal and total body clearance | CL | 0.31 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydroxocobalamin/Hydroxocobalamin_Houeto1996_reference/Hydroxocobalamin_Houeto1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,6 +33,8 @@ Zandvliet AS, Siegel-Lakhai WS, Beijnen JH, Copalu W, Etienne-Grimaldi MC, Milan
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mtt_indisulam kabs_capecitabine tlag_capecitabine v1_capecitabine cl_capecitabine cl_5_dfcr kfm_5_dfur kfm_5_fluorouracil kel_5_fluorouracil k12_5_fluorouracil theta_q48_bilirubin_5_fluorouracil"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | MTT enzyme (h) | MTT | 230 | h | 0.68 | 78 (None% RSE) |
@@ -46,6 +48,8 @@ Zandvliet AS, Siegel-Lakhai WS, Beijnen JH, Copalu W, Etienne-Grimaldi MC, Milan
 | k40 | kel | 27 | 1/h | 82.4 |  |
 | Interindividual variability k34 | k12 | 22 |  | 27 |  |
 | theta_q48_bilirubin | theta_q48_bilirubin | 0.178 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_capecitabine/Capecitabine_Zandvliet2008_reference/Capecitabine_Zandvliet2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

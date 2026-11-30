@@ -30,9 +30,13 @@ Sethi VS, Surratt P, Spurr CL. Pharmacokinetics of vincristine, vinblastine, and
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_vindesine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The clearance rate | CL | 4.8 | ml/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vindesine/Vindesine_Sethi1984_reference/Vindesine_Sethi1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

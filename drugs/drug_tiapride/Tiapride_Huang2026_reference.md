@@ -30,6 +30,8 @@ Huang W, Shen J, Luo X, Wu Y, Zheng Y, Zhou J et al. Population Pharmacokinetics
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vmax_tiapride km_tiapride kmp_tiapride kabs_tiapride cl_f_tiapride v_f_tiapride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θVmax (mg/h) | Vmax | 34.7 | mg/h |
@@ -38,6 +40,8 @@ Huang W, Shen J, Luo X, Wu Y, Zheng Y, Zhou J et al. Population Pharmacokinetics
 | θKa (h−1) | kabs | 0.219 | h−1 |
 | θCL/F (L/h) | CL/F | 15.3 | L/h |
 | θVd/F (L) | V/F | 5.77 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tiapride/Tiapride_Huang2026_reference/Tiapride_Huang2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

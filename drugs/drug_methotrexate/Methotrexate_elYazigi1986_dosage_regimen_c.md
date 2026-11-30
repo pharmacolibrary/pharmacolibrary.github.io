@@ -33,6 +33,8 @@ el-Yazigi A, Amer M, Al-Saleh I, Martin C. Pharmacokinetics of methotrexate and 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_methotrexate q_methotrexate t1_2_methotrexate 1_methotrexate v_methotrexate v1_methotrexate k12_methotrexate k21_methotrexate kel_methotrexate cmax_methotrexate tmax_methotrexate kd_methotrexate t1_2z_methotrexate v2_7_oh_methotrexate tlag_7_oh_methotrexate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC, μM.hr | AUCt | 1776 | μM.hr |
@@ -50,6 +52,8 @@ el-Yazigi A, Amer M, Al-Saleh I, Martin C. Pharmacokinetics of methotrexate and 
 | t₁/₂, hr | t1/2z | 8.05 | hr |
 | V2 = 5.32 L (37%) | V2 | 5.32 | L |
 | t lag,oral | tlag | 0.36 | hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_elYazigi1986_dosage_regimen_c/Methotrexate_elYazigi1986_dosage_regimen_c_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

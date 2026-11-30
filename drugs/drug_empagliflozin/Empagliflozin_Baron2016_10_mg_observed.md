@@ -31,6 +31,8 @@ Baron KT, Macha S, Broedl UC, Nock V, Retlich S, Riggs M. Population Pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="egfr_60_90_ml_min_1_73_m2_empagliflozin cl_f_empagliflozin v2_f_empagliflozin q_empagliflozin v_empagliflozin kabs_empagliflozin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | egfr_60_90_ml_min_1.73_m2 | egfr_60_90_ml_min_1.73_m2 | -0.40 |  |
@@ -39,6 +41,8 @@ Baron KT, Macha S, Broedl UC, Nock V, Retlich S, Riggs M. Population Pharmacokin
 | apparent intercompartmental clearance (Q/F) | Q | 6.34 | L/h |
 | events consistent with volume depletion [0.770 (0.454, 1.30)] | V | 0.77 | OR |
 | KA (1/h) exp(Ɵ 3) First‐order absorption rate constant | kabs | 0.239 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_empagliflozin/Empagliflozin_Baron2016_10_mg_observed/Empagliflozin_Baron2016_10_mg_observed_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

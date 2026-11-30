@@ -28,11 +28,15 @@ Hackstein N, Langheinrich AC, Rau WS. Lopromide one-sample clearance as a measur
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_iopromide ct_iopromide d1_iopromide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Total distribution volume of iopromide | Vss | 0.242 | Lkg(-1) |
 | one-sample clearance time point | Ct | 270 | mg/L |
 | iopromide dose | D1 | 120 | ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_iopromide/Iopromide_Hackstein2002_reference/Iopromide_Hackstein2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

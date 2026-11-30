@@ -31,6 +31,8 @@ Migoya E, Kearns GL, Hartford A, Zhao J, van Adelsberg J, Tozzi CA et al. Pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_montelukast tmax_montelukast t1_2z_montelukast ct_montelukast cl_montelukast"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Population Cmax (ng/mL) | Cmax | 279.0 | ng/mL |
@@ -38,6 +40,8 @@ Migoya E, Kearns GL, Hartford A, Zhao J, van Adelsberg J, Tozzi CA et al. Pharma
 | Population t1/2 (h) | t1/2z | 4.1 | h |
 | Observed C24 h (ng/mL) | Ct | 9.7 | ng/mL |
 | CL/F for montelukast clearance in pediatric patients | CL | 20.7 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_montelukast/Montelukast_Migoya2004_adult_subjects/Montelukast_Migoya2004_adult_subjects_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

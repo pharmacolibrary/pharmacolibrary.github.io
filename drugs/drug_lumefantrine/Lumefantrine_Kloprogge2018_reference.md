@@ -35,6 +35,8 @@ Kloprogge F, Workman L, Borrmann S, Tékété M, Lefèvre G, Hamed K et al. Arte
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_lumefantrine kabs_lumefantrine cl_f_lumefantrine v1_f_lumefantrine q_f_lumefantrine v2_f_lumefantrine cl_f_desbutyl_lumefantrine v1_f_desbutyl_lumefantrine q_f_desbutyl_lumefantrine v2_f_desbutyl_lumefantrine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F | Fab | 1 |  |
@@ -47,6 +49,8 @@ Kloprogge F, Workman L, Borrmann S, Tékété M, Lefèvre G, Hamed K et al. Arte
 | VC DLF/F (l) | V1/F | 2470 | l |
 | QDLF/F (l/h) | Q/F | 104 | l/h |
 | VP DLF/F (l) | V2/F | 8650 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lumefantrine/Lumefantrine_Kloprogge2018_reference/Lumefantrine_Kloprogge2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

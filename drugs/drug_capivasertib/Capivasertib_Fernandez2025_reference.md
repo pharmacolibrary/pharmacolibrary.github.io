@@ -33,6 +33,8 @@ Fernandez Teruel C, Cullberg M, González-García I, Schiavon G, Zhang L, Zhou D
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_capivasertib cl_f_capivasertib v1_f_capivasertib v2_f_capivasertib q3_f_capivasertib fab_capivasertib equation_variable_capivasertib q_f_capivasertib v3_f_capivasertib d1_capivasertib allometric_exponent_capivasertib theta_q83_category_capivasertib"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | First‐order absorption rate constant; Ka (1/h) | kabs | 0.441 | 1/h | 0.045 |  |
@@ -47,6 +49,8 @@ Fernandez Teruel C, Cullberg M, González-García I, Schiavon G, Zhang L, Zhou D
 | Duration of zero‐order absorption; hours (D2) | D1 | 45 | h | 0.748 |  |
 | Relationship between CL0/F and body weight (CL0_BBW) | allometric_exponent | 0.302 | CL0_BBW | 0.146 |  |
 | theta_q83_category | theta_q83_category | 0.468 |  | 0.152 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_capivasertib/Capivasertib_Fernandez2025_reference/Capivasertib_Fernandez2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

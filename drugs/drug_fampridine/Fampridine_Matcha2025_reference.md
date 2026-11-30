@@ -29,11 +29,15 @@ Matcha S, Dilli Batcha JS, Raju AP, Chaudhari BB, Moorkoth S, Mallayasamy S et a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fampridine v1_fampridine q_fampridine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.064 | L/h |
 | VC | V1 | 1.281 | L |
 | Q | Q | 0.055 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fampridine/Fampridine_Matcha2025_reference/Fampridine_Matcha2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Ashraf MW, Poikola S, Neuvonen M, Kiiski JI, Kontinen VK, Olkkola KT et al. Popu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_codeine cl_codeine v1_codeine cl_morphine v_morphine fm_morphine kout_peripheral_codeine cl_codeine_6_glucuronide v_codeine_6_glucuronide cl_morphine_3_glucuronide v_morphine_3_glucuronide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka,cod | kabs | 8.74 | h-1 |
@@ -44,6 +46,8 @@ Ashraf MW, Poikola S, Neuvonen M, Kiiski JI, Kontinen VK, Olkkola KT et al. Popu
 | Vc,C6G | V | 5.36 | L |
 | CLM3G | CL | 9.45 | L/h |
 | Vc,M3G | V | 8.47 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_codeine/Codeine_Ashraf2024_reference/Codeine_Ashraf2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

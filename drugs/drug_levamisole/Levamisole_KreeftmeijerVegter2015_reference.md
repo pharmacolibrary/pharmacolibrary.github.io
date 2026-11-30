@@ -31,12 +31,16 @@ Kreeftmeijer-Vegter AR, Dorlo TP, Gruppen MP, de Boer A, de Vries PJ. Population
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_levamisole v_levamisole tmax_levamisole t1_2z_levamisole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance rate (CL/F) | CL/F | 44 | l h(-1) 70 kg(-1) |
 | distribution volume (V/F) | V | 236 | l 70 kg(-1) |
 | tmax | tmax | 1.65 | h |
 | t½ | t1/2z | 2.60 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levamisole/Levamisole_KreeftmeijerVegter2015_reference/Levamisole_KreeftmeijerVegter2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,12 +33,16 @@ Khaowroongrueng V, Son KH, Lee SM, Lee J, Park CG, Lee SI et al. Population phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sufentanil v1_sufentanil q_sufentanil v2_sufentanil"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 51.8 | L/h | 24.2 (None% RSE) |
 | V1 (L) | V1 | 72.5 | L | 0 (None% RSE) |
 | Q (L/h) | Q | 55.2 | L/h | 0 (None% RSE) |
 | V2 (L) | V2 | 390 | L | 0 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sufentanil/Sufentanil_Khaowroongrueng2024_reference/Sufentanil_Khaowroongrueng2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

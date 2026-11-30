@@ -33,10 +33,14 @@ Ahn JE, Jeon S, Lee J, Han S, Yim DS. Modeling of the parathyroid hormone respon
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_parathyroid_hormone frel_parathyroid_hormone"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | ka (hr-1) | kabs | 0.871 | hr-1 | 0.390 (None% RSE) |
 | Relative F1 | Frel | 2.14 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_calcium_carbonate/CalciumCarbonate_Ahn2014_reference/CalciumCarbonate_Ahn2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

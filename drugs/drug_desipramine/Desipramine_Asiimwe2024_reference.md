@@ -28,12 +28,16 @@ Asiimwe IG, S'fiso Ndzamba B, Mouksassi S, Pillai GC, Lombard A, Lang J. Machine
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_desipramine v2_desipramine q_desipramine cl_desipramine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc (L) | V1 | 891.995 | L |
 | Vp (L) | V2 | 368.922 | L |
 | Q (L/h) | Q | 79.034 | L/h |
 | 11C-MIBG | CL | 3.65 | mL/min/g |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_desipramine/Desipramine_Asiimwe2024_reference/Desipramine_Asiimwe2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

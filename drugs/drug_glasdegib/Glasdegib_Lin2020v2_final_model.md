@@ -33,6 +33,8 @@ Lin S, Shaik N, Martinelli G, Wagner AJ, Cortes J, Ruiz-Garcia A. Population Pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_glasdegib v1_f_glasdegib v2_f_glasdegib q_f_glasdegib kabs_glasdegib cypmod_glasdegib cypstrong_glasdegib bpbl_glasdegib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F, L/h | CL/F | 6.27 | L/h |
@@ -43,6 +45,8 @@ Lin S, Shaik N, Martinelli G, Wagner AJ, Cortes J, Ruiz-Garcia A. Population Pha
 | θCYPmod | θCYPmod | -0.17 |  |
 | θCYPstrong | θCYPstrong | -0.3 |  |
 | θBPBL | θBPBL | -0.004 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glasdegib/Glasdegib_Lin2020v2_final_model/Glasdegib_Lin2020v2_final_model_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

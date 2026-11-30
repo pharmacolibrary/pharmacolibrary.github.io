@@ -35,6 +35,8 @@ Kang DW, Kim JH, Kim KM, Cho SJ, Choi GW, Cho HY. Inter-Species Pharmacokinetic 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_pyronaridine v_f_pyronaridine cl_f_pyronaridine ktr_pyronaridine v2_f_artesunate q_f_artesunate v_dihydroartemisinin cl_dihydroartemisinin kel_pyronaridine kabs_dihydroartemisinin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | ka | kabs | 1.54 | 1/h | 24.85 | 0.02 (13.44% RSE) |
@@ -47,6 +49,8 @@ Kang DW, Kim JH, Kim KM, Cho SJ, Choi GW, Cho HY. Inter-Species Pharmacokinetic 
 | CLm/(F∙Fm) | CL | 237.25 | L/h/kg | 34.09 |  |
 | kenz | kel | 1.04 | 1/h | 28.48 |  |
 | ε (dihydroartemisinin) | kabs | 194.67 | dihydroartemisinin | 25.47 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pyronaridine/Pyronaridine_Kang2024_reference/Pyronaridine_Kang2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

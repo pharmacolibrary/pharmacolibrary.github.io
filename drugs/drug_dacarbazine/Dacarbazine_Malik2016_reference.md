@@ -28,10 +28,14 @@ Malik MZ, Ahmad M, Muahammad S, Aamir MN. Pharmacokinetic evaluation of anticanc
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dacarbazine v_dacarbazine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Adriamycin Clearance (ml/h) | CL | 346.69 | ml/h |
 | Bleomycin Vd (L/Kg) | V | 16.77 | L/Kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dacarbazine/Dacarbazine_Malik2016_reference/Dacarbazine_Malik2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Hooper L, Heung M, Wang L, Matvekas A, Alikhani R, Kenes MT et al. Pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_iopamidol equation_variable_iopamidol v1_iopamidol v2_iopamidol clnorm_iopamidol"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Cl_pop | CL | 2.394 | mL/min | 14.579 (None% RSE) |
@@ -38,6 +40,8 @@ Hooper L, Heung M, Wang L, Matvekas A, Alikhani R, Kenes MT et al. Pharmacokinet
 | V1_pop | V1 | 457.506 | L | 24.864 (None% RSE) |
 | V2_pop | V2 | 350.195 | L | 21.449 (None% RSE) |
 | beta_Cl_logtBSA_mosteller | CLnorm | 0.209 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_iopamidol/Iopamidol_Hooper2025_stoch_approx/Iopamidol_Hooper2025_stoch_approx_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -35,6 +35,8 @@ Kim Y, Lee S, Kim Y, Jang IJ, Lee S. Pharmacokinetics and safety of a novel infl
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_baloxavir_acid q_f_baloxavir_acid q2_f_baloxavir_acid effect_of_body_weight_on_cl_f_q_1_f_q_2_f_baloxavir_acid v1_f_baloxavir_acid v2_f_baloxavir_acid v3_f_baloxavir_acid fab_baloxavir_acid kabs_baloxavir_acid tlag_baloxavir_acid theta_q319_body_weight_baloxavir_acid"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL/F (L/h) | CLm/F | 7.43 | L/h | 4.5 |
@@ -48,6 +50,8 @@ Kim Y, Lee S, Kim Y, Jang IJ, Lee S. Pharmacokinetics and safety of a novel infl
 | K a (1/h) | kabs | 0.917 | 1/h | 11.3 |
 | ALAG1 (h) | tlag | 0.233 | h | 12.7 |
 | theta_q319_body_weight | theta_q319_body_weight | 0.844 |  | 29.3 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_baloxavir_marboxil/BaloxavirMarboxil_Kim2022_reference/BaloxavirMarboxil_Kim2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

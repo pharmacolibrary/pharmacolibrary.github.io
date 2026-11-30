@@ -33,6 +33,8 @@ Fromage Y, Sayadi H, Alain S, Marquet P, Peytavin G, Woillard JB. Optimizing CMV
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_maribavir v1_f_maribavir v2_f_maribavir kabs_maribavir q_maribavir tlag_maribavir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl/F (L.h − 1) | CL/F | 3.9 | L/h |
@@ -41,6 +43,8 @@ Fromage Y, Sayadi H, Alain S, Marquet P, Peytavin G, Woillard JB. Optimizing CMV
 | Ka (h − 1) | kabs | 0.3 | h − 1 |
 | Q (L/h) | Q | 0.83 | L/h |
 | Alag (h) | tlag | 0.26 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_maribavir/Maribavir_Fromage2025_reference/Maribavir_Fromage2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

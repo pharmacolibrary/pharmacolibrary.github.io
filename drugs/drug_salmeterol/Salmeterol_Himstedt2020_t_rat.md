@@ -31,12 +31,16 @@ Himstedt A, Braun C, Wicha SG, Borghardt JM. Towards a Quantitative Mechanistic 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_salmeterol cl_salmeterol kabs_salmeterol tlag_salmeterol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | exponent for the pulmonary volume of distribution | V | 1 |  |
 | CL (L/day) | CL | 0.179 | L/day |
 | KA | kabs | -0.89 | h−1 |
 | Absorption lag gut | tlag | 1.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_salmeterol/Salmeterol_Himstedt2020_t_rat/Salmeterol_Himstedt2020_t_rat_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

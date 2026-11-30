@@ -33,6 +33,8 @@ Chang C, Vong C, Wang X, Hazra A, Diehl A, Nicholas T et al. Tofacitinib pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_tofacitinib v_f_tofacitinib kabs_tofacitinib tlag_tofacitinib formulation_effect_tofacitinib theta_q319_weight_power_tofacitinib theta_q319_weight_power_tofacitinib_2"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F (L/h) | CL/F | 26.05 | L/h | 0.06 (None% RSE) |
@@ -42,6 +44,8 @@ Chang C, Vong C, Wang X, Hazra A, Diehl A, Nicholas T et al. Tofacitinib pharmac
 | formulation_effect | formulation_effect | 1.64 |  |  |
 | theta_q319_weight_power | theta_q319_weight_power | 0.31 |  |  |
 | theta_q319_weight_power | theta_q319_weight_power | 0.54 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tofacitinib/Tofacitinib_Chang2024_estimate/Tofacitinib_Chang2024_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

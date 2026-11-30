@@ -35,12 +35,16 @@ Dohmann E, Hagel S, Kurlbaum M, Schellong P, Scherf-Clavel O, Surat G. Probabili
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_piperacillin allometric_exponent_piperacillin cl_piperacillin cl_hd_piperacillin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Vdpop (L) | V | 15.42 | L | 7.02 | 0.24 (23.2% RSE) |
 | βBSA | allometric_exponent | 1.46 |  | 28.7 |  |
 | CLpop (L/h) | CL | 3.52 | L/h | 5.68 | 0.34 (12.4% RSE) |
 | CLHD (L/h) | CL_HD | 3.96 | L/h | 34.4 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_piperacillin/Piperacillin_Dohmann2025_reference/Piperacillin_Dohmann2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

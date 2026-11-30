@@ -31,6 +31,8 @@ Bronchud MH, Margison JM, Howell A, Lind M, Lucas SB, Wilkinson PM. Comparative 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_doxorubicin t1_2z_doxorubicin cl_doxorubicin auc_doxorubicin auc_doxorubicin_2 v_doxorubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Peak Conc. (µM) | Cmax | 3.5 | µM |
@@ -39,6 +41,8 @@ Bronchud MH, Margison JM, Howell A, Lind M, Lucas SB, Wilkinson PM. Comparative 
 | Doxorubicin AUC (µMhL⁻¹) | AUC∞ | 3.06 | µMhL⁻¹ |
 | Doxorubicinol AUC (µMhL⁻¹) | AUC | 2.14 | µMhL⁻¹ |
 | V c [l] (%CV) | V | 0.0764 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_Bronchud1990_reference/Doxorubicin_Bronchud1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

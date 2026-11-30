@@ -33,6 +33,8 @@ Gastine S, Obiero C, Kane Z, Williams P, Readman J, Murunga S et al. Simultaneou
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ampicillin_and_gentamicin v1_ampicillin_and_gentamicin q_ampicillin_and_gentamicin v2_ampicillin_and_gentamicin creatinine_on_clgfr_ampicillin_and_gentamicin kabs_ampicillin_and_gentamicin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLGFR (L/h) | CL | 6.89 | L/h | 8 |
@@ -41,6 +43,8 @@ Gastine S, Obiero C, Kane Z, Williams P, Readman J, Murunga S et al. Simultaneou
 | Peripheral VdGent (L) | V2 | 6.69 | L | 36 |
 | creatinine_on_clgfr | creatinine_on_clgfr | -0.423 |  | 53 |
 | Ka (absorption rate constant) | kabs | 6.45 | h-1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ampicillin/Ampicillin_Gastine2022_reference/Ampicillin_Gastine2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

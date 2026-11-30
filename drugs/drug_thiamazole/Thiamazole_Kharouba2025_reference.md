@@ -31,10 +31,14 @@ Kharouba M, Aboelezz A, Kung JY, Mahmoud SH. The Impact of Augmented Renal Clear
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_thiamazole v_thiamazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 3.5 | L/h |
 | V (derived from CL·t½/ln2) | V | 29.2867 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_thiamazole/Thiamazole_Kharouba2025_reference/Thiamazole_Kharouba2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

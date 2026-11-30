@@ -31,6 +31,8 @@ Karalis VD. An In Silico Approach toward the Appropriate Absorption Rate Metric 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_amlodipine kabs_amlodipine cl_f_amlodipine q_f_amlodipine v_f_amlodipine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tlag (min) | tlag | 24.24 | min |
@@ -38,6 +40,8 @@ Karalis VD. An In Silico Approach toward the Appropriate Absorption Rate Metric 
 | Cl/F (mL/min) | CL/F | 575 | mL/min |
 | Q/F (mL/min) | Q/F | 423.33 | mL/min |
 | V/F (L) | V/F | 1000.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amlodipine/Amlodipine_Karalis2023_drug_hydrochlorothiazide/Amlodipine_Karalis2023_drug_hydrochlorothiazide_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

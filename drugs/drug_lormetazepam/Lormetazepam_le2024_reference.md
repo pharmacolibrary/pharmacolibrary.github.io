@@ -30,11 +30,15 @@ le Noble JLML, Shudofsky KN, Foudraine N, Punt N, Janssen PKJ. Pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_lormetazepam v_f_lormetazepam cl_f_lormetazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka | kabs | 39.4 | 1/h |
 | V/F | V/F | 13.1 | L |
 | CL/F | CL/F | 12.9 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lormetazepam/Lormetazepam_le2024_reference/Lormetazepam_le2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

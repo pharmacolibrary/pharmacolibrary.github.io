@@ -29,6 +29,8 @@ Agersø H, Brophy DF, Pelzer H, Martin EJ, Carr M, Hedner U et al. Recombinant h
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_rfviia fm_fviia_at_complex t1_2_rfviia t1_2z_rfviia v_rfviia"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total body clearance of rFVIIa:C | CL | 38 | L/h |
@@ -36,6 +38,8 @@ Agersø H, Brophy DF, Pelzer H, Martin EJ, Carr M, Hedner U et al. Recombinant h
 | initial half-life of rFVIIa:C | t1/2α | 0.6 | h |
 | terminal half-life of rFVIIa:C | t1/2z | 2.6 | h |
 | plasma volume | V | 40.0 | mL kg−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_coagulation_factor_viia/CoagulationFactorViia_Agers2011_reference/CoagulationFactorViia_Agers2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

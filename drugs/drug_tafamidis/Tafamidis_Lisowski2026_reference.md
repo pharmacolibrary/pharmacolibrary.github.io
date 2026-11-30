@@ -31,12 +31,16 @@ Lisowski B, Ulaszek S, Wiśniowska B, Bernhauerová V, Polak S. Phenomenological
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_tafamidis kel_tafamidis k12_tafamidis k21_tafamidis"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k_Abs | kabs | 0.558 | h⁻¹ |
 | k_EL | kel | 0.116 | h⁻¹ |
 | k_12 | k12 | 112.070 | h⁻¹ |
 | k_21 | k21 | 22.644 | h⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tafamidis/Tafamidis_Lisowski2026_reference/Tafamidis_Lisowski2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

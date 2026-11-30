@@ -31,6 +31,8 @@ Bouillon T, Groeger P, Kietzmann D. The pharmacokinetics of piritramide after pr
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_piritramide v2_piritramide v3_piritramide cl_piritramide q_piritramide vss_piritramide t1_2z_piritramide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volumes of distribution V1 | V1 | 47.9 | L |
@@ -40,6 +42,8 @@ Bouillon T, Groeger P, Kietzmann D. The pharmacokinetics of piritramide after pr
 | Cl2 | Q | 215 | L/h |
 | steady-state volume of distribution | Vss | 782 | L |
 | terminal elimination half-life | t1/2z | 17.4 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_piritramide/Piritramide_Bouillon2004_reference/Piritramide_Bouillon2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

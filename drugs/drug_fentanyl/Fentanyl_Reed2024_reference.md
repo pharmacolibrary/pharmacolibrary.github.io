@@ -33,6 +33,8 @@ Reed RA, Berghaus LJ, Reynolds RM, Holmes BT, Krikorian AM, Sakai DM et al. The 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_fentanyl kel_fentanyl t1_2_fentanyl t1_2_fentanyl_2 t1_2_fentanyl_3 auclast_fentanyl cl_fentanyl v1_fentanyl v2_fentanyl v3_fentanyl kabs_fentanyl tlag_fentanyl"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | tvAlpha (1/h) | λ1 | 17.8 | 1/h |  |
@@ -47,6 +49,8 @@ Reed RA, Berghaus LJ, Reynolds RM, Holmes BT, Krikorian AM, Sakai DM et al. The 
 | V3 (L/kg) | V3 | 0.351 | L/kg |  |
 | Pt Number 1 keo Three Doses | kabs | 0.27 | minute -1 |  |
 | t1pp ranged from | tlag | 15.0 | min |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fentanyl/Fentanyl_Reed2024_reference/Fentanyl_Reed2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

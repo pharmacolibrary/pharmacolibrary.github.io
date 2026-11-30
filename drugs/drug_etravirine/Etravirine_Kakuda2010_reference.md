@@ -29,10 +29,14 @@ Kakuda TN, Wade JR, Snoeck E, Vis P, Schöller-Gyüre M, Peeters MP et al. Pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_etravirine c0_etravirine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | area under the concentration-time curve at 12 h (AUC(12 h)) | AUCt | 5501 | ng·h/ml |
 | concentration at 0 h (C(0 h)) | C0 | 393 | ng/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etravirine/Etravirine_Kakuda2010_reference/Etravirine_Kakuda2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

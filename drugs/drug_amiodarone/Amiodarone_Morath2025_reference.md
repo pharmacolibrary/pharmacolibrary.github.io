@@ -27,11 +27,15 @@ Morath B, Foerster KI, Chiriac U, Zaradzki M, Hoppe-Tichy T, Schrey D et al. Eff
 <figure class="pk-models-diagram"><img src="drugs/drug_amiodarone/Amiodarone_Morath2025_reference/Amiodarone_Morath2025_reference.svg" alt="Amiodarone_Morath2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_amiodarone v_f_amiodarone kabs_amiodarone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F [L/h] | CL/F | 3.05 | L/h |
 | Vd/F [L] | V/F | 23.7 | L |
 | ka [/h] | kabs | 0.652 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amiodarone/Amiodarone_Morath2025_reference/Amiodarone_Morath2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,11 +31,15 @@ Wen H, Sadiq MW, Fridén M, Hohlfeld JM, Friberg LE, Svensson EM. Informing Samp
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_terbutaline v_terbutaline kabs_terbutaline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 32.8 | L/h |
 | Volume of distribution | V | 211.0 | L |
 | ka | kabs | 2.01 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_terbutaline/Terbutaline_Wen2026_reference/Terbutaline_Wen2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

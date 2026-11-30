@@ -31,6 +31,8 @@ Allegaert K, Peeters MY, Beleyn B, Smits A, Kulo A, van Calsteren K et al. Parac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clfm_paracetamol_sulphate v1_paracetamol q2_paracetamol cl_paracetamol kabs_paracetamol tlag_paracetamol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLPS (L/h) | CLfm | 3.86 | L/h |
@@ -39,6 +41,8 @@ Allegaert K, Peeters MY, Beleyn B, Smits A, Kulo A, van Calsteren K et al. Parac
 | former 27 weeks postmenstrual age with a postnatal age of 10 days | CL | 0.035 | l.min−1 |
 | ka | kabs | 9.76 | h -1 |
 | Tlag | tlag | 4.2 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paracetamol/Paracetamol_Allegaert2015_postpartum_early_10_weeks_later/Paracetamol_Allegaert2015_postpartum_early_10_weeks_later_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -35,12 +35,16 @@ Truong NH, Benaboud S, Bouazza N, Barboura M, Bardin E, Miralles M et al. Elexac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_ivacaftor kabs_ivacaftor cl_f_ivacaftor v_f_ivacaftor"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | T lag (h) | tlag | 0.70 | h |  |
 | K a (h−1) | kabs | 0.42 | h−1 |  |
 | CL/F (L/h/70 kg) | CL/F | 13.4 | L/h/70 kg | 3.9 |
 | V/F (L/70 kg) | V/F | 183 | L/70 kg | 9.9 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ivacaftor/Ivacaftor_Truong2025_reference/Ivacaftor_Truong2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

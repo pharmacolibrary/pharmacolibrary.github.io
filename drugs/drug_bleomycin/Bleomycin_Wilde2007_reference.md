@@ -31,12 +31,16 @@ Wilde S, Jetter A, Rietbrock S, Kasel D, Engert A, Josting A et al. Population p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_bleomycin v1_bleomycin v2_bleomycin q_bleomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Doxorubicin CL (L/min) | CL | 0.962 | L/min |
 | CP plasma V 1 | V1 | 44.3 | L |
 | Doxorubicin V2 (L) | V2 | 789.7 | L |
 | Doxorubicin Q (L/min) | Q | 1.22 | L/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bleomycin/Bleomycin_Wilde2007_reference/Bleomycin_Wilde2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

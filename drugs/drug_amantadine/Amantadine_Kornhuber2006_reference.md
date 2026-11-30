@@ -31,11 +31,15 @@ Kornhuber J, Riederer P, Bleich S, Wiltfang J, Kraus T, Meineke I. Pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_amantadine t1_2z_amantadine v_f_amantadine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination constant in brain tissue | kel | 0.00447 | 1/h |
 | t1/2 | t1/2z | 6.5 | days |
 | apparent volume of distribution | V/F | 65.5 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amantadine/Amantadine_Kornhuber2006_reference/Amantadine_Kornhuber2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

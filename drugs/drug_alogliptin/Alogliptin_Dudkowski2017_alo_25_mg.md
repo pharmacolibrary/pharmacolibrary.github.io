@@ -31,6 +31,8 @@ Dudkowski C, Tsai M, Liu J, Zhao Z, Schmidt E, Xie J. The pharmacokinetics and p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_alogliptin cmax_alogliptin auc_alogliptin cl_f_alogliptin v_f_alogliptin t1_2z_alogliptin clr_alogliptin fe_alogliptin v1_alogliptin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUEC0–24 (%·hr) | AUCt | 1699 | %·hr |
@@ -42,6 +44,8 @@ Dudkowski C, Tsai M, Liu J, Zhao Z, Schmidt E, Xie J. The pharmacokinetics and p
 | CLr (L/hr) | CLR | 14.519 | L/hr |
 | Fe (%) | fe | 59.212 |  |
 | Central volume of distribution [V2/F] (L) | V1 | 27.6 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_alogliptin/Alogliptin_Dudkowski2017_alo_25_mg/Alogliptin_Dudkowski2017_alo_25_mg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

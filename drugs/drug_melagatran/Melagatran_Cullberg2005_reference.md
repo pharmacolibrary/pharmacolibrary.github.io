@@ -30,11 +30,15 @@ Cullberg M, Eriksson UG, Wåhlander K, Eriksson H, Schulman S, Karlsson MO. Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_melagatran vm_f_melagatran iiv_melagatran"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance after oral administration (population mean | CLm/F | 27.3 | L/h |
 | volume of distribution (population mean | Vm/F | 176 | L |
 | Unexplained interpatient variability values in bioavailability | IIV | 21 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_melagatran/Melagatran_Cullberg2005_reference/Melagatran_Cullberg2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

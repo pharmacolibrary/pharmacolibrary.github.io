@@ -30,6 +30,8 @@ Makino Y, Makihara-Ando R, Ogawa T, Sato H, Goto Y, Kanda S et al. Individual op
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v2_amrubicin q_amrubicin v3_amrubicin q2_amrubicin v1_amrubicinol clfm_amrubicinol cl_amrubicinol cl_f_amrubicinol v_amrubicinol equation_variable_amrubicin t1_2_amrubicin"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | tvVp, L | V2 | 9.8 | L | 33.3 (None% RSE) |
@@ -43,6 +45,8 @@ Makino Y, Makihara-Ando R, Ogawa T, Sato H, Goto Y, Kanda S et al. Individual op
 | Cov BSA (Vm) | V | 1.5 | Vm |  |
 | tvCirc0 | equation variable | 3.7 |  |  |
 | tvGamma, γ | t1/2γ | 0.4 | γ |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amrubicin/Amrubicin_Makino2019_final/Amrubicin_Makino2019_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

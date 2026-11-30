@@ -31,6 +31,8 @@ Bartolucci R, Dosne AG, Csonka D, Pérez-Ruixo JJ, Magni P, Poggesi I. A Populat
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_macitentan tss_macitentan v_f_macitentan cl_macitentan kabs_macitentan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | maximum concentration after | tmax | 9 | h |
@@ -38,6 +40,8 @@ Bartolucci R, Dosne AG, Csonka D, Pérez-Ruixo JJ, Magni P, Poggesi I. A Populat
 | apparent volume of distribution | V/F | 34 | L |
 | clearance | CL | 1.39 | L/h |
 | ka (h−1) | kabs | 13.92 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_macitentan/Macitentan_Bartolucci2021_reference/Macitentan_Bartolucci2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

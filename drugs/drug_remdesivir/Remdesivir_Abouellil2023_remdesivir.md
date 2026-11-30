@@ -31,12 +31,16 @@ Abouellil A, Bilal M, Taubert M, Fuhr U. A population pharmacokinetic model of r
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_remdesivir v2_remdesivir q_remdesivir cl_remdesivir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Central compartment volume of distribution (L) | V1 | 4.89 | L |
 | Peripheral compartment volume of distribution (L) | V2 | 46.5 | L |
 | Inter-compartmental clearance (L/h) | Q | 13.2 | L/h |
 | Total body clearance (L/h) | CL | 18.1 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_remdesivir/Remdesivir_Abouellil2023_remdesivir/Remdesivir_Abouellil2023_remdesivir_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

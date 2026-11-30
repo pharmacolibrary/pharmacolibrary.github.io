@@ -33,6 +33,8 @@ Sermsappasuk P, Baek M, Weiss M. Kinetic analysis of myocardial uptake and negat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="k12_amiodarone k21_amiodarone mrt_amiodarone cl_amiodarone kabs_amiodarone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k₁₂ (1/min) | k12 | 2.4 | 1/min |
@@ -40,6 +42,8 @@ Sermsappasuk P, Baek M, Weiss M. Kinetic analysis of myocardial uptake and negat
 | τ (min) | MRT | 4.9 | min |
 | uptake clearance CL D | CL | 31.1 | ml/min |
 | K a (h−1) | kabs | 0.82 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amiodarone/Amiodarone_Sermsappasuk2006_cv_mean_s_d/Amiodarone_Sermsappasuk2006_cv_mean_s_d_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

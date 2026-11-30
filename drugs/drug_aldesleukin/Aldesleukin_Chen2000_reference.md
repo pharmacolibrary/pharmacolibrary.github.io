@@ -32,12 +32,16 @@ Chen SA, Sawchuk RJ, Brundage RC, Horvath C, Mendenhall HV, Gunther RA et al. Pl
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_ratio_interleukin_2 fg_interleukin_2 cl_interleukin_2 vss_interleukin_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The ratio of the area under the curve in lymph and plasma increased from | AUC ratio | 0.67 |  |
 | For PEG-IL-2, bioavailability was | FG | 100 | % |
 | For PEG-IL-2, clearance was | CL | 5.9 | ml/h/kg |
 | For PEG-IL-2, volume of distribution at steady state was | Vss | 370 | ml/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aldesleukin/Aldesleukin_Chen2000_reference/Aldesleukin_Chen2000_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

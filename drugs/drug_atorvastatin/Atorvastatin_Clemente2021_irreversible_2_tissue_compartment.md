@@ -31,12 +31,16 @@ Clemente GS, Antunes IF, Sijbesma JWA, van Waarde A, Lammertsma AA, Dömling A e
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_atorvastatin k21_atorvastatin k31_atorvastatin clb_atorvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | SE % (K1) | equation variable | 0.987 | 18F |
 | k2 (min–1) | k21 | 0.025 | min–1 |
 | SE % (k3) | k31 | 8.413 | 18F |
 | blood clearance half-life for females | CLb | 41 | s |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atorvastatin/Atorvastatin_Clemente2021_irreversible_2_tissue_compartment/Atorvastatin_Clemente2021_irreversible_2_tissue_compartment_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

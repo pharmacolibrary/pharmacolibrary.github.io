@@ -33,12 +33,16 @@ Bukkems LH, Heijdra JM, de Jager NCB, Hazendonk HCAM, Fijnvandraat K, Meijer K e
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_von_willebrand_factor vnorm_von_willebrand_factor v_von_willebrand_factor kabs_von_willebrand_factor"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL FVIII, mL/70 kg/h | CL | 39.1 |  | 11.3 (None% RSE) |
 | V FVIII, mL/70 kg | Vnorm | 7.3 |  |  |
 | Vd value | V | 6490.0 | mL/70 kg |  |
 | Absorption rate constant (kapop) [h−1] | kabs | 0.5 | h−1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_von_willebrand_factor/VonWillebrandFactor_Bukkems2021_final/VonWillebrandFactor_Bukkems2021_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

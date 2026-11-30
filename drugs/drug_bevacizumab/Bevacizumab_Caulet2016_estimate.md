@@ -31,6 +31,8 @@ Caulet M, Lecomte T, Bouché O, Rollin J, Gouilleux-Gruart V, Azzopardi N et al.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_bevacizumab kel_bevacizumab k12_bevacizumab k21_bevacizumab cl_bevacizumab v2_bevacizumab q_bevacizumab theta_v1_height_bevacizumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V C (L) | V1 | 4.2 | L |
@@ -41,6 +43,8 @@ Caulet M, Lecomte T, Bouché O, Rollin J, Gouilleux-Gruart V, Azzopardi N et al.
 | V P (L) | V2 | 7.7 | L |
 | Q (L/day) | Q | 0.69 | L/day |
 | theta_v1_height | theta_v1_height | 3.2 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bevacizumab/Bevacizumab_Caulet2016_estimate/Bevacizumab_Caulet2016_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

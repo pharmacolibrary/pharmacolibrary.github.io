@@ -27,10 +27,14 @@ Malehorn EN, Blumenthal M, Miller JL, Stephens KS, Lewis TV, Lim SY et al. Pharm
 <figure class="pk-models-diagram"><img src="drugs/drug_tobramycin/Tobramycin_Malehorn2026_reference/Tobramycin_Malehorn2026_reference.svg" alt="Tobramycin_Malehorn2026_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_tobramycin v1_f_tobramycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 0.1 | L/h/kg |
 | median [range] of V 1 | V1/F | 0.27 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tobramycin/Tobramycin_Malehorn2026_reference/Tobramycin_Malehorn2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

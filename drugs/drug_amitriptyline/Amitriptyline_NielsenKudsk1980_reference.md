@@ -31,12 +31,16 @@ Nielsen-Kudsk F, Quist S. Myocardial pharmacokinetics of amitriptyline and clomi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_amitriptyline kel_amitriptyline k21_amitriptyline v_f_amitriptyline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | α = 0.0875 | equation variable | 0.1353 | b |
 | k₁₀ = 0.0267 | kel | 0.0510 | b |
 | k₂₁ = 0.0580 | k21 | 0.0507 | b |
 | The apparent volume of distribution (V,) | V/F | 3768.32 | ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amitriptyline/Amitriptyline_NielsenKudsk1980_reference/Amitriptyline_NielsenKudsk1980_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

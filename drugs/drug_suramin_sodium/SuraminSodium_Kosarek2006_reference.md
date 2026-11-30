@@ -33,10 +33,14 @@ Kosarek CE, Hu X, Couto CG, Kisseberth WC, Green EM, Au JL et al. Phase I evalua
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_suramin cl_suramin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | distribution volume | V | 0.34 | L/kg |
 | clearance | CL | 1.86 | mL/kg/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_suramin_sodium/SuraminSodium_Kosarek2006_reference/SuraminSodium_Kosarek2006_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

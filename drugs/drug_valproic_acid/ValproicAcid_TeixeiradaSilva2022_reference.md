@@ -31,11 +31,15 @@ Teixeira-da-Silva P, Pérez-Blanco JS, Santos-Buelga D, Otero MJ, García MJ. Po
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_valproic_acid v_f_valproic_acid kabs_valproic_acid"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F | CL/F | 0.646 | L/h | 26.8 (None% RSE) |
 | V/F | V/F | 68.8 | L |  |
 | Ka | kabs | 1.93 | h−1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_valproic_acid/ValproicAcid_TeixeiradaSilva2022_reference/ValproicAcid_TeixeiradaSilva2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Heinz N, Flasch H. Comparison of the pharmacokinetics of digoxin and dihydrodigo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_digoxin_and_dihydrodigoxin cl_digoxin_and_dihydrodigoxin v_digoxin_and_dihydrodigoxin kabs_digoxin_and_dihydrodigoxin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | beta half-life in plasma of dihydrodigoxin after initial rapid distribution | t1/2β | 4.6 | h |
 | mean estimated creatinine clearance | CL | 77.2 | mL/min |
 | Vd threshold | V | 5.0 | L/kg |
 | apparent Ka | kabs | 2.29 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_digoxin/Digoxin_Heinz1978_reference/Digoxin_Heinz1978_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

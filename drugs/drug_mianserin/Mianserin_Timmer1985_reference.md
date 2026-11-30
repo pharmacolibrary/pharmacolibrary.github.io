@@ -31,6 +31,8 @@ Timmer CJ, Pourbaix S, Desager JP, Sclavons M, Harvengt C. Absolute bioavailabil
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_mianserin v_mianserin vss_mianserin t1_2z_mianserin fab_mianserin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean plasma clearance of mianserin | CL | 19 | l h-1 |
@@ -38,6 +40,8 @@ Timmer CJ, Pourbaix S, Desager JP, Sclavons M, Harvengt C. Absolute bioavailabil
 | steady-state volume of distribution | Vss | 242 | l |
 | elimination half-life | t1/2z | 33 | h |
 | absolute bioavailability in terms of extent of absorption for the solution | Fab | 22 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mianserin/Mianserin_Timmer1985_reference/Mianserin_Timmer1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

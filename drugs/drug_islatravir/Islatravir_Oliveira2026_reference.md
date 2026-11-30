@@ -32,12 +32,16 @@ Oliveira D, Cruz D, Levin LPK, Li L, Norton CA, Dobek G et al. Harnessing Pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_islatravir 1_islatravir kel_islatravir kabs_islatravir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A (ng/mL) | equation variable | 25323.5 | ng/mL |
 | Alpha (1/h) | λ1 | 0.6 | 1/h |
 | Beta (1/h) | kel | 0.1 | 1/h |
 | Ka | kabs | 12.0 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_islatravir/Islatravir_Oliveira2026_reference/Islatravir_Oliveira2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

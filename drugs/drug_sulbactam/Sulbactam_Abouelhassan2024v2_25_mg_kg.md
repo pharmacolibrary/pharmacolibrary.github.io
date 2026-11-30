@@ -33,6 +33,8 @@ Abouelhassan Y, Kuti JL, Nicolau DP, Abdelraouf K. Pharmacokinetic/pharmacodynam
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_sulbactam kabs_sulbactam kel_sulbactam auct_sulbactam auc_ratio_sulbactam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V c/F (L/kg) | V/F | 0.45 | L/kg |
@@ -40,6 +42,8 @@ Abouelhassan Y, Kuti JL, Nicolau DP, Abdelraouf K. Pharmacokinetic/pharmacodynam
 | K el (1/h) | kel | 0.68 |  |
 | AUC0-8 (h.mg/L)a | AUCt | 79.22 |  |
 | ELF penetration ratiob | AUC ratio | 0.69 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulbactam/Sulbactam_Abouelhassan2024v2_25_mg_kg/Sulbactam_Abouelhassan2024v2_25_mg_kg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

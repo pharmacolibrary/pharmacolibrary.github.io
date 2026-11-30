@@ -31,6 +31,8 @@ Khatri A, Eckert D, Oberoi R, Suleiman A, Pang Y, Cheng L et al. Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_risankizumab v1_risankizumab kabs_risankizumab q_risankizumab v2_risankizumab fr_risankizumab theta_q319_body_weight_power_risankizumab theta_v1_body_weight_power_risankizumab theta_q319_albumin_power_risankizumab theta_v2_body_weight_power_risankizumab theta_cl_ada_risankizumab theta_q312_weight_power_risankizumab theta_q312_weight_power_risankizumab_2 theta_q312_weight_power_risankizumab_3"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Clearance (CL; L/d) | CL | 0.244 | CL; L/d | 1.8 |
@@ -47,6 +49,8 @@ Khatri A, Eckert D, Oberoi R, Suleiman A, Pang Y, Cheng L et al. Pharmacokinetic
 | theta_q312_weight_power | theta_q312_weight_power | 0.055 |  |  |
 | theta_q312_weight_power | theta_q312_weight_power | 0.111 |  |  |
 | theta_q312_weight_power | theta_q312_weight_power | 0.336 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_risankizumab/Risankizumab_Khatri2019_population_estimate_rse_a_b/Risankizumab_Khatri2019_population_estimate_rse_a_b_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

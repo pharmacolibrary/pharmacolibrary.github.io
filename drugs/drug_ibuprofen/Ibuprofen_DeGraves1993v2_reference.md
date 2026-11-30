@@ -28,6 +28,8 @@ DeGraves FJ, Anderson KL, Aucoin DP. Pharmacokinetics of ibuprofen in lactating 
 <figure class="pk-models-diagram"><img src="drugs/drug_ibuprofen/Ibuprofen_DeGraves1993v2_reference/Ibuprofen_DeGraves1993v2_reference.svg" alt="Ibuprofen_DeGraves1993v2_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="vss_ibuprofen t1_2z_ibuprofen cl_ibuprofen fab_ibuprofen v_ibuprofen kabs_ibuprofen tlag_ibuprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Harmonic mean volume of distribution at steady state | Vss | 0.14 | L/kg |
@@ -37,6 +39,8 @@ DeGraves FJ, Anderson KL, Aucoin DP. Pharmacokinetics of ibuprofen in lactating 
 | Vd | V | 62.1 | ml/kg |
 | absorption rate constant | kabs | 0.6562 | hour−1 |
 | T lag | tlag | 0.1 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibuprofen/Ibuprofen_DeGraves1993v2_reference/Ibuprofen_DeGraves1993v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

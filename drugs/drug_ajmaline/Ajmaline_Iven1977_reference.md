@@ -35,10 +35,14 @@ Iven H. The pharmacokinetics and organ distribution of ajmaline and quindine in 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ajmaline v_f_ajmaline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | overall body clearance Cl,ot | CL | 6 | ml/min |
 | mean apparent volume of distribution (Vd~) | V/F | 2100 | ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ajmaline/Ajmaline_Iven1977_reference/Ajmaline_Iven1977_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

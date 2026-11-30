@@ -31,6 +31,8 @@ Reif S, Snelder N, Blode H. Characterisation of the pharmacokinetics of ethinyle
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_ethinylestradiol cl_f_ethinylestradiol v2_f_ethinylestradiol v3_f_ethinylestradiol q3_f_ethinylestradiol kabs_ethinylestradiol tlag_ethinylestradiol fab_ethinylestradiol clnorm_ethinylestradiol cl_ethinylestradiol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | TVCL_week3/F | equation variable | 3.52 |  | 0.98 |
@@ -43,6 +45,8 @@ Reif S, Snelder N, Blode H. Characterisation of the pharmacokinetics of ethinyle
 | F | Fab | 1 |  |  |
 | CL_BW | CLnorm | 0.672 | l/h | 14.5 |
 | CL_AGE | CL | 20.8 |  | 29.1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ethinylestradiol/Ethinylestradiol_Reif2013_reference/Ethinylestradiol_Reif2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

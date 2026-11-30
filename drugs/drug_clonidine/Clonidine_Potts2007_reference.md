@@ -31,6 +31,8 @@ Potts AL, Larsson P, Eksborg S, Warman G, Lönnqvist PA, Anderson BJ. Clonidine 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_clonidine tlag_clonidine cl_clonidine v1_clonidine v2_clonidine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | T abs epidural (h) | kabs | 24.5 | h |  |
@@ -38,6 +40,8 @@ Potts AL, Larsson P, Eksborg S, Warman G, Lönnqvist PA, Anderson BJ. Clonidine 
 | b cl | CL | 0.262 | c | 27.4 |
 | FV1 | V1 | 1.23 |  | 20.4 |
 | FV2 | V2 | 1.26 |  | 12.6 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clonidine/Clonidine_Potts2007_reference/Clonidine_Potts2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

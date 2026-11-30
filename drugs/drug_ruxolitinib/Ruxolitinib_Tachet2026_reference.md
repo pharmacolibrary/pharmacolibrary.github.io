@@ -29,12 +29,16 @@ Tachet J, Meyer SC, Grandoni F, Haefliger E, Nagy-Hulliger M, Halter JP et al. R
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_ruxolitinib v_ruxolitinib vss_ruxolitinib km_ruxolitinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k a (h−1) | kabs | 3.24 | h−1 |
 | V pop (L) | V | 69 | L |
 | β V,BW | Vss | 1 |  |
 | CLpop (L) | Km | 14 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ruxolitinib/Ruxolitinib_Tachet2026_reference/Ruxolitinib_Tachet2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Yang J, Yamada A, Shitara K, Xu RH, Ilson D, Lonardi S et al. Clinical Pharmacol
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_zolbetuximab auct_zolbetuximab ctrough_zolbetuximab cavg_zolbetuximab cl_zolbetuximab v_zolbetuximab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (µg/mL) | Cmax | 453 | µg/mL |
@@ -38,6 +40,8 @@ Yang J, Yamada A, Shitara K, Xu RH, Ilson D, Lonardi S et al. Clinical Pharmacol
 | Cave (µg/mL) | Cavg | 158 | µg/mL |
 | population mean steady-state clearance (CLss) | CL | 0.0117 | L/h |
 | estimated volume of distribution | V | 5.53 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zolbetuximab/Zolbetuximab_Yang2025_steady_state_600_mg_m2_q3w/Zolbetuximab_Yang2025_steady_state_600_mg_m2_q3w_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

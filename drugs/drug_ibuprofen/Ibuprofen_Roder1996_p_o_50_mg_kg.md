@@ -33,6 +33,8 @@ Roder JD, Chen CL, Chen H, Sangiah S. Bioavailability and pharmacokinetics of ib
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="a1_ibuprofen a2_ibuprofen kabs_ibuprofen auc_ibuprofen aumc_ibuprofen mrt_ibuprofen cmax_ibuprofen tmax_ibuprofen fab_ibuprofen mat_ibuprofen cl_ibuprofen v_ibuprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A1 (μg/mL) | A1 | 70.87 | μg/mL |
@@ -47,6 +49,8 @@ Roder JD, Chen CL, Chen H, Sangiah S. Bioavailability and pharmacokinetics of ib
 | MATa | MAT | 1.262 | mg/kg |
 | Cl | CL | 2.06 | ml/kg/h |
 | Vd | V | 62.1 | ml/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ibuprofen/Ibuprofen_Roder1996_p_o_50_mg_kg/Ibuprofen_Roder1996_p_o_50_mg_kg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

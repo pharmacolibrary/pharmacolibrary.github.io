@@ -28,11 +28,15 @@ Jurkiewicz E, Tsvetkova S, Grinberg A, Pasquiers B. Pharmacokinetics, Safety, an
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_gadodiamide v1_gadodiamide v2_gadodiamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 2–6 y Clearance | CL | 0.12 | L/h/kg |
 | 2–6 y Central Volume of Distribution | V1 | 0.12 | L/kg |
 | 2–6 y Peripheral Volume of Distribution | V2 | 0.06 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gadodiamide/Gadodiamide_Jurkiewicz2022_reference/Gadodiamide_Jurkiewicz2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

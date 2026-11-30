@@ -33,6 +33,8 @@ Reeves S, Bertrand J, D'Antonio F, McLachlan E, Nair A, Brownings S et al. A pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_amisulpride cl_amisulpride v1_amisulpride q_amisulpride v2_amisulpride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka | kabs | 0.85 | 1/h |
@@ -40,6 +42,8 @@ Reeves S, Bertrand J, D'Antonio F, McLachlan E, Nair A, Brownings S et al. A pop
 | V1 | V1 | 455 | L |
 | Q | Q | 111 | L/h |
 | V2 population | V2 | 736 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amisulpride/Amisulpride_Reeves2016_combined/Amisulpride_Reeves2016_combined_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

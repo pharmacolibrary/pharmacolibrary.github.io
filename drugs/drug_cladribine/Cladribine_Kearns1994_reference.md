@@ -28,6 +28,8 @@ Kearns CM, Blakley RL, Santana VM, Crom WR. Pharmacokinetics of cladribine (2-ch
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cladribine css_cladribine t1_2z_cladribine vss_cladribine clr_cladribine v_cladribine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean (SD) clearance | CL | 39.4 | liters/h/m2 |
@@ -36,6 +38,8 @@ Kearns CM, Blakley RL, Santana VM, Crom WR. Pharmacokinetics of cladribine (2-ch
 | volume of distribution at steady state | Vss | 356.6 | liters/m2 |
 | Renal clearance | CLR | 317.9 | ml/min/m2 |
 | volume of distribution (V d) | V | 1250.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cladribine/Cladribine_Kearns1994_reference/Cladribine_Kearns1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

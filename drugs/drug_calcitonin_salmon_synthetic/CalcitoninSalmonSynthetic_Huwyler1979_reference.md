@@ -29,10 +29,14 @@ Huwyler R, Born W, Ohnhaus EE, Fischer JA. Plasma kinetics and urinary excretion
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clint_calcitonin_salmon_synthetic clu_calcitonin_salmon_synthetic"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | the metabolic clearance rates (MCR) amounted to | CLint | 8.4 | ml/kg per min |
 | The urinary clearance of hCT-(1--32)... was about | CLu | 0.1 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_calcitonin_salmon_synthetic/CalcitoninSalmonSynthetic_Huwyler1979_reference/CalcitoninSalmonSynthetic_Huwyler1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

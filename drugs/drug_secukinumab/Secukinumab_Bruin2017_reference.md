@@ -31,6 +31,8 @@ Bruin G, Loesche C, Nyirady J, Sander O. Population Pharmacokinetic Modeling of 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_secukinumab v2_secukinumab q_secukinumab v3_secukinumab kabs_secukinumab frel_secukinumab"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL, L/day | CL | 0.19 | L/day | 1.9 | 32 (None% RSE) |
@@ -39,6 +41,8 @@ Bruin G, Loesche C, Nyirady J, Sander O. Population Pharmacokinetic Modeling of 
 | V3, L | V3 | 2.87 | L | 1.9 | 18 (None% RSE) |
 | ka, 1/day | kabs | 0.18 | 1/day | 3.6 | 35 (None% RSE) |
 | F, % | Frel | 72.9 |  | 1.5 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_secukinumab/Secukinumab_Bruin2017_reference/Secukinumab_Bruin2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

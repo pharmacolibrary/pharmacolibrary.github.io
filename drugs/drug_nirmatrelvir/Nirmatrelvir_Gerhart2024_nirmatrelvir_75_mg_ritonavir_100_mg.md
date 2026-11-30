@@ -31,6 +31,8 @@ Gerhart J, Cox DS, Singh RSP, Chan PLS, Rao R, Allen R et al. A Comprehensive Re
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_nirmatrelvir aucss_nirmatrelvir cmax_nirmatrelvir cmax_dose_nirmatrelvir cl_f_nirmatrelvir cmin_nirmatrelvir auc_ext_nirmatrelvir clr_nirmatrelvir t1_2z_nirmatrelvir v_f_nirmatrelvir kabs_nirmatrelvir"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUCtau (ng h/mL) | AUCt | 6017 | ng h/mL |
@@ -44,6 +46,8 @@ Gerhart J, Cox DS, Singh RSP, Chan PLS, Rao R, Allen R et al. A Comprehensive Re
 | t1/2 (h) | t1/2z | 7.96 | h |
 | Vz/F (L) | V/F | 66.4 | L |
 | Ka | kabs | 0.2 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nirmatrelvir/Nirmatrelvir_Gerhart2024_nirmatrelvir_75_mg_ritonavir_100_mg/Nirmatrelvir_Gerhart2024_nirmatrelvir_75_mg_ritonavir_100_mg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

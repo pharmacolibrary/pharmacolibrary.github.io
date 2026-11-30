@@ -33,10 +33,14 @@ Thorsted A, Tanneau L, Lavalley-Morelle A, Follows R, Jacques L, Bird N et al. P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_amino_acids v_f_amino_acids"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F, L/day | CL/F | 0.113 | L/day |
 | V/F, L | V/F | 6.44 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amino_acids/AminoAcids_Thorsted2026_reference/AminoAcids_Thorsted2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

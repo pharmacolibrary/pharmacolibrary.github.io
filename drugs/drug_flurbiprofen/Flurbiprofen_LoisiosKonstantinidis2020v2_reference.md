@@ -31,6 +31,8 @@ Loisios-Konstantinidis I, Cristofoletti R, Jamei M, Turner D, Dressman J. Physio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_flurbiprofen fu_flurbiprofen km_flurbiprofen vss_flurbiprofen kp_flurbiprofen cyp2c9_isef_flurbiprofen clint_flurbiprofen clr_flurbiprofen theta_q66_cyp2c9_flurbiprofen theta_km_cyp2c9_flurbiprofen theta_q66_cyp2c9_flurbiprofen_2 theta_km_cyp2c9_flurbiprofen_2 theta_q66_cyp2c9_flurbiprofen_3 theta_km_cyp2c9_flurbiprofen_3 theta_q66_cyp2c9_flurbiprofen_4 theta_km_cyp2c9_flurbiprofen_4 theta_q66_cyp2c9_flurbiprofen_5 theta_km_cyp2c9_flurbiprofen_5 theta_q66_ugt2b7_flurbiprofen theta_km_ugt2b7_flurbiprofen theta_q66_ugt1a9_flurbiprofen theta_km_ugt1a9_flurbiprofen cl_f_flurbiprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MW (g/mol) | MW | 244.3 | g/mol |
@@ -56,6 +58,8 @@ Loisios-Konstantinidis I, Cristofoletti R, Jamei M, Turner D, Dressman J. Physio
 | theta_q66_ugt1a9 | theta_q66_ugt1a9 | 3.286 |  |
 | theta_km_ugt1a9 | theta_km_ugt1a9 | 182.2 |  |
 | predictions of CL/F | CL/F | 74 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flurbiprofen/Flurbiprofen_LoisiosKonstantinidis2020v2_reference/Flurbiprofen_LoisiosKonstantinidis2020v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

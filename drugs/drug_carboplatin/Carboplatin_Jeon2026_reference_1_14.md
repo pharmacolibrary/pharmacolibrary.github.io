@@ -31,6 +31,8 @@ Jeon J, Jeon J, Dang HT, Choi EH, Kang SY, Yun HY et al. Calvert Formula Modific
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_carboplatin v_carboplatin k12_carboplatin k21_carboplatin kabs_carboplatin tlag_carboplatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 8.33 | L/h |
@@ -39,6 +41,8 @@ Jeon J, Jeon J, Dang HT, Choi EH, Kang SY, Yun HY et al. Calvert Formula Modific
 | K 21 (/h) | k21 | 0.171 | /h |
 | Ka | kabs | 0.26 | 1/hr |
 | LAGT | tlag | 0.058 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_1_14/Carboplatin_Jeon2026_reference_1_14_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

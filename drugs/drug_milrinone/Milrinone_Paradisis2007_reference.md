@@ -27,11 +27,15 @@ Paradisis M, Jiang X, McLachlan AJ, Evans N, Kluckow M, Osborn D. Population pha
 <figure class="pk-models-diagram"><img src="drugs/drug_milrinone/Milrinone_Paradisis2007_reference/Milrinone_Paradisis2007_reference.svg" alt="Milrinone_Paradisis2007_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v_milrinone t1_2z_milrinone cl_milrinone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution | V | 512 | ml |
 | estimated half-life | t1/2z | 10 | h |
 | Nimodipine clearance (L/h) | CL | 54.8 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_milrinone/Milrinone_Paradisis2007_reference/Milrinone_Paradisis2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

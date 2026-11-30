@@ -31,12 +31,16 @@ Bustinduy AL, Waterhouse D, de Sousa-Figueiredo JC, Roberts SA, Atuhaire A, Van 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_praziquantel auc_praziquantel t1_2z_praziquantel tlag_praziquantel"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (µg/ml) | Cmax | 581.3 | µg/ml |
 | AUC0-∞ (µg ⋅ h/ml) | AUC∞ | 2.62 | µg ⋅ h/ml |
 | t1/2 (h) | t1/2z | 2.96 | h |
 | Tlag | tlag | 0.07 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_praziquantel/Praziquantel_Bustinduy2016_s_pzq/Praziquantel_Bustinduy2016_s_pzq_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

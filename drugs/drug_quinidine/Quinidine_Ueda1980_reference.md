@@ -33,6 +33,8 @@ Ueda CT, Nickols JG. Comparative pharmacokinetics of quinidine and its O-desmeth
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="1_6_hydroxycinchonine t1_2_6_hydroxycinchonine kel_6_hydroxycinchonine t1_2_6_hydroxycinchonine_2 q_6_hydroxycinchonine v1_6_hydroxycinchonine cl_6_hydroxycinchonine v2_6_hydroxycinchonine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | α, min⁻¹ | λ1 | 0.445 | min⁻¹ |
@@ -43,6 +45,8 @@ Ueda CT, Nickols JG. Comparative pharmacokinetics of quinidine and its O-desmeth
 | Vc, liters/kg | V1 | 0.20 | liters/kg |
 | Cl, ml/min/kg | CL | 16.80 | ml/min/kg |
 | Vdβ, liters/kg | V2 | 3.26 | liters/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quinidine/Quinidine_Ueda1980_reference/Quinidine_Ueda1980_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

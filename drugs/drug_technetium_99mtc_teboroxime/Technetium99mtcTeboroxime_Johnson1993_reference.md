@@ -29,10 +29,14 @@ Johnson G, Glover DK, Hebert CB, Okada RD. Early myocardial clearance kinetics o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_technetium_99mtc_teboroxime clb_technetium_99mtc_teboroxime"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 | t1/2z | 4.5 | min |
 | One hour fractional teboroxime blood clearance | CLb | 0.95 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_technetium_99mtc_teboroxime/Technetium99mtcTeboroxime_Johnson1993_reference/Technetium99mtcTeboroxime_Johnson1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

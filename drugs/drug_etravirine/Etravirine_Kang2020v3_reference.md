@@ -33,10 +33,14 @@ Kang D, Feng D, Ginex T, Zou J, Wei F, Zhao T et al. Exploring the hydrophobic c
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_etravirine v_etravirine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 25.0 | mL/min/kg |
 | V (derived from CL·t½/ln2) | V | 259.0359 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_etravirine/Etravirine_Kang2020v3_reference/Etravirine_Kang2020v3_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

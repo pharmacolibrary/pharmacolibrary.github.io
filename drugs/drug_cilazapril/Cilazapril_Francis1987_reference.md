@@ -30,6 +30,8 @@ Francis RJ, Brown AN, Kler L, Fasanella d'Amore T, Nussberger J, Waeber B et al.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_cilazaprilat t1_2z_cilazaprilat_2 cl_cilazaprilat v_cilazaprilat tlag_cilazaprilat"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life (t1/2) during the first 8 h after dosing | t1/2z | 1.5 | h |
@@ -37,6 +39,8 @@ Francis RJ, Brown AN, Kler L, Fasanella d'Amore T, Nussberger J, Waeber B et al.
 | Cilazaprilat 1 Chinese Single dose 28 2.5 mg | CL | 270.0 | mL/kg/h |
 | Vd | V | 8.7 | L |
 | Ego-onset ( h) | tlag | -1.6 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cilazapril/Cilazapril_Francis1987_reference/Cilazapril_Francis1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

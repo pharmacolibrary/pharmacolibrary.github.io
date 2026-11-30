@@ -31,10 +31,14 @@ Huang C, Du X, Xue L, Song L, Liu X, Chen Z et al. Association of Busulfan Expos
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cyclophosphamide v_cyclophosphamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 10.8 | L/h |
 | V | V | 46.4 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cyclophosphamide/Cyclophosphamide_Huang2026_reference/Cyclophosphamide_Huang2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

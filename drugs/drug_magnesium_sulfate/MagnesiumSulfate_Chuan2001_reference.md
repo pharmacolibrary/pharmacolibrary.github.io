@@ -33,11 +33,15 @@ Chuan FS, Charles BG, Boyle RK, Rasiah RL. Population pharmacokinetics of magnes
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_magnesium v_magnesium t1_2z_magnesium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | systemic clearance | CL | 4.28 | L/h |
 | volume of distribution | V | 32.3 | L |
 | average half-life | t1/2z | 5.2 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_magnesium_sulfate/MagnesiumSulfate_Chuan2001_reference/MagnesiumSulfate_Chuan2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

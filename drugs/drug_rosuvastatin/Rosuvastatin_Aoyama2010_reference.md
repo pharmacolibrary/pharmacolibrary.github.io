@@ -27,6 +27,8 @@ Aoyama T, Omori T, Watabe S, Shioya A, Ueno T, Fukuda N et al. Pharmacokinetic/p
 <figure class="pk-models-diagram"><img src="drugs/drug_rosuvastatin/Rosuvastatin_Aoyama2010_reference/Rosuvastatin_Aoyama2010_reference.svg" alt="Rosuvastatin_Aoyama2010_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_rosuvastatin v1_f_rosuvastatin v2_f_rosuvastatin q_f_rosuvastatin kabs_rosuvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (l/h) | CL/F | 264.0 | l/h |
@@ -34,6 +36,8 @@ Aoyama T, Omori T, Watabe S, Shioya A, Ueno T, Fukuda N et al. Pharmacokinetic/p
 | V p /F (l) | V2/F | 3700.0 | l |
 | Q/F (l/h) | Q/F | 148.0 | l/h |
 | k a (h Ϫ1 ) | kabs | 0.368 | h Ϫ1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rosuvastatin/Rosuvastatin_Aoyama2010_reference/Rosuvastatin_Aoyama2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

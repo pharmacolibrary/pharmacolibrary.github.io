@@ -33,12 +33,16 @@ Sudarsono LM, Wenker SAM, Liu X, Brink J, van den Berg D-J, van Hasselt JGC et a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ganciclovir v_ganciclovir kel_ganciclovir auct_ganciclovir"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Clearance (L/h) | CL | 0.033 | L/h | 0.2 |
 | Volume of distribution (L) | V | 0.3 | L | 2.05 |
 | Elimination rate constant (h−1) | kel | 0.11 | h−1 |  |
 | AUC0-12 (mg.h/L) | AUCt | 42.2 | mg.h/L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ganciclovir/Ganciclovir_Sudarsono2026_reference/Ganciclovir_Sudarsono2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

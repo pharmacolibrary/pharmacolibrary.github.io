@@ -29,6 +29,8 @@ Nakade S, Ohno T, Kitagawa J, Hashimoto Y, Katayama M, Awata H et al. Population
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_aprepitant v_f_aprepitant kabs_aprepitant tlag_aprepitant cl_aprepitant"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Oral clearance (CL/F) of aprepitant | CL/F | 1.54 | L/h |
@@ -36,6 +38,8 @@ Nakade S, Ohno T, Kitagawa J, Hashimoto Y, Katayama M, Awata H et al. Population
 | absorption constant (K(a)) | kabs | 0.893 | /h |
 | absorption lag time | tlag | 0.295 | h |
 | Clearance of dexamethasone | CL | 24.7 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aprepitant/Aprepitant_Nakade2008_reference/Aprepitant_Nakade2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

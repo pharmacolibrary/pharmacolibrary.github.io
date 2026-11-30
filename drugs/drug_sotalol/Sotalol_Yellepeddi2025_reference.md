@@ -33,6 +33,8 @@ Yellepeddi VK, Ismail M, Bunch TJ, Deering TF, Holubkov R, Kennedy R et al. Popu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sotalol q_sotalol v1_sotalol v2_sotalol kabs_sotalol frel_sotalol theta_cl_crcl_sotalol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Clearance (CL), L/h | CL | 9.5 | L/h | 33.1 |
@@ -42,6 +44,8 @@ Yellepeddi VK, Ismail M, Bunch TJ, Deering TF, Holubkov R, Kennedy R et al. Popu
 | Absorption rate constant (Ka), h−1 | kabs | 0.2 | h−1 | 34.2 |
 | Oral bioavailability relative to IV (Foral) | Frel | 1.6 | Foral | 28.4 |
 | theta_cl_crcl | theta_cl_crcl | 0.7 |  | 31.8 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sotalol/Sotalol_Yellepeddi2025_reference/Sotalol_Yellepeddi2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

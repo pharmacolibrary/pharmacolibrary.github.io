@@ -33,10 +33,14 @@ Ren T, Zhu X, Jusko NM, Krzyzanski W, Jusko WJ. Pharmacodynamic model of slow re
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_olmesartan v_olmesartan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance (CL) | CL | 20.0 | L/h |
 | volume of distribution (V) | V | 80.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_olmesartan/Olmesartan_Ren2022_reference/Olmesartan_Ren2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

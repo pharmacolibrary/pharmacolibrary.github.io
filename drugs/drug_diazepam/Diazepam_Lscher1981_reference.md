@@ -30,6 +30,8 @@ Löscher W, Frey HH. Pharmacokinetics of diazepam in the dog. Archives internati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_diazepam t1_2z_desmethyldiazepam cmax_diazepam cl_diazepam v_diazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life t0.5(beta) | t1/2β | 3.2 | hr |
@@ -37,6 +39,8 @@ Löscher W, Frey HH. Pharmacokinetics of diazepam in the dog. Archives internati
 | maximal plasma concentrations | Cmax | 100 | ng/ml |
 | CL (ml/min/kg) | CL | 0.5 | ml/min/kg |
 | V. (L/kg) | V | 0.13 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_diazepam/Diazepam_Lscher1981_reference/Diazepam_Lscher1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

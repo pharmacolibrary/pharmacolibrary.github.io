@@ -35,12 +35,16 @@ Wang J, Schneider BK, Xue J, Sun P, Qiu J, Mochel JP et al. Pharmacokinetic Mode
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_escherichia_coli v1_escherichia_coli v2_escherichia_coli q_escherichia_coli"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 0.25 | L/h/kg |
 | Central compartment volume of distribution | V1 | 1.69 | L/kg |
 | Peripheral compartment volume of distribution | V2 | 1.28 | L/kg |
 | Inter-compartmental clearance | Q | 0.16 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_escherichia_coli/EscherichiaColi_Wang2019_reference/EscherichiaColi_Wang2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

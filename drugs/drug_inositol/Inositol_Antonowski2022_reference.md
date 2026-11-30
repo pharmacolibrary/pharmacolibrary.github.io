@@ -33,6 +33,8 @@ Antonowski T, Osowski A, Szczesny D, Szablińska-Piernik J, Juśkiewicz J, Lahut
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_myo_inositol cl_f_myo_inositol kabs_myo_inositol c0_myo_inositol kel_myo_inositol t1_2z_myo_inositol auc_dose_myo_inositol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | V/F [L] | V/F | 5.1 | L | 6.5 |
@@ -42,6 +44,8 @@ Antonowski T, Osowski A, Szczesny D, Szablińska-Piernik J, Juśkiewicz J, Lahut
 | Kel [1/h] | kel | 0.17 | 1/h |  |
 | T0.5 [h] | t1/2z | 4.08 | h |  |
 | AUC [mg/L·h/kg] | AUC/dose | 2.34 | mg/L·h/kg |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_inositol/Inositol_Antonowski2022_reference/Inositol_Antonowski2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

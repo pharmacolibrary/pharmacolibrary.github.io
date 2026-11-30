@@ -30,12 +30,16 @@ el Sayed MA, Löscher W, Frey HH. Pharmacokinetics of ethosuximide in the dog. A
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_ethosuximide cl_ethosuximide v_ethosuximide kabs_ethosuximide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | average half-life | t1/2z | 10 | hr |
 | CL | CL | 0.57 | L/h |
 | Vd | V | 0.15 | L/kg |
 | ka1 | kabs | 5.59 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ethosuximide/Ethosuximide_el1978_reference/Ethosuximide_el1978_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

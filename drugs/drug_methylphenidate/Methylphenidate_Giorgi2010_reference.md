@@ -35,6 +35,8 @@ Giorgi M, Prise U, Soldani G, Neri D, Lavy E. Pharmacokinetics of methylphenidat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_methylphenidate cl_methylphenidate v_methylphenidate t1_2z_methylphenidate kabs_methylphenidate t1_2ka_methylphenidate tmax_methylphenidate cmax_methylphenidate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC | AUC | 69.23 | ng·h/mL |
@@ -45,6 +47,8 @@ Giorgi M, Prise U, Soldani G, Neri D, Lavy E. Pharmacokinetics of methylphenidat
 | T 1/2 abs | t1/2ka | 0.22 | h |
 | T max | tmax | 0.21 | h |
 | C max | Cmax | 60.58 | ng/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methylphenidate/Methylphenidate_Giorgi2010_reference/Methylphenidate_Giorgi2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

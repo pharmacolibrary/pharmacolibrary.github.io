@@ -31,11 +31,15 @@ Thoueille P, Alves Saldanha S, Desfontaine V, Kusejko K, Courlet P, Andre P et a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_olmesartan v_olmesartan kabs_olmesartan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLTFV | CL/F | 39.9 | L/h |
 | VTFV | V | 2660.0 | L |
 | first-order absorption rate of tenofovir (ka) | kabs | 2.0 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_olmesartan/Olmesartan_Thoueille2023_reference/Olmesartan_Thoueille2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

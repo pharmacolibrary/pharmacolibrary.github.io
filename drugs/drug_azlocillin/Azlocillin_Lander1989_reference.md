@@ -29,6 +29,8 @@ Lander RD, Henderson RP, Pyszczynski DR. Pharmacokinetic comparison of 5 g of az
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_azlocillin kel_azlocillin clr_azlocillin cmax_azlocillin cmin_azlocillin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | area under the serum concentration-time curve during the dosing interval | AUCt | 592 | micrograms.h/ml |
@@ -36,6 +38,8 @@ Lander RD, Henderson RP, Pyszczynski DR. Pharmacokinetic comparison of 5 g of az
 | renal clearance | CLR | 87.6 | ml/min |
 | maximum drug concentration in serum | Cmax | 381 | micrograms/ml |
 | minimum drug concentration in serum | Cmin | 19 | micrograms/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azlocillin/Azlocillin_Lander1989_reference/Azlocillin_Lander1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

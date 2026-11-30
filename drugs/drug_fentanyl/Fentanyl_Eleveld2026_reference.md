@@ -33,6 +33,8 @@ Eleveld DJ, Koomen JV, Stevens J, Colin PJ, Struys MMRF. OpenPMX Software for No
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fentanyl v_fentanyl v2_fentanyl q_fentanyl kabs_fentanyl tlag_fentanyl"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | the total body clearance was | CL | 83.7 | ml/min/kg |
@@ -41,6 +43,8 @@ Eleveld DJ, Koomen JV, Stevens J, Colin PJ, Struys MMRF. OpenPMX Software for No
 | CO (L/min) | Q | 6.79 | L/min |
 | Pt Number 1 keo Three Doses | kabs | 0.27 | minute -1 |
 | t1pp ranged from | tlag | 15.0 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fentanyl/Fentanyl_Eleveld2026_reference/Fentanyl_Eleveld2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

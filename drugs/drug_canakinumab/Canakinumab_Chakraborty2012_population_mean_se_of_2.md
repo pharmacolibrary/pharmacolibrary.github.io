@@ -33,6 +33,8 @@ Chakraborty A, Tannenbaum S, Rordorf C, Lowe PJ, Floch D, Gram H et al. Pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_canakinumab v1_canakinumab v2_canakinumab cl_pd_canakinumab q_canakinumab kabs_canakinumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Caucasian HV | CL | 0.137 | L/day |
@@ -41,6 +43,8 @@ Chakraborty A, Tannenbaum S, Rordorf C, Lowe PJ, Floch D, Gram H et al. Pharmaco
 | PSD (L/d) | CL_PD | 0.429 | L/d |
 | CLD | Q | 0.174 | L/day |
 | Ka (h-1) | kabs | 0.38 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_canakinumab/Canakinumab_Chakraborty2012_population_mean_se_of_2/Canakinumab_Chakraborty2012_population_mean_se_of_2_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

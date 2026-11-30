@@ -31,6 +31,8 @@ Eckernäs E, Timmermann C, Carhart-Harris R, Röshammar D, Ashton M. Population 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dimethyltryptamine q_dimethyltryptamine v1_dimethyltryptamine v2_dimethyltryptamine cl_indole_3_acetic_acid v_indole_3_acetic_acid t1_2_dimethyltryptamine kabs_dimethyltryptamine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL, L/min | CL | 26.0 | L/min | 15.1 |
@@ -41,6 +43,8 @@ Eckernäs E, Timmermann C, Carhart-Harris R, Röshammar D, Ashton M. Population 
 | V(m), L | V | 9.55 | m | 9.8 |
 | γ | t1/2γ | 2.87 | h | 4.2 |
 | k a-M | kabs | 0.0748 | min − 1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dimethyltryptamine/Dimethyltryptamine_Eckerns2022_reference/Dimethyltryptamine_Eckerns2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

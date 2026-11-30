@@ -31,6 +31,8 @@ Xin Y, Gao L, Li S, Wang J, Chen C, Tuo Y et al. Effect of CYP2D6 and ABCB1 poly
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_dehydroaripiprazole cmin_dehydroaripiprazole v_aripiprazole v_dehydroaripiprazole cl_aripiprazole cl_dehydroaripiprazole equation_variable_aripiprazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MRAUC0-t | AUCt | 0.34 | ng*h/mL |
@@ -40,6 +42,8 @@ Xin Y, Gao L, Li S, Wang J, Chen C, Tuo Y et al. Effect of CYP2D6 and ABCB1 poly
 | CLARI (L·h-1) | CL | 1.77 | L·h-1 |
 | CLDARI (L·h-1) | CL | 5.62 | L·h-1 |
 | DBIL (mol/L) | equation variable | 3.60 | mol/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aripiprazole/Aripiprazole_Xin2025_reference/Aripiprazole_Xin2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

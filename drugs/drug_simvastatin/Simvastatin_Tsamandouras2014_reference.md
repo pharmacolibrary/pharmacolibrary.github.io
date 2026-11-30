@@ -31,6 +31,8 @@ Tsamandouras N, Dickinson G, Guo Y, Hall S, Rostami-Hodjegan A, Galetin A et al.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_simvastatin q_f_simvastatin cl_simvastatin v_f_simvastatin kabs_simvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Lag time (h) | tlag | 0.231 | h |
@@ -38,6 +40,8 @@ Tsamandouras N, Dickinson G, Guo Y, Hall S, Rostami-Hodjegan A, Galetin A et al.
 | θ 3 : CL SH /VSA (/h) | CL | 0.0975 | /h |
 | Vd/F | V/F | 40.18 | L/kg |
 | Rate of absorption (Ka) (hour -1 ) | kabs | 0.3 | hour -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_simvastatin/Simvastatin_Tsamandouras2014_reference/Simvastatin_Tsamandouras2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

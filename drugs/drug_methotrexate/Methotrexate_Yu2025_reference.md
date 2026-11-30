@@ -29,6 +29,8 @@ Yu B, Wan Y, Mei K, Zhan D, Tang Q, Hu X et al. Population Pharmacokinetics and 
 <figure class="pk-models-diagram"><img src="drugs/drug_methotrexate/Methotrexate_Yu2025_reference/Methotrexate_Yu2025_reference.svg" alt="Methotrexate_Yu2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_methotrexate q_methotrexate v1_methotrexate v2_methotrexate equation_variable_methotrexate gfr_methotrexate bsa_methotrexate wt_methotrexate tlag_methotrexate"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θCL age&gt;1 (L/h) | CL | 4.46 | L/h | 3 |
@@ -40,6 +42,8 @@ Yu B, Wan Y, Mei K, Zhan D, Tang Q, Hu X et al. Population Pharmacokinetics and 
 | θBSA | θBSA | 1.1 |  |  |
 | θWT | θWT | 0.45 |  |  |
 | t lag,oral | tlag | 0.36 | hour |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Yu2025_reference/Methotrexate_Yu2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

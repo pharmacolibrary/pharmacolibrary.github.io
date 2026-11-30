@@ -30,10 +30,14 @@ Al-Nadaf S, Wittenburg LA, Skorupski KA, Burton JH. Population pharmacokinetics 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_chlorambucil t1_2z_chlorambucil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | peak plasma concentration | Cmax | 170 | ng/mL |
 | terminal half-life | t1/2z | 1.8 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_chlorambucil/Chlorambucil_AlNadaf2022_reference/Chlorambucil_AlNadaf2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,12 +31,16 @@ Wen YF, Brundage RC, Roman YM, Culhane-Pera KA, Straka RJ. Population pharmacoki
 <figure class="pk-models-diagram"><img src="drugs/drug_allopurinol/Allopurinol_Wen2023_final/Allopurinol_Wen2023_final.svg" alt="Allopurinol_Wen2023_final diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="clm_f_oxypurinol v_f_oxypurinol kfm_oxypurinol standardized_creatinine_clearance_power_on_baseline_su_serum_urate"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/fm (L/h) | CLm/F | 1.05 | L/h |  |
 | V/fm (L) | V/F | 59.3 | L |  |
 | Kfm (/h) | kfm | 1.1 | /h | 27.9 (None% RSE) |
 | standardized_creatinine_clearance_power_on_baseline_su | standardized_creatinine_clearance_power_on_baseline_su | -0.18 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_allopurinol/Allopurinol_Wen2023_final/Allopurinol_Wen2023_final_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 

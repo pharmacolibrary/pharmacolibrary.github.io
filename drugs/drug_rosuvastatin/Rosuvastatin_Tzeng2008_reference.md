@@ -29,11 +29,15 @@ Tzeng TB, Schneck DW, Birmingham BK, Mitchell PD, Zhang H, Martin PD et al. Popu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_rosuvastatin clr_rosuvastatin kabs_rosuvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent oral clearance (CL/F) | CL/F | 257 | L/h |
 | CLCR | CLR | 94 | mL/min |
 | ka,R (h−1) | kabs | 0.21 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rosuvastatin/Rosuvastatin_Tzeng2008_reference/Rosuvastatin_Tzeng2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

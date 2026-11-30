@@ -33,6 +33,8 @@ Kavanagh ON, Asprey E, Edelmann KA, Ritter P, Cousins DA, Wing VC. A one-compart
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_lithium d1_lithium clr_lithium css_lithium v_lithium kabs_lithium tlag_lithium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Height (cm) | equation variable | 170 | cm |
@@ -42,6 +44,8 @@ Kavanagh ON, Asprey E, Edelmann KA, Ritter P, Cousins DA, Wing VC. A one-compart
 | lithium volume of distribution | V | 0.7 | L/kg |
 | Ka * (h−1) | kabs | 1.03 | h−1 |
 | Tlag (h) | tlag | 0.186 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lithium/Lithium_Kavanagh2025_bliss/Lithium_Kavanagh2025_bliss_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

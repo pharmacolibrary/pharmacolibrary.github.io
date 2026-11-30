@@ -33,12 +33,16 @@ Li Q, Kong D, Du Q, Zhao J, Zhen Y, Li T et al. Enantioselective pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_doxazosin_enantiomers cl_doxazosin_enantiomers v_doxazosin_enantiomers kabs_doxazosin_enantiomers"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC (min×ng/mL) | AUC | 59717 | min×ng/mL |
 | Cl value of (+)-(S)-doxazosin | CL | 17 | L/h |
 | Doxazosin (0.3 mgkg-') | V | 45.1 | l kg-1 |
 | ka | kabs | 0.077 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxazosin/Doxazosin_Li2015_racemic_doxazosin_6_0_mg_kg/Doxazosin_Li2015_racemic_doxazosin_6_0_mg_kg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

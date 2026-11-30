@@ -33,12 +33,16 @@ Klitgaard T, Nielsen TG. Overview of the human pharmacokinetics of recombinant a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_recombinant_activated_factor_vii vss_recombinant_activated_factor_vii t1_2z_recombinant_activated_factor_vii v_recombinant_activated_factor_vii"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (ml kg−1 h−1)† | CL | 34 | ml kg−1 h−1 |
 | Vss(ml kg−1) | Vss | 130 | ml kg−1 |
 | t1/2(h) ( t1/2β[h])‡ | t1/2z | 2.37 | h |
 | plasma volume | V | 40.0 | mL kg−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_coagulation_factor_viia/CoagulationFactorViia_Klitgaard2008_healthy_japanese_and_cau/CoagulationFactorViia_Klitgaard2008_healthy_japanese_and_cau_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

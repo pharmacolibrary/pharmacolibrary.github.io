@@ -33,11 +33,15 @@ Siegel JD, McCracken GH, Thomas ML, Threlkeld N. Pharmacokinetic properties of n
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_netilmicin auc_netilmicin v_netilmicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 (h) | t1/2z | 4.7 | h |
 | AUC (µg/ml·h) | AUC | 33.4 | µg/ml·h |
 | Vd (ml/kg) | V | 609 | ml/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_netilmicin/Netilmicin_Siegel1979_reference/Netilmicin_Siegel1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

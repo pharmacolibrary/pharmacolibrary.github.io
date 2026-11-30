@@ -33,6 +33,8 @@ Wang E, DuBois SG, Wetmore C, Khosravan R. Population pharmacokinetics-pharmacod
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_sunitinib v1_f_sunitinib kabs_sunitinib tlag_sunitinib v2_f_sunitinib q_f_sunitinib allometric_exponent_sunitinib"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F, L/hc | CL/F | 24.1 | L/h | 34.2 (None% RSE) |
@@ -42,6 +44,8 @@ Wang E, DuBois SG, Wetmore C, Khosravan R. Population pharmacokinetics-pharmacod
 | Vp/F, L | V2/F | 63.8 | L |  |
 | Q/F, L/h | Q/F | 0.28 | L/h |  |
 | BSA on CL/F | allometric_exponent | 0.56 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sunitinib/Sunitinib_Wang2020_reference/Sunitinib_Wang2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

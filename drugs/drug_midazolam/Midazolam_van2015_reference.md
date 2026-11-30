@@ -31,6 +31,8 @@ van Rongen A, Kervezee L, Brill M, van Meir H, den Hartigh J, Guchelaar HJ et al
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_midazolam v1_midazolam v2_midazolam q_midazolam q2_midazolam ktr_midazolam kabs_midazolam fab_midazolam"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CLmesor (L/min) | CLm/F | 0.379 | L/min | 4.8 |  |
@@ -41,6 +43,8 @@ van Rongen A, Kervezee L, Brill M, van Meir H, den Hartigh J, Guchelaar HJ et al
 | Ka = Ktr (min−1) | ktr | 0.053 | min−1 | 5.8 |  |
 | Fraction Ka at 14:00 | kabs | 1.41 |  | 4.7 | 19.1 (21.9% RSE) |
 | F | Fab | 0.277 |  | 7.1 | 23.3 (22.2% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_van2015_reference/Midazolam_van2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -30,6 +30,8 @@ Hopkins AM, Wiese MD, Proudman SM, O'Doherty CE, Foster D, Upton RN. Semiphysiol
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kfm_teriflunomide clfm_teriflunomide fm_teriflunomide cl_teriflunomide v_teriflunomide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MFCLL (θ1) | kfm | 0.705 | 1/day |
@@ -37,6 +39,8 @@ Hopkins AM, Wiese MD, Proudman SM, O'Doherty CE, Foster D, Upton RN. Semiphysiol
 | LGTFU (θ2) | fm | -6.15 |  |
 | CLINT (θ3) (L/day/70 kg FFM) | CL | 179 | L/day |
 | VBODY (θ5) (L/70 kg FFM) | V | 8.03 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_leflunomide/Leflunomide_Hopkins2015_base/Leflunomide_Hopkins2015_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

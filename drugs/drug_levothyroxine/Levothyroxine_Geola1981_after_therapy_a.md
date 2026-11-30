@@ -31,11 +31,15 @@ Geola FL, Hershman JM, Reed AW, Premachandra BN. Circulating thyroid hormone aut
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kmet_thyroxine cl_thyroxine v_thyroxine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T4 MCR (liters/day) | kmet | 1.02 | liters/day |
 | plasma clearance | CL | 24.13 | mL/min/kg |
 | V* | V | 47.0 | liter |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levothyroxine/Levothyroxine_Geola1981_after_therapy_a/Levothyroxine_Geola1981_after_therapy_a_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

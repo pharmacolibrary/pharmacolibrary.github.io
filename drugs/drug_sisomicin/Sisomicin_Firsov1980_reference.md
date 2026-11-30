@@ -29,9 +29,13 @@ Firsov AA, Koroleva VG, Goncharskaia TIa, Umnova LV, Fomina IP. [Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sisomicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | the value of the general clearance | CL | 0.24 | kg.hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sisomicin/Sisomicin_Firsov1980_reference/Sisomicin_Firsov1980_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

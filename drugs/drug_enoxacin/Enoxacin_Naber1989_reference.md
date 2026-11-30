@@ -30,6 +30,8 @@ Naber KG, Sörgel F, Kees F, Schumacher H, Sigl G, Zürcher J et al. [Enoxacin c
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_enoxacin auc_enoxacin cl_enoxacin clnorm_enoxacin t1_2z_enoxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vss (l) | Vss | 147 | l |
@@ -37,6 +39,8 @@ Naber KG, Sörgel F, Kees F, Schumacher H, Sigl G, Zürcher J et al. [Enoxacin c
 | Cltot (ml/min) | CL | 307 | ml/min |
 | Ctot (ml/min · 70 kg) | CLnorm | 285 | ml/min/70kg |
 | t1/2 (h) | t1/2z | 6.65 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_enoxacin/Enoxacin_Naber1989_reference/Enoxacin_Naber1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

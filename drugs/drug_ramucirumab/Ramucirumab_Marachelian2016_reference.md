@@ -27,12 +27,16 @@ Marachelian A, Desai A, Balis F, Katzenstein H, Qayed M, Armstrong M et al. Comp
 <figure class="pk-models-diagram"><img src="drugs/drug_ramucirumab/Ramucirumab_Marachelian2016_reference/Ramucirumab_Marachelian2016_reference.svg" alt="Ramucirumab_Marachelian2016_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_ramucirumab v1_ramucirumab v2_ramucirumab q_ramucirumab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/d) | CL | 0.683 | L/d |
 | V1 (L) | V1 | 1.43 | L |
 | V2 (L) | V2 | 3.94 | L |
 | Q (L/d) | Q | 0.767 | L/d |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ramucirumab/Ramucirumab_Marachelian2016_reference/Ramucirumab_Marachelian2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

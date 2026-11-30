@@ -29,9 +29,13 @@ Stewart DJ, Grewaal D, Green RM, Verma S, Maroun JA, Redmond D et al. Bioavailab
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fe_idarubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Urinary excretion of the drug | fe | 5 | % of the delivered dose |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_idarubicin/Idarubicin_Stewart1991_reference/Idarubicin_Stewart1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

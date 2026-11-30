@@ -31,6 +31,8 @@ Kunisawa T, Yamagishi A, Suno M, Nakade S, Honda N, Kurosawa A et al. Target-con
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_landiolol v1_landiolol q_landiolol v2_landiolol tlag_landiolol"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | TVCl (ml/min/kg) | CL | 36.6 | ml/min/kg | 2 (None% RSE) |
@@ -38,6 +40,8 @@ Kunisawa T, Yamagishi A, Suno M, Nakade S, Honda N, Kurosawa A et al. Target-con
 | TVQ (ml/min/kg) | Q | 16.1 | ml/min/kg |  |
 | TVV 2 (ml/kg) | V2 | 55.6 | ml/kg |  |
 | TValag (min) | tlag | 0.820 | min |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_landiolol/Landiolol_Kunisawa2015v2_reference/Landiolol_Kunisawa2015v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

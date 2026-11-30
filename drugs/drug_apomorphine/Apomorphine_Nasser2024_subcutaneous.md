@@ -30,6 +30,8 @@ Nasser A, Gomeni R, Ceresoli-Borroni G, Xie L, Busse GD, Melyan Z et al. Model-b
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_apomorphine auct_apomorphine tmax_apomorphine cl_f_apomorphine v_f_apomorphine kabs_apomorphine fab_apomorphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 4 | MW | 7.34 | mg |
@@ -39,6 +41,8 @@ Nasser A, Gomeni R, Ceresoli-Borroni G, Xie L, Busse GD, Melyan Z et al. Model-b
 | V/F (L) | V/F | 153 | L |
 | Ka (h−1) | kabs | 14.9 | h−1 |
 | F (%) | Fab | 1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_apomorphine/Apomorphine_Nasser2024_subcutaneous/Apomorphine_Nasser2024_subcutaneous_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

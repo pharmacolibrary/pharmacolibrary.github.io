@@ -31,6 +31,8 @@ Bardol M, Sheng Y, Baarslag M, Ceci A, Dörje F, Ilmoja ML et al. Pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_clonidine clfm_1_oh_midazolam v_1_oh_midazolam cl_1_oh_midazolam equation_variable_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vclon (L/70 kg) | V1 | 202.4 | L/70 kg |
@@ -38,6 +40,8 @@ Bardol M, Sheng Y, Baarslag M, Ceci A, Dörje F, Ilmoja ML et al. Pharmacokineti
 | Vmmid (L/70 kg) | V | 90.8 | L/70 kg |
 | CLommid (L/h/70 kg) | CL | 211.6 | L/h/70 kg |
 | PMA_50mid | equation variable | 73.6 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clonidine/Clonidine_Bardol2025_reference/Clonidine_Bardol2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -37,12 +37,16 @@ Mileva R, Rusenov A, Milanova A. Population Pharmacokinetic Modelling of Orally 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_doxycycline cl_doxycycline t1_2z_doxycycline auc_doxycycline"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | tvV | V | 4.429 | L/kg | 3.038 |
 | tVCl | CL | 1.473 | L/kg/h | 1.313 |
 | Half-life k10 | t1/2z | 2.09 | h | 1.47 |
 | AUC0-∞ | AUC∞ | 3.40 | µg·h/mL | 3.02 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxycycline/Doxycycline_Mileva2021_reference/Doxycycline_Mileva2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -29,11 +29,15 @@ Djordjevic N, Milovanovic DD, Radovanovic M, Radosavljevic I, Obradovic S, Jakov
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_carbamazepine v_f_carbamazepine kabs_carbamazepine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (l/h) | CL/F | 0.176 | l/h |
 | V z /F | V/F | 52.58 | L/kg |
 | ka | kabs | 0.873 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carbamazepine/Carbamazepine_Djordjevic2016_reference/Carbamazepine_Djordjevic2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

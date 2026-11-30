@@ -29,10 +29,14 @@ Eljebari H, Jebabli N, Salouage I, Gaies E, Lakhal M, Boussofara M et al. Popula
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_levobupivacaine v1_levobupivacaine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 930.0 | ml/min |
 | VC | V1 | 134.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levobupivacaine/Levobupivacaine_Eljebari2014_reference/Levobupivacaine_Eljebari2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

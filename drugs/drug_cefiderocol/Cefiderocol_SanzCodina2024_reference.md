@@ -33,6 +33,8 @@ Sanz-Codina M, van Os W, Pham AD, Jorda A, Wölf-Duchek M, Bergmann F et al. Tar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cefiderocol v1_cefiderocol fu_cefiderocol q2_cefiderocol v2_cefiderocol"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L/h) | CL | 11.0 | L/h | 6.7 |
@@ -40,6 +42,8 @@ Sanz-Codina M, van Os W, Pham AD, Jorda A, Wölf-Duchek M, Bergmann F et al. Tar
 | fu | fu | 0.639 |  | 1.5 |
 | Q12 (L/h) | Q2 | 25.3 | L/h | 23.0 |
 | Vp (L) | V2 | 15.1 | L | 14.2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefiderocol/Cefiderocol_SanzCodina2024_reference/Cefiderocol_SanzCodina2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

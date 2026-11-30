@@ -28,12 +28,16 @@ Brown M, Bjorksten A, Medved I, McKenna M. Pharmacokinetics of intravenous N-ace
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_n_acetylcysteine v_n_acetylcysteine cl_ratio_n_acetylcysteine kabs_n_acetylcysteine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Whole-body clearance (CL) ... reduced NAC (NACR) | CL | 0.58 | l kg(-1) h(-1) |
 | The central volume of distribution (V1) ... NACR | V | 0.064 | l kg(-1) |
 | Exercise ... reduction in CL of NACT | CL_ratio | 23 | % |
 | tvka | kabs | 0.14 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_acetylcysteine/Acetylcysteine_Brown2004_reference/Acetylcysteine_Brown2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

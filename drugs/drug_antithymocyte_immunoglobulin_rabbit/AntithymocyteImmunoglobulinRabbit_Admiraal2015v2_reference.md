@@ -31,10 +31,14 @@ Admiraal R, van Kesteren C, Jol-van der Zijde CM, van Tol MJ, Bartelink IH, Bred
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_antithymocyte_immunoglobulin v_antithymocyte_immunoglobulin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 2.12 | L/h |
 | V1 | V | 7.84 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_antithymocyte_immunoglobulin_rabbit/AntithymocyteImmunoglobulinRabbit_Admiraal2015v2_reference/AntithymocyteImmunoglobulinRabbit_Admiraal2015v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

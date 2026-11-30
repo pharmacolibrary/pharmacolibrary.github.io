@@ -31,6 +31,8 @@ Koh A, Pak KC, Choi HY, Ryu S, Choi SE, Kim KS et al. Quantitative Modeling Anal
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_amitriptyline cl_amitriptyline q_amitriptyline v1_amitriptyline kabs_amitriptyline tlag_amitriptyline d1_amitriptyline kcomp_amitriptyline k41_amitriptyline mtt_amitriptyline cl_nortriptyline q_nortriptyline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | TVCLTRM,AMIT, L/h | CL/F | 92.1 | L/h |
@@ -45,6 +47,8 @@ Koh A, Pak KC, Choi HY, Ryu S, Choi SE, Kim KS et al. Quantitative Modeling Anal
 | MTME2, h | MTT | 2.65 | h |
 | CLT,NOR, L/h | CL | 58.2 | L/h |
 | K56, 1/h | Q | 1.09 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amitriptyline/Amitriptyline_Koh2019_reference/Amitriptyline_Koh2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

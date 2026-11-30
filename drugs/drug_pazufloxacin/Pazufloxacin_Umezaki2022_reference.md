@@ -35,12 +35,16 @@ Umezaki Y, Matsumoto K, Ikawa K, Yokoyama Y, Enoki Y, Shigemi A et al. Concentra
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_pazufloxacin auc_pazufloxacin cl_pazufloxacin v_pazufloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (µg/mL) | Cmax | 0.63 | µg/mL |
 | AUC0–∞ (µg∙h/mL) | AUC∞ | 1.35 | µg∙h/mL |
 | CL | CL | 2.0 | L/h |
 | Vd | V | 0.84 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pazufloxacin/Pazufloxacin_Umezaki2022_reference/Pazufloxacin_Umezaki2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

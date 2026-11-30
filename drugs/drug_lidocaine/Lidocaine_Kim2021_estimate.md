@@ -32,6 +32,8 @@ Kim JH, Kang DW, Choi GW, Lee SB, Lee S, Cho HY. Evaluation of Lidocaine and Met
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_lidocaine v1_f_lidocaine v2_f_lidocaine q_f_lidocaine fr_lidocaine mtt_lidocaine kabs_monoethylglycylxylidide vmax_lidocaine km_lidocaine cl_f_monoethylglycylxylidide fm_monoethylglycylxylidide cl_f_glycylxylidide fm_glycylxylidide"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Ka1 (h−1) | kabs | 5.92 | h−1 |  |
@@ -47,6 +49,8 @@ Kim JH, Kang DW, Choi GW, Lee SB, Lee S, Cho HY. Evaluation of Lidocaine and Met
 | Fm1 | fm | 0.65 |  |  |
 | CLm2/F (L/h) | CL/F | 1.09 | L/h |  |
 | Fm2 | fm | 0.47 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lidocaine/Lidocaine_Kim2021_estimate/Lidocaine_Kim2021_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -33,12 +33,16 @@ Tanaka R, Sato Y, Goto K, Yasuda N, Ohchi Y, Suzuki Y et al. Pharmacokinetic/Pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_doripenem v1_doripenem v2_doripenem q_doripenem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 4.7 | L/h |
 | V 1 (L) | V1 | 9.6 | L |
 | V 2 (L) | V2 | 3.4 | L |
 | Q (L/h) | Q | 3.4 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doripenem/Doripenem_Tanaka2017_bayesian_estimated/Doripenem_Tanaka2017_bayesian_estimated_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

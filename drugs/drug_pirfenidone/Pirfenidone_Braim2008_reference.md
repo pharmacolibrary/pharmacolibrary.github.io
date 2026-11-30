@@ -29,11 +29,15 @@ Braim AE, Macdonald MH, Bruss ML, Stanley SD, Giri JK, Giri SN. Pharmacokinetics
 <figure class="pk-models-diagram"><img src="drugs/drug_pirfenidone/Pirfenidone_Braim2008_reference/Pirfenidone_Braim2008_reference.svg" alt="Pirfenidone_Braim2008_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_pirfenidone cl_pirfenidone vss_pirfenidone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean +/- SEM elimination half-life | t1/2z | 86.0 | minutes |
 | mean body clearance | CL | 6.54 | mL/kg/min |
 | apparent volume of distribution at steady state | Vss | 0.791 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pirfenidone/Pirfenidone_Braim2008_reference/Pirfenidone_Braim2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

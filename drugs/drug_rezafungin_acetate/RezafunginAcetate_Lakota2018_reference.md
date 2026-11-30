@@ -27,12 +27,16 @@ Lakota EA, Ong V, Flanagan S, Rubino CM. Population Pharmacokinetic Analyses for
 <figure class="pk-models-diagram"><img src="drugs/drug_rezafungin_acetate/RezafunginAcetate_Lakota2018_reference/RezafunginAcetate_Lakota2018_reference.svg" alt="RezafunginAcetate_Lakota2018_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_rezafungin_acetate v1_rezafungin_acetate v2_rezafungin_acetate q_rezafungin_acetate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | rezafungin clearance | CL | 0.187 | liter/h |
 | Vc (liters) | V1 | 8.94 | liters |
 | V2 (liters) | V2 | 12.6 | liters |
 | Q2 (liters/h) | Q | 24.4 | liters/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rezafungin_acetate/RezafunginAcetate_Lakota2018_reference/RezafunginAcetate_Lakota2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

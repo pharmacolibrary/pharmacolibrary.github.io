@@ -29,6 +29,8 @@ Cerretani D, Nencini C, Urso R, Giorgi G, Marrelli D, De Stefano A et al. Pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_mitomycin_c auc_mitomycin_c t1_2z_mitomycin_c cl_mitomycin_c fe_mitomycin_c"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 0.14 | microg/ml |
@@ -36,6 +38,8 @@ Cerretani D, Nencini C, Urso R, Giorgi G, Marrelli D, De Stefano A et al. Pharma
 | t1/2 | t1/2z | 83.7 | min |
 | CL | CL | 72 | L/h |
 | mean percentage of dose recovered unchanged in the urine during 24 hours | fe | 7.21 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mitomycin/Mitomycin_Cerretani2005_reference/Mitomycin_Cerretani2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

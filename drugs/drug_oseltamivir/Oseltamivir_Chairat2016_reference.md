@@ -33,6 +33,8 @@ Chairat K, Jittamala P, Hanpithakpong W, Day NP, White NJ, Pukrittayakamee S et 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_oseltamivir_carboxylate kabs_oseltamivir_carboxylate clm_f_oseltamivir_carboxylate vm_f_oseltamivir_carboxylate kfm_oseltamivir_carboxylate clm_f_oseltamivir_carboxylate_2 v1_f_oseltamivir_carboxylate"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | F (%) | Fab | 100 |  |  | 17.6 (35.1% RSE) |
@@ -42,6 +44,8 @@ Chairat K, Jittamala P, Hanpithakpong W, Day NP, White NJ, Pukrittayakamee S et 
 | k m ( h – 1 ) | kfm | 2.13 | h | 6.93 |  |
 | CL/F OC (l h −1 ) | CLm/F | 20.6 | l h −1 | 3.79 |  |
 | V/F OC (l) | V1/F | 159 | l | 4.93 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oseltamivir/Oseltamivir_Chairat2016_reference/Oseltamivir_Chairat2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

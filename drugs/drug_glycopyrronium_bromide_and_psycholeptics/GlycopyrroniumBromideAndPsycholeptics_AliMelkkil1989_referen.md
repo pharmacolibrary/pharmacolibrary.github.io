@@ -31,6 +31,8 @@ Ali-Melkkilä T, Kaila T, Kanto J. Glycopyrrolate: pharmacokinetics and some pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_glycopyrronium_bromide t1_2z_glycopyrronium_bromide v_glycopyrronium_bromide cl_glycopyrronium_bromide tmax_glycopyrronium_bromide cmax_glycopyrronium_bromide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | distribution phase half-life | t1/2α | 2.22 | min |
@@ -39,6 +41,8 @@ Ali-Melkkilä T, Kaila T, Kanto J. Glycopyrrolate: pharmacokinetics and some pha
 | total plasma clearance value | CL | 0.54 | l/kg/h |
 | time to maximum plasma concentration (tmax) | tmax | 27.48 | min |
 | maximum plasma concentration (Cmax) | Cmax | 3.47 | micrograms/l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glycopyrronium_bromide_and_psycholeptics/GlycopyrroniumBromideAndPsycholeptics_AliMelkkil1989_referen/GlycopyrroniumBromideAndPsycholeptics_AliMelkkil1989_referen_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

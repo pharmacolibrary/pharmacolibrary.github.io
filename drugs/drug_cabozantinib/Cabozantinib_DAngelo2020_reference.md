@@ -27,10 +27,14 @@ D'Angelo A, Sobhani N, Bagby S, Casadei-Gardini A, Roviello G. Cabozantinib as a
 <figure class="pk-models-diagram"><img src="drugs/drug_cabozantinib/Cabozantinib_DAngelo2020_reference/Cabozantinib_DAngelo2020_reference.svg" alt="Cabozantinib_DAngelo2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_cabozantinib v_f_cabozantinib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | estimated average clearance | CL | 5.5 | L/h |
 | oral volume distribution | V/F | 319.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cabozantinib/Cabozantinib_DAngelo2020_reference/Cabozantinib_DAngelo2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

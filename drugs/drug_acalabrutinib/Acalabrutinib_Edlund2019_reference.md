@@ -31,6 +31,8 @@ Edlund H, Lee SK, Andrew MA, Slatter JG, Aksenov S, Al-Huniti N. Population Phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fm_acp_5862 cl_acp_5862 v1_acp_5862 q_acp_5862 v2_acp_5862"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Fm | fm | 0.4 |  |  |
@@ -38,6 +40,8 @@ Edlund H, Lee SK, Andrew MA, Slatter JG, Aksenov S, Al-Huniti N. Population Phar
 | VcM (L) | V1 | 38.5 | L | 14.4 |
 | QM (L/h) | Q | 6.10 | L/h | 14.8 |
 | VpM (L) | V2 | 38.4 | L | 11.8 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_acalabrutinib/Acalabrutinib_Edlund2019_reference/Acalabrutinib_Edlund2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

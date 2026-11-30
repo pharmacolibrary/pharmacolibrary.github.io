@@ -29,6 +29,8 @@ Tomita Y, Hansson E, Mazuir F, Wellhagen GJ, Ooi QX, Mezzalana E et al. Imeglimi
 <figure class="pk-models-diagram"><img src="drugs/drug_imeglimin/Imeglimin_Tomita2022_reference/Imeglimin_Tomita2022_reference.svg" alt="Imeglimin_Tomita2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_imeglimin tlag_imeglimin frel_imeglimin cl_f_imeglimin v1_imeglimin q_f_imeglimin v2_imeglimin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Absorption rate constant, ka , h−1 | kabs | 0.144 | h−1 | 4.42 |
@@ -38,6 +40,8 @@ Tomita Y, Hansson E, Mazuir F, Wellhagen GJ, Ooi QX, Mezzalana E et al. Imeglimi
 | Apparent central distribution volume, Vc /F, L | V1 | 142 | L | 5.65 |
 | Apparent inter‐compartmental clearance, Q/F, L/h | Q/F | 15.9 | L/h | 7.27 |
 | Apparent peripheral distribution volume, Vp /F, L | V2 | 374 | L | 6.56 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_imeglimin/Imeglimin_Tomita2022_reference/Imeglimin_Tomita2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

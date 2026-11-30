@@ -29,10 +29,14 @@ Helfer VE, Medina-Aymerich L, Muller WJ, Meyer M, Al-Uzri A, McCulloh R et al. P
 <figure class="pk-models-diagram"><img src="drugs/drug_pentobarbital/Pentobarbital_Helfer2026_6_to_12_years/Pentobarbital_Helfer2026_6_to_12_years.svg" alt="Pentobarbital_Helfer2026_6_to_12_years diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_pentobarbital v_pentobarbital"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h/kg) | CL | 0.11 | L/h/kg |
 | V1 (L/kg) | V | 0.7 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pentobarbital/Pentobarbital_Helfer2026_6_to_12_years/Pentobarbital_Helfer2026_6_to_12_years_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

@@ -31,6 +31,8 @@ Larsen MS, Keizer R, Munro G, Mørk A, Holm R, Savic R et al. Pharmacokinetic/Ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="km_gabapentin vmax_gabapentin cl_gabapentin kabs_gabapentin tlag_gabapentin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K m | Km | 44.1 | mg/kg |
@@ -38,6 +40,8 @@ Larsen MS, Keizer R, Munro G, Mørk A, Holm R, Savic R et al. Pharmacokinetic/Ph
 | CL (mL/kg/hr) | CL | 160.67 | mL/kg/hr |
 | K01 (1/hr) | kabs | 5.24 | 1/hr |
 | TLAG (hr) | tlag | 0.45 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gabapentin/Gabapentin_Larsen2016_reference/Gabapentin_Larsen2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

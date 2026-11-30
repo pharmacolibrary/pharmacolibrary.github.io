@@ -31,9 +31,13 @@ Hamada Y, Kasai H, Suzuki-Ito M, Matsumura Y, Doi Y, Hayakawa K. Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_flomoxef"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 20 &lt; CCR ≦ 40 | CL | 10 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flomoxef/Flomoxef_Hamada2022_reference/Flomoxef_Hamada2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 

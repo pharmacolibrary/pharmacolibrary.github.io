@@ -33,11 +33,15 @@ Ratajczak-Enselme M, Grégoire N, Estebe JP, Dollo G, Chevanne F, Bec D et al. P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_amitriptyline tmax_amitriptyline q_amitriptyline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max , μg/mL | Cmax | 1120 | μg/mL |
 | T max , min | tmax | 0 | min |
 | Intercompartmental clearance CL 72 | Q | 3.17 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amitriptyline/Amitriptyline_RatajczakEnselme2015_epidural_50_mg/Amitriptyline_RatajczakEnselme2015_epidural_50_mg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
