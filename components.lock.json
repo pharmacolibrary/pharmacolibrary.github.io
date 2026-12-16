@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "release": "4bf6d2b478466482",
+  "release_repository": "https://github.com/digital-biosystems/dbs-components",
+  "release_checkout_commit": "b90a895ced5a1821eab470f4ba27474388bb279a",
+  "release_manifest_sha256": "5d1a2c09cd1849513b1797be85d3b07fd07992472bfb90114c14de465161f8cc",
+  "source_commit": "3f6b82c36585bdaae0cb7d7ff158f3256d922367",
+  "source_tree_sha256": "41c2de3ab5f8d18456791c2317038996ba1f0760255004b0b279acf6f0b697bc",
+  "base": "assets/vendor/dbs-components/4bf6d2b478466482/",
+  "entrypoints": {
+    "dbs-fmusim": [
+      "dbs-shared.js",
+      "dbs-fmusim.js"
+    ],
+    "dbs-provenance": [
+      "dbs-shared.js",
+      "dbs-provenance.js"
+    ]
+  },
+  "files": {
+    "dbs-fmusim.js": {
+      "sha256": "5f0f34b6efffaea77037d557dec45a58cace00652ee65d1f3503d79fe5c5dda7",
+      "bytes": 44548
+    },
+    "dbs-provenance.js": {
+      "sha256": "232834c62776ebc39c05dfa19154621864185e9b921b0b083c48c5dacf2170e6",
+      "bytes": 23710
+    },
+    "dbs-shared.js": {
+      "sha256": "c20b4eb66febd69a2d7e911483b59a2fca241a2c763e410f65eaaa76d7b6c515",
+      "bytes": 376332
+    },
+    "dbs-shared.js.LICENSE.txt": {
+      "sha256": "832ebde1847448bffc123478ae1fe8e5c596ca13833fa9a8be3649fac3165bee",
+      "bytes": 444
+    }
+  },
+  "release_checkout_dirty": false
+}
