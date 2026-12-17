@@ -128,6 +128,25 @@ Atazanavir is an antiviral protease inhibitor used to treat HIV infections. The 
 
 <details class="pk-legend"><summary>PGx evidence and model availability</summary><table><tbody><tr><td><span class="pk-badge pk-badge--green">quantitative</span></td><td>Phenotype/genotype-specific effect on a named model parameter (θ).</td></tr><tr><td><span class="pk-badge pk-badge--neutral">qualitative</span></td><td>Gene–drug association without a quantitative parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">guideline estimate</span></td><td>CPIC/DPWG-derived estimate, not a primary-paper estimate.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">safety allele</span></td><td>Adverse-reaction risk allele; no quantitative PK/PD parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--orange">needs review</span></td><td>the extraction is incomplete or inconsistent.</td></tr><tr><td><span class="pk-badge pk-badge--red">rejected</span></td><td>not accepted.</td></tr><tr><td><span class="pk-badge pk-badge--green">▶ simulatable</span></td><td>Phenotype-specific browser simulation and downloadable PGx model available.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">model only</span></td><td>PGx model available; browser simulation unavailable.</td></tr></tbody></table></details>
 
+## ADME sites
+
+Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=atazanavir).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` transport, `ABCC2` transport, `SLC28A2` transport, `SLCO2B1` inhibitor | PGx paper |
+| distribution | blood-brain barrier | `ABCB1` transport | PGx paper |
+| distribution | placenta | `ABCB1` transport | PGx paper |
+| distribution | testis | `ABCB1` transport | PGx paper |
+| metabolism | brain | `CYP2D6` metabolism | PGx paper |
+| metabolism | kidney | `CYP3A5` inhibitor/metabolism/substrate | PGx paper |
+| metabolism | liver | `CES1` formation, `CYP2B6` metabolism, `CYP2C19` metabolism, `CYP2C8` inhibitor/metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism, `CYP3A4` inhibitor/metabolism/substrate, `CYP3A5` inhibitor/metabolism/substrate, `NAT2` metabolism, `SLCO1B1` inhibitor/transport, `SLCO1B3` inhibitor/transport, `SLCO2B1` inhibitor, `UGT1A1` inhibitor/safety_allele | PGx paper |
+| metabolism | small intestine | `CYP3A4` inhibitor/metabolism/substrate, `CYP3A5` inhibitor/metabolism/substrate, `NAT2` metabolism, `UGT1A1` inhibitor/safety_allele | PGx paper |
+| excretion | kidney | `ABCB1` transport, `ABCC2` transport, `SLC28A2` transport | PGx paper |
+| excretion | liver | `ABCB1` transport, `ABCC2` transport | PGx paper |
+
+<sub>Actors without a tissue in the table: ABCA4 (safety_allele), ABCC10 (transport), ACE2 (transport), APOA5 (target), CYP3A (metabolism), FCGR3A (target), G6PD (safety_allele), HLA (safety_allele), HLA-B (safety_allele), HLA-DRB (safety_allele), HLA-DRB1 (safety_allele), HO-1 (target), IL-1A (target), IL6R (target), MDR1 (transport), NR1I2 (metabolism), NR1I3 (metabolism), OATP1B1 (transport), VKORC1 (target).</sub>
+
 <details class="legend">
 <summary>PGx field definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>

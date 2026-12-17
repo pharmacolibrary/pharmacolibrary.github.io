@@ -13,9 +13,15 @@
                  'brain', 'placenta', 'mammary gland', 'lung', 'skin', 'skeletal muscle', 'adipose tissue',
                  'stomach', 'ileum', 'heart', 'adrenal gland', 'platelet', 'ovary', 'testis', 'prostate gland',
                  'neuromuscular junction'];
-  // evidence weight on the heat map: curated actor 3; a paper or a ClinPGx clinical annotation
-  // or label 2; a ClinPGx relationship or DrugBank's prose 1
-  var W = { drugbank_actor: 3, paper_pgx: 2, clinpgx_annotation: 2, clinpgx_label: 2, clinpgx_relation: 1, drugbank_text: 1 };
+  // One colour for every kind of site evidence: a cell holds only a few actors, so colouring
+  // them by source would hide all but one. The cell's shade counts the drug and pharmacogene
+  // effects at the site (data-n); the table names each row's source.
+  var SITE_TIER = 3;
+  // evidence whose role (substrate / inhibitor / inducer) is a curated drug-to-actor statement:
+  // these feed the shared-actor and co-administration layer. paper_pgx and clinpgx_* name a
+  // gene without such a role.
+  var ACTOR_EVIDENCE = ['drugbank_actor', 'fda_ddi', 'chembl_metabolism', 'chembl_mechanism',
+    'chembl_activity', 'clinpgx_pk', 'rxclass', 'openfda_label', 'openfda_label_llm'];
   var COLORS = ['#2a78d6', '#eb6834', '#1baf7a', '#eda100', '#e87ba4', '#008300', '#4a3aa7', '#e34948'];
   var MAX = 8;
 
@@ -59,7 +65,7 @@
       (sites[r.gene] = sites[r.gene] || { process: r.process, tissues: [], cell: r.cell }).tissues.push([r.tissue, r.uberon, r.process]);
     });
     var rows = [];                            // {drug, process, tissue, actor, role, evidence, quote}
-    var byActor = {};                         // gene -> {slug -> Set(role)}   (drugbank actors only)
+    var byActor = {};                         // gene -> {slug -> Set(role)}   (ACTOR_EVIDENCE only)
     drugs.forEach(function (d) {
       // url (ClinPGx links) is newer than some published databases: fall back without it
       var acts;
@@ -71,7 +77,7 @@
         tissues.forEach(function (t) {
           rows.push({ drug: d.slug, process: processOf(site, a.kind, a.role, t), tissue: t[0], actor: a.gene, role: a.role, evidence: a.evidence, cell: site ? site.cell : null, source: a.source, page: a.page, doi: a.doi, url: a.url });
         });
-        if (a.evidence === 'drugbank_actor') {
+        if (ACTOR_EVIDENCE.indexOf(a.evidence) >= 0) {
           var m = byActor[a.gene] = byActor[a.gene] || {};
           (m[d.slug] = m[d.slug] || {})[a.role] = 1;
         }
@@ -153,19 +159,23 @@
       sel.forEach(function (s) {
         var ph = safeQ(db, 'SELECT label, activity, kind FROM adme_phenotype WHERE gene = ? AND code = ?', [s.gene, s.code])[0] || {};
         var rel = (safeQ(db, 'SELECT relation FROM adme_pgx_relation WHERE drug_slug = ? AND gene = ?', [d.slug, s.gene])[0] || {}).relation || null;
-        var sub = (ph.kind === 'metabolizer' || ph.kind === 'transporter') &&
-            safeQ(db, "SELECT 1 FROM adme_actor WHERE drug_slug = ? AND gene = ? AND role = 'substrate' LIMIT 1", [d.slug, s.gene]).length > 0;
+        // the drug is a substrate of the gene in the actor table: name the source that says so
+        var subRow = (ph.kind === 'metabolizer' || ph.kind === 'transporter') &&
+            safeQ(db, "SELECT evidence FROM adme_actor WHERE drug_slug = ? AND gene = ? AND role = 'substrate' LIMIT 1", [d.slug, s.gene])[0];
+        var sub = !!subRow;
+        var subFrom = !subRow ? null : subRow.evidence === 'fda_ddi' ? 'FDA DDI table'
+            : /^chembl/.test(subRow.evidence) ? 'ChEMBL' : subRow.evidence === 'drugbank_actor' ? 'DrugBank' : subRow.evidence;
         // the guideline's row for this phenotype; a guideline without a phenotype table ('*')
         // applies to any non-normal phenotype of the gene
         var gl = safeQ(db, "SELECT label, source, guideline_id, recommendation, avoid FROM adme_pgx_guideline WHERE drug_slug = ? AND gene = ? AND (code = ? OR (code = '*' AND ? <> 'NM'))", [d.slug, s.gene, s.code, s.code]);
         var ef = safeQ(db, 'SELECT parameter, form, theta, stem, page, doi FROM adme_pgx_effect WHERE drug_slug = ? AND gene = ? AND code = ?', [d.slug, s.gene, s.code]);
         // a paper's 'clears' call alone is an evidence_only LLM reading (simvastatin–CYP2D6):
-        // it counts when DrugBank, a guideline or a paper effect size supports the pair
+        // it counts when the actor table (FDA, ChEMBL, DrugBank), a guideline or a paper effect size supports the pair
         if (rel === 'clearance' && !sub && !gl.length && !ef.length) rel = null;
-        var how = rel === 'formation' ? 'guideline' : rel ? (sub ? 'drugbank' : 'paper') : null;
-        if (!rel && sub) { rel = 'clearance'; how = 'drugbank'; }
+        var how = rel === 'formation' ? 'guideline' : rel ? (sub ? 'actor' : 'paper') : null;
+        if (!rel && sub) { rel = 'clearance'; how = 'actor'; }
         if (!rel && !gl.length && !ef.length) return;
-        out.push({ drug: d.slug, gene: s.gene, code: s.code, label: ph.label || s.code, relation: rel, relationFrom: how,
+        out.push({ drug: d.slug, gene: s.gene, code: s.code, label: ph.label || s.code, relation: rel, relationFrom: how, substrateFrom: subFrom,
                    dir: pgxDirection(s.code, rel), guidelines: gl, effects: ef });
       });
     });
@@ -281,7 +291,7 @@
   }
   function cellOf(M, slug, proc, tissue) {
     var rs = M.rows.filter(function (r) { return r.drug === slug && r.process === proc && r.tissue === tissue; });
-    var w = 0; rs.forEach(function (r) { w = Math.max(w, W[r.evidence] || 1); });
+    var w = rs.length ? SITE_TIER : 0;
     return { w: w, rows: rs };
   }
   function affectedAt(M, slug, proc, tissue) {
@@ -353,7 +363,7 @@
     PROC.forEach(function (p) { TISSUES.forEach(function (t) {
       if (M.drugs.some(function (d) { return cellOf(M, d.slug, p, t).w; })) cols.push([p, t]);
     }); });
-    if (!cols.length) { root.innerHTML = '<p class="pks-empty">No site evidence for this set — pick drugs with a DrugBank id.</p>'; return; }
+    if (!cols.length) { root.innerHTML = '<p class="pks-empty">No site evidence for this set.</p>'; return; }
     var h = '<table class="pks-hm"><tr><th></th>';
     var i = 0;
     while (i < cols.length) { var j = i; while (j < cols.length && cols[j][0] === cols[i][0]) j++;
@@ -374,7 +384,7 @@
         var pg = pgxAt(M, d.slug, c[1], c[0]);
         pg.forEach(function (e) { nPerp['pgx:' + e.gene] = 1; });
         var dn = (showDDI || (M.pgx || []).length) && cl.w ? ' data-n="' + Math.min(3, Object.keys(nPerp).length) + '"' : '';
-        h += '<td class="e' + cl.w + (aff.length ? ' aff' : '') + '"' + dn + ' tabindex="0" data-d="' + esc(d.slug) + '" data-p="' + esc(c[0]) + '" data-t="' + esc(c[1]) + '" aria-label="' + esc(d.name + ' ' + c[0] + ' ' + c[1] + ' tier ' + cl.w) + '">' + perpDots(M, aff) +
+        h += '<td class="e' + cl.w + (aff.length ? ' aff' : '') + '"' + dn + ' tabindex="0" data-d="' + esc(d.slug) + '" data-p="' + esc(c[0]) + '" data-t="' + esc(c[1]) + '" aria-label="' + esc(d.name + ' ' + c[0] + ' ' + c[1] + (cl.w ? ' site evidence' : ' no site evidence')) + '">' + perpDots(M, aff) +
           (function (hits) { return hits.length ? '<span class="pks-pgxm" title="' + esc(pgxTitle(M, hits)) + '">' + pgxGlyph(hits) + '</span>' : ''; })(pg) + '</td>';
         if (k + 1 < cols.length && cols[k + 1][0] !== c[0]) h += '<td class="gap"></td>';
       });
@@ -583,7 +593,32 @@
     var aff = M.affected.filter(function (a) { return a.victim === slug && (!tissue || a.tissue === tissue); });
     var h = '<h4>' + esc(nameOf(M, slug)) + (tissue ? ' · ' + esc(tissue) : '') + (pinned ? ' <span class="pks-meta">pinned — click another organ to change, double-click to release</span>' : '') + '</h4>';
     var keys = Object.keys(acts).sort();
-    h += keys.length ? '<table class="pks-detail"><tr><th>actor</th><th>role</th><th>process</th><th>tissues</th></tr>' + keys.map(function (a) { var v = acts[a]; return '<tr><td class="mono">' + esc(a) + '</td><td>' + Object.keys(v.roles).map(function (r) { return '<span class="pks-role ' + esc(r) + '">' + esc(r) + '</span>'; }).join('') + '</td><td>' + esc(v.process || '—') + '</td><td>' + esc(Object.keys(v.tissues).join(', ') || 'not in the tissue table') + '</td></tr>'; }).join('') + '</table>' : '<p class="pks-meta">no curated actor here</p>';
+    // Kept short beside the anatomogram: an actor with a tissue gets a table row (tissues on one
+    // line, cut with an ellipsis, whole in the title; at most two role badges, the rest behind a
+    // '+N' badge whose title names them, inhibitor/inducer first so an interaction role is never
+    // the hidden one). Actors without a tissue (mostly targets, PD associations, safety alleles)
+    // are one line under the table, grouped by role.
+    var ROLE_FIRST = { inhibitor: 0, inducer: 0 };
+    function roleBadges(v) {
+      var roles = Object.keys(v.roles).sort(function (x, y) { return ((x in ROLE_FIRST) ? 0 : 1) - ((y in ROLE_FIRST) ? 0 : 1); });
+      var shown = roles.slice(0, 2), rest = roles.slice(2);
+      return shown.map(function (r) { return '<span class="pks-role ' + esc(r) + '">' + esc(r) + '</span>'; }).join('')
+        + (rest.length ? '<span class="pks-role pks-more" title="' + esc(rest.join(', ')) + '">+' + rest.length + '</span>' : '');
+    }
+    var mapped = keys.filter(function (a) { return Object.keys(acts[a].tissues).length; });
+    var unmapped = keys.filter(function (a) { return !Object.keys(acts[a].tissues).length; });
+    if (mapped.length) h += '<table class="pks-detail"><tr><th>actor</th><th>role</th><th>process</th><th>tissues</th></tr>' + mapped.map(function (a) {
+      var v = acts[a], ts = Object.keys(v.tissues).join(', ');
+      return '<tr><td class="mono">' + esc(a) + '</td><td>' + roleBadges(v) + '</td><td>' + esc(v.process || '—') + '</td><td class="pks-tissues" title="' + esc(ts) + '">' + esc(ts) + '</td></tr>';
+    }).join('') + '</table>';
+    if (unmapped.length) {
+      var byRole = {};
+      unmapped.forEach(function (a) { Object.keys(acts[a].roles).forEach(function (r) { (byRole[r] = byRole[r] || []).push(a); }); });
+      h += '<p class="pks-meta pks-untissued">Not in the tissue table (' + unmapped.length + '): ' + Object.keys(byRole).sort().map(function (r) {
+        return '<b>' + esc(r) + '</b> ' + byRole[r].map(function (a) { return '<span class="mono">' + esc(a) + '</span>'; }).join(', ');
+      }).join('; ') + '</p>';
+    }
+    if (!keys.length) h += '<p class="pks-meta">no curated actor here</p>';
     if (aff.length) h += '<h4 class="warn">can be affected</h4><table class="pks-detail">' + aff.map(function (a) { return '<tr><td><b>' + esc(nameOf(M, a.perpetrator)) + '</b> ' + esc(a.effect) + 's <span class="mono">' + esc(a.actor) + '</span></td><td>' + esc(a.process || '') + ' · ' + esc(a.tissue || 'site unmapped') + '</td></tr>'; }).join('') + '</table>';
     root.innerHTML = h;
   }
@@ -660,7 +695,7 @@
       var i = slugs.indexOf(e.drug);
       var eff = e.dir ? (e.dir.sign ? '<b>' + (e.dir.both ? '\u25B2\u25BC ' : e.dir.sign > 0 ? '\u25B2 ' : '\u25BC ') + esc(e.dir.words) + '</b>' : esc(e.dir.words)) :
                 (ACT[e.code] === undefined ? '<span class="pkq-meta">no PK axis \u2014 see the guideline</span>' : '<span class="pkq-meta">no known PK role of ' + esc(e.gene) + ' for this drug</span>');
-      if (e.relation) eff += '<br><span class="pkq-meta">' + esc(e.gene) + (e.relation === 'formation' ? ' forms an active metabolite (guideline)' : ' clears / transports the drug (' + (e.relationFrom === 'paper' ? 'PGx papers' : 'DrugBank substrate') + ')') + '</span>';
+      if (e.relation) eff += '<br><span class="pkq-meta">' + esc(e.gene) + (e.relation === 'formation' ? ' forms an active metabolite (guideline)' : ' clears / transports the drug (' + (e.relationFrom === 'paper' ? 'PGx papers' : (e.substrateFrom || 'actor table') + ' substrate') + ')') + '</span>';
       var pap = e.effects.map(function (x) {
         var v = x.form === 'categorical_fractional' ? esc(x.parameter || 'parameter') + ' \u00d7' + (1 + x.theta).toFixed(2) : esc(x.parameter || 'parameter') + ' \u03b8 ' + x.theta;
         return v + ' <span class="pkq-meta">' + (x.page ? '<a href="#/' + esc(x.page.replace(/\.md$/, '')) + '">' + esc(x.stem) + '</a>' : esc(x.stem)) +
@@ -739,13 +774,42 @@
       var txt = what + (r.source ? ' \u00b7 ' + esc(r.source) : '');
       return r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + txt + '</a>' : txt;
     }
+    if (r.evidence === 'openfda_label' || r.evidence === 'openfda_label_llm') {
+      // the label itself is the evidence: say whether a pattern or a model read the sentence,
+      // and whether the sentence states the role or an interaction study implies it
+      var who = r.evidence === 'openfda_label' ? 'FDA label' : 'FDA label, read by a model';
+      if (r.source && /inferred/.test(r.source)) who += ' (inferred)';
+      var setting = (r.source || '').match(/\((in vitro|clinical)\)/);
+      if (setting) who += ' \u00b7 ' + setting[1];
+      return r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + who + '</a>' : who;
+    }
+    if (r.evidence === 'clinpgx_pk') {
+      // a metabolism/PK clinical annotation: the gene whose variation moves this drug's own
+      // exposure, which is the same claim as 'the drug is its substrate'
+      var pk = 'ClinPGx PK annotation' + (r.source ? ' \u00b7 ' + esc(r.source.replace(/^ClinPGx clinical annotation, /, '')) : '');
+      return r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + pk + '</a>' : pk;
+    }
+    if (r.evidence === 'chembl_activity') {
+      // a measured affinity, not a curated list: show the value so a single screening point
+      // is not read as a dose-response series
+      var act = 'ChEMBL activity' + (r.source ? ' \u00b7 ' + esc(r.source.replace(/^ChEMBL_\d+ activity: ?/, '')) : '');
+      return r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + act + '</a>' : act;
+    }
+    if (r.evidence === 'rxclass') {
+      // a curated MED-RT / FDASPL class, which is the whole statement: no value, no sentence
+      var rc = 'RxClass' + (r.source ? ' \u00b7 ' + esc(r.source.replace(/^RxClass: ?/, '')) : '');
+      return r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + rc + '</a>' : rc;
+    }
+    if (r.evidence === 'fda_ddi') return 'FDA DDI table' + (r.source ? ' \u00b7 ' + esc(r.source.replace(/^FDA table /, '')) : '');
+    if (r.evidence === 'chembl_metabolism' || r.evidence === 'chembl_mechanism')
+      return (r.evidence === 'chembl_metabolism' ? 'ChEMBL metabolism' : 'ChEMBL mechanism') + (r.source ? ' \u00b7 ' + esc(r.source.replace(/^ChEMBL_\d+ (metabolism|mechanism): ?/, '')) : '');
     if (r.evidence === 'drugbank_actor') return 'DrugBank actor';
     if (r.evidence === 'drugbank_text') return 'DrugBank ADME';
     return esc(r.evidence);
   }
   // Per drug, the paper evidence leads: paper PGx, then ClinPGx (clinical annotation, label,
-  // relationship), any other source, DrugBank's actors, DrugBank's ADME prose. Drugs keep their order, rows their order within a rank.
-  var EVIDENCE_RANK = { paper_pgx: 0, clinpgx_annotation: 1, clinpgx_label: 2, clinpgx_relation: 3, drugbank_actor: 5, drugbank_text: 6 };
+  // relationship), the FDA tables and ChEMBL, any other source, DrugBank's actors, DrugBank's ADME prose. Drugs keep their order, rows their order within a rank.
+  var EVIDENCE_RANK = { paper_pgx: 0, clinpgx_annotation: 1, clinpgx_label: 2, clinpgx_relation: 3, fda_ddi: 4, chembl_metabolism: 4, chembl_mechanism: 4, openfda_label: 4, openfda_label_llm: 4, clinpgx_pk: 4, chembl_activity: 4, rxclass: 4, drugbank_actor: 5, drugbank_text: 6 };
   function tableRows(rows) {
     var drugAt = {};
     rows.forEach(function (r, i) { if (!(r.drug in drugAt)) drugAt[r.drug] = i; });
@@ -760,7 +824,8 @@
     root.innerHTML = '<table class="pks-tbl"><tr><th>drug</th><th>process</th><th>tissue</th><th>actor</th><th>role</th><th>evidence</th></tr>' +
       tableRows(M.rows).map(function (r) {
         // a prose row names its source, not DrugBank's wording (which is not republished)
-        var actor = r.actor ? '<span class="mono">' + esc(r.actor) + '</span>'
+        // a long actor name (UNSPECIFIED DRUG-METABOLIZING ENZYMES (…)) is cut by CSS; the title gives it whole
+        var actor = r.actor ? '<span class="mono pks-actor" title="' + esc(r.actor) + '">' + esc(r.actor) + '</span>'
                   : (r.evidence === 'drugbank_text' ? '<small>named in DrugBank\u2019s ADME text</small>' : '');
         return '<tr><td>' + esc(nameOf(M, r.drug)) + '</td><td>' + esc(r.process || '—') + '</td><td>' + esc(r.tissue || '—') + '</td><td>' + actor + '</td><td>' + esc(r.role || '') + '</td><td>' + evidenceCell(r) + '</td></tr>';
       }).join('') + '</table>';

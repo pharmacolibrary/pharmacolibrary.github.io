@@ -159,6 +159,28 @@ Abacavir is a nucleoside analogue reverse-transcriptase inhibitor used to treat 
 
 <details class="pk-legend"><summary>PGx evidence and model availability</summary><table><tbody><tr><td><span class="pk-badge pk-badge--green">quantitative</span></td><td>Phenotype/genotype-specific effect on a named model parameter (θ).</td></tr><tr><td><span class="pk-badge pk-badge--neutral">qualitative</span></td><td>Gene–drug association without a quantitative parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">guideline estimate</span></td><td>CPIC/DPWG-derived estimate, not a primary-paper estimate.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">safety allele</span></td><td>Adverse-reaction risk allele; no quantitative PK/PD parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--orange">needs review</span></td><td>the extraction is incomplete or inconsistent.</td></tr><tr><td><span class="pk-badge pk-badge--red">rejected</span></td><td>not accepted.</td></tr><tr><td><span class="pk-badge pk-badge--green">▶ simulatable</span></td><td>Phenotype-specific browser simulation and downloadable PGx model available.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">model only</span></td><td>PGx model available; browser simulation unavailable.</td></tr></tbody></table></details>
 
+## ADME sites
+
+Tissue mappings from paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=abacavir).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate/transport, `ABCC2` transport, `ABCG2` substrate/transport | PGx paper |
+| distribution | blood-brain barrier | `ABCB1` substrate/transport, `ABCG2` substrate/transport | PGx paper |
+| distribution | mammary gland | `ABCG2` substrate/transport | PGx paper |
+| distribution | placenta | `ABCB1` substrate/transport | PGx paper |
+| distribution | testis | `ABCB1` substrate/transport, `ABCG2` substrate/transport | PGx paper |
+| metabolism | blood | `DPYD` safety_allele, `TPMT` safety_allele | PGx paper |
+| metabolism | brain | `CYP2D6` metabolism | PGx paper |
+| metabolism | kidney | `CYP3A5` metabolism, `CYP4F2` metabolism | PGx paper |
+| metabolism | liver | `CYP2B6` metabolism, `CYP2C19` metabolism, `CYP2C9` safety_allele, `CYP2D6` metabolism, `CYP3A4` inhibitor/metabolism, `CYP3A5` metabolism, `CYP4F2` metabolism, `DPYD` safety_allele, `NAT2` metabolism, `SLC22A1` transport, `SLCO1B1` transport, `TPMT` safety_allele, `UGT1A1` safety_allele | PGx paper |
+| metabolism | lung | `CYP1A1` inhibitor | not captured |
+| metabolism | small intestine | `CYP1A1` inhibitor, `CYP3A4` inhibitor/metabolism, `CYP3A5` metabolism, `NAT2` metabolism, `UGT1A1` safety_allele | PGx paper |
+| excretion | kidney | `ABCB1` substrate/transport, `ABCC2` transport | PGx paper |
+| excretion | liver | `ABCB1` substrate/transport, `ABCC2` transport, `ABCG2` substrate/transport | PGx paper |
+
+<sub>Actors without a tissue in the table: ABCA2 (transport), ABCG5 (transport), C1-INH (metabolism), CACNA1S (safety_allele), CFTR (target), DPD (metabolism), FVL (unknown), G6PD (safety_allele), GST (metabolism), HLA-A (safety_allele), HLA-A*31:01 (safety_allele), HLA-B (safety_allele), HLA-B*15:02 (safety_allele), HLA-B*5701 (safety_allele), HLA-B*57:01 (safety_allele), HLA-B*58:01 (safety_allele), HLA-B44 (safety_allele), HLA-C (safety_allele), HLA-DQB1 (safety_allele), HLA-DRB (safety_allele), HLA-DRB1 (safety_allele), HLA-DRB3 (safety_allele), HLA-DRB5 (safety_allele), IFNL3 (unknown), LEPR (unknown), LTC4S (metabolism), MT-RNR1 (safety_allele), NUDT15 (safety_allele), RYR1 (safety_allele), SLC19A1 (transport), TRBV/TCR (target), VKORC1 (target).</sub>
+
 <details class="legend">
 <summary>PGx field definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>

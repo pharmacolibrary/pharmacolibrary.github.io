@@ -23,7 +23,7 @@ Tissue mappings from the FDA's drug-interaction tables and ChEMBL drug mechanism
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
-| metabolism | liver | `CYP2C8` inhibitor | FDA table |
+| metabolism | liver | `CYP1A2` inhibitor, `CYP2C19` inhibitor, `CYP2C8` inhibitor, `CYP2C9` inhibitor, `SLCO1B1` inhibitor | FDA table |
 
 <sub>Actors without a tissue in the table: PPARA (target).</sub>
 

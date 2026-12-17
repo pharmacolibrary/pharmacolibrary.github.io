@@ -63,13 +63,19 @@ Sirolimus is an mTOR kinase inhibitor used to prevent organ transplant rejection
 
 ## ADME sites
 
-Tissue mappings from ChEMBL metabolism data, paper-derived PGx genes and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=sirolimus).
+Tissue mappings from paper-derived PGx genes, ChEMBL metabolism data and ChEMBL drug mechanisms. Compare drugs in [Sites & interactions](sites?drugs=sirolimus).
 
 | process | tissue | actors (role) | evidence |
 |---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | not captured |
+| distribution | blood-brain barrier | `ABCB1` substrate | not captured |
+| distribution | placenta | `ABCB1` substrate | not captured |
+| distribution | testis | `ABCB1` substrate | not captured |
 | metabolism | kidney | `CYP3A5` metabolism | PGx paper |
-| metabolism | liver | `CYP3A4` substrate, `CYP3A5` metabolism | ChEMBL metabolism |
-| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` metabolism | ChEMBL metabolism |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` metabolism | PGx paper |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` metabolism | PGx paper |
+| excretion | kidney | `ABCB1` substrate | not captured |
+| excretion | liver | `ABCB1` substrate | not captured |
 
 <sub>Actors without a tissue in the table: FKBP1A (inhibitor).</sub>
 
